@@ -1,0 +1,3 @@
+Parse error at line 1, column 11: Expected one of COMMA, FROM, ON, TO, EOF
+GRANT r @ h TO u;
+          ^

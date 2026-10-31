@@ -1,7 +1,7 @@
 // Adapted from three sources:
 // - Oracle's MySQL Reference Manual: https://dev.mysql.com/doc/refman/
-// - MySQL's yacc parser (sql/sql_yacc.yy), MySQL 8.2.0:
-//   https://github.com/mysql/mysql-server/tree/87307d4ddd88405117e3f1e51323836d57ab1f57
+// - MySQL's yacc parser (sql/sql_yacc.yy), MySQL 9.7.4:
+//   https://github.com/mysql/mysql-server/tree/780b506e8296a61f2a7067bf2087d32c78e0bb76
 // - Oracle's ANTLR grammar (MySQLParser.g4 and MySQLLexer.g4):
 //   https://github.com/antlr/grammars-v4/tree/8c7680c4d28a2c84c8a1077a8b3dad4b37b300df/sql/mysql/Oracle
 //   Copyright © 2025, Oracle and/or its affiliates. Author: Mike Lischke.
@@ -74,9 +74,11 @@ SimpleStatement
   | ShowCreateDatabaseStatement
   | ShowCreateTableStatement
   | ShowCreateViewStatement
-  | ShowMasterStatusStatement
   | ShowReplicaStatusStatement
   | ShowCreateProcedureStatement
+  | ShowCreateLibraryStatement
+  | ShowLibraryStatusStatement
+  | ShowCreateMaskingPolicyStatement
   | ShowCreateFunctionStatement
   | ShowCreateTriggerStatement
   | ShowProcedureStatusStatement
@@ -102,8 +104,21 @@ AlterDatabaseOption
   = CreateDatabaseOption
   | READ ONLY EQUAL? TernaryOption
 
+// MySQL 9.7.4 sql_yacc.yy:8369 raises a syntax error unless at least one of
+// the five clauses is present.
 AlterEvent
-  = DefinerClause? EVENT EventRef (ON SCHEDULE Schedule)? (ON COMPLETION NOT? PRESERVE)? (RENAME TO QualifiedIdentifier)? GroupAlterEvent1? (COMMENT TextLiteral)? (DO CompoundStatement)?
+  = DefinerClause? EVENT EventRef AlterEventChanges
+
+AlterEventChanges
+  = AlterEventSchedule (RENAME TO QualifiedIdentifier)? GroupAlterEvent1? (COMMENT TextLiteral)? (DO CompoundStatement)?
+  | RENAME TO QualifiedIdentifier GroupAlterEvent1? (COMMENT TextLiteral)? (DO CompoundStatement)?
+  | GroupAlterEvent1 (COMMENT TextLiteral)? (DO CompoundStatement)?
+  | COMMENT TextLiteral (DO CompoundStatement)?
+  | DO CompoundStatement
+
+AlterEventSchedule
+  = ON SCHEDULE Schedule (ON COMPLETION NOT? PRESERVE)?
+  | ON COMPLETION NOT? PRESERVE
 
 AlterLogfileGroup
   = LOGFILE GROUP LogfileGroupRef ADD UNDOFILE TextLiteral AlterLogfileGroupOptions?
@@ -120,7 +135,7 @@ AlterServer
   = SERVER ServerRef ServerOptions
 
 AlterTable
-  = OnlineOption? TABLE TableRef AlterTableActions?
+  = TABLE TableRef AlterTableActions?
 
 AlterTableActions
   = AlterCommandList ((PartitionClause | RemovePartitioning))?
@@ -139,7 +154,8 @@ StandaloneAlterCommands
   = DISCARD TABLESPACE
   | IMPORT TABLESPACE
   | AlterPartition
-  | (SECONDARY_LOAD | SECONDARY_UNLOAD)
+  | SECONDARY_LOAD UsePartition? (VALIDATE ((ALL | Int64Literal) ROWS)? ONLY)? (GUIDED (ON | OFF))?
+  | SECONDARY_UNLOAD UsePartition?
 
 AlterPartition
   = ADD PARTITION NoWriteToBinLog? GroupAlterPartition1
@@ -238,7 +254,11 @@ ChangeTablespaceOption
   | TsOptionMaxSize
 
 AlterView
-  = ViewAlgorithm? DefinerClause? ViewSuid? VIEW ViewRef ViewTail
+  = ViewAlgorithmOrMaterialization? DefinerClause? ViewSuid? JsonDuality? VIEW ViewRef ViewTail
+
+ViewAlgorithmOrMaterialization
+  = ViewAlgorithm MATERIALIZED?
+  | MATERIALIZED
 
 ViewTail
   = ColumnInternalRefList? AS ViewQueryBlock
@@ -250,7 +270,7 @@ ViewCheckOption
   = WITH ((CASCADED | LOCAL))? CHECK OPTION
 
 CreateStatement
-  = CREATE (CreateDatabase | CreateTable | CreateFunction | CreateProcedure | CreateUdf | CreateLogfileGroup | CreateView | CreateTrigger | CreateIndex | CreateServer | CreateTablespace | CreateEvent | CreateRole | CreateSpatialReference | CreateUndoTablespace)
+  = CREATE (CreateDatabase | CreateTable | CreateFunction | CreateProcedure | CreateUdf | CreateLogfileGroup | CreateView | CreateTrigger | CreateIndex | CreateServer | CreateTablespace | CreateEvent | CreateRole | CreateSpatialReference | CreateUndoTablespace | CreateLibrary | CreateMaskingPolicy)
 
 CreateDatabase
   = DATABASE IfNotExists? SchemaName CreateDatabaseOption*
@@ -261,7 +281,7 @@ CreateDatabaseOption
   | DefaultEncryption
 
 CreateTable
-  = TEMPORARY? TABLE IfNotExists? TableName GroupCreateTable1
+  = (TEMPORARY | EXTERNAL)? TABLE IfNotExists? TableName GroupCreateTable1
 
 TableElementList
   = TableElement (COMMA TableElement)*
@@ -287,18 +307,39 @@ CreateRoutine
   = CREATE (CreateProcedure | CreateFunction | CreateUdf) SEMICOLON?
 
 CreateProcedure
-  = DefinerClause? PROCEDURE IfNotExists? ProcedureName OPEN_PAR (ProcedureParameter (COMMA ProcedureParameter)*)? CLOSE_PAR RoutineCreateOption* StoredRoutineBody
+  = DefinerClause? PROCEDURE IfNotExists? ProcedureName OPEN_PAR (ProcedureParameter (COMMA ProcedureParameter)*)? CLOSE_PAR RoutineCreateOptions StoredRoutineBody
 
 RoutineString
   = TextStringLiteral
   | DollarQuotedText
+
+// create_library_stmt raises a syntax error unless a LANGUAGE is given.
+CreateLibrary
+  = LIBRARY IfNotExists? QualifiedIdentifier (COMMENT TextStringLiteral)* LANGUAGE Identifier LibraryOption* AS LibraryString
+
+LibraryOption
+  = COMMENT TextStringLiteral
+  | LANGUAGE Identifier
+
+LibraryString
+  = CharsetIntroducer? (HexLiteral | BinaryLiteral)
+  | RoutineString
+
+LibraryList
+  = LibraryName (COMMA LibraryName)*
+
+LibraryName
+  = QualifiedIdentifier (AS? Identifier)?
+
+CreateMaskingPolicy
+  = MASKING POLICY IfNotExists? Identifier OPEN_PAR Identifier CLOSE_PAR Expression
 
 StoredRoutineBody
   = CompoundStatement
   | AS RoutineString
 
 CreateFunction
-  = DefinerClause? FUNCTION IfNotExists? FunctionName OPEN_PAR (FunctionParameter (COMMA FunctionParameter)*)? CLOSE_PAR RETURNS TypeWithOptCollate RoutineCreateOption* StoredRoutineBody
+  = DefinerClause? FUNCTION IfNotExists? FunctionName OPEN_PAR (FunctionParameter (COMMA FunctionParameter)*)? CLOSE_PAR RETURNS TypeWithOptCollate RoutineCreateOptions StoredRoutineBody
 
 CreateUdf
   = AGGREGATE? FUNCTION IfNotExists? UdfName RETURNS (STRING | INT | REAL | DECIMAL) SONAME TextLiteral
@@ -307,8 +348,14 @@ RoutineCreateOption
   = RoutineOption
   | NOT? DETERMINISTIC
 
+// The sp_chistic and sp_a_chistic actions reject a second USING clause.
+RoutineCreateOptions
+  = RoutineCreateOption* (USING OPEN_PAR LibraryList CLOSE_PAR RoutineCreateOption*)?
+
+// sp_a_chistic: no DETERMINISTIC, and USING may be empty.
 RoutineAlterOptions
-  = RoutineCreateOption+
+  = RoutineOption+
+  | RoutineOption* USING OPEN_PAR LibraryList? CLOSE_PAR RoutineOption*
 
 RoutineOption
   = COMMENT TextLiteral
@@ -320,7 +367,7 @@ RoutineOption
   | SQL SECURITY (DEFINER | INVOKER)
 
 CreateIndex
-  = OnlineOption? GroupCreateIndex1 IndexLockAndAlgorithm?
+  = GroupCreateIndex1 IndexLockAndAlgorithm?
 
 IndexNameAndType
   = IndexName
@@ -420,8 +467,17 @@ TsOptionEncryption
 TsOptionEngineAttribute
   = ENGINE_ATTRIBUTE EQUAL? JsonAttribute
 
+// view_tail raises a syntax error for IF NOT EXISTS with OR REPLACE or ALTER.
 CreateView
-  = ViewReplaceOrAlgorithm? DefinerClause? ViewSuid? VIEW ViewName ViewTail
+  = ViewPrefix? DefinerClause? ViewSuid? JsonDuality? VIEW ViewName ViewTail
+  | ViewAlgorithmOrMaterialization? DefinerClause? ViewSuid? JsonDuality? VIEW IfNotExists ViewName ViewTail
+
+ViewPrefix
+  = MATERIALIZED
+  | ViewReplaceOrAlgorithm MATERIALIZED?
+
+JsonDuality
+  = JSON RELATIONAL? DUALITY
 
 ViewReplaceOrAlgorithm
   = OR REPLACE ViewAlgorithm?
@@ -456,7 +512,7 @@ SrsAttribute
   | DESCRIPTION TextStringNoLinebreak
 
 DropStatement
-  = DROP (DropDatabase | DropEvent | DropFunction | DropProcedure | DropIndex | DropLogfileGroup | DropServer | DropTable | DropTableSpace | DropTrigger | DropView | DropRole | DropSpatialReference | DropUndoTablespace)
+  = DROP (DropDatabase | DropEvent | DropFunction | DropProcedure | DropIndex | DropLogfileGroup | DropServer | DropTable | DropTableSpace | DropTrigger | DropView | DropRole | DropSpatialReference | DropUndoTablespace | DropLibrary | DropMaskingPolicy)
 
 DropDatabase
   = DATABASE IfExists? SchemaRef
@@ -470,8 +526,14 @@ DropFunction
 DropProcedure
   = PROCEDURE IfExists? ProcedureRef
 
+DropLibrary
+  = LIBRARY IfExists? QualifiedIdentifier
+
+DropMaskingPolicy
+  = MASKING POLICY IfExists? Identifier
+
 DropIndex
-  = OnlineOption? KW_INDEX IndexRef ON TableRef IndexLockAndAlgorithm?
+  = KW_INDEX IndexRef ON TableRef IndexLockAndAlgorithm?
 
 DropLogfileGroup
   = LOGFILE GROUP LogfileGroupRef (DropLogfileGroupOption (COMMA? DropLogfileGroupOption)*)?
@@ -582,7 +644,7 @@ LoadFrom
 
 LoadSourceType
   = INFILE
-  | (URL | S3)
+  | (URL | URI | S3)
 
 SourceOrder
   = IN PRIMARY KEY ORDER
@@ -591,7 +653,7 @@ XmlRowsIdentifiedBy
   = ROWS IDENTIFIED BY TextString
 
 LoadDataFileTail
-  = (IGNORE IntegerLiteral (LINES | ROWS))? LoadDataFileTargetList? (SET UpdateList)?
+  = IgnoreLines? LoadDataFileTargetList? (SET UpdateList)?
 
 LoadDataFileTargetList
   = OPEN_PAR FieldOrVariableList? CLOSE_PAR
@@ -710,9 +772,15 @@ WithClause
 CommonTableExpression
   = Identifier ColumnInternalRefList? AS Subquery
 
+// MySQL 9.7.4 sql_yacc.yy:12881: grouping items take no ASC or DESC.
 GroupByClause
-  = GROUP BY OrderList OlapOption?
+  = GROUP BY GroupList OlapOption?
   | GROUP BY (ROLLUP | CUBE) OPEN_PAR GroupList CLOSE_PAR
+  | GROUP BY GROUPING SETS OPEN_PAR GroupingSet (COMMA GroupingSet)* CLOSE_PAR
+
+// grouping_set_list: '(' group_list ')' or the empty set '(' ')'.
+GroupingSet
+  = OPEN_PAR GroupList? CLOSE_PAR
 
 OlapOption
   = WITH ROLLUP
@@ -887,7 +955,7 @@ LockItem
 
 LockOption
   = READ LOCAL?
-  | LOW_PRIORITY? WRITE
+  | WRITE
 
 XaStatement
   = XA GroupXaStatement1
@@ -909,57 +977,49 @@ ReplicationStatement
   | GroupReplication
 
 PurgeOptions
-  = (BINARY | MASTER) LOGS GroupPurgeOptions1
+  = BINARY LOGS GroupPurgeOptions1
 
 ResetOption
-  = MasterOrBinaryLogsAndGtids SourceResetOptions?
-  | Replica ALL? Channel?
-
-MasterOrBinaryLogsAndGtids
-  = MASTER
-  | BINARY LOGS AND GTIDS
+  = BINARY LOGS AND GTIDS SourceResetOptions?
+  | REPLICA ALL? Channel?
 
 SourceResetOptions
   = TO RealUlonglongNumber
 
-ChangeReplicationSource
-  = MASTER
-  | REPLICATION SOURCE
-
 ChangeSource
-  = CHANGE ChangeReplicationSource TO SourceDefinitions Channel?
+  = CHANGE REPLICATION SOURCE TO SourceDefinitions Channel?
 
 SourceDefinitions
   = SourceDefinition (COMMA SourceDefinition)*
 
 SourceDefinition
-  = ChangeReplicationSourceHost EQUAL TextStringNoLinebreak
+  = SOURCE_HOST EQUAL TextStringNoLinebreak
   | NETWORK_NAMESPACE EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourceBind EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourceUser EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourcePassword EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourcePort EQUAL UlongNumber
-  | ChangeReplicationSourceConnectRetry EQUAL UlongNumber
-  | ChangeReplicationSourceRetryCount EQUAL UlongNumber
-  | ChangeReplicationSourceDelay EQUAL UlongNumber
-  | ChangeReplicationSourceSSL EQUAL UlongNumber
-  | ChangeReplicationSourceSSLCA EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourceSSLCApath EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourceTLSVersion EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourceSSLCert EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourceTLSCiphersuites EQUAL SourceTlsCiphersuitesDef
-  | ChangeReplicationSourceSSLCipher EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourceSSLKey EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourceSSLVerifyServerCert EQUAL UlongNumber
-  | ChangeReplicationSourceSSLCLR EQUAL TextLiteral
-  | ChangeReplicationSourceSSLCLRpath EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourcePublicKey EQUAL TextStringNoLinebreak
-  | ChangeReplicationSourceGetSourcePublicKey EQUAL UlongNumber
-  | ChangeReplicationSourceHeartbeatPeriod EQUAL UlongNumber
+  | SOURCE_BIND EQUAL TextStringNoLinebreak
+  | SOURCE_USER EQUAL TextStringNoLinebreak
+  | SOURCE_PASSWORD EQUAL TextStringNoLinebreak
+  | SOURCE_PORT EQUAL UlongNumber
+  | SOURCE_CONNECT_RETRY EQUAL UlongNumber
+  | SOURCE_RETRY_COUNT EQUAL UlongNumber
+  | SOURCE_DELAY EQUAL UlongNumber
+  | SOURCE_SSL EQUAL UlongNumber
+  | SOURCE_SSL_CA EQUAL TextStringNoLinebreak
+  | SOURCE_SSL_CAPATH EQUAL TextStringNoLinebreak
+  | SOURCE_TLS_VERSION EQUAL TextStringNoLinebreak
+  | SOURCE_SSL_CERT EQUAL TextStringNoLinebreak
+  | SOURCE_TLS_CIPHERSUITES EQUAL SourceTlsCiphersuitesDef
+  | SOURCE_SSL_CIPHER EQUAL TextStringNoLinebreak
+  | SOURCE_SSL_KEY EQUAL TextStringNoLinebreak
+  | SOURCE_SSL_VERIFY_SERVER_CERT EQUAL UlongNumber
+  | SOURCE_SSL_CRL EQUAL TextLiteral
+  | SOURCE_SSL_CRLPATH EQUAL TextStringNoLinebreak
+  | SOURCE_PUBLIC_KEY_PATH EQUAL TextStringNoLinebreak
+  | GET_SOURCE_PUBLIC_KEY EQUAL UlongNumber
+  | SOURCE_HEARTBEAT_PERIOD EQUAL UlongNumber
   | IGNORE_SERVER_IDS EQUAL ServerIdList
-  | ChangeReplicationSourceCompressionAlgorithm EQUAL TextStringLiteral
-  | ChangeReplicationSourceZstdCompressionLevel EQUAL UlongNumber
-  | ChangeReplicationSourceAutoPosition EQUAL UlongNumber
+  | SOURCE_COMPRESSION_ALGORITHM EQUAL TextStringLiteral
+  | SOURCE_ZSTD_COMPRESSION_LEVEL EQUAL UlongNumber
+  | SOURCE_AUTO_POSITION EQUAL UlongNumber
   | PRIVILEGE_CHECKS_USER EQUAL PrivilegeCheckDef
   | REQUIRE_ROW_FORMAT EQUAL UlongNumber
   | REQUIRE_TABLE_PRIMARY_KEY_CHECK EQUAL TablePrimaryKeyCheckDef
@@ -967,106 +1027,6 @@ SourceDefinition
   | ASSIGN_GTIDS_TO_ANONYMOUS_TRANSACTIONS EQUAL AssignGtidsToAnonymousTransactionsDefinition
   | GTID_ONLY EQUAL RealUlongNumber
   | SourceFileDef
-
-ChangeReplicationSourceAutoPosition
-  = MASTER_AUTO_POSITION
-  | SOURCE_AUTO_POSITION
-
-ChangeReplicationSourceHost
-  = MASTER_HOST
-  | SOURCE_HOST
-
-ChangeReplicationSourceBind
-  = MASTER_BIND
-  | SOURCE_BIND
-
-ChangeReplicationSourceUser
-  = MASTER_USER
-  | SOURCE_USER
-
-ChangeReplicationSourcePassword
-  = MASTER_PASSWORD
-  | SOURCE_PASSWORD
-
-ChangeReplicationSourcePort
-  = MASTER_PORT
-  | SOURCE_PORT
-
-ChangeReplicationSourceConnectRetry
-  = MASTER_CONNECT_RETRY
-  | SOURCE_CONNECT_RETRY
-
-ChangeReplicationSourceRetryCount
-  = MASTER_RETRY_COUNT
-  | SOURCE_RETRY_COUNT
-
-ChangeReplicationSourceDelay
-  = MASTER_DELAY
-  | SOURCE_DELAY
-
-ChangeReplicationSourceSSL
-  = MASTER_SSL
-  | SOURCE_SSL
-
-ChangeReplicationSourceSSLCA
-  = MASTER_SSL_CA
-  | SOURCE_SSL_CA
-
-ChangeReplicationSourceSSLCApath
-  = MASTER_SSL_CAPATH
-  | SOURCE_SSL_CAPATH
-
-ChangeReplicationSourceSSLCipher
-  = MASTER_SSL_CIPHER
-  | SOURCE_SSL_CIPHER
-
-ChangeReplicationSourceSSLCLR
-  = MASTER_SSL_CRL
-  | SOURCE_SSL_CRL
-
-ChangeReplicationSourceSSLCLRpath
-  = MASTER_SSL_CRLPATH
-  | SOURCE_SSL_CRLPATH
-
-ChangeReplicationSourceSSLKey
-  = MASTER_SSL_KEY
-  | SOURCE_SSL_KEY
-
-ChangeReplicationSourceSSLVerifyServerCert
-  = MASTER_SSL_VERIFY_SERVER_CERT
-  | SOURCE_SSL_VERIFY_SERVER_CERT
-
-ChangeReplicationSourceTLSVersion
-  = MASTER_TLS_VERSION
-  | SOURCE_TLS_VERSION
-
-ChangeReplicationSourceTLSCiphersuites
-  = MASTER_TLS_CIPHERSUITES
-  | SOURCE_TLS_CIPHERSUITES
-
-ChangeReplicationSourceSSLCert
-  = MASTER_SSL_CERT
-  | SOURCE_SSL_CERT
-
-ChangeReplicationSourcePublicKey
-  = MASTER_PUBLIC_KEY_PATH
-  | SOURCE_PUBLIC_KEY_PATH
-
-ChangeReplicationSourceGetSourcePublicKey
-  = GET_MASTER_PUBLIC_KEY
-  | GET_SOURCE_PUBLIC_KEY
-
-ChangeReplicationSourceHeartbeatPeriod
-  = MASTER_HEARTBEAT_PERIOD
-  | SOURCE_HEARTBEAT_PERIOD
-
-ChangeReplicationSourceCompressionAlgorithm
-  = MASTER_COMPRESSION_ALGORITHM
-  | SOURCE_COMPRESSION_ALGORITHM
-
-ChangeReplicationSourceZstdCompressionLevel
-  = MASTER_ZSTD_COMPRESSION_LEVEL
-  | SOURCE_ZSTD_COMPRESSION_LEVEL
 
 PrivilegeCheckDef
   = UserIdentifierOrText
@@ -1088,18 +1048,10 @@ SourceTlsCiphersuitesDef
   | NULL
 
 SourceFileDef
-  = SourceLogFile EQUAL TextStringNoLinebreak
-  | SourceLogPos EQUAL UlonglongNumber
+  = SOURCE_LOG_FILE EQUAL TextStringNoLinebreak
+  | SOURCE_LOG_POS EQUAL UlonglongNumber
   | RELAY_LOG_FILE EQUAL TextStringNoLinebreak
   | RELAY_LOG_POS EQUAL UlongNumber
-
-SourceLogFile
-  = MASTER_LOG_FILE
-  | SOURCE_LOG_FILE
-
-SourceLogPos
-  = MASTER_LOG_POS
-  | SOURCE_LOG_POS
 
 ServerIdList
   = OPEN_PAR (UlongNumber (COMMA UlongNumber)*)? CLOSE_PAR
@@ -1132,10 +1084,10 @@ FilterDbPairList
   = SchemaIdentifierPair (COMMA SchemaIdentifierPair)*
 
 StartReplicaStatement
-  = START Replica ReplicaThreadOptions? (UNTIL ReplicaUntil)? UserOption? PasswordOption? DefaultAuthOption? PluginDirOption? Channel?
+  = START REPLICA ReplicaThreadOptions? (UNTIL ReplicaUntil)? UserOption? PasswordOption? DefaultAuthOption? PluginDirOption? Channel?
 
 StopReplicaStatement
-  = STOP Replica ReplicaThreadOptions? Channel?
+  = STOP REPLICA ReplicaThreadOptions? Channel?
 
 ReplicaUntil
   = GroupReplicaUntil1 (COMMA SourceFileDef)*
@@ -1285,10 +1237,13 @@ AclType
   = TABLE
   | FUNCTION
   | PROCEDURE
+  | LIBRARY
 
 RoleOrPrivilegesList
   = RoleOrPrivilege (COMMA RoleOrPrivilege)*
 
+// MySQL 9.7.4 sql_yacc.yy:17291: the privilege is REPLICATION SLAVE; REPLICA
+// is not a synonym here.
 RoleOrPrivilege
   = GroupRoleOrPrivilege2
   | (SELECT | INSERT | UPDATE | REFERENCES) ColumnInternalRefList?
@@ -1297,7 +1252,7 @@ RoleOrPrivilege
   | SHOW DATABASES
   | CREATE GroupRoleOrPrivilege3?
   | LOCK TABLES
-  | REPLICATION (CLIENT | Replica)
+  | REPLICATION (CLIENT | SLAVE)
   | SHOW VIEW
   | ALTER ROUTINE?
   | (CREATE | DROP) ROLE
@@ -1455,13 +1410,13 @@ ShowColumnsStatement
   = SHOW ShowCommandType? COLUMNS (FROM | IN) TableRef InDb? LikeOrWhere?
 
 ShowBinaryLogsStatement
-  = SHOW (BINARY | MASTER) LOGS
+  = SHOW BINARY LOGS
 
 ShowBinaryLogStatusStatement
   = SHOW BINARY LOG STATUS
 
 ShowReplicasStatement
-  = SHOW GroupShowReplicasStatement1
+  = SHOW REPLICAS
 
 ShowBinlogEventsStatement
   = SHOW BINLOG EVENTS (IN TextString)? (FROM UlonglongNumber)? LimitClause? Channel?
@@ -1523,11 +1478,8 @@ ShowCreateTableStatement
 ShowCreateViewStatement
   = SHOW CREATE VIEW ViewRef
 
-ShowMasterStatusStatement
-  = SHOW MASTER STATUS
-
 ShowReplicaStatusStatement
-  = SHOW Replica STATUS Channel?
+  = SHOW REPLICA STATUS Channel?
 
 ShowCreateProcedureStatement
   = SHOW CREATE PROCEDURE ProcedureRef
@@ -1540,6 +1492,15 @@ ShowCreateTriggerStatement
 
 ShowProcedureStatusStatement
   = SHOW PROCEDURE STATUS LikeOrWhere?
+
+ShowCreateLibraryStatement
+  = SHOW CREATE LIBRARY QualifiedIdentifier
+
+ShowLibraryStatusStatement
+  = SHOW LIBRARY STATUS LikeOrWhere?
+
+ShowCreateMaskingPolicyStatement
+  = SHOW CREATE MASKING POLICY Identifier
 
 ShowFunctionStatusStatement
   = SHOW FUNCTION STATUS LikeOrWhere?
@@ -1612,7 +1573,7 @@ KeyUsageList
   = KeyUsageElement (COMMA KeyUsageElement)*
 
 FlushOption
-  = (HOSTS | PRIVILEGES | STATUS | USER_RESOURCES)
+  = (PRIVILEGES | STATUS | USER_RESOURCES)
   | LogType? LOGS
   | RELAY LOGS Channel?
   | OPTIMIZER_COSTS
@@ -1689,7 +1650,7 @@ DescribeStatement
   = (EXPLAIN | DESCRIBE | DESC) TableRef ((TextString | ColumnRef))?
 
 ExplainInto
-  = INTO AT_SIGN TextOrIdentifier
+  = INTO UserVariable
 
 HelpCommand
   = HELP TextOrIdentifier
@@ -1720,7 +1681,7 @@ SumExpr
   = AVG OPEN_PAR DISTINCT? InSumExpr CLOSE_PAR WindowingClause?
   | GroupSumExpr1
   | JsonFunction
-  | ST_COLLECT OPEN_PAR DISTINCT? InSumExpr CLOSE_PAR WindowingClause?
+  | ST_COLLECT_CALL_OPEN DISTINCT? InSumExpr CLOSE_PAR WindowingClause?
   | COUNT_CALL_OPEN GroupSumExpr2 CLOSE_PAR WindowingClause?
   | GroupSumExpr3
   | GroupSumExpr4
@@ -1743,7 +1704,7 @@ SamplingMethod
 
 SamplingPercentage
   = UlonglongNumber
-  | AT_SIGN TextOrIdentifier
+  | UserVariable
   | PARAM_MARKER
 
 TablesampleClause
@@ -1759,14 +1720,14 @@ StableInteger
 ParamOrVar
   = PARAM_MARKER
   | Identifier
-  | AT_SIGN TextOrIdentifier
+  | UserVariable
 
 NullTreatment
   = (RESPECT | IGNORE) NULLS
 
 JsonFunction
-  = JSON_ARRAYAGG OPEN_PAR InSumExpr CLOSE_PAR WindowingClause?
-  | JSON_OBJECTAGG OPEN_PAR InSumExpr COMMA InSumExpr CLOSE_PAR WindowingClause?
+  = JSON_ARRAYAGG_CALL_OPEN InSumExpr JsonConstructorNullClause? CLOSE_PAR WindowingClause?
+  | JSON_OBJECTAGG_CALL_OPEN InSumExpr COMMA InSumExpr CLOSE_PAR WindowingClause?
 
 InSumExpr
   = ALL? Expression
@@ -1804,7 +1765,9 @@ RuntimeFunctionCall
   | YEAR ExprWithParentheses
   | GroupRuntimeFunctionCall3
   | CURDATE_CALL_OPEN CLOSE_PAR
+  | CURRENT_DATE Parentheses?
   | CURTIME_CALL_OPEN FractionalPrecision? CLOSE_PAR
+  | CURRENT_TIME TimeFunctionParameters?
   | GroupRuntimeFunctionCall4
   | EXTRACT_CALL_OPEN Interval FROM Expression CLOSE_PAR
   | GET_FORMAT OPEN_PAR DateTimeTtype COMMA Expression CLOSE_PAR
@@ -1814,6 +1777,7 @@ RuntimeFunctionCall
   | SubstringFunction
   | SYSDATE_CALL_OPEN FractionalPrecision? CLOSE_PAR
   | (TIMESTAMPADD | TIMESTAMPDIFF) OPEN_PAR IntervalTimeStamp COMMA Expression COMMA Expression CLOSE_PAR
+  | JSON_DUALITY_OBJECT_CALL_OPEN JdvTableTags? JdvNameValue (COMMA JdvNameValue)* CLOSE_PAR
   | UTC_DATE Parentheses?
   | UTC_TIME TimeFunctionParameters?
   | UTC_TIMESTAMP TimeFunctionParameters?
@@ -1936,6 +1900,19 @@ ExprListWithParentheses
 
 ExprWithParentheses
   = OPEN_PAR Expression CLOSE_PAR
+
+JsonConstructorNullClause
+  = (NULL | ABSENT) ON NULL
+
+JdvTableTags
+  = WITH OPEN_PAR JdvTableTag (COMMA JdvTableTag)* CLOSE_PAR
+  | WITH JdvTableTag
+
+JdvTableTag
+  = NO? (INSERT | UPDATE | DELETE)
+
+JdvNameValue
+  = TextStringLiteral COLON Expression
 
 SimpleExprWithParentheses
   = OPEN_PAR SimpleExpression CLOSE_PAR
@@ -2154,6 +2131,8 @@ ColumnAttribute
   | ENGINE_ATTRIBUTE EQUAL? JsonAttribute
   | SECONDARY_ENGINE_ATTRIBUTE EQUAL? JsonAttribute
   | Visibility
+  | EXTERNAL_FORMAT TextStringLiteral
+  | MASKING POLICY Identifier
 
 ColumnFormat
   = FIXED
@@ -2262,6 +2241,7 @@ DataType
   | SET StringList CharsetWithOptBinary?
   | SERIAL
   | JSON
+  | VECTOR FieldLength?
   | (GEOMETRY | GEOMETRYCOLLECTION | POINT | MULTIPOINT | LINESTRING | MULTILINESTRING | POLYGON | MULTIPOLYGON)
 
 Nchar
@@ -2332,7 +2312,8 @@ CreateTableOption
   | ENCRYPTION EQUAL? TextString
   | AUTO_INCREMENT EQUAL? UlonglongNumber
   | PACK_KEYS EQUAL? TernaryOption
-  | (STATS_AUTO_RECALC | STATS_PERSISTENT | STATS_SAMPLE_PAGES) EQUAL? TernaryOption
+  | (STATS_AUTO_RECALC | STATS_PERSISTENT) EQUAL? TernaryOption
+  | STATS_SAMPLE_PAGES EQUAL? (UlongNumber | DEFAULT)
   | (CHECKSUM | TABLE_CHECKSUM) EQUAL? UlongNumber
   | DELAY_KEY_WRITE EQUAL? UlongNumber
   | ROW_FORMAT EQUAL? (DEFAULT | DYNAMIC | FIXED | COMPRESSED | REDUNDANT | COMPACT)
@@ -2350,10 +2331,31 @@ CreateTableOption
   | ENGINE_ATTRIBUTE EQUAL? JsonAttribute
   | SECONDARY_ENGINE_ATTRIBUTE EQUAL? JsonAttribute
   | TsOptionAutoextendSize
+  | (ALLOW_MISSING_FILES | AUTO_REFRESH | STRICT_LOAD | VERIFY_KEY_CONSTRAINTS) Equal? TernaryOption
+  | AUTO_REFRESH_SOURCE Equal? (NONE | TextStringLiteral)
+  | FILES Equal? OPEN_PAR FileAttribute+ (COMMA FileAttribute+)* CLOSE_PAR
+  | FILE_FORMAT Equal? OPEN_PAR OutfileFileInfo* FieldsClause? LinesClause? IgnoreLines? CLOSE_PAR
 
+FileAttribute
+  = (ALLOW_MISSING_FILES | STRICT_LOAD) Equal? TernaryOption
+  | (FILE_NAME | FILE_PATTERN | FILE_PREFIX | URI | URL) Equal? TextString
+
+// MySQL 9.7.4 sql_yacc.yy:6962-6977 converts the ulong_num to a number and
+// raises a syntax error unless it is 0 or 1. Decimal tokens convert their
+// leading digits (my_strtoll10), so 1.5, .5 and 1e3 count as 0 or 1; hex
+// tokens convert all digits. NonTernaryNumber excludes the other spellings.
 TernaryOption
-  = UlongNumber
+  = UlongNumber \ NonTernaryNumber
   | DEFAULT
+
+// Numeric spellings whose ternary_option value is neither 0 nor 1.
+// Unrestricted, so it can serve as an except operand.
+@Regex
+NonTernaryNumber
+  = [0]* [2-9] [0-9.eE+\-]*
+  | [0]* "1" [0-9] [0-9.eE+\-]*
+  | "0x" [0]* ([2-9a-fA-F] | "1" [0-9a-fA-F]) [0-9a-fA-F]*
+  | [xX] "'" [0]* ([2-9a-fA-F] | "1" [0-9a-fA-F]) [0-9a-fA-F]* "'"
 
 DefaultCollation
   = DEFAULT? COLLATE EQUAL? CollationName
@@ -2448,6 +2450,15 @@ UpdateElement
 CharsetClause
   = Charset CharsetName
 
+// outfile_file_info_elem
+OutfileFileInfo
+  = CharsetClause
+  | (COMPRESSION | FORMAT) TextOrIdentifier
+  | HEADER (ON | OFF)
+
+IgnoreLines
+  = IGNORE IntegerLiteral (LINES | ROWS)
+
 FieldsClause
   = COLUMNS FieldTerm+
 
@@ -2455,6 +2466,10 @@ FieldTerm
   = TERMINATED BY TextString
   | OPTIONALLY? ENCLOSED BY TextString
   | ESCAPED BY TextString
+  | NOT ENCLOSED
+  | (DATE | TIME | DATETIME) FORMAT TextString
+  | EMPTY VALUE TextString
+  | NULL AS TextString
 
 LinesClause
   = LINES LineTerm+
@@ -2534,10 +2549,6 @@ LikeOrWhere
   = LikeClause
   | WhereClause
 
-OnlineOption
-  = ONLINE
-  | OFFLINE
-
 NoWriteToBinLog
   = LOCAL
   | NO_WRITE_TO_BINLOG
@@ -2593,11 +2604,9 @@ TriggerRef
 
 ViewName
   = QualifiedIdentifier
-  | DotIdentifier
 
 ViewRef
   = QualifiedIdentifier
-  | DotIdentifier
 
 TablespaceName
   = Identifier
@@ -2631,11 +2640,11 @@ EngineRef
 
 TableName
   = QualifiedIdentifier
-  | DotIdentifier
 
+// MySQL 9.7.4 sql_yacc.yy:15584-15599: table_ident is ident or ident.ident;
+// a leading dot (.t) is a syntax error. The same holds for views.
 TableRef
   = QualifiedIdentifier
-  | DotIdentifier
 
 TableRefList
   = TableRef (COMMA TableRef)*
@@ -2826,6 +2835,7 @@ GroupAlterStatement1
   | AlterLogfileGroup #Option9
   | AlterServer #Option10
   | AlterInstanceStatement #Option11
+  | LIBRARY QualifiedIdentifier COMMENT TextStringLiteral #Option12
 
 GroupAlterEvent1
   = ENABLE #Option1
@@ -2851,6 +2861,8 @@ GroupAlterListItem3
   = SET DEFAULT (ExprWithParentheses | SignedLiteralOrNull) #Option1
   | DROP DEFAULT #Option2
   | SET Visibility #Option3
+  | SET MASKING POLICY Identifier #Option4
+  | DROP MASKING POLICY #Option5
 
 GroupAlterTablespace1
   = (ADD | DROP) DATAFILE TextLiteral AlterTablespaceOptions? #Option1
@@ -2915,7 +2927,8 @@ GroupQueryExpressionBody1
   | (EXCEPT | INTERSECT) #Option2
 
 GroupIntoClause1
-  = OUTFILE TextStringLiteral CharsetClause? FieldsClause? LinesClause? #Option1
+  = OUTFILE (TextStringLiteral | (URI | URL) TextString) OutfileFileInfo* FieldsClause? LinesClause? #Option1
+  | OUTFILE WITH PARAMETERS JsonAttribute #Option4
   | DUMPFILE TextStringLiteral #Option2
   | (TextOrIdentifier | UserVariable) (COMMA (TextOrIdentifier | UserVariable))* #Option3
 
@@ -3056,13 +3069,9 @@ GroupRevokeStatement2
   | ALL PRIVILEGES? GroupRevokeStatement1 FROM UserList #Option3
   | PROXY ON User FROM UserList #Option4
 
-GroupRoleOrPrivilege1
-  = AtTextSuffix #Option1
-  | AT_SIGN TextOrIdentifier #Option2
-
 GroupRoleOrPrivilege2
   = RoleIdentifierOrText ColumnInternalRefList? #Option1
-  | RoleIdentifierOrText GroupRoleOrPrivilege1 #Option2
+  | RoleIdentifierOrText UserVariable #Option2
 
 GroupRoleOrPrivilege3
   = TEMPORARY TABLES #Option1
@@ -3085,10 +3094,6 @@ GroupOptionValueNoOptionType1
   = Equal Expression #Option1
   | CharsetName Collate? #Option2
   | DEFAULT #Option3
-
-GroupShowReplicasStatement1
-  = Replica HOSTS #Option1
-  | REPLICAS #Option2
 
 GroupOtherAdministrativeStatement1
   = FlushTables #Option1
@@ -3351,7 +3356,7 @@ TextLiteralHead
   = CharsetIntroducer? TextStringLiteral #Ordinary
   | NationalText                        #National
 
-// MySQL 8.2 simple_ident_q requires an identifier before a qualification dot.
+// MySQL 9.7.4 simple_ident_q requires an identifier before a qualification dot.
 // A standalone .col is not a column reference; admitting it also duplicates
 // keyword-qualified names such as BINARY.col as unary BINARY applied to .col.
 FieldIdentifier
@@ -3395,7 +3400,7 @@ TableRefWithWildcard
   = Identifier (DOT MULT)?
   | QualifiedPair (DOT MULT)?
 
-// MySQL 8.2 sql_yacc.yy:1420-1436 prefers DATE/TIME/TIMESTAMP followed by
+// MySQL 9.7.4 sql_yacc.yy:1503-1519 prefers DATE/TIME/TIMESTAMP followed by
 // TEXT_STRING as temporal literals. Exclude only the bare expression-identifier
 // interpretation before a string; quoted and qualified names stay identifiers.
 // Other ColumnRef/Identifier positions (DDL, aliases, etc.) are unchanged.
@@ -3453,7 +3458,7 @@ OptionValueNoOptionType
   | SetSystemVariable Equal SetExprOrDefault
   | NAMES GroupOptionValueNoOptionType1
 
-// The first word after @@ always undergoes keyword lookup (sql_lex.cc:2083).
+// The first word after @@ always undergoes keyword lookup (sql_lex.cc:2151).
 // After an explicit scope dot, an adjacent word is an identifier instead.
 // Scoped name rules separate adjacent raw words from ordinary classification
 // after layout, using lexical precede restrictions on the name itself.
@@ -3493,13 +3498,20 @@ SetVarIdentType = (PERSIST | PERSIST_ONLY | GLOBAL | LOCAL | SESSION) SystemScop
 RvalueSystemVariableType = (GLOBAL | LOCAL | SESSION) SystemScopeDot
 SystemScopeDot = DOT !>> DigitCharacter | DigitScopeDot
 
-// Prefer the lexical @name form when the name is adjacent. The other form
-// handles whitespace and quoted names, preserving Oracle's accepted spellings.
+// MySQL 9.7.4 sql_lex.cc:2119-2141: after @, an adjacent quote or backtick
+// starts a quoted name; otherwise the name is the adjacent run of letters,
+// digits, '.', '_', '$' and non-ASCII characters, which may be empty. The
+// utf8mb4 ctype table (strings/ctype-utf8.cc:7098-7105) marks every byte from
+// 0x80 as a letter, so any non-ASCII character continues the name, including
+// those outside the identifier range. Layout never separates @ from its name,
+// so @ x is the empty name followed by x.
+@NoLayout
 UserVariable
   = AtTextSuffix
-  | AT_SIGN !>> UserVariableCharacter TextOrIdentifier
+  | EmptyAtName
+  | AT_SIGN (BacktickIdentifier | TextStringLiteral)
 
-// MySQL 8.2 sql_yacc.yy:14758-14784: every LOAD target is a column or
+// MySQL 9.7.4 sql_yacc.yy:15206-15232: every LOAD target is a column or
 // user variable. Reuse the lexical disambiguation above for every position;
 // a bare @@ is not a target. Adjacent dotted names remain UserVariable tokens.
 FieldOrVariable
@@ -3536,7 +3548,7 @@ ScopedRvalueName
   | NonDotCharacter !<< BacktickIdentifier
   | TextStringLiteral
 
-// MySQL 8.2 sql_yacc.yy:8436 uses only alter_user_list for this ALTER path.
+// MySQL 9.7.4 sql_yacc.yy:8515 uses only alter_user_list for this ALTER path.
 // Oracle's additional CreateUserList branch duplicates ordinary authentication
 // forms and incorrectly accepts CREATE-only MFA/INITIAL AUTHENTICATION syntax.
 // This is a conformance correction: those invalid ALTER forms are removed.
@@ -3545,7 +3557,7 @@ GroupAlterUserStatement3
   | UserFunction GroupAlterUserStatement1 #Option2
   | User GroupAlterUserStatement2 #Option3
 
-// MySQL 8.2 sql_yacc.yy:8504-8516,16978: opt_user_registration is nonempty.
+// MySQL 9.7.4 sql_yacc.yy:8583-8595,17472: opt_user_registration is nonempty.
 // Require the operation on both registration branches. Bare named users keep
 // the ordinary AlterUserList path; bare USER() has no valid MySQL alternative.
 GroupAlterUserStatement1
@@ -3557,31 +3569,31 @@ GroupAlterUserStatement2
   = DEFAULT ROLE (ALL | NONE | RoleList) #Option1
   | UserRegistration #Option2
 
-// MySQL 8.2 sql_yacc.yy:17150: opt_initial_auth is nonempty despite its name.
+// MySQL 9.7.4 sql_yacc.yy:17644: opt_initial_auth is nonempty despite its name.
 // Plugin-only authentication remains covered by Identification in Option1.
 GroupCreateUser1
   = Identification CreateUserWithMfa? #Option1
   | IdentifiedWithPlugin InitialAuth #Option2
   | CreateUserWithMfa #Option3
 
-// MySQL 8.2 sql_yacc.yy:5928: empty or ADD ts_datafile, once each.
+// MySQL 9.7.4 sql_yacc.yy:5870: empty or ADD ts_datafile, once each.
 // The imported mandatory alternative was already covered by this optional.
 TsDataFileName
   = (ADD TsDataFile)?
 
-// MySQL 8.2 sql_yacc.yy:13350: query with absent, empty or populated columns.
+// MySQL 9.7.4 sql_yacc.yy:13776: query with absent, empty or populated columns.
 // QueryExpression includes QueryExpressionParens; the locking wrapper covers
 // both, so separate query and parenthesized-query alternatives are redundant.
 InsertQueryExpression
   = (OPEN_PAR Fields? CLOSE_PAR)? QueryExpressionWithOptLockingClauses
 
-// MySQL 8.2 sql_yacc.yy:11327-11361: StableInteger already includes integer
+// MySQL 9.7.4 sql_yacc.yy:11583-11617: StableInteger already includes integer
 // literals, parameters and variables. Removing the broader number branch also
 // rejects decimal/float and out-of-u64 literals, as MySQL does at parse time.
 LeadLagInfo
   = COMMA StableInteger (COMMA Expression)?
 
-// MySQL 8.2 sql_yacc.yy:16871-16940: five nonoverlapping privilege targets.
+// MySQL 9.7.4 sql_yacc.yy:17365-17434: five nonoverlapping privilege targets.
 // Do not reuse TableRef here: its optional schema duplicates these paths and
 // admits leading-dot, double-dot and three-part names that grant_ident rejects.
 // DotIdentifier retains the existing handling of identifiers after a dot.
@@ -3592,12 +3604,12 @@ GrantIdentifier
   | Identifier
   | QualifiedPair
 
-// MySQL 8.2 sql_yacc.yy:17440 expects an account through the user rule.
+// MySQL 9.7.4 sql_yacc.yy:17934 expects an account through the user rule.
 // Oracle's USER_SYMBOL here incorrectly restricts AS to the literal USER.
 GrantAs
   = AS User WithRoles?
 
-// MySQL 8.2 sql_yacc.yy:9870-9903,10033-10081 prefers shifting INTO after
+// MySQL 9.7.4 sql_yacc.yy:9996-10029,10168-10220 prefers shifting INTO after
 // the select list over reducing an empty FROM clause. Like dangling else,
 // the branch without early INTO must not finish its select list before INTO.
 // Trailing INTO remains available after FROM/WHERE/ORDER/etc.
@@ -3610,10 +3622,10 @@ QuerySpecification
   = SELECT SelectOption* !>>> SelectOptionBoundaryKeyword SelectItemList IntoClause FromClause? WhereClause? GroupByClause? HavingClause? WindowClause? QualifyClause?
   | SELECT SelectOption* !>>> SelectOptionBoundaryKeyword SelectItemList !>>> INTO FromClause? WhereClause? GroupByClause? HavingClause? WindowClause? QualifyClause?
 
-// MySQL 8.2 shifts these nonreserved keywords into the SELECT option list,
+// MySQL 9.7.4 shifts these nonreserved keywords into the SELECT option list,
 // rather than ending that list and treating the word as a column. Restrict
 // only this boundary: quoted names, parenthesized expressions and later items
-// retain their identifier uses. sql_lex.cc:1564 bypasses keyword lookup before
+// retain their identifier uses. sql_lex.cc:1629 bypasses keyword lookup before
 // an adjacent dot/name, so SQL_NO_CACHE.col must not trigger this restriction.
 @Regex
 SelectOptionBoundaryKeyword = SelectOptionBoundaryWord !>> IdentifierPart !>> AdjacentQualificationStart
@@ -3624,7 +3636,7 @@ SelectOptionBoundaryWord = [sS] [qQ] [lL] "_" [nN] [oO] "_" [cC] [aA] [cC] [hH] 
 @Regex
 AdjacentQualificationStart = "." IdentifierPart
 
-// MySQL 8.2 sql_yacc.yy:1446-1447 and 9973-9997: INTERSECT binds
+// MySQL 9.7.4 sql_yacc.yy:1529-1530 and 10099-10132: INTERSECT binds
 // tighter than UNION/EXCEPT; both levels associate to the left. Parenthesized
 // queries remain atoms. UnionOption preserves each operator's ALL/DISTINCT.
 QueryExpressionBody
@@ -3634,7 +3646,7 @@ QueryExpressionBody
   > left QueryExpressionBody UNION UnionOption? QueryExpressionBody #Union
   | QueryExpressionBody EXCEPT UnionOption? QueryExpressionBody #Except
 
-// MySQL 8.2 sql_yacc.yy:11918-12048: natural binary joins. The lower,
+// MySQL 9.7.4 sql_yacc.yy:12189-12319: natural binary joins. The lower,
 // right-associative conditionless alternative models CONDITIONLESS_JOIN's
 // delayed reduction. ON/USING must attach before this alternative completes.
 // These are MySQL's syntactic derivations, before its add_cross_join AST
@@ -3657,7 +3669,7 @@ JoinSpecification
 // escape. Escaped operands within joins remain available through TableReference.
 EscapedTableReference = TableReference!Escaped
 
-// MySQL 8.2 sql_yacc.yy:12091-12155 gives each table-parenthesis category
+// MySQL 9.7.4 sql_yacc.yy:12362-12426 gives each table-parenthesis category
 // its own rule. Comma lists have at least two elements; single tables and
 // joins have separate paths. This also rejects Oracle's extra wrappers around
 // an already aliased derived table or a standalone JSON_TABLE/ODBC factor.
@@ -3684,19 +3696,23 @@ JoinedTableParens
 @Regex
 JoinSpecificationStart = ([oO] [nN] | [uU] [sS] [iI] [nN] [gG]) !>> IdentifierPart
 
-// MySQL 8.2 sql_yacc.yy:12336 repeats hints without a comma between them.
+// MySQL 9.7.4 sql_yacc.yy:12607 repeats hints without a comma between them.
 // Commas separate index names inside each hint, not successive hints. Mixed
 // USE/FORCE conflicts are checked later when MySQL processes table hints.
 IndexHintList = IndexHint+
 
-// MySQL 8.2 sql_yacc.yy:14567 requires INFILE, URL or S3 even when FROM
+// MySQL 9.7.4 sql_yacc.yy:14979 requires INFILE, URL, URI or S3 even when FROM
 // is present. Oracle's optional LoadSourceType overaccepts a bare filename.
 LoadStatement
-  = LOAD DataOrXml LoadDataLock? LoadFrom? LOCAL? LoadSourceType TextStringLiteral SourceCount? SourceOrder? ((REPLACE | IGNORE))? INTO TABLE TableRef UsePartition? CharsetClause? XmlRowsIdentifiedBy? FieldsClause? LinesClause? LoadDataFileTail LoadParallel? LoadMemory? LoadAlgorithm?
+  = LOAD DataOrXml LoadDataLock? LoadFrom? LOCAL? LoadSourceType TextStringLiteral SourceCount? SourceOrder? ((REPLACE | IGNORE))? INTO TABLE TableRef UsePartition? CharsetClause? (COMPRESSION EQUAL TextStringLiteral)? XmlRowsIdentifiedBy? FieldsClause? LinesClause? LoadDataFileTail LoadParallel? LoadMemory? LoadAlgorithm?
 
-// sql_yacc.yy:14645 explicitly raises a syntax error unless the identifier
-// spells COUNT. A quoted COUNT remains an identifier in the server lexer.
-SourceCount = SourceCountName IntegerLiteral
+// MySQL 9.7.4 sql_yacc.yy:15060 explicitly raises a syntax error unless the
+// identifier spells COUNT, or when the count is zero. A quoted COUNT remains an
+// identifier in the server lexer.
+SourceCount = SourceCountName (IntegerLiteral \ ZeroCount)
+
+@Regex
+ZeroCount = [0]+
 
 SourceCountName = SourceCountWord | QuotedSourceCountWord
 
@@ -3706,8 +3722,9 @@ SourceCountWord = [cC] [oO] [uU] [nN] [tT] !>> IdentifierPart
 @Regex
 QuotedSourceCountWord = "`" [cC] [oO] [uU] [nN] [tT] "`"
 
-// sql_yacc.yy:7443 permits decimal numeric tokens in field lengths but no
-// hexadecimal token. Hex remains legal in other RealUlonglongNumber uses.
+// MySQL 9.7.4 sql_yacc.yy:7494 permits decimal numeric tokens in field lengths
+// but no hexadecimal token. Hex remains legal in other RealUlonglongNumber
+// uses.
 FieldLength
   = OPEN_PAR ((RealUlonglongNumber \ HexPattern) | DecimalLiteral) CLOSE_PAR
 
@@ -3737,16 +3754,16 @@ HexLiteral = UnquotedHexLiteral | QuotedHexLiteral
 
 BinaryLiteral = UnquotedBinaryLiteral | QuotedBinaryLiteral
 
-// MySQL 8.2 sql_yacc.yy:9250 puts options after START GROUP_REPLICATION.
+// MySQL 9.7.4 sql_yacc.yy:9374 puts options after START GROUP_REPLICATION.
 // Oracle's ANTLR rule places them between START and GROUP_REPLICATION.
 // STOP has no options. Credential contents remain a separate server check.
 GroupReplication
   = START GROUP_REPLICATION GroupReplicationStartOptions?
   | STOP GROUP_REPLICATION
 
-// sql_yacc.yy:16446 requires INSTANCE for every action. RELOAD TLS permits
-// neither, either, or both optional clauses, with FOR CHANNEL before NO.
-// The imported Oracle alternatives omit INSTANCE and require a TLS option.
+// MySQL 9.7.4 sql_yacc.yy:16932 requires INSTANCE for every action. RELOAD TLS
+// permits neither, either, or both optional clauses, with FOR CHANNEL before
+// NO. The imported Oracle alternatives omit INSTANCE and require a TLS option.
 AlterInstanceStatement
   = INSTANCE ROTATE RotationEngine MASTER KEY
   | INSTANCE RELOAD TLS GroupAlterInstanceStatement1?
@@ -3788,8 +3805,9 @@ QuotedRedoLogName = "`" [rR] [eE] [dD] [oO] "_" [lL] [oO] [gG] "`" !>> BacktickC
 @Regex
 BacktickCharacter = "`"
 
-// sql_yacc.yy:14140 allows FOR DATABASE only on explained SQL statements.
-// Exclude the connection alternative when that schema clause is present.
+// MySQL 9.7.4 sql_yacc.yy:14550 allows FOR DATABASE only on explained SQL
+// statements. Exclude the connection alternative when that schema clause is
+// present.
 ExplainStatement
   = (EXPLAIN | DESCRIBE | DESC) ExplainOptions? ExplainableStatement
   | (EXPLAIN | DESCRIBE | DESC) ExplainOptions? FOR DATABASE TextOrIdentifier ExplainableStatement!Connection
@@ -3807,8 +3825,11 @@ ExplainableStatement
 // Quoted format strings remain permissive pending the decoded-string/NUL
 // notation decision; identifier-valued formats enforce the exact names.
 ExplainOptions
-  = ANALYZE (FORMAT EQUAL ExplainFormatName)?
-  | FORMAT EQUAL JsonExplainFormat ExplainInto?
+  = ANALYZE ExplainFormatOptions?
+  | ExplainFormatOptions
+
+ExplainFormatOptions
+  = FORMAT EQUAL JsonExplainFormat ExplainInto?
   | FORMAT EQUAL OtherExplainFormat EmptyExplainInto?
   | FORMAT EQUAL TextStringLiteral ExplainInto?
   | EmptyExplainInto
@@ -3819,7 +3840,10 @@ JsonExplainFormat = JsonFormatWord | QuotedJsonFormat
 
 OtherExplainFormat = OtherFormatWord | QuotedOtherFormat
 
-EmptyExplainInto = INTO AT_SIGN EmptyQuotedExplainTarget
+EmptyExplainInto = INTO EmptyExplainTarget
+
+@NoLayout
+EmptyExplainTarget = EmptyAtName | AT_SIGN EmptyQuotedExplainTarget
 
 @Regex
 JsonFormatWord = [jJ] [sS] [oO] [nN] !>> IdentifierPart
@@ -3839,7 +3863,7 @@ QuotedOtherFormat = "`" OtherFormatPattern "`" !>> BacktickCharacter
 @Regex
 EmptyQuotedExplainTarget = "''" | "\"\"" | "``"
 
-// MySQL 8.2 sql_yacc.yy:17480 rejects AND CHAIN with positive RELEASE
+// MySQL 9.7.4 sql_yacc.yy:17974 rejects AND CHAIN with positive RELEASE
 // during COMMIT/ROLLBACK parsing. This is an intentional language reduction:
 // the second completion alternative excludes the positive Chain choice.
 // AND NO CHAIN RELEASE and AND CHAIN NO RELEASE remain valid.
@@ -3859,7 +3883,7 @@ TransactionChain
   = AND CHAIN #Chain
   | AND NO CHAIN
 
-// MySQL 8.2 sql_yacc.yy:9375 rejects lists containing both access modes.
+// MySQL 9.7.4 sql_yacc.yy:9489 rejects lists containing both access modes.
 // The first READ option selects the branch; preceding options can only be
 // snapshots. Exclude the opposite mode from the remaining list. Repeated
 // snapshots and repeated occurrences of the selected mode remain valid.
@@ -3877,7 +3901,7 @@ StartTransactionOptionList
   | READ ONLY #ReadOnly
   | READ WRITE #ReadWrite
 
-// MySQL 8.2 sql_yacc.yy:9175-9222 validates these identifier values during
+// MySQL 9.7.4 sql_yacc.yy:9299-9346 validates these identifier values during
 // parsing. DEFAULT is a keyword alternative, so quoted DEFAULT is invalid.
 // The same rules govern CREATE/DROP INDEX options. Keep MySQL case folding
 // (including U+0130 for i), identifier boundaries and doubled-backtick rules.
@@ -3917,7 +3941,7 @@ LockNameWord = LockNamePattern !>> IdentifierPart
 @Regex
 QuotedLockName = "`" LockNamePattern "`" !>> BacktickCharacter
 
-// MySQL 8.2, default quoting and backslash escapes. SQL mode changes in SET
+// MySQL 9.7.4, default quoting and backslash escapes. SQL mode changes in SET
 // statements are parsed as SQL; they do not mutate this grammar's profile.
 @Layout
 Layout = (WhiteSpace | BlockComment | HashComment | DashComment)* !>> WhiteSpace !>> BlockComment !>> HashComment !>> DashComment
@@ -3967,7 +3991,7 @@ IdentifierPart = IdentifierStart | [0-9]
 @Regex
 IdentifierWord = IdentifierStart IdentifierPart* | [0-9]+ [a-zA-Z_$-￿] IdentifierPart*
 
-// MySQL 8.2 sql_lex.cc:1613-1626,1681-1716 classifies an immediately
+// MySQL 9.7.4 sql_lex.cc:1679-1692,1747-1782 classifies an immediately
 // adjacent word after a qualification dot as an identifier, not a keyword
 // or built-in function. Consume dot and word together so layout cannot
 // intervene. Digit-leading names keep their existing DotIdentifier path;
@@ -3975,10 +3999,11 @@ IdentifierWord = IdentifierStart IdentifierPart* | [0-9]+ [a-zA-Z_$-￿] Ident
 @Regex
 DotWordIdentifier = "." IdentifierStart IdentifierPart* !>> IdentifierPart
 
-// MySQL sql_lex.cc:1564 skips keyword lookup before an adjacent dot followed
-// by an identifier character. The importer emits only keyword spellings that
-// cannot already start an ordinary Identifier, making QualifiedPair disjoint.
-// Consume both components to require adjacency on both sides of the dot.
+// MySQL 9.7.4 sql_lex.cc:1629 skips keyword lookup before an adjacent dot
+// followed by an identifier character. The importer emits only keyword
+// spellings that cannot already start an ordinary Identifier, making
+// QualifiedPair disjoint. Consume both components to require adjacency on both
+// sides of the dot.
 @Regex
 KeywordQualifiedPair = ReservedWord "." IdentifierPart+ !>> IdentifierPart
 
@@ -4008,8 +4033,9 @@ LiteralIntroducer = [nNxXbB]
 @Regex
 SingleQuote = "'"
 
-// MySQL sql_lex.cc:1783-1806: quoted hex has an even count (including zero);
-// quoted bits permit zero or more digits. Unquoted 0x/0b still require digits.
+// MySQL 9.7.4 sql_lex.cc:1849-1872: quoted hex has an even count (including
+// zero); quoted bits permit zero or more digits. Unquoted 0x/0b still require
+// digits.
 @Regex
 HexTail = "'" ([0-9a-fA-F] [0-9a-fA-F])* "'"
 
@@ -4046,7 +4072,16 @@ CharsetIntroducer = CharsetIntroducerWord !>> IdentifierPart
 CharsetIdentifier = CharsetIntroducerWord !>> IdentifierPart
 
 @Regex
-AtTextSuffix = "@" [a-zA-Z_$0-9.]+ !>> IdentifierPart
+AtTextSuffix = "@" AtNameCharacter+ !>> AtNameCharacter
+
+@Regex
+AtNameCharacter = [a-zA-Z_$0-9.-􏿿]
+
+@Regex
+EmptyAtName = "@" !>> EmptyAtNameFollow
+
+@Regex
+EmptyAtNameFollow = AtNameCharacter | ['"`@]
 
 @Regex
 UnquotedHexLiteral = "0x" [0-9a-fA-F]+ !>> IdentifierPart
@@ -4078,7 +4113,7 @@ UnsignedLongLiteral = [0]* ("9" ("2" ("2" ("3" ("3" ("7" ("2" ("0" ("3" ("6" ("8
 @Regex
 DecimalLiteral = (DecimalPattern | [0]* (("1" ("8" ("4" ("4" ("6" ("7" ("4" ("4" ("0" ("7" ("3" ("7" ("0" "9" ("5" ("5" ("1" ("6" ("1" ("6" | "9" | [7-8]) | "9" [0-9] | [2-8] [0-9]) | "9" [0-9] [0-9] | [7-8] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] | [2-8] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] | [6-8] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] | [6-8] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [1-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | "8" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [4-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | "8" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [1-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [5-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [5-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | "8" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [7-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [5-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [5-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [2-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9])) | [0]* [1-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]*) !>> IdentifierPart
 
-// MySQL 8.2 sql_lex.cc:1764-1784 allows an empty fractional part after
+// MySQL 9.7.4 sql_lex.cc:1830-1847 allows an empty fractional part after
 // integer digits, but a leading dot must be followed by at least one digit.
 @Regex
 DecimalPattern = [0-9]+ "." [0-9]* | "." [0-9]+
@@ -4088,9 +4123,6 @@ FloatLiteral = FloatPattern !>> IdentifierPart
 
 @Regex
 FloatPattern = ([0-9]+ | DecimalPattern) [eE] [+\-]? [0-9]+
-
-@Regex
-UserVariableCharacter = [a-zA-Z_$0-9.]
 
 @Regex
 SystemScopeWord = [gG] [lL] [oO] [bB] [aA] [lL] | [lL] [oO] [cC] [aA] [lL] | [sS] [eE] [sS] [sS] [iI] [oO] [nN]
@@ -4106,7 +4138,7 @@ DollarQuotedText = "$$" (![$] | "$" ![$])* "$$"
 
 // Function tokens and punctuation below are generated from Oracle's spellings.
 
-// Lexical context for SET/INSTALL lvalues, matching MySQL 8.2 sql_lex.cc
+// Lexical context for SET/INSTALL lvalues, matching MySQL 9.7.4 sql_lex.cc
 // and the parse-time check_reserved_words action in lvalue_variable.
 @Regex
 ForbiddenLvaluePrefix = ReservedVariablePrefixWord | "`" ReservedVariablePrefixWord "`"
@@ -4586,7 +4618,7 @@ DATETIME = ([dD] [aA] [tT] [eE] [tT] [iI] [mM] [eE]) !>> IdentifierPart
 DATE = ([dD] [aA] [tT] [eE]) !>> IdentifierPart
 
 @Regex
-DAY = ([dD] [aA] [yY] [oO] [fF] [mM] [oO] [nN] [tT] [hH] | [dD] [aA] [yY] | [sS] [qQ] [lL] "_" [tT] [sS] [iI] "_" [dD] [aA] [yY]) !>> IdentifierPart
+DAY = ([dD] [aA] [yY] | [sS] [qQ] [lL] "_" [tT] [sS] [iI] "_" [dD] [aA] [yY]) !>> IdentifierPart
 
 @Regex
 DAY_HOUR = ([dD] [aA] [yY] "_" [hH] [oO] [uU] [rR]) !>> IdentifierPart
@@ -5075,73 +5107,7 @@ LOOP = ([lL] [oO] [oO] [pP]) !>> IdentifierPart
 LOW_PRIORITY = ([lL] [oO] [wW] "_" [pP] [rR] [iI] [oO] [rR] [iI] [tT] [yY]) !>> IdentifierPart
 
 @Regex
-MASTER_AUTO_POSITION = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [aA] [uU] [tT] [oO] "_" [pP] [oO] [sS] [iI] [tT] [iI] [oO] [nN]) !>> IdentifierPart
-
-@Regex
-MASTER_BIND = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [bB] [iI] [nN] [dD]) !>> IdentifierPart
-
-@Regex
-MASTER_CONNECT_RETRY = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [cC] [oO] [nN] [nN] [eE] [cC] [tT] "_" [rR] [eE] [tT] [rR] [yY]) !>> IdentifierPart
-
-@Regex
-MASTER_DELAY = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [dD] [eE] [lL] [aA] [yY]) !>> IdentifierPart
-
-@Regex
-MASTER_HOST = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [hH] [oO] [sS] [tT]) !>> IdentifierPart
-
-@Regex
-MASTER_LOG_FILE = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [lL] [oO] [gG] "_" [fF] [iI] [lL] [eE]) !>> IdentifierPart
-
-@Regex
-MASTER_LOG_POS = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [lL] [oO] [gG] "_" [pP] [oO] [sS]) !>> IdentifierPart
-
-@Regex
-MASTER_PASSWORD = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [pP] [aA] [sS] [sS] [wW] [oO] [rR] [dD]) !>> IdentifierPart
-
-@Regex
-MASTER_PORT = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [pP] [oO] [rR] [tT]) !>> IdentifierPart
-
-@Regex
-MASTER_RETRY_COUNT = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [rR] [eE] [tT] [rR] [yY] "_" [cC] [oO] [uU] [nN] [tT]) !>> IdentifierPart
-
-@Regex
-MASTER_SSL_CAPATH = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [aA] [pP] [aA] [tT] [hH]) !>> IdentifierPart
-
-@Regex
-MASTER_SSL_CA = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [aA]) !>> IdentifierPart
-
-@Regex
-MASTER_SSL_CERT = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [eE] [rR] [tT]) !>> IdentifierPart
-
-@Regex
-MASTER_SSL_CIPHER = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [iI] [pP] [hH] [eE] [rR]) !>> IdentifierPart
-
-@Regex
-MASTER_SSL_CRL = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [rR] [lL]) !>> IdentifierPart
-
-@Regex
-MASTER_SSL_CRLPATH = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [rR] [lL] [pP] [aA] [tT] [hH]) !>> IdentifierPart
-
-@Regex
-MASTER_SSL_KEY = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [kK] [eE] [yY]) !>> IdentifierPart
-
-@Regex
-MASTER_SSL = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL]) !>> IdentifierPart
-
-@Regex
-MASTER_SSL_VERIFY_SERVER_CERT = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [vV] [eE] [rR] [iI] [fF] [yY] "_" [sS] [eE] [rR] [vV] [eE] [rR] "_" [cC] [eE] [rR] [tT]) !>> IdentifierPart
-
-@Regex
 MASTER = ([mM] [aA] [sS] [tT] [eE] [rR]) !>> IdentifierPart
-
-@Regex
-MASTER_TLS_VERSION = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [tT] [lL] [sS] "_" [vV] [eE] [rR] [sS] [iI] [oO] [nN]) !>> IdentifierPart
-
-@Regex
-MASTER_USER = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [uU] [sS] [eE] [rR]) !>> IdentifierPart
-
-@Regex
-MASTER_HEARTBEAT_PERIOD = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [hH] [eE] [aA] [rR] [tT] [bB] [eE] [aA] [tT] "_" [pP] [eE] [rR] [iI] [oO] [dD]) !>> IdentifierPart
 
 @Regex
 MATCH = ([mM] [aA] [tT] [cC] [hH]) !>> IdentifierPart
@@ -5294,9 +5260,6 @@ NUMERIC = ([nN] [uU] [mM] [eE] [rR] [iI] [cC]) !>> IdentifierPart
 NVARCHAR = ([nN] [vV] [aA] [rR] [cC] [hH] [aA] [rR]) !>> IdentifierPart
 
 @Regex
-OFFLINE = ([oO] [fF] [fF] [lL] [iI] [nN] [eE]) !>> IdentifierPart
-
-@Regex
 OFFSET = ([oO] [fF] [fF] [sS] [eE] [tT]) !>> IdentifierPart
 
 @Regex
@@ -5304,9 +5267,6 @@ ON = ([oO] [nN]) !>> IdentifierPart
 
 @Regex
 ONE = ([oO] [nN] [eE]) !>> IdentifierPart
-
-@Regex
-ONLINE = ([oO] [nN] [lL] [iI] [nN] [eE]) !>> IdentifierPart
 
 @Regex
 ONLY = ([oO] [nN] [lL] [yY]) !>> IdentifierPart
@@ -5531,16 +5491,16 @@ REPLICATE_IGNORE_DB = ([rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [iI] [gG
 REPLICATE_DO_TABLE = ([rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [dD] [oO] "_" [tT] [aA] [bB] [lL] [eE]) !>> IdentifierPart
 
 @Regex
-REPLICATE_IGNORE_TABLE = ([rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [tT] [aA] [bB] [lL] [eE] | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [tT] [aA] [bB] [lL]) !>> IdentifierPart
+REPLICATE_IGNORE_TABLE = ([rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [tT] [aA] [bB] [lL] [eE]) !>> IdentifierPart
 
 @Regex
-REPLICATE_WILD_DO_TABLE = ([rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [wW] [iI] [lL] [dD] "_" [dD] [oO] "_" [tT] [aA] [bB] [lL] [eE] | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [wW] [iI] [lL] [dD] "_" [dD] [oO] "_" [tT] [aA] [bB] [lL]) !>> IdentifierPart
+REPLICATE_WILD_DO_TABLE = ([rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [wW] [iI] [lL] [dD] "_" [dD] [oO] "_" [tT] [aA] [bB] [lL] [eE]) !>> IdentifierPart
 
 @Regex
-REPLICATE_WILD_IGNORE_TABLE = ([rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [wW] [iI] [lL] [dD] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [tT] [aA] [bB] [lL] [eE] | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [wW] [iI] [lL] [dD] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [tT] [aA] [bB] [lL]) !>> IdentifierPart
+REPLICATE_WILD_IGNORE_TABLE = ([rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [wW] [iI] [lL] [dD] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [tT] [aA] [bB] [lL] [eE]) !>> IdentifierPart
 
 @Regex
-REPLICATE_REWRITE_DB = ([rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [rR] [eE] [wW] [rR] [iI] [tT] [eE] "_" [dD] [bB] | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [rR] [eE] [wW] [rR] [iI] [tT] [eE] "_" [dD]) !>> IdentifierPart
+REPLICATE_REWRITE_DB = ([rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [rR] [eE] [wW] [rR] [iI] [tT] [eE] "_" [dD] [bB]) !>> IdentifierPart
 
 @Regex
 REQUIRE = ([rR] [eE] [qQ] [uU] [iI] [rR] [eE]) !>> IdentifierPart
@@ -5567,7 +5527,7 @@ RETURNED_SQLSTATE = ([rR] [eE] [tT] [uU] [rR] [nN] [eE] [dD] "_" [sS] [qQ] [lL] 
 RETURNS = ([rR] [eE] [tT] [uU] [rR] [nN] [sS]) !>> IdentifierPart
 
 @Regex
-RETURN = ([rR] [eE] [tT] [uU] [rR] [nN] | [rR] [eE] [tT] [uU] [rR]) !>> IdentifierPart
+RETURN = ([rR] [eE] [tT] [uU] [rR] [nN]) !>> IdentifierPart
 
 @Regex
 REVERSE = ([rR] [eE] [vV] [eE] [rR] [sS] [eE]) !>> IdentifierPart
@@ -6065,12 +6025,6 @@ COMPONENT = ([cC] [oO] [mM] [pP] [oO] [nN] [eE] [nN] [tT]) !>> IdentifierPart
 RECURSIVE = ([rR] [eE] [cC] [uU] [rR] [sS] [iI] [vV] [eE]) !>> IdentifierPart
 
 @Regex
-JSON_OBJECTAGG = ([jJ] [sS] [oO] [nN] "_" [oO] [bB] [jJ] [eE] [cC] [tT] [aA] [gG] [gG]) !>> IdentifierPart
-
-@Regex
-JSON_ARRAYAGG = ([jJ] [sS] [oO] [nN] "_" [aA] [rR] [rR] [aA] [yY] [aA] [gG] [gG]) !>> IdentifierPart
-
-@Regex
 OF = ([oO] [fF]) !>> IdentifierPart
 
 @Regex
@@ -6200,12 +6154,6 @@ SYSTEM = ([sS] [yY] [sS] [tT] [eE] [mM]) !>> IdentifierPart
 VCPU = ([vV] [cC] [pP] [uU]) !>> IdentifierPart
 
 @Regex
-MASTER_PUBLIC_KEY_PATH = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [pP] [uU] [bB] [lL] [iI] [cC] "_" [kK] [eE] [yY] "_" [pP] [aA] [tT] [hH]) !>> IdentifierPart
-
-@Regex
-GET_MASTER_PUBLIC_KEY = ([gG] [eE] [tT] "_" [mM] [aA] [sS] [tT] [eE] [rR] "_" [pP] [uU] [bB] [lL] [iI] [cC] "_" [kK] [eE] [yY]) !>> IdentifierPart
-
-@Regex
 RESTART = ([rR] [eE] [sS] [tT] [aA] [rR] [tT]) !>> IdentifierPart
 
 @Regex
@@ -6269,16 +6217,7 @@ MEMBER = ([mM] [eE] [mM] [bB] [eE] [rR]) !>> IdentifierPart
 RANDOM = ([rR] [aA] [nN] [dD] [oO] [mM]) !>> IdentifierPart
 
 @Regex
-MASTER_COMPRESSION_ALGORITHM = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [cC] [oO] [mM] [pP] [rR] [eE] [sS] [sS] [iI] [oO] [nN] "_" [aA] [lL] [gG] [oO] [rR] [iI] [tT] [hH] [mM] [sS]) !>> IdentifierPart
-
-@Regex
-MASTER_ZSTD_COMPRESSION_LEVEL = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [zZ] [sS] [tT] [dD] "_" [cC] [oO] [mM] [pP] [rR] [eE] [sS] [sS] [iI] [oO] [nN] "_" [lL] [eE] [vV] [eE] [lL]) !>> IdentifierPart
-
-@Regex
 PRIVILEGE_CHECKS_USER = ([pP] [rR] [iI] [vV] [iI] [lL] [eE] [gG] [eE] "_" [cC] [hH] [eE] [cC] [kK] [sS] "_" [uU] [sS] [eE] [rR]) !>> IdentifierPart
-
-@Regex
-MASTER_TLS_CIPHERSUITES = ([mM] [aA] [sS] [tT] [eE] [rR] "_" [tT] [lL] [sS] "_" [cC] [iI] [pP] [hH] [eE] [rR] [sS] [uU] [iI] [tT] [eE] [sS]) !>> IdentifierPart
 
 @Regex
 REQUIRE_ROW_FORMAT = ([rR] [eE] [qQ] [uU] [iI] [rR] [eE] "_" [rR] [oO] [wW] "_" [fF] [oO] [rR] [mM] [aA] [tT]) !>> IdentifierPart
@@ -6321,9 +6260,6 @@ SOURCE_CONNECTION_AUTO_FAILOVER = ([sS] [oO] [uU] [rR] [cC] [eE] "_" [cC] [oO] [
 
 @Regex
 ZONE = ([zZ] [oO] [nN] [eE]) !>> IdentifierPart
-
-@Regex
-GRAMMAR_SELECTOR_DERIVED_EXPR = ([gG] [rR] [aA] [mM] [mM] [aA] [rR] "_" [sS] [eE] [lL] [eE] [cC] [tT] [oO] [rR] "_" [dD] [eE] [rR] [iI] [vV] [eE] [dD]) !>> IdentifierPart
 
 @Regex
 REPLICA = ([rR] [eE] [pP] [lL] [iI] [cC] [aA]) !>> IdentifierPart
@@ -6416,9 +6352,6 @@ SOURCE_USER = ([sS] [oO] [uU] [rR] [cC] [eE] "_" [uU] [sS] [eE] [rR]) !>> Identi
 SOURCE_ZSTD_COMPRESSION_LEVEL = ([sS] [oO] [uU] [rR] [cC] [eE] "_" [zZ] [sS] [tT] [dD] "_" [cC] [oO] [mM] [pP] [rR] [eE] [sS] [sS] [iI] [oO] [nN] "_" [lL] [eE] [vV] [eE] [lL]) !>> IdentifierPart
 
 @Regex
-ST_COLLECT = ([sS] [tT] "_" [cC] [oO] [lL] [lL] [eE] [cC] [tT]) !>> IdentifierPart
-
-@Regex
 KEYRING = ([kK] [eE] [yY] [rR] [iI] [nN] [gG]) !>> IdentifierPart
 
 @Regex
@@ -6476,6 +6409,90 @@ PARALLEL = ([pP] [aA] [rR] [aA] [lL] [lL] [eE] [lL]) !>> IdentifierPart
 S3 = ([sS] "3") !>> IdentifierPart
 
 @Regex
+EXTERNAL = ([eE] [xX] [tT] [eE] [rR] [nN] [aA] [lL]) !>> IdentifierPart
+
+@Regex
+LIBRARY = ([lL] [iI] [bB] [rR] [aA] [rR] [yY]) !>> IdentifierPart
+
+@Regex
+CURRENT_DATE = ([cC] [uU] [rR] [rR] [eE] [nN] [tT] "_" [dD] [aA] [tT] [eE]) !>> IdentifierPart
+
+@Regex
+CURRENT_TIME = ([cC] [uU] [rR] [rR] [eE] [nN] [tT] "_" [tT] [iI] [mM] [eE]) !>> IdentifierPart
+
+@Regex
+ABSENT = ([aA] [bB] [sS] [eE] [nN] [tT]) !>> IdentifierPart
+
+@Regex
+ALLOW_MISSING_FILES = ([aA] [lL] [lL] [oO] [wW] "_" [mM] [iI] [sS] [sS] [iI] [nN] [gG] "_" [fF] [iI] [lL] [eE] [sS]) !>> IdentifierPart
+
+@Regex
+AUTO_REFRESH = ([aA] [uU] [tT] [oO] "_" [rR] [eE] [fF] [rR] [eE] [sS] [hH]) !>> IdentifierPart
+
+@Regex
+AUTO_REFRESH_SOURCE = ([aA] [uU] [tT] [oO] "_" [rR] [eE] [fF] [rR] [eE] [sS] [hH] "_" [sS] [oO] [uU] [rR] [cC] [eE]) !>> IdentifierPart
+
+@Regex
+DUALITY = ([dD] [uU] [aA] [lL] [iI] [tT] [yY]) !>> IdentifierPart
+
+@Regex
+EXTERNAL_FORMAT = ([eE] [xX] [tT] [eE] [rR] [nN] [aA] [lL] "_" [fF] [oO] [rR] [mM] [aA] [tT]) !>> IdentifierPart
+
+@Regex
+FILES = ([fF] [iI] [lL] [eE] [sS]) !>> IdentifierPart
+
+@Regex
+FILE_FORMAT = ([fF] [iI] [lL] [eE] "_" [fF] [oO] [rR] [mM] [aA] [tT]) !>> IdentifierPart
+
+@Regex
+FILE_NAME = ([fF] [iI] [lL] [eE] "_" [nN] [aA] [mM] [eE]) !>> IdentifierPart
+
+@Regex
+FILE_PATTERN = ([fF] [iI] [lL] [eE] "_" [pP] [aA] [tT] [tT] [eE] [rR] [nN]) !>> IdentifierPart
+
+@Regex
+FILE_PREFIX = ([fF] [iI] [lL] [eE] "_" [pP] [rR] [eE] [fF] [iI] [xX]) !>> IdentifierPart
+
+@Regex
+GUIDED = ([gG] [uU] [iI] [dD] [eE] [dD]) !>> IdentifierPart
+
+@Regex
+HEADER = ([hH] [eE] [aA] [dD] [eE] [rR]) !>> IdentifierPart
+
+@Regex
+MASKING = ([mM] [aA] [sS] [kK] [iI] [nN] [gG]) !>> IdentifierPart
+
+@Regex
+MATERIALIZED = ([mM] [aA] [tT] [eE] [rR] [iI] [aA] [lL] [iI] [zZ] [eE] [dD]) !>> IdentifierPart
+
+@Regex
+PARAMETERS = ([pP] [aA] [rR] [aA] [mM] [eE] [tT] [eE] [rR] [sS]) !>> IdentifierPart
+
+@Regex
+POLICY = ([pP] [oO] [lL] [iI] [cC] [yY]) !>> IdentifierPart
+
+@Regex
+RELATIONAL = ([rR] [eE] [lL] [aA] [tT] [iI] [oO] [nN] [aA] [lL]) !>> IdentifierPart
+
+@Regex
+SETS = ([sS] [eE] [tT] [sS]) !>> IdentifierPart
+
+@Regex
+STRICT_LOAD = ([sS] [tT] [rR] [iI] [cC] [tT] "_" [lL] [oO] [aA] [dD]) !>> IdentifierPart
+
+@Regex
+URI = ([uU] [rR] [iI]) !>> IdentifierPart
+
+@Regex
+VALIDATE = ([vV] [aA] [lL] [iI] [dD] [aA] [tT] [eE]) !>> IdentifierPart
+
+@Regex
+VECTOR = ([vV] [eE] [cC] [tT] [oO] [rR]) !>> IdentifierPart
+
+@Regex
+VERIFY_KEY_CONSTRAINTS = ([vV] [eE] [rR] [iI] [fF] [yY] "_" [kK] [eE] [yY] "_" [cC] [oO] [nN] [sS] [tT] [rR] [aA] [iI] [nN] [tT] [sS]) !>> IdentifierPart
+
+@Regex
 QUALIFY = ([qQ] [uU] [aA] [lL] [iI] [fF] [yY]) !>> IdentifierPart
 
 @Regex
@@ -6524,13 +6541,25 @@ BIT_XOR_CALL_OPEN = ([bB] [iI] [tT] "_" [xX] [oO] [rR] "(")
 CAST_CALL_OPEN = ([cC] [aA] [sS] [tT] "(")
 
 @Regex
+JSON_ARRAYAGG_CALL_OPEN = ([jJ] [sS] [oO] [nN] "_" [aA] [rR] [rR] [aA] [yY] [aA] [gG] [gG] "(")
+
+@Regex
+JSON_OBJECTAGG_CALL_OPEN = ([jJ] [sS] [oO] [nN] "_" [oO] [bB] [jJ] [eE] [cC] [tT] [aA] [gG] [gG] "(")
+
+@Regex
+ST_COLLECT_CALL_OPEN = ([sS] [tT] "_" [cC] [oO] [lL] [lL] [eE] [cC] [tT] "(")
+
+@Regex
+JSON_DUALITY_OBJECT_CALL_OPEN = ([jJ] [sS] [oO] [nN] "_" [dD] [uU] [aA] [lL] [iI] [tT] [yY] "_" [oO] [bB] [jJ] [eE] [cC] [tT] "(")
+
+@Regex
 COUNT_CALL_OPEN = ([cC] [oO] [uU] [nN] [tT] "(")
 
 @Regex
-CURDATE_CALL_OPEN = ([cC] [uU] [rR] [dD] [aA] [tT] [eE] "(" | [cC] [uU] [rR] [rR] [eE] [nN] [tT] "_" [dD] [aA] [tT] [eE] "(")
+CURDATE_CALL_OPEN = ([cC] [uU] [rR] [dD] [aA] [tT] [eE] "(")
 
 @Regex
-CURTIME_CALL_OPEN = ([cC] [uU] [rR] [rR] [eE] [nN] [tT] "_" [tT] [iI] [mM] [eE] "(" | [cC] [uU] [rR] [tT] [iI] [mM] [eE] "(")
+CURTIME_CALL_OPEN = ([cC] [uU] [rR] [tT] [iI] [mM] [eE] "(")
 
 @Regex
 DATE_ADD_CALL_OPEN = ([dD] [aA] [tT] [eE] "_" [aA] [dD] [dD] "(")
@@ -6594,6 +6623,7 @@ ContextualFunctionWord = FunctionOnlyWord | ContextualKeywordWord
 ContextualKeywordWord
   = [aA] [dD] [dD] [dD] [aA] [tT] [eE]
   | [sS] [eE] [sS] [sS] [iI] [oO] [nN] "_" [uU] [sS] [eE] [rR]
+  | [sS] [tT] "_" [cC] [oO] [lL] [lL] [eE] [cC] [tT]
   | [sS] [uU] [bB] [dD] [aA] [tT] [eE]
   | [sS] [yY] [sS] [tT] [eE] [mM] "_" [uU] [sS] [eE] [rR]
 
@@ -6705,7 +6735,6 @@ ReservedWord
   | [aA] [sS]
   | [aA] [sS] [cC]
   | [aA] [sS] [eE] [nN] [sS] [iI] [tT] [iI] [vV] [eE]
-  | [aA] [uU] [tT] [oO]
   | [bB] [eE] [fF] [oO] [rR] [eE]
   | [bB] [eE] [tT] [wW] [eE] [eE] [nN]
   | [bB] [iI] [gG] [iI] [nN] [tT]
@@ -6730,6 +6759,8 @@ ReservedWord
   | [cC] [rR] [oO] [sS] [sS]
   | [cC] [uU] [bB] [eE]
   | [cC] [uU] [mM] [eE] "_" [dD] [iI] [sS] [tT]
+  | [cC] [uU] [rR] [rR] [eE] [nN] [tT] "_" [dD] [aA] [tT] [eE]
+  | [cC] [uU] [rR] [rR] [eE] [nN] [tT] "_" [tT] [iI] [mM] [eE]
   | [cC] [uU] [rR] [rR] [eE] [nN] [tT] "_" [tT] [iI] [mM] [eE] [sS] [tT] [aA] [mM] [pP]
   | [cC] [uU] [rR] [rR] [eE] [nN] [tT] "_" [uU] [sS] [eE] [rR]
   | [cC] [uU] [rR] [sS] [oO] [rR]
@@ -6760,12 +6791,12 @@ ReservedWord
   | [eE] [lL] [sS] [eE] [iI] [fF]
   | [eE] [mM] [pP] [tT] [yY]
   | [eE] [nN] [cC] [lL] [oO] [sS] [eE] [dD]
-  | [eE] [nN] [gG] [iI] [nN] [eE] "_" [aA] [tT] [tT] [rR] [iI] [bB] [uU] [tT] [eE]
   | [eE] [sS] [cC] [aA] [pP] [eE] [dD]
   | [eE] [xX] [cC] [eE] [pP] [tT]
   | [eE] [xX] [iI] [sS] [tT] [sS]
   | [eE] [xX] [iI] [tT]
   | [eE] [xX] [pP] [lL] [aA] [iI] [nN]
+  | [eE] [xX] [tT] [eE] [rR] [nN] [aA] [lL]
   | [fF] [aA] [lL] [sS] [eE]
   | [fF] [eE] [tT] [cC] [hH]
   | [fF] [iI] [rR] [sS] [tT] "_" [vV] [aA] [lL] [uU] [eE]
@@ -6780,7 +6811,6 @@ ReservedWord
   | [fF] [uU] [nN] [cC] [tT] [iI] [oO] [nN]
   | [gG] [eE] [nN] [eE] [rR] [aA] [tT] [eE] [dD]
   | [gG] [eE] [tT]
-  | [gG] [rR] [aA] [mM] [mM] [aA] [rR] "_" [sS] [eE] [lL] [eE] [cC] [tT] [oO] [rR] "_" [dD] [eE] [rR] [iI] [vV] [eE] [dD]
   | [gG] [rR] [aA] [nN] [tT]
   | [gG] [rR] [oO] [uU] [pP]
   | [gG] [rR] [oO] [uU] [pP] [iI] [nN] [gG]
@@ -6814,8 +6844,6 @@ ReservedWord
   | [iI] [sS]
   | [iI] [tT] [eE] [rR] [aA] [tT] [eE]
   | [jJ] [oO] [iI] [nN]
-  | [jJ] [sS] [oO] [nN] "_" [aA] [rR] [rR] [aA] [yY] [aA] [gG] [gG]
-  | [jJ] [sS] [oO] [nN] "_" [oO] [bB] [jJ] [eE] [cC] [tT] [aA] [gG] [gG]
   | [jJ] [sS] [oO] [nN] "_" [tT] [aA] [bB] [lL] [eE]
   | [kK] [eE] [yY]
   | [kK] [eE] [yY] [sS]
@@ -6827,6 +6855,7 @@ ReservedWord
   | [lL] [eE] [aA] [dD] [iI] [nN] [gG]
   | [lL] [eE] [aA] [vV] [eE]
   | [lL] [eE] [fF] [tT]
+  | [lL] [iI] [bB] [rR] [aA] [rR] [yY]
   | [lL] [iI] [kK] [eE]
   | [lL] [iI] [mM] [iI] [tT]
   | [lL] [iI] [nN] [eE] [aA] [rR]
@@ -6840,9 +6869,6 @@ ReservedWord
   | [lL] [oO] [nN] [gG] [tT] [eE] [xX] [tT]
   | [lL] [oO] [oO] [pP]
   | [lL] [oO] [wW] "_" [pP] [rR] [iI] [oO] [rR] [iI] [tT] [yY]
-  | [mM] [aA] [nN] [uU] [aA] [lL]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [bB] [iI] [nN] [dD]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [vV] [eE] [rR] [iI] [fF] [yY] "_" [sS] [eE] [rR] [vV] [eE] [rR] "_" [cC] [eE] [rR] [tT]
   | [mM] [aA] [tT] [cC] [hH]
   | [mM] [aA] [xX] [vV] [aA] [lL] [uU] [eE]
   | [mM] [eE] [dD] [iI] [uU] [mM] [bB] [lL] [oO] [bB]
@@ -6861,9 +6887,7 @@ ReservedWord
   | [nN] [uU] [lL] [lL]
   | [nN] [uU] [mM] [eE] [rR] [iI] [cC]
   | [oO] [fF]
-  | [oO] [fF] [fF] [lL] [iI] [nN] [eE]
   | [oO] [nN]
-  | [oO] [nN] [lL] [iI] [nN] [eE]
   | [oO] [pP] [tT] [iI] [mM] [iI] [zZ] [eE]
   | [oO] [pP] [tT] [iI] [mM] [iI] [zZ] [eE] [rR] "_" [cC] [oO] [sS] [tT] [sS]
   | [oO] [pP] [tT] [iI] [oO] [nN]
@@ -6874,7 +6898,6 @@ ReservedWord
   | [oO] [uU] [tT] [eE] [rR]
   | [oO] [uU] [tT] [fF] [iI] [lL] [eE]
   | [oO] [vV] [eE] [rR]
-  | [pP] [aA] [rR] [aA] [lL] [lL] [eE] [lL]
   | [pP] [aA] [rR] [tT] [iI] [tT] [iI] [oO] [nN]
   | [pP] [eE] [rR] [cC] [eE] [nN] [tT] "_" [rR] [aA] [nN] [kK]
   | [pP] [rR] [eE] [cC] [iI] [sS] [iI] [oO] [nN]
@@ -6898,7 +6921,6 @@ ReservedWord
   | [rR] [eE] [qQ] [uU] [iI] [rR] [eE]
   | [rR] [eE] [sS] [iI] [gG] [nN] [aA] [lL]
   | [rR] [eE] [sS] [tT] [rR] [iI] [cC] [tT]
-  | [rR] [eE] [tT] [uU] [rR]
   | [rR] [eE] [tT] [uU] [rR] [nN]
   | [rR] [eE] [vV] [oO] [kK] [eE]
   | [rR] [iI] [gG] [hH] [tT]
@@ -6972,7 +6994,8 @@ ReservedWord
 // Admitted in every identifier context except unquoted function names.
 @Regex
 UnambiguousKeywordWord
-  = [aA] [cC] [cC] [oO] [uU] [nN] [tT]
+  = [aA] [bB] [sS] [eE] [nN] [tT]
+  | [aA] [cC] [cC] [oO] [uU] [nN] [tT]
   | [aA] [cC] [tT] [iI] [oO] [nN]
   | [aA] [cC] [tT] [iI] [vV] [eE]
   | [aA] [dD] [mM] [iI] [nN]
@@ -6980,6 +7003,7 @@ UnambiguousKeywordWord
   | [aA] [gG] [aA] [iI] [nN] [sS] [tT]
   | [aA] [gG] [gG] [rR] [eE] [gG] [aA] [tT] [eE]
   | [aA] [lL] [gG] [oO] [rR] [iI] [tT] [hH] [mM]
+  | [aA] [lL] [lL] [oO] [wW] "_" [mM] [iI] [sS] [sS] [iI] [nN] [gG] "_" [fF] [iI] [lL] [eE] [sS]
   | [aA] [lL] [wW] [aA] [yY] [sS]
   | [aA] [nN] [yY]
   | [aA] [rR] [rR] [aA] [yY]
@@ -6987,13 +7011,15 @@ UnambiguousKeywordWord
   | [aA] [tT]
   | [aA] [tT] [tT] [rR] [iI] [bB] [uU] [tT] [eE]
   | [aA] [uU] [tT] [hH] [eE] [nN] [tT] [iI] [cC] [aA] [tT] [iI] [oO] [nN]
+  | [aA] [uU] [tT] [oO]
   | [aA] [uU] [tT] [oO] "_" [iI] [nN] [cC] [rR] [eE] [mM] [eE] [nN] [tT]
+  | [aA] [uU] [tT] [oO] "_" [rR] [eE] [fF] [rR] [eE] [sS] [hH]
+  | [aA] [uU] [tT] [oO] "_" [rR] [eE] [fF] [rR] [eE] [sS] [hH] "_" [sS] [oO] [uU] [rR] [cC] [eE]
   | [aA] [uU] [tT] [oO] [eE] [xX] [tT] [eE] [nN] [dD] "_" [sS] [iI] [zZ] [eE]
   | [aA] [vV] [gG]
   | [aA] [vV] [gG] "_" [rR] [oO] [wW] "_" [lL] [eE] [nN] [gG] [tT] [hH]
   | [bB] [aA] [cC] [kK] [uU] [pP]
   | [bB] [eE] [rR] [nN] [oO] [uU] [lL] [lL] [iI]
-  | [bB] [iI] [nN] [lL] [oO] [gG]
   | [bB] [iI] [tT]
   | [bB] [lL] [oO] [cC] [kK]
   | [bB] [oO] [oO] [lL]
@@ -7038,7 +7064,6 @@ UnambiguousKeywordWord
   | [dD] [aA] [tT] [eE]
   | [dD] [aA] [tT] [eE] [tT] [iI] [mM] [eE]
   | [dD] [aA] [yY]
-  | [dD] [aA] [yY] [oO] [fF] [mM] [oO] [nN] [tT] [hH]
   | [dD] [eE] [fF] [aA] [uU] [lL] [tT] "_" [aA] [uU] [tT] [hH]
   | [dD] [eE] [fF] [iI] [nN] [eE] [rR]
   | [dD] [eE] [fF] [iI] [nN] [iI] [tT] [iI] [oO] [nN]
@@ -7049,6 +7074,7 @@ UnambiguousKeywordWord
   | [dD] [iI] [sS] [aA] [bB] [lL] [eE]
   | [dD] [iI] [sS] [cC] [aA] [rR] [dD]
   | [dD] [iI] [sS] [kK]
+  | [dD] [uU] [aA] [lL] [iI] [tT] [yY]
   | [dD] [uU] [mM] [pP] [fF] [iI] [lL] [eE]
   | [dD] [uU] [pP] [lL] [iI] [cC] [aA] [tT] [eE]
   | [dD] [yY] [nN] [aA] [mM] [iI] [cC]
@@ -7057,6 +7083,7 @@ UnambiguousKeywordWord
   | [eE] [nN] [dD] [sS]
   | [eE] [nN] [fF] [oO] [rR] [cC] [eE] [dD]
   | [eE] [nN] [gG] [iI] [nN] [eE]
+  | [eE] [nN] [gG] [iI] [nN] [eE] "_" [aA] [tT] [tT] [rR] [iI] [bB] [uU] [tT] [eE]
   | [eE] [nN] [gG] [iI] [nN] [eE] [sS]
   | [eE] [nN] [uU] [mM]
   | [eE] [rR] [rR] [oO] [rR]
@@ -7071,12 +7098,18 @@ UnambiguousKeywordWord
   | [eE] [xX] [pP] [oO] [rR] [tT]
   | [eE] [xX] [tT] [eE] [nN] [dD] [eE] [dD]
   | [eE] [xX] [tT] [eE] [nN] [tT] "_" [sS] [iI] [zZ] [eE]
+  | [eE] [xX] [tT] [eE] [rR] [nN] [aA] [lL] "_" [fF] [oO] [rR] [mM] [aA] [tT]
   | [fF] [aA] [cC] [tT] [oO] [rR]
   | [fF] [aA] [iI] [lL] [eE] [dD] "_" [lL] [oO] [gG] [iI] [nN] "_" [aA] [tT] [tT] [eE] [mM] [pP] [tT] [sS]
   | [fF] [aA] [sS] [tT]
   | [fF] [aA] [uU] [lL] [tT] [sS]
   | [fF] [iI] [eE] [lL] [dD] [sS]
   | [fF] [iI] [lL] [eE] "_" [bB] [lL] [oO] [cC] [kK] "_" [sS] [iI] [zZ] [eE]
+  | [fF] [iI] [lL] [eE] "_" [fF] [oO] [rR] [mM] [aA] [tT]
+  | [fF] [iI] [lL] [eE] "_" [nN] [aA] [mM] [eE]
+  | [fF] [iI] [lL] [eE] "_" [pP] [aA] [tT] [tT] [eE] [rR] [nN]
+  | [fF] [iI] [lL] [eE] "_" [pP] [rR] [eE] [fF] [iI] [xX]
+  | [fF] [iI] [lL] [eE] [sS]
   | [fF] [iI] [lL] [tT] [eE] [rR]
   | [fF] [iI] [nN] [iI] [sS] [hH]
   | [fF] [iI] [rR] [sS] [tT]
@@ -7091,13 +7124,14 @@ UnambiguousKeywordWord
   | [gG] [eE] [oO] [mM] [eE] [tT] [rR] [yY]
   | [gG] [eE] [oO] [mM] [eE] [tT] [rR] [yY] [cC] [oO] [lL] [lL] [eE] [cC] [tT] [iI] [oO] [nN]
   | [gG] [eE] [tT] "_" [fF] [oO] [rR] [mM] [aA] [tT]
-  | [gG] [eE] [tT] "_" [mM] [aA] [sS] [tT] [eE] [rR] "_" [pP] [uU] [bB] [lL] [iI] [cC] "_" [kK] [eE] [yY]
   | [gG] [eE] [tT] "_" [sS] [oO] [uU] [rR] [cC] [eE] "_" [pP] [uU] [bB] [lL] [iI] [cC] "_" [kK] [eE] [yY]
   | [gG] [rR] [aA] [nN] [tT] [sS]
   | [gG] [rR] [oO] [uU] [pP] "_" [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [iI] [oO] [nN]
   | [gG] [tT] [iI] [dD] "_" [oO] [nN] [lL] [yY]
   | [gG] [tT] [iI] [dD] [sS]
+  | [gG] [uU] [iI] [dD] [eE] [dD]
   | [hH] [aA] [sS] [hH]
+  | [hH] [eE] [aA] [dD] [eE] [rR]
   | [hH] [iI] [sS] [tT] [oO] [gG] [rR] [aA] [mM]
   | [hH] [iI] [sS] [tT] [oO] [rR] [yY]
   | [hH] [oO] [sS] [tT]
@@ -7134,31 +7168,10 @@ UnambiguousKeywordWord
   | [lL] [oO] [gG]
   | [lL] [oO] [gG] [fF] [iI] [lL] [eE]
   | [lL] [oO] [gG] [sS]
+  | [mM] [aA] [nN] [uU] [aA] [lL]
+  | [mM] [aA] [sS] [kK] [iI] [nN] [gG]
   | [mM] [aA] [sS] [tT] [eE] [rR]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [aA] [uU] [tT] [oO] "_" [pP] [oO] [sS] [iI] [tT] [iI] [oO] [nN]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [cC] [oO] [mM] [pP] [rR] [eE] [sS] [sS] [iI] [oO] [nN] "_" [aA] [lL] [gG] [oO] [rR] [iI] [tT] [hH] [mM] [sS]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [cC] [oO] [nN] [nN] [eE] [cC] [tT] "_" [rR] [eE] [tT] [rR] [yY]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [dD] [eE] [lL] [aA] [yY]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [hH] [eE] [aA] [rR] [tT] [bB] [eE] [aA] [tT] "_" [pP] [eE] [rR] [iI] [oO] [dD]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [hH] [oO] [sS] [tT]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [lL] [oO] [gG] "_" [fF] [iI] [lL] [eE]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [lL] [oO] [gG] "_" [pP] [oO] [sS]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [pP] [aA] [sS] [sS] [wW] [oO] [rR] [dD]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [pP] [oO] [rR] [tT]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [pP] [uU] [bB] [lL] [iI] [cC] "_" [kK] [eE] [yY] "_" [pP] [aA] [tT] [hH]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [rR] [eE] [tT] [rR] [yY] "_" [cC] [oO] [uU] [nN] [tT]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [aA]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [aA] [pP] [aA] [tT] [hH]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [eE] [rR] [tT]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [iI] [pP] [hH] [eE] [rR]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [rR] [lL]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [cC] [rR] [lL] [pP] [aA] [tT] [hH]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [sS] [sS] [lL] "_" [kK] [eE] [yY]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [tT] [lL] [sS] "_" [cC] [iI] [pP] [hH] [eE] [rR] [sS] [uU] [iI] [tT] [eE] [sS]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [tT] [lL] [sS] "_" [vV] [eE] [rR] [sS] [iI] [oO] [nN]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [uU] [sS] [eE] [rR]
-  | [mM] [aA] [sS] [tT] [eE] [rR] "_" [zZ] [sS] [tT] [dD] "_" [cC] [oO] [mM] [pP] [rR] [eE] [sS] [sS] [iI] [oO] [nN] "_" [lL] [eE] [vV] [eE] [lL]
+  | [mM] [aA] [tT] [eE] [rR] [iI] [aA] [lL] [iI] [zZ] [eE] [dD]
   | [mM] [aA] [xX] "_" [cC] [oO] [nN] [nN] [eE] [cC] [tT] [iI] [oO] [nN] [sS] "_" [pP] [eE] [rR] "_" [hH] [oO] [uU] [rR]
   | [mM] [aA] [xX] "_" [qQ] [uU] [eE] [rR] [iI] [eE] [sS] "_" [pP] [eE] [rR] "_" [hH] [oO] [uU] [rR]
   | [mM] [aA] [xX] "_" [rR] [oO] [wW] [sS]
@@ -7214,6 +7227,8 @@ UnambiguousKeywordWord
   | [oO] [wW] [nN] [eE] [rR]
   | [pP] [aA] [cC] [kK] "_" [kK] [eE] [yY] [sS]
   | [pP] [aA] [gG] [eE]
+  | [pP] [aA] [rR] [aA] [lL] [lL] [eE] [lL]
+  | [pP] [aA] [rR] [aA] [mM] [eE] [tT] [eE] [rR] [sS]
   | [pP] [aA] [rR] [sS] [eE] "_" [tT] [rR] [eE] [eE]
   | [pP] [aA] [rR] [sS] [eE] [rR]
   | [pP] [aA] [rR] [tT] [iI] [aA] [lL]
@@ -7227,6 +7242,7 @@ UnambiguousKeywordWord
   | [pP] [lL] [uU] [gG] [iI] [nN] "_" [dD] [iI] [rR]
   | [pP] [lL] [uU] [gG] [iI] [nN] [sS]
   | [pP] [oO] [iI] [nN] [tT]
+  | [pP] [oO] [lL] [iI] [cC] [yY]
   | [pP] [oO] [lL] [yY] [gG] [oO] [nN]
   | [pP] [oO] [rR] [tT]
   | [pP] [rR] [eE] [cC] [eE] [dD] [iI] [nN] [gG]
@@ -7248,6 +7264,7 @@ UnambiguousKeywordWord
   | [rR] [eE] [dD] [uU] [nN] [dD] [aA] [nN] [tT]
   | [rR] [eE] [fF] [eE] [rR] [eE] [nN] [cC] [eE]
   | [rR] [eE] [gG] [iI] [sS] [tT] [rR] [aA] [tT] [iI] [oO] [nN]
+  | [rR] [eE] [lL] [aA] [tT] [iI] [oO] [nN] [aA] [lL]
   | [rR] [eE] [lL] [aA] [yY]
   | [rR] [eE] [lL] [aA] [yY] "_" [lL] [oO] [gG] "_" [fF] [iI] [lL] [eE]
   | [rR] [eE] [lL] [aA] [yY] "_" [lL] [oO] [gG] "_" [pP] [oO] [sS]
@@ -7261,13 +7278,9 @@ UnambiguousKeywordWord
   | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [dD] [oO] "_" [dD] [bB]
   | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [dD] [oO] "_" [tT] [aA] [bB] [lL] [eE]
   | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [dD] [bB]
-  | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [tT] [aA] [bB] [lL]
   | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [tT] [aA] [bB] [lL] [eE]
-  | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [rR] [eE] [wW] [rR] [iI] [tT] [eE] "_" [dD]
   | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [rR] [eE] [wW] [rR] [iI] [tT] [eE] "_" [dD] [bB]
-  | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [wW] [iI] [lL] [dD] "_" [dD] [oO] "_" [tT] [aA] [bB] [lL]
   | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [wW] [iI] [lL] [dD] "_" [dD] [oO] "_" [tT] [aA] [bB] [lL] [eE]
-  | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [wW] [iI] [lL] [dD] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [tT] [aA] [bB] [lL]
   | [rR] [eE] [pP] [lL] [iI] [cC] [aA] [tT] [eE] "_" [wW] [iI] [lL] [dD] "_" [iI] [gG] [nN] [oO] [rR] [eE] "_" [tT] [aA] [bB] [lL] [eE]
   | [rR] [eE] [qQ] [uU] [iI] [rR] [eE] "_" [rR] [oO] [wW] "_" [fF] [oO] [rR] [mM] [aA] [tT]
   | [rR] [eE] [qQ] [uU] [iI] [rR] [eE] "_" [tT] [aA] [bB] [lL] [eE] "_" [pP] [rR] [iI] [mM] [aA] [rR] [yY] "_" [kK] [eE] [yY] "_" [cC] [hH] [eE] [cC] [kK]
@@ -7300,6 +7313,7 @@ UnambiguousKeywordWord
   | [sS] [eE] [rR] [iI] [aA] [lL]
   | [sS] [eE] [rR] [iI] [aA] [lL] [iI] [zZ] [aA] [bB] [lL] [eE]
   | [sS] [eE] [rR] [vV] [eE] [rR]
+  | [sS] [eE] [tT] [sS]
   | [sS] [hH] [aA] [rR] [eE]
   | [sS] [iI] [mM] [pP] [lL] [eE]
   | [sS] [kK] [iI] [pP]
@@ -7352,7 +7366,6 @@ UnambiguousKeywordWord
   | [sS] [qQ] [lL] "_" [tT] [sS] [iI] "_" [wW] [eE] [eE] [kK]
   | [sS] [qQ] [lL] "_" [tT] [sS] [iI] "_" [yY] [eE] [aA] [rR]
   | [sS] [rR] [iI] [dD]
-  | [sS] [tT] "_" [cC] [oO] [lL] [lL] [eE] [cC] [tT]
   | [sS] [tT] [aA] [cC] [kK] [eE] [dD]
   | [sS] [tT] [aA] [rR] [tT] [sS]
   | [sS] [tT] [aA] [tT] [sS] "_" [aA] [uU] [tT] [oO] "_" [rR] [eE] [cC] [aA] [lL] [cC]
@@ -7361,6 +7374,7 @@ UnambiguousKeywordWord
   | [sS] [tT] [aA] [tT] [uU] [sS]
   | [sS] [tT] [oO] [rR] [aA] [gG] [eE]
   | [sS] [tT] [rR] [eE] [aA] [mM]
+  | [sS] [tT] [rR] [iI] [cC] [tT] "_" [lL] [oO] [aA] [dD]
   | [sS] [tT] [rR] [iI] [nN] [gG]
   | [sS] [uU] [bB] [cC] [lL] [aA] [sS] [sS] "_" [oO] [rR] [iI] [gG] [iI] [nN]
   | [sS] [uU] [bB] [jJ] [eE] [cC] [tT]
@@ -7397,14 +7411,18 @@ UnambiguousKeywordWord
   | [uU] [nN] [rR] [eE] [gG] [iI] [sS] [tT] [eE] [rR]
   | [uU] [nN] [tT] [iI] [lL]
   | [uU] [pP] [gG] [rR] [aA] [dD] [eE]
+  | [uU] [rR] [iI]
   | [uU] [rR] [lL]
   | [uU] [sS] [eE] "_" [fF] [rR] [mM]
   | [uU] [sS] [eE] [rR]
   | [uU] [sS] [eE] [rR] "_" [rR] [eE] [sS] [oO] [uU] [rR] [cC] [eE] [sS]
+  | [vV] [aA] [lL] [iI] [dD] [aA] [tT] [eE]
   | [vV] [aA] [lL] [iI] [dD] [aA] [tT] [iI] [oO] [nN]
   | [vV] [aA] [lL] [uU] [eE]
   | [vV] [aA] [rR] [iI] [aA] [bB] [lL] [eE] [sS]
   | [vV] [cC] [pP] [uU]
+  | [vV] [eE] [cC] [tT] [oO] [rR]
+  | [vV] [eE] [rR] [iI] [fF] [yY] "_" [kK] [eE] [yY] "_" [cC] [oO] [nN] [sS] [tT] [rR] [aA] [iI] [nN] [tT] [sS]
   | [vV] [iI] [eE] [wW]
   | [vV] [iI] [sS] [iI] [bB] [lL] [eE]
   | [wW] [aA] [iI] [tT]
@@ -7432,6 +7450,7 @@ Ambiguous1Word
 Ambiguous2Word
   = [aA] [sS] [cC] [iI] [iI]
   | [bB] [eE] [gG] [iI] [nN]
+  | [bB] [iI] [nN] [lL] [oO] [gG]
   | [bB] [yY] [tT] [eE]
   | [cC] [aA] [cC] [hH] [eE]
   | [cC] [hH] [aA] [rR] [sS] [eE] [tT]
@@ -7497,13 +7516,14 @@ FunctionOnlyWord
   | [cC] [aA] [sS] [tT]
   | [cC] [oO] [uU] [nN] [tT]
   | [cC] [uU] [rR] [dD] [aA] [tT] [eE]
-  | [cC] [uU] [rR] [rR] [eE] [nN] [tT] "_" [dD] [aA] [tT] [eE]
-  | [cC] [uU] [rR] [rR] [eE] [nN] [tT] "_" [tT] [iI] [mM] [eE]
   | [cC] [uU] [rR] [tT] [iI] [mM] [eE]
   | [dD] [aA] [tT] [eE] "_" [aA] [dD] [dD]
   | [dD] [aA] [tT] [eE] "_" [sS] [uU] [bB]
   | [eE] [xX] [tT] [rR] [aA] [cC] [tT]
   | [gG] [rR] [oO] [uU] [pP] "_" [cC] [oO] [nN] [cC] [aA] [tT]
+  | [jJ] [sS] [oO] [nN] "_" [aA] [rR] [rR] [aA] [yY] [aA] [gG] [gG]
+  | [jJ] [sS] [oO] [nN] "_" [dD] [uU] [aA] [lL] [iI] [tT] [yY] "_" [oO] [bB] [jJ] [eE] [cC] [tT]
+  | [jJ] [sS] [oO] [nN] "_" [oO] [bB] [jJ] [eE] [cC] [tT] [aA] [gG] [gG]
   | [mM] [aA] [xX]
   | [mM] [iI] [dD]
   | [mM] [iI] [nN]

@@ -43,7 +43,8 @@
         (CreateStatement
           CREATE
           (CreateView
-            (ViewReplaceOrAlgorithm OR REPLACE)
+            (ViewPrefix
+              (ViewReplaceOrAlgorithm OR REPLACE))
             VIEW
             (ViewName
               (QualifiedIdentifier

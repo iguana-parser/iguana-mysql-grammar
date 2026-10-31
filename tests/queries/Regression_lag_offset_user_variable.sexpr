@@ -21,9 +21,7 @@
                             COMMA
                             (StableInteger
                               (ParamOrVar
-                                AT_SIGN
-                                (TextOrIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                (UserVariable AtTextSuffix))))
                           CLOSE_PAR
                           (WindowingClause
                             OVER

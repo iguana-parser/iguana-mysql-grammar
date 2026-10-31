@@ -14,8 +14,7 @@
                       (TextStringLiteral SingleQuotedText))
                     (UserVariable
                       AT_SIGN
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText)))))
+                      (TextStringLiteral SingleQuotedText))))
                 (GroupCreateUser1
                   (Identification
                     (IdentifiedByPassword
@@ -74,8 +73,7 @@
                         (TextStringLiteral SingleQuotedText))
                       (UserVariable
                         AT_SIGN
-                        (TextOrIdentifier
-                          (TextStringLiteral SingleQuotedText)))))))
+                        (TextStringLiteral SingleQuotedText))))))
               (GrantOptions
                 WITH
                 (GrantOption GRANT OPTION))))))
@@ -103,8 +101,7 @@
                         (TextStringLiteral SingleQuotedText))
                       (UserVariable
                         AT_SIGN
-                        (TextOrIdentifier
-                          (TextStringLiteral SingleQuotedText)))))))
+                        (TextStringLiteral SingleQuotedText))))))
               (GrantAs
                 AS
                 (User
@@ -145,7 +142,6 @@
                       (TextStringLiteral SingleQuotedText))
                     (UserVariable
                       AT_SIGN
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText)))))))
+                      (TextStringLiteral SingleQuotedText))))))
             (IgnoreUnknownUser IGNORE UNKNOWN USER))))
       SEMICOLON)))

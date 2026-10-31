@@ -1,0 +1,3 @@
+Parse error at line 1, column 13: Expected one of BacktickIdentifier, SingleQuotedText, DoubleQuotedText, IdentifierWordToken
+SELECT 1 AS external;
+            ^^^^^^^^

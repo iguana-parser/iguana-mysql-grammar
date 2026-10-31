@@ -11,6 +11,7 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             OPEN_PAR
             CLOSE_PAR
+            RoutineCreateOptions
             (StoredRoutineBody
               (CompoundStatement
                 (LabeledBlock

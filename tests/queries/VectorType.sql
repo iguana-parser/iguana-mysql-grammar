@@ -1,0 +1,1 @@
+CREATE TABLE t (v VECTOR(4), w VECTOR);

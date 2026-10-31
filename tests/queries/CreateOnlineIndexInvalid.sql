@@ -1,0 +1,1 @@
+CREATE ONLINE INDEX i ON t (a);

@@ -1,0 +1,3 @@
+Parse error at line 1, column 38: Match excluded by NonTernaryNumber
+CREATE TABLE t (a INT) AUTO_REFRESH=2;
+                                     ^

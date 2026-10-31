@@ -1,0 +1,105 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterTable
+              TABLE
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterTableActions
+                (StandaloneAlterCommands
+                  SECONDARY_LOAD
+                  (UsePartition
+                    PARTITION
+                    (IdentifierListWithParentheses
+                      OPEN_PAR
+                      (IdentifierList
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      CLOSE_PAR))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterTable
+              TABLE
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterTableActions
+                (StandaloneAlterCommands SECONDARY_LOAD VALIDATE ONLY GUIDED OFF))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterTable
+              TABLE
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterTableActions
+                (StandaloneAlterCommands
+                  SECONDARY_LOAD
+                  (UsePartition
+                    PARTITION
+                    (IdentifierListWithParentheses
+                      OPEN_PAR
+                      (IdentifierList
+                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        ((COMMA Identifier)*
+                          COMMA
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      CLOSE_PAR))
+                  VALIDATE
+                  ALL
+                  ROWS
+                  ONLY))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterTable
+              TABLE
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterTableActions
+                (StandaloneAlterCommands
+                  SECONDARY_LOAD
+                  VALIDATE
+                  (Int64Literal IntegerLiteral)
+                  ROWS
+                  ONLY
+                  GUIDED
+                  ON))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterTable
+              TABLE
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterTableActions
+                (StandaloneAlterCommands
+                  SECONDARY_UNLOAD
+                  (UsePartition
+                    PARTITION
+                    (IdentifierListWithParentheses
+                      OPEN_PAR
+                      (IdentifierList
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      CLOSE_PAR))))))))
+      SEMICOLON)))

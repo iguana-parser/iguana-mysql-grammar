@@ -5,18 +5,19 @@
         (ReplicationStatement
           (ChangeSource
             CHANGE
-            (ChangeReplicationSource REPLICATION SOURCE)
+            REPLICATION
+            SOURCE
             TO
             (SourceDefinitions
               (SourceDefinition
-                (ChangeReplicationSourceSSLKey SOURCE_SSL_KEY)
+                SOURCE_SSL_KEY
                 EQUAL
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
               ((COMMA SourceDefinition)*
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceSSLCLRpath SOURCE_SSL_CRLPATH)
+                  SOURCE_SSL_CRLPATH
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText))))))))

@@ -1,0 +1,192 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (RvalueSystemOrUserVariable
+                          (UserVariable EmptyAtName)))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (RvalueSystemOrUserVariable
+                          (UserVariable EmptyAtName))))
+                    ((COMMA SelectItem)*
+                      COMMA
+                      (SelectItem
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral)))))
+                      COMMA
+                      (SelectItem
+                        (Expression
+                          (Expression
+                            (RvalueSystemOrUserVariable
+                              (UserVariable EmptyAtName)))
+                          PLUS
+                          (Expression
+                            (Literal
+                              (NumLiteral
+                                (Int64Literal IntegerLiteral))))))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (RvalueSystemOrUserVariable
+                          (UserVariable EmptyAtName)))
+                      (SelectAlias
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    ((COMMA SelectItem)*
+                      COMMA
+                      (SelectItem
+                        (Expression
+                          (RvalueSystemOrUserVariable
+                            (UserVariable EmptyAtName)))
+                        (SelectAlias
+                          (TextStringLiteral SingleQuotedText)))
+                      COMMA
+                      (SelectItem
+                        (Expression
+                          (RvalueSystemOrUserVariable
+                            (UserVariable EmptyAtName)))
+                        (SelectAlias
+                          (Identifier BacktickIdentifier)))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (Literal
+                          (NumLiteral
+                            (Int64Literal IntegerLiteral))))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                  (WhereClause
+                    WHERE
+                    (Expression
+                      (BooleanPrimary
+                        (Expression
+                          (ExpressionColumnRef
+                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      (CompOp EQUAL)
+                      (Predicate
+                        (Expression
+                          (RvalueSystemOrUserVariable
+                            (UserVariable EmptyAtName))))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SetStatement
+          SET
+          (StartOptionValueList
+            (OptionValueNoOptionType
+              (UserVariable EmptyAtName)
+              (Equal EQUAL)
+              (Expression
+                (Literal
+                  (NumLiteral
+                    (Int64Literal IntegerLiteral)))))
+            (OptionValueListContinued
+              ((COMMA OptionValue)*
+                COMMA
+                (OptionValue
+                  (OptionValueNoOptionType
+                    (UserVariable EmptyAtName)
+                    (Equal ASSIGN)
+                    (Expression
+                      (Literal
+                        (NumLiteral
+                          (Int64Literal IntegerLiteral)))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (Literal
+                          (NumLiteral
+                            (Int64Literal IntegerLiteral))))))
+                  (IntoClause
+                    INTO
+                    (GroupIntoClause1
+                      (UserVariable EmptyAtName)))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (CreateUserStatement
+            CREATE
+            USER
+            (CreateUserList
+              (CreateUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (UserVariable EmptyAtName)))))
+            CreateUserTail)))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (GrantStatement
+            GRANT
+            (GroupGrantStatement2
+              (RoleOrPrivilegesList
+                (RoleOrPrivilege
+                  (GroupRoleOrPrivilege2
+                    (RoleIdentifierOrText
+                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
+                    (UserVariable EmptyAtName))))
+              TO
+              (UserList
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+      SEMICOLON)))

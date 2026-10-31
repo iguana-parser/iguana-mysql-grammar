@@ -5,23 +5,24 @@
         (ReplicationStatement
           (ChangeSource
             CHANGE
-            (ChangeReplicationSource REPLICATION SOURCE)
+            REPLICATION
+            SOURCE
             TO
             (SourceDefinitions
               (SourceDefinition
-                (ChangeReplicationSourceHost SOURCE_HOST)
+                SOURCE_HOST
                 EQUAL
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
               ((COMMA SourceDefinition)*
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourcePort SOURCE_PORT)
+                  SOURCE_PORT
                   EQUAL
                   (UlongNumber IntegerLiteral))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceSSLKey SOURCE_SSL_KEY)
+                  SOURCE_SSL_KEY
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText))))))))
@@ -31,16 +32,14 @@
         (ReplicationStatement
           (StartReplicaStatement
             START
-            (Replica REPLICA)
+            REPLICA
             (ReplicaThreadOptions
               (ReplicaThreadOption SQL_THREAD)))))
       SEMICOLON)
     (Query
       (SimpleStatement
         (ReplicationStatement
-          (StopReplicaStatement
-            STOP
-            (Replica REPLICA))))
+          (StopReplicaStatement STOP REPLICA)))
       SEMICOLON)
     (Query
       (SimpleStatement
@@ -87,9 +86,7 @@
       (SimpleStatement
         (ReplicationStatement
           RESET
-          (ResetOption
-            (Replica REPLICA)
-            ALL)))
+          (ResetOption REPLICA ALL)))
       SEMICOLON)
     (Query
       (SimpleStatement

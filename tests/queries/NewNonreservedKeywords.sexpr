@@ -1,0 +1,66 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (Literal
+                          (NumLiteral
+                            (Int64Literal IntegerLiteral))))
+                      (SelectAlias
+                        AS
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    ((COMMA SelectItem)*
+                      COMMA
+                      (SelectItem
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral))))
+                        (SelectAlias
+                          AS
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      COMMA
+                      (SelectItem
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral))))
+                        (SelectAlias
+                          AS
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      COMMA
+                      (SelectItem
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral))))
+                        (SelectAlias
+                          AS
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      COMMA
+                      (SelectItem
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral))))
+                        (SelectAlias
+                          AS
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      COMMA
+                      (SelectItem
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral))))
+                        (SelectAlias
+                          AS
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+      SEMICOLON)))

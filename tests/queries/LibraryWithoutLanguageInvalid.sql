@@ -1,0 +1,1 @@
+CREATE LIBRARY lib COMMENT 'c' AS 'x';

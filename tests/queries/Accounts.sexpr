@@ -14,8 +14,7 @@
                       (TextStringLiteral SingleQuotedText))
                     (UserVariable
                       AT_SIGN
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText)))))
+                      (TextStringLiteral SingleQuotedText))))
                 (GroupCreateUser1
                   (Identification
                     (IdentifiedByPassword
@@ -39,8 +38,7 @@
                         (TextStringLiteral SingleQuotedText))
                       (UserVariable
                         AT_SIGN
-                        (TextOrIdentifier
-                          (TextStringLiteral SingleQuotedText)))))
+                        (TextStringLiteral SingleQuotedText))))
                   (GroupAlterUser4
                     (IdentifiedByRandomPassword IDENTIFIED BY RANDOM PASSWORD)
                     (GroupAlterUser2
@@ -62,8 +60,7 @@
                         (TextStringLiteral SingleQuotedText))
                       (UserVariable
                         AT_SIGN
-                        (TextOrIdentifier
-                          (TextStringLiteral SingleQuotedText)))))
+                        (TextStringLiteral SingleQuotedText))))
                   GroupAlterUser4))
               (CreateUserTail
                 (AccountLockPasswordExpireOptions*
@@ -81,8 +78,7 @@
                   (TextStringLiteral SingleQuotedText))
                 (UserVariable
                   AT_SIGN
-                  (TextOrIdentifier
-                    (TextStringLiteral SingleQuotedText)))))
+                  (TextStringLiteral SingleQuotedText))))
             TO
             (User
               (UserIdentifierOrText
@@ -90,8 +86,7 @@
                   (TextStringLiteral SingleQuotedText))
                 (UserVariable
                   AT_SIGN
-                  (TextOrIdentifier
-                    (TextStringLiteral SingleQuotedText))))))))
+                  (TextStringLiteral SingleQuotedText)))))))
       SEMICOLON)
     (Query
       (SimpleStatement
@@ -106,8 +101,7 @@
                   (TextStringLiteral SingleQuotedText))
                 (UserVariable
                   AT_SIGN
-                  (TextOrIdentifier
-                    (TextStringLiteral SingleQuotedText)))))
+                  (TextStringLiteral SingleQuotedText))))
             (Equal EQUAL)
             (TextString
               (TextStringLiteral SingleQuotedText)))))
@@ -126,6 +120,5 @@
                     (TextStringLiteral SingleQuotedText))
                   (UserVariable
                     AT_SIGN
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText)))))))))
+                    (TextStringLiteral SingleQuotedText))))))))
       SEMICOLON)))

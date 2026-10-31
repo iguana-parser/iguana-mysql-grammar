@@ -1,0 +1,178 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (IntoClause
+                    INTO
+                    (GroupIntoClause1
+                      OUTFILE
+                      URI
+                      (TextString
+                        (TextStringLiteral SingleQuotedText))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (IntoClause
+                    INTO
+                    (GroupIntoClause1
+                      OUTFILE
+                      URL
+                      (TextString
+                        (TextStringLiteral SingleQuotedText))
+                      (OutfileFileInfo*
+                        (OutfileFileInfo
+                          FORMAT
+                          (TextOrIdentifier
+                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        (OutfileFileInfo HEADER ON))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (IntoClause
+                    INTO
+                    (GroupIntoClause1
+                      OUTFILE
+                      (TextStringLiteral SingleQuotedText)
+                      (OutfileFileInfo*
+                        (OutfileFileInfo
+                          (CharsetClause
+                            (Charset CHAR SET)
+                            (CharsetName
+                              (TextOrIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                        (OutfileFileInfo
+                          COMPRESSION
+                          (TextOrIdentifier
+                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      (FieldsClause
+                        COLUMNS
+                        (FieldTerm+
+                          (FieldTerm
+                            TERMINATED
+                            BY
+                            (TextString
+                              (TextStringLiteral SingleQuotedText)))))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (IntoClause
+                    INTO
+                    (GroupIntoClause1
+                      OUTFILE
+                      WITH
+                      PARAMETERS
+                      (JsonAttribute
+                        (TextStringLiteral SingleQuotedText))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (SelectStatementWithInto
+            (QueryExpression
+              (QueryExpressionBody
+                (QueryPrimary
+                  (QuerySpecification
+                    SELECT
+                    (SelectItemList
+                      (SelectItem
+                        (Expression
+                          (ExpressionColumnRef
+                            (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                    (FromClause
+                      FROM
+                      (TableReferenceList
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
+            (IntoClause
+              INTO
+              (GroupIntoClause1
+                OUTFILE
+                (TextStringLiteral SingleQuotedText)
+                (OutfileFileInfo*
+                  (OutfileFileInfo HEADER OFF)
+                  (OutfileFileInfo HEADER ON)))))))
+      SEMICOLON)))

@@ -1,0 +1,3 @@
+Parse error at line 1, column 32: Expected one of SEMICOLON, EOF
+ALTER TABLE t SECONDARY_UNLOAD VALIDATE ONLY;
+                               ^^^^^^^^

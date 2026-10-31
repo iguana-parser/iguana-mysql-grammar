@@ -5,74 +5,75 @@
         (ReplicationStatement
           (ChangeSource
             CHANGE
-            (ChangeReplicationSource REPLICATION SOURCE)
+            REPLICATION
+            SOURCE
             TO
             (SourceDefinitions
               (SourceDefinition
-                (ChangeReplicationSourceBind SOURCE_BIND)
+                SOURCE_BIND
                 EQUAL
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
               ((COMMA SourceDefinition)*
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceRetryCount SOURCE_RETRY_COUNT)
+                  SOURCE_RETRY_COUNT
                   EQUAL
                   (UlongNumber IntegerLiteral))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceDelay SOURCE_DELAY)
+                  SOURCE_DELAY
                   EQUAL
                   (UlongNumber IntegerLiteral))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceHeartbeatPeriod SOURCE_HEARTBEAT_PERIOD)
+                  SOURCE_HEARTBEAT_PERIOD
                   EQUAL
                   (UlongNumber DecimalLiteral))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceSSLCApath SOURCE_SSL_CAPATH)
+                  SOURCE_SSL_CAPATH
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceSSLCipher SOURCE_SSL_CIPHER)
+                  SOURCE_SSL_CIPHER
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceSSLVerifyServerCert SOURCE_SSL_VERIFY_SERVER_CERT)
+                  SOURCE_SSL_VERIFY_SERVER_CERT
                   EQUAL
                   (UlongNumber IntegerLiteral))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceSSLCLR SOURCE_SSL_CRL)
+                  SOURCE_SSL_CRL
                   EQUAL
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText))))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceSSLCLRpath SOURCE_SSL_CRLPATH)
+                  SOURCE_SSL_CRLPATH
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourcePublicKey SOURCE_PUBLIC_KEY_PATH)
+                  SOURCE_PUBLIC_KEY_PATH
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceTLSCiphersuites SOURCE_TLS_CIPHERSUITES)
+                  SOURCE_TLS_CIPHERSUITES
                   EQUAL
                   (SourceTlsCiphersuitesDef NULL))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceZstdCompressionLevel SOURCE_ZSTD_COMPRESSION_LEVEL)
+                  SOURCE_ZSTD_COMPRESSION_LEVEL
                   EQUAL
                   (UlongNumber IntegerLiteral)))))))
       SEMICOLON)
@@ -81,7 +82,8 @@
         (ReplicationStatement
           (ChangeSource
             CHANGE
-            (ChangeReplicationSource REPLICATION SOURCE)
+            REPLICATION
+            SOURCE
             TO
             (SourceDefinitions
               (SourceDefinition
@@ -93,8 +95,7 @@
                       (TextStringLiteral SingleQuotedText))
                     (UserVariable
                       AT_SIGN
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))))
+                      (TextStringLiteral SingleQuotedText)))))
               ((COMMA SourceDefinition)*
                 COMMA
                 (SourceDefinition
@@ -128,7 +129,7 @@
         (ReplicationStatement
           (StartReplicaStatement
             START
-            (Replica REPLICA)
+            REPLICA
             (UserOption
               USER
               EQUAL

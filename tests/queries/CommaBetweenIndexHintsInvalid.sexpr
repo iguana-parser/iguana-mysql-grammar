@@ -1,3 +1,3 @@
-Parse error at line 1, column 31: Expected one of DotWordIdentifier, KeywordQualifiedPair, BacktickIdentifier, DotDigitIdentifier, DOT, OPEN_PAR, OPEN_CURLY, JSON_TABLE, LATERAL, IdentifierWordToken
+Parse error at line 1, column 31: Expected one of KeywordQualifiedPair, BacktickIdentifier, OPEN_PAR, OPEN_CURLY, JSON_TABLE, LATERAL, IdentifierWordToken
 SELECT * FROM t USE INDEX(i), IGNORE INDEX(j);
                               ^^^^^^

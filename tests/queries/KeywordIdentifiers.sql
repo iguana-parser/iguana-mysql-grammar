@@ -1,0 +1,1 @@
+SELECT 1 AS parallel, 1 AS auto, 1 AS manual, 1 AS engine_attribute, 1 AS json_arrayagg, 1 AS json_objectagg, 1 AS st_collect, 1 AS retur, 1 AS replicate_ignore_tabl, 1 AS dayofmonth, 1 AS online, 1 AS offline, 1 AS grammar_selector_derived;

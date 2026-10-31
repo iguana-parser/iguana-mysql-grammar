@@ -1,0 +1,3 @@
+Parse error at line 1, column 31: Match excluded by NonTernaryNumber
+ALTER DATABASE d READ ONLY = 2;
+                              ^

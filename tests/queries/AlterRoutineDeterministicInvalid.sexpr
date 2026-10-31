@@ -1,0 +1,3 @@
+Parse error at line 1, column 19: Expected one of DotWordIdentifier, DotDigitIdentifier, DOT, SEMICOLON, COMMENT, CONTAINS, LANGUAGE, MODIFIES, NO, READS, SQL, USING, EOF
+ALTER PROCEDURE p DETERMINISTIC;
+                  ^^^^^^^^^^^^^

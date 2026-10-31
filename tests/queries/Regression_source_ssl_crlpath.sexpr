@@ -5,11 +5,12 @@
         (ReplicationStatement
           (ChangeSource
             CHANGE
-            (ChangeReplicationSource REPLICATION SOURCE)
+            REPLICATION
+            SOURCE
             TO
             (SourceDefinitions
               (SourceDefinition
-                (ChangeReplicationSourceSSLCLRpath SOURCE_SSL_CRLPATH)
+                SOURCE_SSL_CRLPATH
                 EQUAL
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))))))

@@ -1,0 +1,1 @@
+LOAD DATA FROM S3 's3://b/f' COUNT 0 INTO TABLE t;

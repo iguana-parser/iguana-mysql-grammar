@@ -27,6 +27,7 @@
                   (TypeWithOptCollate
                     (DataType INT)))))
             CLOSE_PAR
+            RoutineCreateOptions
             (StoredRoutineBody
               (CompoundStatement
                 (UnlabeledBlock
@@ -89,8 +90,9 @@
             RETURNS
             (TypeWithOptCollate
               (DataType INT))
-            (RoutineCreateOption*
-              (RoutineCreateOption DETERMINISTIC))
+            (RoutineCreateOptions
+              (RoutineCreateOption*
+                (RoutineCreateOption DETERMINISTIC)))
             (StoredRoutineBody
               (CompoundStatement
                 (ReturnStatement

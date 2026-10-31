@@ -1,0 +1,1 @@
+CREATE PROCEDURE p() binlog: BEGIN END;

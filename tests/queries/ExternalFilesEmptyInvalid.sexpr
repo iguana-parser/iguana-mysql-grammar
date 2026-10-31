@@ -1,0 +1,3 @@
+Parse error at line 1, column 33: Expected one of URL, ALLOW_MISSING_FILES, FILE_NAME, FILE_PATTERN, FILE_PREFIX, STRICT_LOAD, URI
+CREATE TABLE t (a INT) FILES = ();
+                                ^

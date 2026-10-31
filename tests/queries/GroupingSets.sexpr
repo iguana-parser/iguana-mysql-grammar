@@ -1,0 +1,139 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                  (GroupByClause
+                    GROUP
+                    BY
+                    GROUPING
+                    SETS
+                    OPEN_PAR
+                    (GroupingSet
+                      OPEN_PAR
+                      (GroupList
+                        (GroupingExpression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                      CLOSE_PAR)
+                    ((COMMA GroupingSet)*
+                      COMMA
+                      (GroupingSet OPEN_PAR CLOSE_PAR))
+                    CLOSE_PAR)))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                  (GroupByClause
+                    GROUP
+                    BY
+                    GROUPING
+                    SETS
+                    OPEN_PAR
+                    (GroupingSet
+                      OPEN_PAR
+                      (GroupList
+                        (GroupingExpression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        ((COMMA GroupingExpression)*
+                          COMMA
+                          (GroupingExpression
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                      CLOSE_PAR)
+                    ((COMMA GroupingSet)*
+                      COMMA
+                      (GroupingSet
+                        OPEN_PAR
+                        (GroupList
+                          (GroupingExpression
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                        CLOSE_PAR)
+                      COMMA
+                      (GroupingSet OPEN_PAR CLOSE_PAR))
+                    CLOSE_PAR)))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                  (GroupByClause
+                    GROUP
+                    BY
+                    CUBE
+                    OPEN_PAR
+                    (GroupList
+                      (GroupingExpression
+                        (Expression
+                          (ExpressionColumnRef
+                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      ((COMMA GroupingExpression)*
+                        COMMA
+                        (GroupingExpression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                    CLOSE_PAR)))))))
+      SEMICOLON)))

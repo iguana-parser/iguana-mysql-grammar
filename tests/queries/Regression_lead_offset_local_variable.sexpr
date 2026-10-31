@@ -17,6 +17,7 @@
                 (TypeWithOptCollate
                   (DataType INT))))
             CLOSE_PAR
+            RoutineCreateOptions
             (StoredRoutineBody
               (CompoundStatement
                 (SimpleStatement

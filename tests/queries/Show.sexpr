@@ -111,9 +111,7 @@
       SEMICOLON)
     (Query
       (SimpleStatement
-        (ShowReplicasStatement
-          SHOW
-          (GroupShowReplicasStatement1 REPLICAS)))
+        (ShowReplicasStatement SHOW REPLICAS))
       SEMICOLON)
     (Query
       (SimpleStatement
@@ -260,10 +258,7 @@
       SEMICOLON)
     (Query
       (SimpleStatement
-        (ShowReplicaStatusStatement
-          SHOW
-          (Replica REPLICA)
-          STATUS))
+        (ShowReplicaStatusStatement SHOW REPLICA STATUS))
       SEMICOLON)
     (Query
       (SimpleStatement

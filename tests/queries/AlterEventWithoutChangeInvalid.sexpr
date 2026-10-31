@@ -1,0 +1,3 @@
+Parse error at line 1, column 14: Expected one of DotWordIdentifier, DotDigitIdentifier, DOT, COMMENT, DISABLE, DO, ENABLE, ON, RENAME
+ALTER EVENT e;
+             ^

@@ -1,0 +1,234 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            EXTERNAL
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    FILE_FORMAT
+                    (Equal EQUAL)
+                    OPEN_PAR
+                    (OutfileFileInfo*
+                      (OutfileFileInfo
+                        FORMAT
+                        (TextOrIdentifier
+                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                    CLOSE_PAR)))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            EXTERNAL
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    FILES
+                    (Equal EQUAL)
+                    OPEN_PAR
+                    (FileAttribute+
+                      (FileAttribute
+                        URI
+                        (TextString
+                          (TextStringLiteral SingleQuotedText)))
+                      (FileAttribute
+                        STRICT_LOAD
+                        (Equal EQUAL)
+                        (TernaryOption
+                          (UlongNumber IntegerLiteral))))
+                    ((COMMA FileAttribute+)*
+                      COMMA
+                      (FileAttribute+
+                        (FileAttribute
+                          FILE_PATTERN
+                          (TextString
+                            (TextStringLiteral SingleQuotedText)))
+                        (FileAttribute
+                          ALLOW_MISSING_FILES
+                          (TernaryOption
+                            (UlongNumber IntegerLiteral)))))
+                    CLOSE_PAR)))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    FILE_FORMAT
+                    (Equal EQUAL)
+                    OPEN_PAR
+                    (OutfileFileInfo*
+                      (OutfileFileInfo
+                        FORMAT
+                        (TextOrIdentifier
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (OutfileFileInfo HEADER ON)
+                      (OutfileFileInfo
+                        COMPRESSION
+                        (TextOrIdentifier
+                          (TextStringLiteral SingleQuotedText)))
+                      (OutfileFileInfo
+                        (CharsetClause
+                          (Charset CHAR SET)
+                          (CharsetName
+                            (TextOrIdentifier
+                              (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                    (FieldsClause
+                      COLUMNS
+                      (FieldTerm+
+                        (FieldTerm
+                          TERMINATED
+                          BY
+                          (TextString
+                            (TextStringLiteral SingleQuotedText)))
+                        (FieldTerm
+                          DATE
+                          FORMAT
+                          (TextString
+                            (TextStringLiteral SingleQuotedText)))))
+                    (LinesClause
+                      LINES
+                      (LineTerm+
+                        (LineTerm
+                          TERMINATED
+                          BY
+                          (TextString
+                            (TextStringLiteral SingleQuotedText)))))
+                    (IgnoreLines IGNORE IntegerLiteral LINES)
+                    CLOSE_PAR)
+                  ((COMMA? CreateTableOption)*
+                    (CreateTableOption
+                      AUTO_REFRESH
+                      (Equal EQUAL)
+                      (TernaryOption
+                        (UlongNumber IntegerLiteral)))
+                    (CreateTableOption
+                      AUTO_REFRESH_SOURCE
+                      (Equal EQUAL)
+                      NONE)
+                    (CreateTableOption
+                      VERIFY_KEY_CONSTRAINTS
+                      (TernaryOption
+                        (UlongNumber IntegerLiteral))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    AUTO_REFRESH_SOURCE
+                    (Equal EQUAL)
+                    (TextStringLiteral SingleQuotedText))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    FILES
+                    (Equal EQUAL)
+                    OPEN_PAR
+                    (FileAttribute+
+                      (FileAttribute
+                        FILE_NAME
+                        (Equal EQUAL)
+                        (TextString
+                          (TextStringLiteral SingleQuotedText))))
+                    ((COMMA FileAttribute+)*
+                      COMMA
+                      (FileAttribute+
+                        (FileAttribute
+                          FILE_PREFIX
+                          (TextString
+                            (TextStringLiteral SingleQuotedText)))))
+                    CLOSE_PAR)))))))
+      SEMICOLON)))

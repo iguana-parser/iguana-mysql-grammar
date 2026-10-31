@@ -1,0 +1,160 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateLibrary
+            LIBRARY
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            LANGUAGE
+            (Identifier IdentifierContextGuard IdentifierWordToken)
+            AS
+            (LibraryString
+              (RoutineString
+                (TextStringLiteral SingleQuotedText))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateLibrary
+            LIBRARY
+            (IfNotExists
+              IF
+              (NotRule NOT)
+              EXISTS)
+            (QualifiedIdentifier
+              (QualifiedPair
+                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (DotIdentifier DotWordIdentifier)))
+            ((COMMENT TextStringLiteral)*
+              COMMENT
+              (TextStringLiteral SingleQuotedText))
+            LANGUAGE
+            (Identifier IdentifierContextGuard IdentifierWordToken)
+            AS
+            (LibraryString
+              (RoutineString DollarQuotedText)))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateLibrary
+            LIBRARY
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            LANGUAGE
+            (Identifier IdentifierContextGuard IdentifierWordToken)
+            AS
+            (LibraryString
+              (HexLiteral UnquotedHexLiteral)))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateLibrary
+            LIBRARY
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            LANGUAGE
+            (Identifier IdentifierContextGuard IdentifierWordToken)
+            AS
+            (LibraryString
+              CharsetIntroducer
+              (HexLiteral QuotedHexLiteral)))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateLibrary
+            LIBRARY
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            ((COMMENT TextStringLiteral)*
+              COMMENT
+              (TextStringLiteral SingleQuotedText))
+            LANGUAGE
+            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (LibraryOption*
+              (LibraryOption
+                COMMENT
+                (TextStringLiteral SingleQuotedText))
+              (LibraryOption
+                LANGUAGE
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            AS
+            (LibraryString
+              (RoutineString
+                (TextStringLiteral SingleQuotedText))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            LIBRARY
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            COMMENT
+            (TextStringLiteral SingleQuotedText))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (DropStatement
+          DROP
+          (DropLibrary
+            LIBRARY
+            (IfExists IF EXISTS)
+            (QualifiedIdentifier
+              (QualifiedPair
+                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (DotIdentifier DotWordIdentifier))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (ShowCreateLibraryStatement
+          SHOW
+          CREATE
+          LIBRARY
+          (QualifiedIdentifier
+            (Identifier IdentifierContextGuard IdentifierWordToken))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (ShowLibraryStatusStatement
+          SHOW
+          LIBRARY
+          STATUS
+          (LikeOrWhere
+            (LikeClause
+              LIKE
+              (TextStringLiteral SingleQuotedText)))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (GrantStatement
+            GRANT
+            (GroupGrantStatement2
+              (GroupGrantStatement1
+                (RoleOrPrivilegesList
+                  (RoleOrPrivilege EXECUTE)))
+              ON
+              (AclType LIBRARY)
+              (GrantIdentifier
+                (QualifiedPair
+                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                  (DotIdentifier DotWordIdentifier)))
+              TO
+              (GrantTargetList
+                (UserList
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+      SEMICOLON)))

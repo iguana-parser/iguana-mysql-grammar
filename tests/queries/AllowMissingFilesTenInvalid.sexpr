@@ -1,0 +1,3 @@
+Parse error at line 1, column 46: Match excluded by NonTernaryNumber
+CREATE TABLE t (a INT) ALLOW_MISSING_FILES=10;
+                                             ^

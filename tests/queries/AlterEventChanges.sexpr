@@ -1,0 +1,126 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterEvent
+              EVENT
+              (EventRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterEventChanges
+                (AlterEventSchedule
+                  ON
+                  SCHEDULE
+                  (Schedule
+                    EVERY
+                    (Expression
+                      (Literal
+                        (NumLiteral
+                          (Int64Literal IntegerLiteral))))
+                    (Interval
+                      (IntervalTimeStamp DAY)))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterEvent
+              EVENT
+              (EventRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterEventChanges
+                (AlterEventSchedule ON COMPLETION NOT PRESERVE))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterEvent
+              EVENT
+              (EventRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterEventChanges
+                RENAME
+                TO
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterEvent
+              EVENT
+              (EventRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterEventChanges
+                (GroupAlterEvent1 ENABLE))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterEvent
+              EVENT
+              (EventRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterEventChanges
+                (GroupAlterEvent1
+                  DISABLE
+                  ON
+                  (Replica SLAVE)))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterEvent
+              EVENT
+              (EventRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterEventChanges
+                COMMENT
+                (TextLiteral
+                  (TextLiteralHead
+                    (TextStringLiteral SingleQuotedText))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterEvent
+              EVENT
+              (EventRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterEventChanges
+                DO
+                (CompoundStatement
+                  (SimpleStatement
+                    (SelectStatement
+                      (QueryExpression
+                        (QueryExpressionBody
+                          (QueryPrimary
+                            (QuerySpecification
+                              SELECT
+                              (SelectItemList
+                                (SelectItem
+                                  (Expression
+                                    (Literal
+                                      (NumLiteral
+                                        (Int64Literal IntegerLiteral))))))))))))))))))
+      SEMICOLON)))

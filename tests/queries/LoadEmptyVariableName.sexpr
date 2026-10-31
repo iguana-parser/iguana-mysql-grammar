@@ -1,0 +1,28 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (LoadStatement
+          LOAD
+          (DataOrXml DATA)
+          (LoadSourceType INFILE)
+          (TextStringLiteral SingleQuotedText)
+          INTO
+          TABLE
+          (TableRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (LoadDataFileTail
+            (LoadDataFileTargetList
+              OPEN_PAR
+              (FieldOrVariableList
+                (FieldOrVariable
+                  (ColumnRef
+                    (FieldIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                ((COMMA FieldOrVariable)*
+                  COMMA
+                  (FieldOrVariable
+                    (UserVariable EmptyAtName))))
+              CLOSE_PAR))))
+      SEMICOLON)))

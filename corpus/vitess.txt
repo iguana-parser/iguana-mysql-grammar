@@ -16,7 +16,7 @@ examples/common/select_customer0_data.sql	error	Parse error at line 1, column 1:
 examples/common/select_customer80-_data.sql	error	Parse error at line 1, column 1: Expected one of OPEN_PAR, ALTER, ANALYZE, BEGIN, BINLOG, CACHE, CALL, CHANGE, CHECKSUM, CHECK, COMMIT, CREATE, DEALLOCATE, DELETE, DESC, DESCRIBE, DO, DROP, EXECUTE, EXPLAIN, FLUSH, GET, GRANT, HANDLER, HELP, IMPORT, INSERT, INSTALL, KILL, LOAD, LOCK, OPTIMIZE, PREPARE, PURGE, RELEASE, RENAME, REPAIR, REPLACE, RESET, RESIGNAL, REVOKE, ROLLBACK, SAVEPOINT, SELECT, SET, SHOW, SHUTDOWN, SIGNAL, START, STOP, TABLE, TRUNCATE, UNINSTALL, UNLOCK, UPDATE, USE, VALUES, WITH, XA, CLONE, RESTART, EOF
 examples/demo/schema/customer/customer_schema.sql	ok
 examples/demo/schema/product/product_schema.sql	ok
-examples/demo/vschema_ddls.sql	error	Parse error at line 2, column 7: Expected one of ALGORITHM, DATABASE, DEFINER, EVENT, FUNCTION, INSTANCE, LOGFILE, OFFLINE, ONLINE, PROCEDURE, SERVER, USER, SQL, TABLESPACE, TABLE, UNDO, VIEW, RESOURCE
+examples/demo/vschema_ddls.sql	error	Parse error at line 2, column 7: Expected one of ALGORITHM, DATABASE, DEFINER, EVENT, FUNCTION, INSTANCE, JSON, LOGFILE, PROCEDURE, SERVER, USER, SQL, TABLESPACE, TABLE, UNDO, VIEW, RESOURCE, LIBRARY, MATERIALIZED
 examples/local/create_test_table.sql	ok
 examples/operator/delete_commerce_data.sql	ok
 examples/operator/drop_all_commerce_tables.sql	ok
@@ -27,10 +27,10 @@ examples/region_sharding/show_data.sql	error	Parse error at line 1, column 9: Ex
 examples/region_sharding/show_initial_data.sql	ok
 examples/vtexplain/atomicity_schema.sql	ok
 go/cmd/vttestserver/cli/data/schema/app_customer/v001__create_customer_table.sql	ok
-go/cmd/vttestserver/cli/data/schema/app_customer/v002__add_customer_vschema.sql	error	Parse error at line 1, column 7: Expected one of ALGORITHM, DATABASE, DEFINER, EVENT, FUNCTION, INSTANCE, LOGFILE, OFFLINE, ONLINE, PROCEDURE, SERVER, USER, SQL, TABLESPACE, TABLE, UNDO, VIEW, RESOURCE
+go/cmd/vttestserver/cli/data/schema/app_customer/v002__add_customer_vschema.sql	error	Parse error at line 1, column 7: Expected one of ALGORITHM, DATABASE, DEFINER, EVENT, FUNCTION, INSTANCE, JSON, LOGFILE, PROCEDURE, SERVER, USER, SQL, TABLESPACE, TABLE, UNDO, VIEW, RESOURCE, LIBRARY, MATERIALIZED
 go/cmd/vttestserver/cli/data/schema/test_keyspace/v001__create_test_table.sql	ok
-go/cmd/vttestserver/cli/data/schema/test_keyspace/v002__create_hash_vindex.sql	error	Parse error at line 1, column 7: Expected one of ALGORITHM, DATABASE, DEFINER, EVENT, FUNCTION, INSTANCE, LOGFILE, OFFLINE, ONLINE, PROCEDURE, SERVER, USER, SQL, TABLESPACE, TABLE, UNDO, VIEW, RESOURCE
-go/cmd/vttestserver/cli/data/schema/test_keyspace/v003__add_table_vschema.sql	error	Parse error at line 1, column 7: Expected one of ALGORITHM, DATABASE, DEFINER, EVENT, FUNCTION, INSTANCE, LOGFILE, OFFLINE, ONLINE, PROCEDURE, SERVER, USER, SQL, TABLESPACE, TABLE, UNDO, VIEW, RESOURCE
+go/cmd/vttestserver/cli/data/schema/test_keyspace/v002__create_hash_vindex.sql	error	Parse error at line 1, column 7: Expected one of ALGORITHM, DATABASE, DEFINER, EVENT, FUNCTION, INSTANCE, JSON, LOGFILE, PROCEDURE, SERVER, USER, SQL, TABLESPACE, TABLE, UNDO, VIEW, RESOURCE, LIBRARY, MATERIALIZED
+go/cmd/vttestserver/cli/data/schema/test_keyspace/v003__add_table_vschema.sql	error	Parse error at line 1, column 7: Expected one of ALGORITHM, DATABASE, DEFINER, EVENT, FUNCTION, INSTANCE, JSON, LOGFILE, PROCEDURE, SERVER, USER, SQL, TABLESPACE, TABLE, UNDO, VIEW, RESOURCE, LIBRARY, MATERIALIZED
 go/cmd/vttestserver/cli/data/schema/test_keyspace/v004__create_test_table1.sql	ok
 go/mysql/collations/testdata/versions/query.sql	ok
 go/test/endtoend/onlineddl/vrepl_suite/testdata/add-fulltext/create.sql	error	Parse error at line 12, column 1: Expected one of OPEN_PAR, ALTER, ANALYZE, BEGIN, BINLOG, CACHE, CALL, CHANGE, CHECKSUM, CHECK, COMMIT, CREATE, DEALLOCATE, DELETE, DESC, DESCRIBE, DO, DROP, EXECUTE, EXPLAIN, FLUSH, GET, GRANT, HANDLER, HELP, IMPORT, INSERT, INSTALL, KILL, LOAD, LOCK, OPTIMIZE, PREPARE, PURGE, RELEASE, RENAME, REPAIR, REPLACE, RESET, RESIGNAL, REVOKE, ROLLBACK, SAVEPOINT, SELECT, SET, SHOW, SHUTDOWN, SIGNAL, START, STOP, TABLE, TRUNCATE, UNINSTALL, UNLOCK, UPDATE, USE, VALUES, WITH, XA, CLONE, RESTART, EOF
@@ -269,7 +269,7 @@ go/vt/vtgate/endtoend/schema.sql	ok
 go/vt/vtgate/planbuilder/testdata/sampledata/user.sql	ok
 go/vt/vtgate/planbuilder/testdata/schemas/main.sql	ok
 go/vt/vtgate/planbuilder/testdata/schemas/user.sql	ok
-java/jdbc/src/test/resources/extractForeignKeyForTableTestCases.sql	error	Parse error at line 25, column 1: Expected one of COMMA, SEMICOLON, OPEN_PAR, AS, AUTOEXTEND_SIZE, AUTO_INCREMENT, AVG_ROW_LENGTH, CHARSET, CHAR, CHECKSUM, COLLATE, COMMENT, COMPRESSION, CONNECTION, DATA, DEFAULT, DELAY_KEY_WRITE, ENCRYPTION, ENGINE, IGNORE, KW_INDEX, INSERT_METHOD, KEY_BLOCK_SIZE, MAX_ROWS, MIN_ROWS, PACK_KEYS, PARTITION, PASSWORD, REPLACE, ROW_FORMAT, SELECT, START, STATS_AUTO_RECALC, STATS_PERSISTENT, STATS_SAMPLE_PAGES, STORAGE, TABLESPACE, TABLE, TABLE_CHECKSUM, UNION, VALUES, WITH, SECONDARY_ENGINE, ENGINE_ATTRIBUTE, SECONDARY_ENGINE_ATTRIBUTE, EOF
+java/jdbc/src/test/resources/extractForeignKeyForTableTestCases.sql	error	Parse error at line 25, column 1: Expected one of COMMA, SEMICOLON, OPEN_PAR, AS, AUTOEXTEND_SIZE, AUTO_INCREMENT, AVG_ROW_LENGTH, CHARSET, CHAR, CHECKSUM, COLLATE, COMMENT, COMPRESSION, CONNECTION, DATA, DEFAULT, DELAY_KEY_WRITE, ENCRYPTION, ENGINE, IGNORE, KW_INDEX, INSERT_METHOD, KEY_BLOCK_SIZE, MAX_ROWS, MIN_ROWS, PACK_KEYS, PARTITION, PASSWORD, REPLACE, ROW_FORMAT, SELECT, START, STATS_AUTO_RECALC, STATS_PERSISTENT, STATS_SAMPLE_PAGES, STORAGE, TABLESPACE, TABLE, TABLE_CHECKSUM, UNION, VALUES, WITH, SECONDARY_ENGINE, ENGINE_ATTRIBUTE, SECONDARY_ENGINE_ATTRIBUTE, ALLOW_MISSING_FILES, AUTO_REFRESH, AUTO_REFRESH_SOURCE, FILES, FILE_FORMAT, STRICT_LOAD, VERIFY_KEY_CONSTRAINTS, EOF
 java/jdbc/src/test/resources/getImportedKeysTestCase.sql	ok
 test/vttest_schema/default/test_table.sql	ok
 test/vttest_schema/test_keyspace/test_table.sql	ok

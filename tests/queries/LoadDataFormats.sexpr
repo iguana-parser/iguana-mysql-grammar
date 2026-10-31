@@ -1,0 +1,95 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (LoadStatement
+          LOAD
+          (DataOrXml DATA)
+          (LoadSourceType INFILE)
+          (TextStringLiteral SingleQuotedText)
+          INTO
+          TABLE
+          (TableRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (FieldsClause
+            COLUMNS
+            (FieldTerm+
+              (FieldTerm
+                TERMINATED
+                BY
+                (TextString
+                  (TextStringLiteral SingleQuotedText)))
+              (FieldTerm NOT ENCLOSED)
+              (FieldTerm
+                NULL
+                AS
+                (TextString
+                  (TextStringLiteral SingleQuotedText)))
+              (FieldTerm
+                EMPTY
+                VALUE
+                (TextString
+                  (TextStringLiteral SingleQuotedText)))
+              (FieldTerm
+                DATE
+                FORMAT
+                (TextString
+                  (TextStringLiteral SingleQuotedText)))
+              (FieldTerm
+                TIME
+                FORMAT
+                (TextString
+                  (TextStringLiteral SingleQuotedText)))
+              (FieldTerm
+                DATETIME
+                FORMAT
+                (TextString
+                  (TextStringLiteral SingleQuotedText)))))
+          LoadDataFileTail))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (LoadStatement
+          LOAD
+          (DataOrXml DATA)
+          (LoadFrom FROM)
+          (LoadSourceType URI)
+          (TextStringLiteral SingleQuotedText)
+          INTO
+          TABLE
+          (TableRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          LoadDataFileTail))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (LoadStatement
+          LOAD
+          (DataOrXml DATA)
+          (LoadSourceType INFILE)
+          (TextStringLiteral SingleQuotedText)
+          INTO
+          TABLE
+          (TableRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (CharsetClause
+            (Charset CHAR SET)
+            (CharsetName
+              (TextOrIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken))))
+          COMPRESSION
+          EQUAL
+          (TextStringLiteral SingleQuotedText)
+          (FieldsClause
+            COLUMNS
+            (FieldTerm+
+              (FieldTerm
+                TERMINATED
+                BY
+                (TextString
+                  (TextStringLiteral SingleQuotedText)))))
+          LoadDataFileTail))
+      SEMICOLON)))

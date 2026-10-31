@@ -49,62 +49,16 @@
                 (FieldOrVariable
                   (UserVariable
                     AT_SIGN
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))))
+                    (TextStringLiteral SingleQuotedText)))
                 ((COMMA FieldOrVariable)*
                   COMMA
                   (FieldOrVariable
                     (UserVariable
                       AT_SIGN
-                      (TextOrIdentifier
-                        (TextStringLiteral DoubleQuotedText))))
+                      (TextStringLiteral DoubleQuotedText)))
                   COMMA
                   (FieldOrVariable
-                    (UserVariable
-                      AT_SIGN
-                      (TextOrIdentifier
-                        (Identifier BacktickIdentifier))))))
-              CLOSE_PAR))))
-      SEMICOLON)
-    (Query
-      (SimpleStatement
-        (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadSourceType INFILE)
-          (TextStringLiteral SingleQuotedText)
-          INTO
-          TABLE
-          (TableRef
-            (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
-          (LoadDataFileTail
-            (LoadDataFileTargetList
-              OPEN_PAR
-              (FieldOrVariableList
-                (FieldOrVariable
-                  (UserVariable
-                    AT_SIGN
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                ((COMMA FieldOrVariable)*
-                  COMMA
-                  (FieldOrVariable
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  COMMA
-                  (FieldOrVariable
-                    (UserVariable
-                      AT_SIGN
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))
-                  COMMA
-                  (FieldOrVariable
-                    (UserVariable
-                      AT_SIGN
-                      (TextOrIdentifier
-                        (Identifier BacktickIdentifier))))))
+                    (UserVariable AT_SIGN BacktickIdentifier))))
               CLOSE_PAR))))
       SEMICOLON)
     (Query

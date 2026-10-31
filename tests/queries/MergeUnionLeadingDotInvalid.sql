@@ -1,0 +1,1 @@
+CREATE TABLE m (a INT) ENGINE=MERGE UNION=(test2.t1,.t2,t3);

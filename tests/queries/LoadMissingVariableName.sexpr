@@ -1,3 +1,0 @@
-Parse error at line 1, column 43: Expected one of BacktickIdentifier, SingleQuotedText, DoubleQuotedText, IdentifierWordToken
-LOAD DATA INFILE 'input' INTO TABLE t (a,@);
-                                          ^

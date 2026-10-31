@@ -1,0 +1,3 @@
+Parse error at line 1, column 42: Expected one of COMMA, CLOSE_PAR, EOF
+LOAD DATA INFILE 'input' INTO TABLE t (@ v,a,@ 'w',@ `x`);
+                                         ^

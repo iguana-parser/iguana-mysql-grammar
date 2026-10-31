@@ -1,3 +1,3 @@
-Parse error at line 1, column 15: Expected one of BacktickIdentifier, IntegerLiteral, LongLiteral, UnsignedLongLiteral, AT_SIGN, PARAM_MARKER, IdentifierWordToken
+Parse error at line 1, column 15: Expected one of BacktickIdentifier, AtTextSuffix, EmptyAtName, IntegerLiteral, LongLiteral, UnsignedLongLiteral, AT_SIGN, PARAM_MARKER, IdentifierWordToken
 SELECT LEAD(a,2e0) OVER () FROM t;
               ^^^

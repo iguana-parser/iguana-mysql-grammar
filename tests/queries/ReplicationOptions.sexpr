@@ -5,64 +5,65 @@
         (ReplicationStatement
           (ChangeSource
             CHANGE
-            (ChangeReplicationSource REPLICATION SOURCE)
+            REPLICATION
+            SOURCE
             TO
             (SourceDefinitions
               (SourceDefinition
-                (ChangeReplicationSourceUser SOURCE_USER)
+                SOURCE_USER
                 EQUAL
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
               ((COMMA SourceDefinition)*
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourcePassword SOURCE_PASSWORD)
+                  SOURCE_PASSWORD
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 COMMA
                 (SourceDefinition
                   (SourceFileDef
-                    (SourceLogFile SOURCE_LOG_FILE)
+                    SOURCE_LOG_FILE
                     EQUAL
                     (TextStringNoLinebreak
                       (TextStringLiteral SingleQuotedText))))
                 COMMA
                 (SourceDefinition
                   (SourceFileDef
-                    (SourceLogPos SOURCE_LOG_POS)
+                    SOURCE_LOG_POS
                     EQUAL
                     (UlonglongNumber IntegerLiteral)))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceAutoPosition SOURCE_AUTO_POSITION)
+                  SOURCE_AUTO_POSITION
                   EQUAL
                   (UlongNumber IntegerLiteral))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceConnectRetry SOURCE_CONNECT_RETRY)
+                  SOURCE_CONNECT_RETRY
                   EQUAL
                   (UlongNumber IntegerLiteral))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceSSL SOURCE_SSL)
+                  SOURCE_SSL
                   EQUAL
                   (UlongNumber IntegerLiteral))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceSSLCA SOURCE_SSL_CA)
+                  SOURCE_SSL_CA
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceSSLCert SOURCE_SSL_CERT)
+                  SOURCE_SSL_CERT
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 COMMA
                 (SourceDefinition
-                  (ChangeReplicationSourceTLSVersion SOURCE_TLS_VERSION)
+                  SOURCE_TLS_VERSION
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))))
@@ -77,19 +78,19 @@
         (ReplicationStatement
           (StartReplicaStatement
             START
-            (Replica REPLICA)
+            REPLICA
             UNTIL
             (ReplicaUntil
               (GroupReplicaUntil1
                 (SourceFileDef
-                  (SourceLogFile SOURCE_LOG_FILE)
+                  SOURCE_LOG_FILE
                   EQUAL
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText))))
               ((COMMA SourceFileDef)*
                 COMMA
                 (SourceFileDef
-                  (SourceLogPos SOURCE_LOG_POS)
+                  SOURCE_LOG_POS
                   EQUAL
                   (UlonglongNumber IntegerLiteral))))
             (Channel

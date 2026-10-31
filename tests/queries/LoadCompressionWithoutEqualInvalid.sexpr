@@ -1,0 +1,3 @@
+Parse error at line 1, column 47: Expected EQUAL
+LOAD DATA INFILE 'x' INTO TABLE t COMPRESSION 'zstd';
+                                              ^^^^^^

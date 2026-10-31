@@ -15,9 +15,10 @@
           (ExplainStatement
             EXPLAIN
             (ExplainOptions
-              FORMAT
-              EQUAL
-              (JsonExplainFormat JsonFormatWord))
+              (ExplainFormatOptions
+                FORMAT
+                EQUAL
+                (JsonExplainFormat JsonFormatWord)))
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression

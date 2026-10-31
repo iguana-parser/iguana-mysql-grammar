@@ -6,14 +6,13 @@
           (ExplainStatement
             EXPLAIN
             (ExplainOptions
-              FORMAT
-              EQUAL
-              (JsonExplainFormat JsonFormatWord)
-              (ExplainInto
-                INTO
-                AT_SIGN
-                (TextOrIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+              (ExplainFormatOptions
+                FORMAT
+                EQUAL
+                (JsonExplainFormat JsonFormatWord)
+                (ExplainInto
+                  INTO
+                  (UserVariable AtTextSuffix))))
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
@@ -34,14 +33,15 @@
           (ExplainStatement
             EXPLAIN
             (ExplainOptions
-              FORMAT
-              EQUAL
-              (JsonExplainFormat QuotedJsonFormat)
-              (ExplainInto
-                INTO
-                AT_SIGN
-                (TextOrIdentifier
-                  (TextStringLiteral SingleQuotedText))))
+              (ExplainFormatOptions
+                FORMAT
+                EQUAL
+                (JsonExplainFormat QuotedJsonFormat)
+                (ExplainInto
+                  INTO
+                  (UserVariable
+                    AT_SIGN
+                    (TextStringLiteral SingleQuotedText)))))
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
@@ -62,7 +62,10 @@
           (ExplainStatement
             EXPLAIN
             (ExplainOptions
-              (EmptyExplainInto INTO AT_SIGN EmptyQuotedExplainTarget))
+              (ExplainFormatOptions
+                (EmptyExplainInto
+                  INTO
+                  (EmptyExplainTarget AT_SIGN EmptyQuotedExplainTarget))))
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
@@ -83,7 +86,10 @@
           (ExplainStatement
             EXPLAIN
             (ExplainOptions
-              (EmptyExplainInto INTO AT_SIGN EmptyQuotedExplainTarget))
+              (ExplainFormatOptions
+                (EmptyExplainInto
+                  INTO
+                  (EmptyExplainTarget AT_SIGN EmptyQuotedExplainTarget))))
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
@@ -104,10 +110,13 @@
           (ExplainStatement
             EXPLAIN
             (ExplainOptions
-              FORMAT
-              EQUAL
-              (OtherExplainFormat OtherFormatWord)
-              (EmptyExplainInto INTO AT_SIGN EmptyQuotedExplainTarget))
+              (ExplainFormatOptions
+                FORMAT
+                EQUAL
+                (OtherExplainFormat OtherFormatWord)
+                (EmptyExplainInto
+                  INTO
+                  (EmptyExplainTarget AT_SIGN EmptyQuotedExplainTarget))))
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression

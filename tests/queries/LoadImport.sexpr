@@ -35,9 +35,7 @@
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))
           (LoadDataFileTail
-            IGNORE
-            IntegerLiteral
-            LINES
+            (IgnoreLines IGNORE IntegerLiteral LINES)
             (LoadDataFileTargetList
               OPEN_PAR
               (FieldOrVariableList

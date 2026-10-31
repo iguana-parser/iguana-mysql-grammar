@@ -1,0 +1,231 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateView
+            (JsonDuality JSON DUALITY)
+            VIEW
+            (ViewName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (ViewTail
+              AS
+              (ViewQueryBlock
+                (QueryExpressionWithOptLockingClauses
+                  (QueryExpression
+                    (QueryExpressionBody
+                      (QueryPrimary
+                        (QuerySpecification
+                          SELECT
+                          (SelectItemList
+                            (SelectItem
+                              (Expression
+                                (RuntimeFunctionCall
+                                  JSON_DUALITY_OBJECT_CALL_OPEN
+                                  (JdvNameValue
+                                    (TextStringLiteral SingleQuotedText)
+                                    COLON
+                                    (Expression
+                                      (ExpressionColumnRef
+                                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  CLOSE_PAR))))
+                          (FromClause
+                            FROM
+                            (TableReferenceList
+                              (TableReference
+                                (TableFactor
+                                  (SingleTable
+                                    (TableRef
+                                      (QualifiedIdentifier
+                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateView
+            (JsonDuality JSON RELATIONAL DUALITY)
+            VIEW
+            (ViewName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (ViewTail
+              AS
+              (ViewQueryBlock
+                (QueryExpressionWithOptLockingClauses
+                  (QueryExpression
+                    (QueryExpressionBody
+                      (QueryPrimary
+                        (QuerySpecification
+                          SELECT
+                          (SelectItemList
+                            (SelectItem
+                              (Expression
+                                (RuntimeFunctionCall
+                                  JSON_DUALITY_OBJECT_CALL_OPEN
+                                  (JdvTableTags
+                                    WITH
+                                    OPEN_PAR
+                                    (JdvTableTag INSERT)
+                                    ((COMMA JdvTableTag)*
+                                      COMMA
+                                      (JdvTableTag NO UPDATE))
+                                    CLOSE_PAR)
+                                  (JdvNameValue
+                                    (TextStringLiteral SingleQuotedText)
+                                    COLON
+                                    (Expression
+                                      (ExpressionColumnRef
+                                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  ((COMMA JdvNameValue)*
+                                    COMMA
+                                    (JdvNameValue
+                                      (TextStringLiteral SingleQuotedText)
+                                      COLON
+                                      (Expression
+                                        (ExpressionColumnRef
+                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                  CLOSE_PAR))))
+                          (FromClause
+                            FROM
+                            (TableReferenceList
+                              (TableReference
+                                (TableFactor
+                                  (SingleTable
+                                    (TableRef
+                                      (QualifiedIdentifier
+                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (RuntimeFunctionCall
+                          JSON_DUALITY_OBJECT_CALL_OPEN
+                          (JdvTableTags
+                            WITH
+                            (JdvTableTag DELETE))
+                          (JdvNameValue
+                            (TextStringLiteral SingleQuotedText)
+                            COLON
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          CLOSE_PAR))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (RuntimeFunctionCall
+                          JSON_DUALITY_OBJECT_CALL_OPEN
+                          (JdvTableTags
+                            WITH
+                            (JdvTableTag NO INSERT))
+                          (JdvNameValue
+                            (TextStringLiteral SingleQuotedText)
+                            COLON
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          ((COMMA JdvNameValue)*
+                            COMMA
+                            (JdvNameValue
+                              (TextStringLiteral SingleQuotedText)
+                              COLON
+                              (Expression
+                                (Subquery
+                                  OPEN_PAR
+                                  (QueryExpressionWithOptLockingClauses
+                                    (QueryExpression
+                                      (QueryExpressionBody
+                                        (QueryPrimary
+                                          (QuerySpecification
+                                            SELECT
+                                            (SelectItemList
+                                              (SelectItem
+                                                (Expression
+                                                  (SumExpr
+                                                    (JsonFunction
+                                                      JSON_ARRAYAGG_CALL_OPEN
+                                                      (InSumExpr
+                                                        (Expression
+                                                          (RuntimeFunctionCall
+                                                            JSON_DUALITY_OBJECT_CALL_OPEN
+                                                            (JdvNameValue
+                                                              (TextStringLiteral SingleQuotedText)
+                                                              COLON
+                                                              (Expression
+                                                                (ExpressionColumnRef
+                                                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                                            CLOSE_PAR)))
+                                                      CLOSE_PAR)))))
+                                            (FromClause
+                                              FROM
+                                              (TableReferenceList
+                                                (TableReference
+                                                  (TableFactor
+                                                    (SingleTable
+                                                      (TableRef
+                                                        (QualifiedIdentifier
+                                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                                  CLOSE_PAR))))
+                          CLOSE_PAR))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  SELECT
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (FromClause
+                    FROM
+                    (TableReferenceList
+                      (TableReference
+                        (TableFactor
+                          (SingleTable
+                            (TableRef
+                              (QualifiedIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+      SEMICOLON)))

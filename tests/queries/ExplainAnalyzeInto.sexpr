@@ -1,0 +1,32 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (UtilityStatement
+          (ExplainStatement
+            EXPLAIN
+            (ExplainOptions
+              ANALYZE
+              (ExplainFormatOptions
+                FORMAT
+                EQUAL
+                (JsonExplainFormat JsonFormatWord)
+                (ExplainInto
+                  INTO
+                  (UserVariable
+                    AT_SIGN
+                    (TextStringLiteral SingleQuotedText)))))
+            (ExplainableStatement
+              (SelectStatement
+                (QueryExpression
+                  (QueryExpressionBody
+                    (QueryPrimary
+                      (QuerySpecification
+                        SELECT
+                        (SelectItemList
+                          (SelectItem
+                            (Expression
+                              (Literal
+                                (NumLiteral
+                                  (Int64Literal IntegerLiteral)))))))))))))))
+      SEMICOLON)))

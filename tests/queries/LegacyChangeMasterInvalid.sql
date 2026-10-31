@@ -1,0 +1,1 @@
+CHANGE MASTER TO MASTER_HOST='localhost';

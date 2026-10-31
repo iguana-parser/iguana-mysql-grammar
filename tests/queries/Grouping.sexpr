@@ -48,8 +48,8 @@
                   (GroupByClause
                     GROUP
                     BY
-                    (OrderList
-                      (OrderExpression
+                    (GroupList
+                      (GroupingExpression
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))

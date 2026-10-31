@@ -1,0 +1,37 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        VECTOR
+                        (FieldLength
+                          OPEN_PAR
+                          (RealUlonglongNumber IntegerLiteral)
+                          CLOSE_PAR))
+                      GroupFieldDefinition1)))
+                ((COMMA TableElement)*
+                  COMMA
+                  (TableElement
+                    (ColumnDefinition
+                      (ColumnName
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (FieldDefinition
+                        (DataType VECTOR)
+                        GroupFieldDefinition1)))))
+              CLOSE_PAR))))
+      SEMICOLON)))

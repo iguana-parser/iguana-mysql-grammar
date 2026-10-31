@@ -1,0 +1,252 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    PACK_KEYS
+                    EQUAL
+                    (TernaryOption
+                      (UlongNumber IntegerLiteral)))
+                  ((COMMA? CreateTableOption)*
+                    (CreateTableOption
+                      STATS_PERSISTENT
+                      EQUAL
+                      (TernaryOption
+                        (UlongNumber IntegerLiteral)))
+                    (CreateTableOption
+                      STATS_AUTO_RECALC
+                      EQUAL
+                      (TernaryOption DEFAULT)))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    PACK_KEYS
+                    EQUAL
+                    (TernaryOption
+                      (UlongNumber DecimalLiteral)))
+                  ((COMMA? CreateTableOption)*
+                    (CreateTableOption
+                      STATS_PERSISTENT
+                      EQUAL
+                      (TernaryOption
+                        (UlongNumber DecimalLiteral)))
+                    (CreateTableOption
+                      STATS_AUTO_RECALC
+                      EQUAL
+                      (TernaryOption
+                        (UlongNumber FloatLiteral))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    PACK_KEYS
+                    EQUAL
+                    (TernaryOption
+                      (UlongNumber
+                        (HexLiteral UnquotedHexLiteral))))
+                  ((COMMA? CreateTableOption)*
+                    (CreateTableOption
+                      STATS_PERSISTENT
+                      EQUAL
+                      (TernaryOption
+                        (UlongNumber
+                          (HexLiteral QuotedHexLiteral))))
+                    (CreateTableOption
+                      STATS_AUTO_RECALC
+                      EQUAL
+                      (TernaryOption
+                        (UlongNumber
+                          (HexLiteral QuotedHexLiteral)))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    AUTO_REFRESH
+                    (Equal EQUAL)
+                    (TernaryOption
+                      (UlongNumber IntegerLiteral)))
+                  ((COMMA? CreateTableOption)*
+                    (CreateTableOption
+                      ALLOW_MISSING_FILES
+                      (Equal EQUAL)
+                      (TernaryOption
+                        (UlongNumber IntegerLiteral)))
+                    (CreateTableOption
+                      VERIFY_KEY_CONSTRAINTS
+                      (Equal EQUAL)
+                      (TernaryOption DEFAULT))
+                    (CreateTableOption
+                      STRICT_LOAD
+                      (Equal EQUAL)
+                      (TernaryOption
+                        (UlongNumber IntegerLiteral))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            EXTERNAL
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    FILES
+                    (Equal EQUAL)
+                    OPEN_PAR
+                    (FileAttribute+
+                      (FileAttribute
+                        URI
+                        (TextString
+                          (TextStringLiteral SingleQuotedText)))
+                      (FileAttribute
+                        STRICT_LOAD
+                        (Equal EQUAL)
+                        (TernaryOption
+                          (UlongNumber IntegerLiteral)))
+                      (FileAttribute
+                        ALLOW_MISSING_FILES
+                        (Equal EQUAL)
+                        (TernaryOption
+                          (UlongNumber IntegerLiteral))))
+                    CLOSE_PAR)))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      GroupFieldDefinition1))))
+              CLOSE_PAR
+              (CreateTableOptionsEtc
+                (CreateTableOptions
+                  (CreateTableOption
+                    STATS_SAMPLE_PAGES
+                    EQUAL
+                    (UlongNumber IntegerLiteral))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterDatabase
+              DATABASE
+              (SchemaRef
+                (Identifier IdentifierContextGuard IdentifierWordToken))
+              (AlterDatabaseOption+
+                (AlterDatabaseOption
+                  READ
+                  ONLY
+                  EQUAL
+                  (TernaryOption
+                    (UlongNumber IntegerLiteral))))))))
+      SEMICOLON)))

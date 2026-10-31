@@ -5,8 +5,9 @@
         (CreateStatement
           CREATE
           (CreateView
-            (ViewReplaceOrAlgorithm
-              (ViewAlgorithm ALGORITHM EQUAL MERGE))
+            (ViewPrefix
+              (ViewReplaceOrAlgorithm
+                (ViewAlgorithm ALGORITHM EQUAL MERGE)))
             (DefinerClause
               DEFINER
               EQUAL
@@ -16,8 +17,7 @@
                     (TextStringLiteral SingleQuotedText))
                   (UserVariable
                     AT_SIGN
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))))))
+                    (TextStringLiteral SingleQuotedText)))))
             (ViewSuid SQL SECURITY INVOKER)
             VIEW
             (ViewName
@@ -59,7 +59,8 @@
           ALTER
           (GroupAlterStatement1
             (AlterView
-              (ViewAlgorithm ALGORITHM EQUAL UNDEFINED)
+              (ViewAlgorithmOrMaterialization
+                (ViewAlgorithm ALGORITHM EQUAL UNDEFINED))
               (DefinerClause
                 DEFINER
                 EQUAL

@@ -10,13 +10,12 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (RoutineAlterOptions
-              (RoutineCreateOption+
-                (RoutineCreateOption
-                  (RoutineOption
-                    COMMENT
-                    (TextLiteral
-                      (TextLiteralHead
-                        (TextStringLiteral SingleQuotedText))))))))))
+              (RoutineOption+
+                (RoutineOption
+                  COMMENT
+                  (TextLiteral
+                    (TextLiteralHead
+                      (TextStringLiteral SingleQuotedText)))))))))
       SEMICOLON)
     (Query
       (SimpleStatement
@@ -28,9 +27,8 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (RoutineAlterOptions
-              (RoutineCreateOption+
-                (RoutineCreateOption
-                  (RoutineOption SQL SECURITY INVOKER)))))))
+              (RoutineOption+
+                (RoutineOption SQL SECURITY INVOKER))))))
       SEMICOLON)
     (Query
       (SimpleStatement
@@ -42,15 +40,17 @@
               (EventRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              ON
-              SCHEDULE
-              (Schedule
-                EVERY
-                (Expression
-                  (Literal
-                    (NumLiteral
-                      (Int64Literal IntegerLiteral))))
-                (Interval
-                  (IntervalTimeStamp DAY)))
-              (GroupAlterEvent1 DISABLE)))))
+              (AlterEventChanges
+                (AlterEventSchedule
+                  ON
+                  SCHEDULE
+                  (Schedule
+                    EVERY
+                    (Expression
+                      (Literal
+                        (NumLiteral
+                          (Int64Literal IntegerLiteral))))
+                    (Interval
+                      (IntervalTimeStamp DAY))))
+                (GroupAlterEvent1 DISABLE))))))
       SEMICOLON)))

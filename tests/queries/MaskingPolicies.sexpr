@@ -1,0 +1,165 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateTable
+            TABLE
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (GroupCreateTable1
+              OPEN_PAR
+              (TableElementList
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType DATE)
+                      (GroupFieldDefinition1
+                        (ColumnAttribute*
+                          (ColumnAttribute
+                            EXTERNAL_FORMAT
+                            (TextStringLiteral SingleQuotedText)))))))
+                ((COMMA TableElement)*
+                  COMMA
+                  (TableElement
+                    (ColumnDefinition
+                      (ColumnName
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (FieldDefinition
+                        (DataType INT)
+                        (GroupFieldDefinition1
+                          (ColumnAttribute*
+                            (ColumnAttribute
+                              MASKING
+                              POLICY
+                              (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+              CLOSE_PAR))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterTable
+              TABLE
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterTableActions
+                (AlterCommandList
+                  (AlterList
+                    (AlterListItem
+                      ALTER
+                      COLUMN
+                      (ColumnInternalRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (GroupAlterListItem3
+                        SET
+                        MASKING
+                        POLICY
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          ALTER
+          (GroupAlterStatement1
+            (AlterTable
+              TABLE
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (AlterTableActions
+                (AlterCommandList
+                  (AlterList
+                    (AlterListItem
+                      ALTER
+                      (ColumnInternalRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (GroupAlterListItem3 DROP MASKING POLICY)))))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateMaskingPolicy
+            MASKING
+            POLICY
+            (Identifier IdentifierContextGuard IdentifierWordToken)
+            OPEN_PAR
+            (Identifier IdentifierContextGuard IdentifierWordToken)
+            CLOSE_PAR
+            (Expression
+              (ExpressionColumnRef
+                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          CREATE
+          (CreateMaskingPolicy
+            MASKING
+            POLICY
+            (IfNotExists
+              IF
+              (NotRule NOT)
+              EXISTS)
+            (Identifier IdentifierContextGuard IdentifierWordToken)
+            OPEN_PAR
+            (Identifier IdentifierContextGuard IdentifierWordToken)
+            CLOSE_PAR
+            (Expression
+              CASE
+              ((WhenExpression ThenExpression)+
+                (WhenExpression
+                  WHEN
+                  (Expression
+                    (BooleanPrimary
+                      (Expression
+                        (RuntimeFunctionCall
+                          CURRENT_USER
+                          (Parentheses OPEN_PAR CLOSE_PAR))))
+                    (CompOp EQUAL)
+                    (Predicate
+                      (Expression
+                        (Literal
+                          (TextLiteral
+                            (TextLiteralHead
+                              (TextStringLiteral SingleQuotedText))))))))
+                (ThenExpression
+                  THEN
+                  (Expression
+                    (ExpressionColumnRef
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (ElseExpression
+                ELSE
+                (Expression
+                  (Literal
+                    (TextLiteral
+                      (TextLiteralHead
+                        (TextStringLiteral SingleQuotedText))))))
+              END))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (DropStatement
+          DROP
+          (DropMaskingPolicy
+            MASKING
+            POLICY
+            (IfExists IF EXISTS)
+            (Identifier IdentifierContextGuard IdentifierWordToken))))
+      SEMICOLON)
+    (Query
+      (SimpleStatement
+        (ShowCreateMaskingPolicyStatement
+          SHOW
+          CREATE
+          MASKING
+          POLICY
+          (Identifier IdentifierContextGuard IdentifierWordToken)))
+      SEMICOLON)))

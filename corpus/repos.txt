@@ -12,7 +12,7 @@ phpmyadmin-sql-parser in Queries https://github.com/phpmyadmin/sql-parser 9a7d9b
 mediawiki sql Queries https://github.com/wikimedia/mediawiki b2c5bab1c4f4592682fa30d378df04fa0cdb818b
 dolibarr sql Queries https://github.com/Dolibarr/dolibarr b9253d147f5f8a41cb9d3bd7b5721fe7f4554389
 tidb sql Queries https://github.com/pingcap/tidb 93a01d31f6da205ae4bf376825293903a6899fdb
-mysql-server-8.2 sql Queries https://github.com/mysql/mysql-server 87307d4ddd88405117e3f1e51323836d57ab1f57
+mysql-server-9.7.4 sql Queries https://github.com/mysql/mysql-server 780b506e8296a61f2a7067bf2087d32c78e0bb76
 chinook sql Queries https://github.com/lerocha/chinook-database 7f67772503d71ba90f19283c38e93923addb43fa
 openemr sql Queries https://github.com/openemr/openemr bbc6881936a074bc3d94e0c0da73a6b063908d1e
 job sql Queries https://github.com/gregrahn/join-order-benchmark a39603662e023e449cb2121997a5034df9e02ebf

@@ -21,3 +21,8 @@ debug-trace = ["iguana-runtime/debug-trace"]
 instrument = ["iguana-runtime/instrument"]
 dhat-heap = ["iguana-runtime/dhat-heap"]
 profile = ["iguana-runtime/profile"]
+
+# Line tables let profilers show line numbers and inlined functions. They add
+# much less build time than full debug information.
+[profile.release]
+debug = "line-tables-only"

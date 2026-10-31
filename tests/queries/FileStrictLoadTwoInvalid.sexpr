@@ -1,0 +1,3 @@
+Parse error at line 1, column 61: Match excluded by NonTernaryNumber
+CREATE EXTERNAL TABLE t (a INT) FILES=(URI 'x' STRICT_LOAD=2);
+                                                            ^

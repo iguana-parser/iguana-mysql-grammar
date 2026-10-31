@@ -1,0 +1,1 @@
+CREATE USER 'u' @ 'h';

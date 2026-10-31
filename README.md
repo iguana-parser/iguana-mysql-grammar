@@ -5,8 +5,8 @@ A MySQL grammar for
 [Iggy](https://iguana-parser.org/docs/grammar-definition/).
 The grammar is defined in [`mysql.iggy`](mysql.iggy), with syntax and
 interpretations checked against Oracle's
-[MySQL Reference Manual](https://dev.mysql.com/doc/refman/8.4/en/) and the
-[MySQL 8.2 parser](https://github.com/mysql/mysql-server/blob/mysql-8.2.0/sql/sql_yacc.yy).
+[MySQL Reference Manual](https://dev.mysql.com/doc/refman/9.7/en/) and the
+[MySQL 9.7.4 parser](https://github.com/mysql/mysql-server/blob/mysql-9.7.4/sql/sql_yacc.yy).
 
 The grammar has three notable design choices:
 
@@ -37,7 +37,7 @@ including any corresponding function-call token.
 
 ## Scope
 
-The grammar targets MySQL 8.2 with default SQL syntax modes. Double quotes
+The grammar targets MySQL 9.7.4 LTS with default SQL syntax modes. Double quotes
 delimit strings and backticks delimit identifiers; `SET sql_mode` does not
 change the parsing mode. Start symbols are `Queries` for scripts,
 `SimpleStatement` for a statement, and `Expression` for an expression.
@@ -45,8 +45,7 @@ change the parsing mode. Start symbols are `Queries` for scripts,
 It follows MySQL syntax within this profile, but is not an exact conformance
 validator. Some context-dependent restrictions, including certain `INTO`
 placements and subqueries in `PURGE ... BEFORE`, remain permissive, as do a
-few quoted option values and NUL in backtick identifiers. Some extensions
-beyond MySQL 8.2 Community, including `QUALIFY` and `TABLESAMPLE`, are accepted.
+few quoted option values and NUL in backtick identifiers.
 Executable comments and client commands such as `DELIMITER` require separate
 handling. Server semantic validation is outside the grammar's scope.
 
