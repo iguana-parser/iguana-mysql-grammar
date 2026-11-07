@@ -18,7 +18,9 @@ Deleting a selected cache and letting Iguana clone its repository can expand
 the file set to include other SQL dialects. Do not compare that run with this
 selected-cache run as if the input set were unchanged. Path include/exclude
 filters in the official corpus configuration would make these selections
-reproducible from fresh clones.
+reproducible from fresh clones. Until then, each baseline records its selection.
+The Iguana release workflow checks out the files a baseline lists at the pinned
+revision, so baseline paths are the paths in the repository.
 
 `.dump` data loads are not selected by the `.sql` entries. Zabbix is omitted
 because the retained download is a release archive without a pinned Git entry.

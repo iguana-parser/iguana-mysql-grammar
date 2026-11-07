@@ -164,7 +164,7 @@ tests/data/parser/parseAnalyzeErr2.in	error	Parse error at line 1, column 8: Exp
 tests/data/parser/parseAnalyzeTable.in	ok
 tests/data/parser/parseAnalyzeTable1.in	ok
 tests/data/parser/parseArrayErr1.in	error	Parse error at line 1, column 29: Expected OPEN_PAR
-tests/data/parser/parseArrayErr3.in	error	Parse error at line 1, column 38: Expected CLOSE_PAR
+tests/data/parser/parseArrayErr3.in	error	Parse error at line 1, column 38: Expected one of COMMA, CLOSE_PAR
 tests/data/parser/parseCall.in	ok
 tests/data/parser/parseCall2.in	ok
 tests/data/parser/parseCall3.in	ok

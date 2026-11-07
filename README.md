@@ -52,7 +52,7 @@ handling. Server semantic validation is outside the grammar's scope.
 ## Build and tests
 
 The Rust sources under `src/` are generated from [`mysql.iggy`](mysql.iggy)
-with Iguana `0.1.0-alpha.4`, the version `Cargo.toml` pins, and should not be
+with Iguana `0.1.0-alpha.5`, the version `Cargo.toml` pins, and should not be
 edited directly. After changing the grammar, regenerate the parser with the
 same Iguana version and rebuild it:
 
