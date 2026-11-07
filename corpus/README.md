@@ -30,13 +30,12 @@ the schema. `clickbench` selects `mysql/*.sql` of ClickBench: the table
 definition and 43 queries, one per line; the other directories are other
 database systems.
 
-## One measured pass
+## Benchmark
 
 Use the release parser from the repository root:
 
 ```sh
-target/release/iguana-mysql --benchmark --iters 1 --warmup 0 --save target/corpus-benchmark.json
+target/release/iguana-mysql --benchmark
 ```
 
 Only clean, unambiguous parses contribute to the timing and throughput totals.
-One pass gives an initial measurement, not a stable statistical comparison.

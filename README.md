@@ -100,11 +100,11 @@ adjacent-parenthesis distinction for contextual function spellings.
 
 The default corpus is listed in [`corpus/repos.txt`](corpus/repos.txt).
 See [`corpus/README.md`](corpus/README.md) for the current cached-file scope.
-Run one benchmark pass with a release build:
+Run the benchmark with a release build:
 
 ```sh
 cargo build --release --bin iguana-mysql
-target/release/iguana-mysql --benchmark --iters 1 --warmup 0 --save target/corpus-benchmark.json
+target/release/iguana-mysql --benchmark
 ```
 
 See [Developing grammars](https://iguana-parser.org/grammars/) for Iguana's
