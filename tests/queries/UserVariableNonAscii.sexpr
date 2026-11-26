@@ -64,12 +64,13 @@
             i"create"
             i"user"
             (CreateUserList
-              (CreateUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (UserVariable AtTextSuffix)))))
+              ({CreateUser ","}+
+                (CreateUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (UserVariable AtTextSuffix))))))
             CreateUserTail)))
       ";")
     (Query
@@ -78,16 +79,18 @@
           (GrantStatement
             i"grant"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege
-                (RoleIdentifierOrText
-                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
-                (UserVariable AtTextSuffix)))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege
+                  (RoleIdentifierOrText
+                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
+                  (UserVariable AtTextSuffix))))
             i"to"
             (UserList
-              (User
-                (UserIdentifierOrText
-                  (TextOrIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -105,7 +108,8 @@
             (LoadDataFileTargetList
               "("
               (FieldOrVariableList
-                (FieldOrVariable
-                  (UserVariable AtTextSuffix)))
+                ({FieldOrVariable ","}+
+                  (FieldOrVariable
+                    (UserVariable AtTextSuffix))))
               ")"))))
       ";")))

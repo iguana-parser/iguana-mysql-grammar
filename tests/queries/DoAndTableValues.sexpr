@@ -26,11 +26,12 @@
                         (UnquotedIdentifier IdentifierContextGuard UnquotedIdentifierWordToken)))
                     "("
                     (UdfExprList
-                      (UdfExpr
-                        (Expression
-                          (Literal
-                            (NumLiteral
-                              (Int64Literal IntegerLiteral))))))
+                      ({UdfExpr ","}+
+                        (UdfExpr
+                          (Expression
+                            (Literal
+                              (NumLiteral
+                                (Int64Literal IntegerLiteral)))))))
                     ")")))))))
       ";")
     (Query
@@ -53,22 +54,22 @@
               (QueryPrimary
                 (TableValueConstructor
                   i"values"
-                  (RowValueExplicit
-                    i"row"
-                    "("
-                    (Values
-                      (Expression
-                        (Literal
-                          (NumLiteral
-                            (Int64Literal IntegerLiteral))))
-                      (("," (Expression | i"default"))*
-                        ","
+                  ({RowValueExplicit ","}+
+                    (RowValueExplicit
+                      i"row"
+                      "("
+                      (Values
                         (Expression
                           (Literal
                             (NumLiteral
-                              (Int64Literal IntegerLiteral))))))
-                    ")")
-                  (("," RowValueExplicit)*
+                              (Int64Literal IntegerLiteral))))
+                        (("," (Expression | i"default"))*
+                          ","
+                          (Expression
+                            (Literal
+                              (NumLiteral
+                                (Int64Literal IntegerLiteral))))))
+                      ")")
                     ","
                     (RowValueExplicit
                       i"row"

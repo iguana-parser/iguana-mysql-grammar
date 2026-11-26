@@ -17,12 +17,13 @@
                     (FromClause
                       i"from"
                       (TableReferenceList
-                        (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+                        ({TableReference ","}+
+                          (TableReference
+                            (TableFactor
+                              (SingleTable
+                                (TableRef
+                                  (QualifiedIdentifier
+                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
               i"union"
               (UnionOption i"all")
               (QueryExpressionBody
@@ -37,10 +38,11 @@
                     (FromClause
                       i"from"
                       (TableReferenceList
-                        (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                        ({TableReference ","}+
+                          (TableReference
+                            (TableFactor
+                              (SingleTable
+                                (TableRef
+                                  (QualifiedIdentifier
+                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))
       ";")))

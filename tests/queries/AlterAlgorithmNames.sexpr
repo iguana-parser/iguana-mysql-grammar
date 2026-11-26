@@ -12,8 +12,9 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterAlgorithmOption i"algorithm" "=" i"default"))))))))
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterAlgorithmOption i"algorithm" "=" i"default")))))))))
       ";")
     (Query
       (SimpleStatement
@@ -27,11 +28,12 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterAlgorithmOption
-                      i"algorithm"
-                      "="
-                      (AlterAlgorithmName AlgorithmNameWord)))))))))
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterAlgorithmOption
+                        i"algorithm"
+                        "="
+                        (AlterAlgorithmName AlgorithmNameWord))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -45,10 +47,11 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterAlgorithmOption
-                      i"algorithm"
-                      (AlterAlgorithmName AlgorithmNameWord)))))))))
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterAlgorithmOption
+                        i"algorithm"
+                        (AlterAlgorithmName AlgorithmNameWord))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -62,11 +65,12 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterAlgorithmOption
-                      i"algorithm"
-                      "="
-                      (AlterAlgorithmName QuotedAlgorithmName)))))))))
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterAlgorithmOption
+                        i"algorithm"
+                        "="
+                        (AlterAlgorithmName QuotedAlgorithmName))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -80,9 +84,10 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterAlgorithmOption
-                      i"algorithm"
-                      "="
-                      (AlterAlgorithmName QuotedAlgorithmName)))))))))
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterAlgorithmOption
+                        i"algorithm"
+                        "="
+                        (AlterAlgorithmName QuotedAlgorithmName))))))))))
       ";")))

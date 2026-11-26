@@ -23,7 +23,8 @@
                           (VariableDeclaration
                             i"declare"
                             (IdentifierList
-                              (Identifier IdentifierContextGuard IdentifierWordToken))
+                              ({Identifier ","}+
+                                (Identifier IdentifierContextGuard IdentifierWordToken)))
                             (DataType INT)
                             i"default"
                             (Expression

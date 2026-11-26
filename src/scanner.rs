@@ -11,7 +11,7 @@ use iguana_runtime::{
     utils::bit_set::BitSet,
 };
 const MATCH_MEMO_WORDS: usize = 15;
-static MATCH_ANY_FIRST_CHARS: [CharSet; 667] = [
+static MATCH_ANY_FIRST_CHARS: [CharSet; 666] = [
     CharSet::new(0xa00900003600, &[]),
     CharSet::new(0x1fd9bfe01fd9bfe0000a10900003600, &[]),
     CharSet::new(0x800a00900003600, &[]),
@@ -974,8 +974,8 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 667] = [
             end: '\u{ffff}',
         }],
     ),
-    CharSet::new(0x288000002880000000b20900003600, &[]),
     CharSet::new(0x800040008000400000a00900003600, &[]),
+    CharSet::new(0x288000002880000000b20900003600, &[]),
     CharSet::new(
         0x7ffffff87fffffe03ffa11900003600,
         &[CharRange {
@@ -1131,7 +1131,6 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 667] = [
         }],
     ),
     CharSet::new(0x200000002000000000000000000000, &[]),
-    CharSet::new(0xb20900003600, &[]),
     CharSet::new(0x100000001000000000000000000000, &[]),
     CharSet::new(0x6000000060000000000000000, &[]),
     CharSet::new(0x40000000400000000000000000, &[]),
@@ -1292,6 +1291,7 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 667] = [
     CharSet::new(0x40000000000, &[]),
     CharSet::new(0x88000000880000000a20900003600, &[]),
     CharSet::new(0x80000000800000000a20900003600, &[]),
+    CharSet::new(0xb20900003600, &[]),
     CharSet::new(0x48200000482000000a00900003600, &[]),
     CharSet::new(0x4002000040020000a20900003600, &[]),
     CharSet::new(0x200000002000000000a20900003600, &[]),
@@ -1314,13 +1314,6 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 667] = [
         }],
     ),
     CharSet::new(0x200000002000000000000000000000, &[]),
-    CharSet::new(
-        0x7ffffff87fffffe03ffb11900003600,
-        &[CharRange {
-            start: '\u{80}',
-            end: '\u{ffff}',
-        }],
-    ),
     CharSet::new(
         0x7ffffff87ffffff03ff001000000000,
         &[CharRange {
@@ -1484,7 +1477,7 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 667] = [
     CharSet::new(0x80112000801120000000000000000, &[]),
     CharSet::new(0x200240002002400000000000000000, &[]),
 ];
-static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 667] = [
+static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 666] = [
     BitSet::from_members(&[31, 32, 33, 34, 905]),
     BitSet::from_members(&[
         31, 32, 33, 34, 150, 159, 161, 173, 176, 186, 188, 189, 190, 191, 193, 196, 198, 200, 215,
@@ -2802,8 +2795,8 @@ static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 667] = [
         704, 705, 706, 707, 708, 709, 710, 711, 749, 752, 818, 830, 856, 859, 869, 875, 876, 877,
         878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 893, 905,
     ]),
-    BitSet::from_members(&[31, 32, 33, 34, 171, 199, 213, 249, 625, 905]),
     BitSet::from_members(&[31, 32, 33, 34, 312, 695, 905]),
+    BitSet::from_members(&[31, 32, 33, 34, 171, 199, 213, 249, 625, 905]),
     BitSet::from_members(&[
         31, 32, 33, 34, 52, 136, 150, 159, 161, 173, 176, 186, 188, 189, 190, 191, 193, 196, 198,
         200, 215, 236, 240, 271, 295, 296, 297, 313, 316, 317, 318, 328, 373, 377, 401, 403, 404,
@@ -3002,7 +2995,6 @@ static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 667] = [
         601, 602, 603, 604, 672, 676, 713, 715, 716, 717, 727, 728, 729, 746, 747, 748,
     ]),
     BitSet::from_members(&[249]),
-    BitSet::from_members(&[31, 32, 33, 34, 171, 199]),
     BitSet::from_members(&[293]),
     BitSet::from_members(&[218, 294]),
     BitSet::from_members(&[298]),
@@ -3099,6 +3091,7 @@ static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 667] = [
     BitSet::from_members(&[383]),
     BitSet::from_members(&[31, 32, 33, 34, 199, 213, 625]),
     BitSet::from_members(&[31, 32, 33, 34, 199, 625]),
+    BitSet::from_members(&[31, 32, 33, 34, 171, 199]),
     BitSet::from_members(&[31, 32, 33, 34, 241, 639, 640]),
     BitSet::from_members(&[31, 32, 33, 34, 199, 400, 711]),
     BitSet::from_members(&[31, 32, 33, 34, 199, 249]),
@@ -3121,13 +3114,6 @@ static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 667] = [
         727, 728, 729, 746, 747, 748,
     ]),
     BitSet::from_members(&[478]),
-    BitSet::from_members(&[
-        31, 32, 33, 34, 52, 136, 150, 159, 161, 171, 173, 176, 186, 188, 189, 190, 191, 193, 196,
-        198, 200, 215, 236, 240, 271, 295, 296, 297, 313, 316, 317, 318, 328, 373, 377, 401, 403,
-        404, 405, 408, 410, 411, 416, 417, 422, 423, 479, 487, 488, 489, 508, 513, 514, 518, 522,
-        528, 539, 542, 561, 585, 586, 587, 589, 601, 602, 603, 604, 672, 676, 713, 715, 716, 717,
-        727, 728, 729, 746, 747, 748,
-    ]),
     BitSet::from_members(&[52, 60, 62, 134, 892]),
     BitSet::from_members(&[157]),
     BitSet::from_members(&[31, 32, 33, 34, 52, 134, 198]),
@@ -72492,7 +72478,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     #[inline(never)]
     pub fn match_any(&mut self, set: &TerminalSet, input_index: u32) -> bool {
         debug_assert!(
-            set.id < 667,
+            set.id < 666,
             "terminal set {} does not have a match_any id",
             set.id,
         );

@@ -12,44 +12,45 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (JoinedTableParens
-                            "("
-                            (TableReference
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (JoinedTableParens
+                              "("
                               (TableReference
-                                (TableFactor
-                                  (DerivedTable
-                                    (Subquery
-                                      "("
-                                      (QueryExpressionWithOptLockingClauses
-                                        (QueryExpression
-                                          (QueryExpressionBody
-                                            (QueryPrimary
-                                              (QuerySpecification
-                                                i"select"
-                                                (SelectItemList
-                                                  (SelectItem
-                                                    (Expression
-                                                      (Literal
-                                                        (NumLiteral
-                                                          (Int64Literal IntegerLiteral)))))))))))
-                                      ")")
-                                    (TableAlias
-                                      i"as"
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                              (InnerJoinType i"join")
-                              (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                              (JoinSpecification
-                                i"on"
-                                (Expression
-                                  (Literal
-                                    (NumLiteral
-                                      (Int64Literal IntegerLiteral))))))
-                            ")")))))))))))
+                                (TableReference
+                                  (TableFactor
+                                    (DerivedTable
+                                      (Subquery
+                                        "("
+                                        (QueryExpressionWithOptLockingClauses
+                                          (QueryExpression
+                                            (QueryExpressionBody
+                                              (QueryPrimary
+                                                (QuerySpecification
+                                                  i"select"
+                                                  (SelectItemList
+                                                    (SelectItem
+                                                      (Expression
+                                                        (Literal
+                                                          (NumLiteral
+                                                            (Int64Literal IntegerLiteral)))))))))))
+                                        ")")
+                                      (TableAlias
+                                        i"as"
+                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                (InnerJoinType i"join")
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                (JoinSpecification
+                                  i"on"
+                                  (Expression
+                                    (Literal
+                                      (NumLiteral
+                                        (Int64Literal IntegerLiteral))))))
+                              ")"))))))))))))
       ";")))

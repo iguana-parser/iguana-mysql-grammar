@@ -65,12 +65,13 @@
                           (FromClause
                             i"from"
                             (TableReferenceList
-                              (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                              ({TableReference ","}+
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
                 (ViewCheckOption i"with" i"local" i"check" i"option"))))))
       ";")
     (Query
@@ -99,27 +100,28 @@
                           (FromClause
                             i"from"
                             (TableReferenceList
-                              (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+                              ({TableReference ","}+
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
         (RenameTableStatement
           i"rename"
           i"table"
-          (RenamePair
-            (TableRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            i"to"
-            (TableName
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))
-          (("," RenamePair)*
+          ({RenamePair ","}+
+            (RenamePair
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              i"to"
+              (TableName
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken))))
             ","
             (RenamePair
               (TableRef

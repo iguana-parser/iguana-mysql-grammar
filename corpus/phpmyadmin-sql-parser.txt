@@ -244,16 +244,16 @@ tests/data/parser/parseDelete6.in	ok
 tests/data/parser/parseDelete7.in	error	Parse error at line 1, column 42: Expected one of ";", EOF
 tests/data/parser/parseDelete8.in	error	Parse error at line 1, column 30: Expected one of ";", EOF
 tests/data/parser/parseDelete9.in	ok
-tests/data/parser/parseDeleteErr1.in	error	Parse error at line 1, column 14: Expected one of i"ignore", i"from", i"quick", i"low_priority", ".", DotWordIdentifier, KeywordQualifiedPair, BacktickIdentifier, DotDigitIdentifier, IdentifierWordToken
+tests/data/parser/parseDeleteErr1.in	error	Parse error at line 1, column 14: Expected one of ",", i"ignore", i"from", i"quick", i"low_priority", ".", DotWordIdentifier, KeywordQualifiedPair, BacktickIdentifier, DotDigitIdentifier, IdentifierWordToken
 tests/data/parser/parseDeleteErr10.in	error	Parse error at line 1, column 57: Expected one of ";", i"on", i"group", ",", i"with", ")", i"force", i"order", i"set", i"ignore", i"using", i"use", i"for", i"straight_join", i"limit", i"having", i"qualify", i"window", i"lock", i"where", i"natural", i"inner", i"join", i"left", i"right", i"cross", i"except", i"tablesample", i"union", "}", i"intersect", INTO, EOF
 tests/data/parser/parseDeleteErr11.in	error	Parse error at line 1, column 38: Expected one of ";", "=", i"on", i"not", i"rows", i"with", ")", i"order", i"like", i"or", i"for", "<", ">", "<=", ">=", i"in", i"limit", i"range", i"groups", i"between", i"and", i"lock", "*", "-", "<=>", i"separator", i"mod", i"collate", "+", "^", "/", "%", i"div", "<<", ">>", "&", "|", i"member", i"sounds", i"is", "&&", i"xor", "||", NOT_EQUAL, INTO, REGEXP, EOF
 tests/data/parser/parseDeleteErr12.in	error	Parse error at line 1, column 57: Expected one of ";", i"on", i"group", ",", i"with", ")", i"force", i"order", i"set", i"ignore", i"using", i"use", i"for", i"straight_join", i"limit", i"having", i"qualify", i"window", i"lock", i"where", i"natural", i"inner", i"join", i"left", i"right", i"cross", i"except", i"tablesample", i"union", "}", i"intersect", INTO, EOF
 tests/data/parser/parseDeleteErr2.in	error	Parse error at line 1, column 31: Expected one of ",", i"from"
 tests/data/parser/parseDeleteErr3.in	error	Parse error at line 1, column 31: Expected one of ",", i"from"
 tests/data/parser/parseDeleteErr4.in	error	Parse error at line 1, column 36: Expected one of ",", i"using"
-tests/data/parser/parseDeleteErr5.in	error	Parse error at line 1, column 52: Expected one of ";", i"on", ",", i"rows", i"with", ")", i"order", i"for", i"limit", i"range", i"groups", i"lock", i"separator", INTO, EOF
+tests/data/parser/parseDeleteErr5.in	error	Parse error at line 1, column 52: Expected one of ";", ",", i"limit", EOF
 tests/data/parser/parseDeleteErr6.in	error	Parse error at line 1, column 36: Expected one of ",", i"using"
-tests/data/parser/parseDeleteErr7.in	error	Parse error at line 1, column 54: Expected one of ";", i"on", ",", i"rows", i"with", ")", i"order", i"for", i"limit", i"range", i"groups", i"lock", i"separator", INTO, EOF
+tests/data/parser/parseDeleteErr7.in	error	Parse error at line 1, column 54: Expected one of ";", ",", i"limit", EOF
 tests/data/parser/parseDeleteErr8.in	error	Parse error at line 1, column 28: Forbidden follow: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
 tests/data/parser/parseDeleteErr9.in	error	Parse error at line 1, column 57: Expected one of ";", i"on", i"group", ",", i"with", ")", i"force", i"order", i"set", i"ignore", i"using", i"use", i"for", i"straight_join", i"limit", i"having", i"qualify", i"window", i"lock", i"where", i"natural", i"inner", i"join", i"left", i"right", i"cross", i"except", i"tablesample", i"union", "}", i"intersect", INTO, EOF
 tests/data/parser/parseDeleteJoin.in	ok
@@ -470,15 +470,15 @@ tests/data/parser/parseWithStatement.in	ok
 tests/data/parser/parseWithStatement1.in	ok
 tests/data/parser/parseWithStatement2.in	ok
 tests/data/parser/parseWithStatement3.in	ok
-tests/data/parser/parseWithStatement4.in	error	Parse error at line 1, column 79: Expected one of ",", i"table", "(", i"update", i"delete", i"values", i"select", EOF
+tests/data/parser/parseWithStatement4.in	error	Parse error at line 1, column 79: Expected one of ",", i"table", "(", i"values", i"select"
 tests/data/parser/parseWithStatement5.in	ok
 tests/data/parser/parseWithStatement6.in	error	Parse error at line 1, column 23: Expected one of "(", i"as", ".", DotWordIdentifier, DotDigitIdentifier
 tests/data/parser/parseWithStatement7.in	ok
 tests/data/parser/parseWithStatementErr.in	error	Parse error at line 1, column 33: Expected i"as"
 tests/data/parser/parseWithStatementErr1.in	error	Parse error at line 1, column 41: Expected i"as"
-tests/data/parser/parseWithStatementErr2.in	error	Parse error at line 1, column 51: Expected one of i"table", "(", i"update", i"delete", i"values", i"select"
+tests/data/parser/parseWithStatementErr2.in	error	Parse error at line 1, column 51: Expected one of ",", i"table", "(", i"update", i"delete", i"values", i"select"
 tests/data/parser/parseWithStatementErr3.in	error	Parse error at line 1, column 76: Expected one of BacktickIdentifier, IdentifierWordToken
-tests/data/parser/parseWithStatementErr4.in	error	Parse error at line 1, column 76: Expected one of ",", i"table", "(", i"update", i"delete", i"values", i"select", EOF
+tests/data/parser/parseWithStatementErr4.in	error	Parse error at line 1, column 76: Expected one of ",", i"table", "(", i"values", i"select"
 tests/data/parser/parseWithStatementErr5.in	error	Parse error at line 1, column 30: Expected one of i"recursive", BacktickIdentifier, IdentifierWordToken, EOF
 tests/data/parser/parseWithStatementErr6.in	error	Parse error at line 1, column 45: Expected one of i"table", i"with", "(", i"values", i"select"
 tests/data/parser/parseWithStatementErr7.in	error	Parse error at line 1, column 35: Expected one of ";", i"on", i"group", ",", i"with", ")", i"order", i"for", i"from", i"limit", i"having", i"qualify", i"window", i"lock", i"where", i"except", i"union", i"intersect", INTO, EOF

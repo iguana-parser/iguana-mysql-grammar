@@ -8,13 +8,14 @@
             i"user"
             (IfExists i"if" i"exists")
             (AlterUserList
-              (AlterUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))
-                    (UserVariable
-                      "@"
-                      (TextStringLiteral SingleQuotedText))))))
+              ({AlterUser ","}+
+                (AlterUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))
+                      (UserVariable
+                        "@"
+                        (TextStringLiteral SingleQuotedText)))))))
             CreateUserTail)))
       ";")))

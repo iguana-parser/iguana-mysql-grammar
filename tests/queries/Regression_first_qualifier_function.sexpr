@@ -15,17 +15,19 @@
                           (QualifiedPair KeywordQualifiedPair)
                           "("
                           (ExprList
-                            (Expression
-                              (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ({Expression ","}+
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
                           ")"))))
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

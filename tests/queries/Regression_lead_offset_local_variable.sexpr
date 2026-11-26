@@ -10,12 +10,13 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
-            (ProcedureParameter
-              (FunctionParameter
-                (ParameterName
-                  (Identifier IdentifierContextGuard IdentifierWordToken))
-                (TypeWithOptCollate
-                  (DataType INT))))
+            ({ProcedureParameter ","}*
+              (ProcedureParameter
+                (FunctionParameter
+                  (ParameterName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (TypeWithOptCollate
+                    (DataType INT)))))
             ")"
             RoutineCreateOptions
             (StoredRoutineBody
@@ -48,10 +49,11 @@
                             (FromClause
                               i"from"
                               (TableReferenceList
-                                (TableReference
-                                  (TableFactor
-                                    (SingleTable
-                                      (TableRef
-                                        (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
+                                ({TableReference ","}+
+                                  (TableReference
+                                    (TableFactor
+                                      (SingleTable
+                                        (TableRef
+                                          (QualifiedIdentifier
+                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))))
       ";")))

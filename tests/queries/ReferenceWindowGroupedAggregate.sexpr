@@ -61,20 +61,22 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                   (GroupByClause
                     i"group"
                     i"by"
                     (GroupList
-                      (GroupingExpression
-                        (Expression
-                          (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                      ({GroupingExpression ","}+
+                        (GroupingExpression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                   (HavingClause
                     i"having"
                     (Expression
@@ -103,12 +105,13 @@
                                           (FromClause
                                             i"from"
                                             (TableReferenceList
-                                              (TableReference
-                                                (TableFactor
-                                                  (SingleTable
-                                                    (TableRef
-                                                      (QualifiedIdentifier
-                                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+                                              ({TableReference ","}+
+                                                (TableReference
+                                                  (TableFactor
+                                                    (SingleTable
+                                                      (TableRef
+                                                        (QualifiedIdentifier
+                                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
                                     (LimitClause
                                       i"limit"
                                       (LimitOptions
@@ -137,33 +140,36 @@
                         i"null")))
                   (WindowClause
                     i"window"
-                    (WindowDefinition
-                      (WindowName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      i"as"
-                      (WindowSpec
-                        "("
-                        (WindowSpecDetails
-                          (OrderClause
-                            i"order"
-                            i"by"
-                            (OrderList
-                              (OrderExpression
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                          (WindowFrameClause
-                            (WindowFrameUnits i"rows")
-                            (WindowFrameExtent
-                              (WindowFrameStart i"unbounded" i"preceding"))))
-                        ")"))))))
+                    ({WindowDefinition ","}+
+                      (WindowDefinition
+                        (WindowName
+                          (Identifier IdentifierContextGuard IdentifierWordToken))
+                        i"as"
+                        (WindowSpec
+                          "("
+                          (WindowSpecDetails
+                            (OrderClause
+                              i"order"
+                              i"by"
+                              (OrderList
+                                ({OrderExpression ","}+
+                                  (OrderExpression
+                                    (Expression
+                                      (ExpressionColumnRef
+                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                            (WindowFrameClause
+                              (WindowFrameUnits i"rows")
+                              (WindowFrameExtent
+                                (WindowFrameStart i"unbounded" i"preceding"))))
+                          ")")))))))
             (OrderClause
               i"order"
               i"by"
               (OrderList
-                (OrderExpression
-                  (Expression
-                    (ExpressionColumnRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  (Direction i"desc")))))))
+                ({OrderExpression ","}+
+                  (OrderExpression
+                    (Expression
+                      (ExpressionColumnRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    (Direction i"desc"))))))))
       ";")))

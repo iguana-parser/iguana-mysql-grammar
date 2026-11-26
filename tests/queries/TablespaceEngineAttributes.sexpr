@@ -16,14 +16,14 @@
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText)))))
             (TablespaceOptions
-              (TablespaceOption
-                (TsOptionEngine
-                  i"engine"
-                  "="
-                  (EngineRef
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
-              ((","? TablespaceOption)*
+              ({TablespaceOption ","?}+
+                (TablespaceOption
+                  (TsOptionEngine
+                    i"engine"
+                    "="
+                    (EngineRef
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))))
                 (TablespaceOption
                   (TsOptionEngineAttribute
                     i"engine_attribute"
@@ -41,12 +41,31 @@
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (AlterTablespaceAction
               (AlterTablespaceOptions
-                (AlterTablespaceOption
-                  (TsOptionEngine
-                    i"engine"
-                    "="
-                    (EngineRef
-                      (TextOrIdentifier
+                ({AlterTablespaceOption ","?}+
+                  (AlterTablespaceOption
+                    (TsOptionEngine
+                      i"engine"
+                      "="
+                      (EngineRef
+                        (TextOrIdentifier
+                          (TextStringLiteral SingleQuotedText)))))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          i"alter"
+          (AlterTablespace
+            i"tablespace"
+            (TablespaceRef
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (AlterTablespaceAction
+              (AlterTablespaceOptions
+                ({AlterTablespaceOption ","?}+
+                  (AlterTablespaceOption
+                    (TsOptionEngineAttribute
+                      i"engine_attribute"
+                      "="
+                      (JsonAttribute
                         (TextStringLiteral SingleQuotedText))))))))))
       ";")
     (Query
@@ -59,30 +78,13 @@
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (AlterTablespaceAction
               (AlterTablespaceOptions
-                (AlterTablespaceOption
-                  (TsOptionEngineAttribute
-                    i"engine_attribute"
-                    "="
-                    (JsonAttribute
-                      (TextStringLiteral SingleQuotedText)))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AlterStatement
-          i"alter"
-          (AlterTablespace
-            i"tablespace"
-            (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
-            (AlterTablespaceAction
-              (AlterTablespaceOptions
-                (AlterTablespaceOption
-                  (TsOptionEngineAttribute
-                    i"engine_attribute"
-                    "="
-                    (JsonAttribute
-                      (TextStringLiteral SingleQuotedText))))
-                ((","? AlterTablespaceOption)*
+                ({AlterTablespaceOption ","?}+
+                  (AlterTablespaceOption
+                    (TsOptionEngineAttribute
+                      i"engine_attribute"
+                      "="
+                      (JsonAttribute
+                        (TextStringLiteral SingleQuotedText))))
                   ","
                   (AlterTablespaceOption
                     (TsOptionEngineAttribute

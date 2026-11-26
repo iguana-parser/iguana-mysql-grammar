@@ -16,16 +16,16 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
             (TableElementList
-              (TableElement
-                (ColumnDefinition
-                  (ColumnName
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  (FieldDefinition
-                    (DataType INT)
-                    (ColumnAttribute*
-                      (ColumnAttribute i"auto_increment")
-                      (ColumnAttribute i"primary" KEY)))))
-              (("," TableElement)*
+              ({TableElement ","}+
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      (ColumnAttribute*
+                        (ColumnAttribute i"auto_increment")
+                        (ColumnAttribute i"primary" KEY)))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -77,13 +77,13 @@
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
-                (CreateTableOption
-                  i"engine"
-                  "="
-                  (EngineRef
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                ((","? CreateTableOption)*
+                ({CreateTableOption ","?}+
+                  (CreateTableOption
+                    i"engine"
+                    "="
+                    (EngineRef
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   (CreateTableOption
                     (DefaultCharset
                       i"default"
@@ -131,10 +131,11 @@
                               (FromClause
                                 i"from"
                                 (TableReferenceList
-                                  (TableReference
-                                    (TableFactor
-                                      (SingleTable
-                                        (TableRef
-                                          (QualifiedIdentifier
-                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))))
+                                  ({TableReference ","}+
+                                    (TableReference
+                                      (TableFactor
+                                        (SingleTable
+                                          (TableRef
+                                            (QualifiedIdentifier
+                                              (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))))
       ";")))

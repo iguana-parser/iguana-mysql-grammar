@@ -19,7 +19,8 @@
             (IdentifierListWithParentheses
               "("
               (IdentifierList
-                (Identifier IdentifierContextGuard IdentifierWordToken))
+                ({Identifier ","}+
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
               ")"))
           (CharsetClause
             (Charset CHAR i"set")
@@ -38,11 +39,11 @@
             (LoadDataFileTargetList
               "("
               (FieldOrVariableList
-                (FieldOrVariable
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (("," FieldOrVariable)*
+                ({FieldOrVariable ","}+
+                  (FieldOrVariable
+                    (ColumnRef
+                      (FieldIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   ","
                   (FieldOrVariable
                     (ColumnRef

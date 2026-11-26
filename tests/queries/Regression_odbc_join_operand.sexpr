@@ -12,37 +12,38 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
+                      ({TableReference ","}+
                         (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                        (InnerJoinType i"join")
-                        (TableReference
-                          "{"
-                          i"oj"
-                          (EscapedTableReference
-                            (TableReference
+                          (TableReference
+                            (TableFactor
+                              (SingleTable
+                                (TableRef
+                                  (QualifiedIdentifier
+                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                          (InnerJoinType i"join")
+                          (TableReference
+                            "{"
+                            i"oj"
+                            (EscapedTableReference
                               (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                              (InnerJoinType i"join")
-                              (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))
-                          "}")
-                        (JoinSpecification
-                          i"on"
-                          (Expression
-                            (Literal
-                              (NumLiteral
-                                (Int64Literal IntegerLiteral))))))))))))))
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                (InnerJoinType i"join")
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                            "}")
+                          (JoinSpecification
+                            i"on"
+                            (Expression
+                              (Literal
+                                (NumLiteral
+                                  (Int64Literal IntegerLiteral)))))))))))))))
       ";")))

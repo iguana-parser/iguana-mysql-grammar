@@ -12,14 +12,38 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
+                      ({TableReference ","}+
                         (TableReference
                           (TableReference
-                            (TableFactor
-                              (SingleTable
-                                (TableRef
-                                  (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (TableReference
+                              (TableFactor
+                                (SingleTable
+                                  (TableRef
+                                    (QualifiedIdentifier
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (InnerJoinType i"join")
+                            (TableReference
+                              (TableFactor
+                                (SingleTable
+                                  (TableRef
+                                    (QualifiedIdentifier
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (JoinSpecification
+                              i"on"
+                              (Expression
+                                (BooleanPrimary
+                                  (Expression
+                                    (ExpressionColumnRef
+                                      (QualifiedPair
+                                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                                        (DotIdentifier DotWordIdentifier)))))
+                                (CompOp "=")
+                                (Predicate
+                                  (Expression
+                                    (ExpressionColumnRef
+                                      (QualifiedPair
+                                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                                        (DotIdentifier DotWordIdentifier))))))))
                           (InnerJoinType i"join")
                           (TableReference
                             (TableFactor
@@ -42,28 +66,5 @@
                                   (ExpressionColumnRef
                                     (QualifiedPair
                                       (Identifier IdentifierContextGuard IdentifierWordToken)
-                                      (DotIdentifier DotWordIdentifier))))))))
-                        (InnerJoinType i"join")
-                        (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                        (JoinSpecification
-                          i"on"
-                          (Expression
-                            (BooleanPrimary
-                              (Expression
-                                (ExpressionColumnRef
-                                  (QualifiedPair
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)
-                                    (DotIdentifier DotWordIdentifier)))))
-                            (CompOp "=")
-                            (Predicate
-                              (Expression
-                                (ExpressionColumnRef
-                                  (QualifiedPair
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)
-                                    (DotIdentifier DotWordIdentifier))))))))))))))))
+                                      (DotIdentifier DotWordIdentifier)))))))))))))))))
       ";")))

@@ -16,9 +16,9 @@
             (LoadDataFileTargetList
               "("
               (FieldOrVariableList
-                (FieldOrVariable
-                  (UserVariable AtTextSuffix))
-                (("," FieldOrVariable)*
+                ({FieldOrVariable ","}+
+                  (FieldOrVariable
+                    (UserVariable AtTextSuffix))
                   ","
                   (FieldOrVariable
                     (UserVariable AtTextSuffix))
@@ -46,11 +46,11 @@
             (LoadDataFileTargetList
               "("
               (FieldOrVariableList
-                (FieldOrVariable
-                  (UserVariable
-                    "@"
-                    (TextStringLiteral SingleQuotedText)))
-                (("," FieldOrVariable)*
+                ({FieldOrVariable ","}+
+                  (FieldOrVariable
+                    (UserVariable
+                      "@"
+                      (TextStringLiteral SingleQuotedText)))
                   ","
                   (FieldOrVariable
                     (UserVariable
@@ -77,9 +77,9 @@
             (LoadDataFileTargetList
               "("
               (FieldOrVariableList
-                (FieldOrVariable
-                  (UserVariable AtTextSuffix))
-                (("," FieldOrVariable)*
+                ({FieldOrVariable ","}+
+                  (FieldOrVariable
+                    (UserVariable AtTextSuffix))
                   ","
                   (FieldOrVariable
                     (ColumnRef

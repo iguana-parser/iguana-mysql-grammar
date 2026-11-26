@@ -6,11 +6,11 @@
           i"get"
           i"diagnostics"
           (DiagnosticsInformation
-            (StatementInformationItem
-              (UserVariable AtTextSuffix)
-              "="
-              i"number")
-            (("," StatementInformationItem)*
+            ({StatementInformationItem ","}+
+              (StatementInformationItem
+                (UserVariable AtTextSuffix)
+                "="
+                i"number")
               ","
               (StatementInformationItem
                 (UserVariable AtTextSuffix)
@@ -28,10 +28,11 @@
               (Literal
                 (NumLiteral
                   (Int64Literal IntegerLiteral))))
-            (ConditionInformationItem
-              (UserVariable AtTextSuffix)
-              "="
-              (SignalInformationItemName i"message_text")))))
+            ({ConditionInformationItem ","}+
+              (ConditionInformationItem
+                (UserVariable AtTextSuffix)
+                "="
+                (SignalInformationItemName i"message_text"))))))
       ";")
     (Query
       (SimpleStatement
@@ -43,14 +44,15 @@
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText))))
           i"set"
-          (SignalInformationItem
-            (SignalInformationItemName i"message_text")
-            "="
-            (SignalAllowedExpr
-              (Literal
-                (TextLiteral
-                  (TextLiteralHead
-                    (TextStringLiteral SingleQuotedText))))))))
+          ({SignalInformationItem ","}+
+            (SignalInformationItem
+              (SignalInformationItemName i"message_text")
+              "="
+              (SignalAllowedExpr
+                (Literal
+                  (TextLiteral
+                    (TextLiteralHead
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -62,12 +64,13 @@
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText))))
           i"set"
-          (SignalInformationItem
-            (SignalInformationItemName i"message_text")
-            "="
-            (SignalAllowedExpr
-              (Literal
-                (TextLiteral
-                  (TextLiteralHead
-                    (TextStringLiteral SingleQuotedText))))))))
+          ({SignalInformationItem ","}+
+            (SignalInformationItem
+              (SignalInformationItemName i"message_text")
+              "="
+              (SignalAllowedExpr
+                (Literal
+                  (TextLiteral
+                    (TextLiteralHead
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")))

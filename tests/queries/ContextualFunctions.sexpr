@@ -30,12 +30,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -67,10 +68,11 @@
                             (UnqualifiedFunctionName ContextualFunctionName)
                             "("
                             (UdfExprList
-                              (UdfExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                              ({UdfExpr ","}+
+                                (UdfExpr
+                                  (Expression
+                                    (ExpressionColumnRef
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
                             ")")))
                       ","
                       (SelectItem
@@ -83,12 +85,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -115,9 +118,10 @@
                               (DotIdentifier DotWordIdentifier))
                             "("
                             (ExprList
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                              ({Expression ","}+
+                                (Expression
+                                  (ExpressionColumnRef
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
                             ")")))
                       ","
                       (SelectItem
@@ -127,10 +131,11 @@
                               (PureIdentifier BacktickIdentifier))
                             "("
                             (UdfExprList
-                              (UdfExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                              ({UdfExpr ","}+
+                                (UdfExpr
+                                  (Expression
+                                    (ExpressionColumnRef
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
                             ")")))
                       ","
                       (SelectItem
@@ -166,10 +171,11 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

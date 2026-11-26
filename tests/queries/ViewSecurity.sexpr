@@ -26,8 +26,9 @@
             (ViewTail
               (ColumnInternalRefList
                 "("
-                (ColumnInternalRef
-                  (Identifier IdentifierContextGuard IdentifierWordToken))
+                ({ColumnInternalRef ","}+
+                  (ColumnInternalRef
+                    (Identifier IdentifierContextGuard IdentifierWordToken)))
                 ")")
               i"as"
               (ViewQueryBlock
@@ -45,12 +46,13 @@
                           (FromClause
                             i"from"
                             (TableReferenceList
-                              (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                              ({TableReference ","}+
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
                 (ViewCheckOption i"with" i"cascaded" i"check" i"option"))))))
       ";")
     (Query
@@ -86,10 +88,11 @@
                           (FromClause
                             i"from"
                             (TableReferenceList
-                              (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+                              ({TableReference ","}+
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
       ";")))

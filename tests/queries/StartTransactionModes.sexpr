@@ -12,7 +12,8 @@
             i"start"
             i"transaction"
             (StartTransactionOptions
-              (StartTransactionSnapshot i"with" i"consistent" i"snapshot")))))
+              ({StartTransactionSnapshot ","}+
+                (StartTransactionSnapshot i"with" i"consistent" i"snapshot"))))))
       ";")
     (Query
       (SimpleStatement

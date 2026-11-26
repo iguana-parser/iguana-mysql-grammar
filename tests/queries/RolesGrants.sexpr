@@ -7,9 +7,10 @@
           (CreateRole
             i"role"
             (RoleList
-              (Role
-                (RoleIdentifierOrText
-                  (TextStringLiteral SingleQuotedText)))))))
+              ({Role ","}+
+                (Role
+                  (RoleIdentifierOrText
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")
     (Query
       (SimpleStatement
@@ -17,14 +18,15 @@
           (GrantStatement
             i"grant"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege
-                i"select"
-                (ColumnInternalRefList
-                  "("
-                  (ColumnInternalRef
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  ")"))
-              (("," RoleOrPrivilege)*
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege
+                  i"select"
+                  (ColumnInternalRefList
+                    "("
+                    ({ColumnInternalRef ","}+
+                      (ColumnInternalRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    ")"))
                 ","
                 (RoleOrPrivilege i"update")))
             i"on"
@@ -35,13 +37,14 @@
             i"to"
             (GrantTargetList
               (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))
-                    (UserVariable
-                      "@"
-                      (TextStringLiteral SingleQuotedText)))))))))
+                ({User ","}+
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))
+                      (UserVariable
+                        "@"
+                        (TextStringLiteral SingleQuotedText))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -49,16 +52,18 @@
           (GrantStatement
             i"grant"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege i"select"))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege i"select")))
             i"on"
             (GrantIdentifier "*" "." "*")
             i"to"
             (GrantTargetList
               (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))))))
+                ({User ","}+
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText)))))))
             (GrantAs
               i"as"
               (User
@@ -69,9 +74,10 @@
                 i"with"
                 i"role"
                 (RoleList
-                  (Role
-                    (RoleIdentifierOrText
-                      (TextStringLiteral SingleQuotedText)))))))))
+                  ({Role ","}+
+                    (Role
+                      (RoleIdentifierOrText
+                        (TextStringLiteral SingleQuotedText))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -79,7 +85,8 @@
           (RevokeStatement
             i"revoke"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege i"select"))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege i"select")))
             i"on"
             (GrantIdentifier
               (QualifiedPair
@@ -87,10 +94,11 @@
                 (DotIdentifier DotWordIdentifier)))
             i"from"
             (UserList
-              (User
-                (UserIdentifierOrText
-                  (TextOrIdentifier
-                    (TextStringLiteral SingleQuotedText))))))))
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -98,15 +106,17 @@
           (GrantStatement
             i"grant"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege
-                (RoleIdentifierOrText
-                  (TextStringLiteral SingleQuotedText))))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege
+                  (RoleIdentifierOrText
+                    (TextStringLiteral SingleQuotedText)))))
             i"to"
             (UserList
-              (User
-                (UserIdentifierOrText
-                  (TextOrIdentifier
-                    (TextStringLiteral SingleQuotedText))))))))
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -117,9 +127,10 @@
             i"all"
             i"except"
             (RoleList
-              (Role
-                (RoleIdentifierOrText
-                  (TextStringLiteral SingleQuotedText)))))))
+              ({Role ","}+
+                (Role
+                  (RoleIdentifierOrText
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")
     (Query
       (SimpleStatement
@@ -129,14 +140,16 @@
             i"default"
             i"role"
             (RoleList
-              (Role
-                (RoleIdentifierOrText
-                  (TextStringLiteral SingleQuotedText))))
+              ({Role ","}+
+                (Role
+                  (RoleIdentifierOrText
+                    (TextStringLiteral SingleQuotedText)))))
             i"to"
             (RoleList
-              (Role
-                (RoleIdentifierOrText
-                  (TextStringLiteral SingleQuotedText)))))))
+              ({Role ","}+
+                (Role
+                  (RoleIdentifierOrText
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")
     (Query
       (SimpleStatement
@@ -145,7 +158,8 @@
           (DropRole
             i"role"
             (RoleList
-              (Role
-                (RoleIdentifierOrText
-                  (TextStringLiteral SingleQuotedText)))))))
+              ({Role ","}+
+                (Role
+                  (RoleIdentifierOrText
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")))

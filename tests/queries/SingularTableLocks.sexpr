@@ -6,14 +6,15 @@
           (LockStatement
             i"lock"
             i"table"
-            (LockItem
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (TableAlias
-                i"as"
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (LockOption i"read")))))
+            ({LockItem ","}+
+              (LockItem
+                (TableRef
+                  (QualifiedIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (TableAlias
+                  i"as"
+                  (Identifier IdentifierContextGuard IdentifierWordToken))
+                (LockOption i"read"))))))
       ";")
     (Query
       (SimpleStatement

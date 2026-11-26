@@ -7,15 +7,16 @@
             i"alter"
             i"user"
             (AlterUserList
-              (AlterUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (IdentifiedByPassword
-                  i"identified"
-                  i"by"
-                  (TextStringLiteral SingleQuotedText))
-                (RetainCurrentPassword i"retain" i"current" i"password")))
+              ({AlterUser ","}+
+                (AlterUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                  (IdentifiedByPassword
+                    i"identified"
+                    i"by"
+                    (TextStringLiteral SingleQuotedText))
+                  (RetainCurrentPassword i"retain" i"current" i"password"))))
             CreateUserTail)))
       ";")))

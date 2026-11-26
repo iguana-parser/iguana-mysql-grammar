@@ -10,14 +10,14 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
-            (ProcedureParameter
-              i"in"
-              (FunctionParameter
-                (ParameterName
-                  (Identifier IdentifierContextGuard IdentifierWordToken))
-                (TypeWithOptCollate
-                  (DataType INT))))
-            (("," ProcedureParameter)*
+            ({ProcedureParameter ","}*
+              (ProcedureParameter
+                i"in"
+                (FunctionParameter
+                  (ParameterName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (TypeWithOptCollate
+                    (DataType INT))))
               ","
               (ProcedureParameter
                 i"out"
@@ -39,7 +39,8 @@
                           (VariableDeclaration
                             i"declare"
                             (IdentifierList
-                              (Identifier IdentifierContextGuard IdentifierWordToken))
+                              ({Identifier ","}+
+                                (Identifier IdentifierContextGuard IdentifierWordToken)))
                             (DataType INT)
                             i"default"
                             (Expression
@@ -81,11 +82,12 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
-            (FunctionParameter
-              (ParameterName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (TypeWithOptCollate
-                (DataType INT)))
+            ({FunctionParameter ","}*
+              (FunctionParameter
+                (ParameterName
+                  (Identifier IdentifierContextGuard IdentifierWordToken))
+                (TypeWithOptCollate
+                  (DataType INT))))
             ")"
             i"returns"
             (TypeWithOptCollate
@@ -175,13 +177,14 @@
                       (InsertValues
                         i"values"
                         (ValueList
-                          "("
-                          (Values
-                            (Expression
-                              (Literal
-                                (NumLiteral
-                                  (Int64Literal IntegerLiteral)))))
-                          ")"))))))))))
+                          ({("(" Values? ")") ","}+
+                            "("
+                            (Values
+                              (Expression
+                                (Literal
+                                  (NumLiteral
+                                    (Int64Literal IntegerLiteral)))))
+                            ")")))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -192,11 +195,11 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           "("
           (ExprList
-            (Expression
-              (Literal
-                (NumLiteral
-                  (Int64Literal IntegerLiteral))))
-            (("," Expression)*
+            ({Expression ","}+
+              (Expression
+                (Literal
+                  (NumLiteral
+                    (Int64Literal IntegerLiteral))))
               ","
               (Expression
                 (RvalueSystemOrUserVariable

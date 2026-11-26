@@ -24,12 +24,13 @@
                         (FromClause
                           i"from"
                           (TableReferenceList
-                            (TableReference
-                              (TableFactor
-                                (SingleTable
-                                  (TableRef
-                                    (QualifiedIdentifier
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))
+                            ({TableReference ","}+
+                              (TableReference
+                                (TableFactor
+                                  (SingleTable
+                                    (TableRef
+                                      (QualifiedIdentifier
+                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -57,13 +58,14 @@
                     (InsertValues
                       i"values"
                       (ValueList
-                        "("
-                        (Values
-                          (Expression
-                            (Literal
-                              (NumLiteral
-                                (Int64Literal IntegerLiteral)))))
-                        ")")))))))))
+                        ({("(" Values? ")") ","}+
+                          "("
+                          (Values
+                            (Expression
+                              (Literal
+                                (NumLiteral
+                                  (Int64Literal IntegerLiteral)))))
+                          ")"))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -78,23 +80,25 @@
               (UpdateStatement
                 i"update"
                 (TableReferenceList
-                  (TableReference
-                    (TableFactor
-                      (SingleTable
-                        (TableRef
-                          (QualifiedIdentifier
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                  ({TableReference ","}+
+                    (TableReference
+                      (TableFactor
+                        (SingleTable
+                          (TableRef
+                            (QualifiedIdentifier
+                              (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                 i"set"
                 (UpdateList
-                  (UpdateElement
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    "="
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral)))))))))))
+                  ({UpdateElement ","}+
+                    (UpdateElement
+                      (ColumnRef
+                        (FieldIdentifier
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      "="
+                      (Expression
+                        (Literal
+                          (NumLiteral
+                            (Int64Literal IntegerLiteral))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -134,11 +138,12 @@
                     (InsertValues
                       i"values"
                       (ValueList
-                        "("
-                        (Values
-                          (Expression
-                            (Literal
-                              (NumLiteral
-                                (Int64Literal IntegerLiteral)))))
-                        ")")))))))))
+                        ({("(" Values? ")") ","}+
+                          "("
+                          (Values
+                            (Expression
+                              (Literal
+                                (NumLiteral
+                                  (Int64Literal IntegerLiteral)))))
+                          ")"))))))))))
       ";")))

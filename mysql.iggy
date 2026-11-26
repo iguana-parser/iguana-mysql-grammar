@@ -135,7 +135,7 @@ AlterLogfileGroup
   = i"logfile" i"group" LogfileGroupRef i"add" i"undofile" TextLiteral AlterLogfileGroupOptions?
 
 AlterLogfileGroupOptions
-  = AlterLogfileGroupOption (","? AlterLogfileGroupOption)*
+  = { AlterLogfileGroupOption ","? }+
 
 AlterLogfileGroupOption
   = TsOptionInitialSize
@@ -159,7 +159,7 @@ AlterCommandList
   | (AlterCommandsModifierList ",")? AlterList
 
 AlterCommandsModifierList
-  = AlterCommandsModifier ("," AlterCommandsModifier)*
+  = { AlterCommandsModifier "," }+
 
 StandaloneAlterCommands
   = i"discard" i"tablespace"
@@ -232,7 +232,7 @@ Restrict
   | i"cascade"
 
 AlterOrderList
-  = Identifier Direction? ("," Identifier Direction?)*
+  = { (Identifier Direction?) "," }+
 
 IndexLockAndAlgorithm
   = AlterAlgorithmOption AlterLockOption?
@@ -260,13 +260,13 @@ AlterUndoTablespace
   = i"undo" i"tablespace" TablespaceRef i"set" (i"active" | i"inactive") UndoTableSpaceOptions?
 
 UndoTableSpaceOptions
-  = UndoTableSpaceOption (","? UndoTableSpaceOption)*
+  = { UndoTableSpaceOption ","? }+
 
 UndoTableSpaceOption
   = TsOptionEngine
 
 AlterTablespaceOptions
-  = AlterTablespaceOption (","? AlterTablespaceOption)*
+  = { AlterTablespaceOption ","? }+
 
 AlterTablespaceOption
   = i"initial_size" "="? SizeNumber
@@ -310,7 +310,7 @@ CreateTable
   | (i"temporary" | i"external")? i"table" IfNotExists? TableName "(" i"like" TableRef ")"
 
 TableElementList
-  = TableElement ("," TableElement)*
+  = { TableElement "," }+
 
 TableElement
   = ColumnDefinition
@@ -326,7 +326,7 @@ QueryExpressionWithOptLockingClauses
   = QueryExpression LockingClauseList?
 
 CreateProcedure
-  = DefinerClause? i"procedure" IfNotExists? ProcedureName "(" (ProcedureParameter ("," ProcedureParameter)*)? ")" RoutineCreateOptions StoredRoutineBody
+  = DefinerClause? i"procedure" IfNotExists? ProcedureName "(" { ProcedureParameter "," }* ")" RoutineCreateOptions StoredRoutineBody
 
 RoutineString
   = TextStringLiteral
@@ -345,7 +345,7 @@ LibraryString
   | RoutineString
 
 LibraryList
-  = LibraryName ("," LibraryName)*
+  = { LibraryName "," }+
 
 LibraryName
   = QualifiedIdentifier (i"as"? Identifier)?
@@ -358,7 +358,7 @@ StoredRoutineBody
   | i"as" RoutineString
 
 CreateFunction
-  = DefinerClause? i"function" IfNotExists? FunctionName "(" (FunctionParameter ("," FunctionParameter)*)? ")" i"returns" TypeWithOptCollate RoutineCreateOptions StoredRoutineBody
+  = DefinerClause? i"function" IfNotExists? FunctionName "(" { FunctionParameter "," }* ")" i"returns" TypeWithOptCollate RoutineCreateOptions StoredRoutineBody
 
 CreateUdf
   = i"aggregate"? i"function" IfNotExists? UdfName i"returns" (i"string" | INT | i"real" | DECIMAL) i"soname" TextLiteral
@@ -402,7 +402,7 @@ CreateLogfileGroup
   = i"logfile" i"group" LogfileGroupName i"add" i"undofile" TextLiteral LogfileGroupOptions?
 
 LogfileGroupOptions
-  = LogfileGroupOption (","? LogfileGroupOption)*
+  = { LogfileGroupOption ","? }+
 
 LogfileGroupOption
   = TsOptionInitialSize
@@ -416,7 +416,7 @@ CreateServer
   = i"server" ServerName i"foreign" i"data" i"wrapper" TextOrIdentifier ServerOptions
 
 ServerOptions
-  = i"options" "(" ServerOption ("," ServerOption)* ")"
+  = i"options" "(" { ServerOption "," }+ ")"
 
 ServerOption
   = i"host" TextLiteral
@@ -437,7 +437,7 @@ TsDataFile
   = i"datafile" TextLiteral
 
 TablespaceOptions
-  = TablespaceOption (","? TablespaceOption)*
+  = { TablespaceOption ","? }+
 
 TablespaceOption
   = TsOptionInitialSize
@@ -557,7 +557,7 @@ DropIndex
   = i"index" IndexRef i"on" TableRef IndexLockAndAlgorithm?
 
 DropLogfileGroup
-  = i"logfile" i"group" LogfileGroupRef (DropLogfileGroupOption (","? DropLogfileGroupOption)*)?
+  = i"logfile" i"group" LogfileGroupRef { DropLogfileGroupOption ","? }*
 
 DropLogfileGroupOption
   = TsOptionWait
@@ -570,7 +570,7 @@ DropTable
   = i"temporary"? (i"table" | i"tables") IfExists? TableRefList (i"restrict" | i"cascade")?
 
 DropTableSpace
-  = i"tablespace" TablespaceRef (DropLogfileGroupOption (","? DropLogfileGroupOption)*)?
+  = i"tablespace" TablespaceRef { DropLogfileGroupOption ","? }*
 
 DropTrigger
   = i"trigger" IfExists? TriggerRef
@@ -588,7 +588,7 @@ DropUndoTablespace
   = i"undo" i"tablespace" TablespaceRef UndoTableSpaceOptions?
 
 RenameTableStatement
-  = i"rename" (i"table" | i"tables") RenamePair ("," RenamePair)*
+  = i"rename" (i"table" | i"tables") { RenamePair "," }+
 
 RenamePair
   = TableRef i"to" TableName
@@ -645,13 +645,13 @@ InsertFromConstructor
   = ("(" Fields? ")")? InsertValues
 
 Fields
-  = InsertIdentifier ("," InsertIdentifier)*
+  = { InsertIdentifier "," }+
 
 InsertValues
   = (i"values" | i"value") ValueList
 
 ValueList
-  = "(" Values? ")" ("," "(" Values? ")")*
+  = { ("(" Values? ")") "," }+
 
 Values
   = (Expression | i"default") ("," (Expression | i"default"))*
@@ -753,7 +753,7 @@ IntoDestination
   = i"outfile" (TextStringLiteral | (i"uri" | i"url") TextString) OutfileFileInfo* FieldsClause? LinesClause?
   | i"outfile" i"with" i"parameters" JsonAttribute
   | i"dumpfile" TextStringLiteral
-  | (TextOrIdentifier | UserVariable) ("," (TextOrIdentifier | UserVariable))*
+  | { (TextOrIdentifier | UserVariable) "," }+
 
 HavingClause
   = i"having" Expression
@@ -762,7 +762,7 @@ QualifyClause
   = i"qualify" Expression
 
 WindowClause
-  = i"window" WindowDefinition ("," WindowDefinition)*
+  = i"window" { WindowDefinition "," }+
 
 WindowDefinition
   = WindowName i"as" WindowSpec
@@ -809,7 +809,7 @@ WindowFrameExclusion
   | i"exclude" i"no" i"others"
 
 WithClause
-  = i"with" i"recursive"? CommonTableExpression ("," CommonTableExpression)*
+  = i"with" i"recursive"? { CommonTableExpression "," }+
 
 CommonTableExpression
   = Identifier ColumnInternalRefList? i"as" Subquery
@@ -818,7 +818,7 @@ CommonTableExpression
 GroupByClause
   = i"group" i"by" GroupList OlapOption?
   | i"group" i"by" (i"rollup" | i"cube") "(" GroupList ")"
-  | i"group" i"by" i"grouping" i"sets" "(" GroupingSet ("," GroupingSet)* ")"
+  | i"group" i"by" i"grouping" i"sets" "(" { GroupingSet "," }+ ")"
 
 // grouping_set_list: '(' group_list ')' or the empty set '(' ')'.
 GroupingSet
@@ -838,10 +838,10 @@ FromClause
   = i"from" (i"dual" | TableReferenceList)
 
 TableReferenceList
-  = TableReference ("," TableReference)*
+  = { TableReference "," }+
 
 TableValueConstructor
-  = i"values" RowValueExplicit ("," RowValueExplicit)*
+  = i"values" { RowValueExplicit "," }+
 
 ExplicitTable
   = i"table" TableRef
@@ -906,7 +906,7 @@ TableFunction
   = i"json_table" "(" Expression "," TextStringLiteral ColumnsClause ")" TableAlias?
 
 ColumnsClause
-  = COLUMNS "(" JtColumn ("," JtColumn)* ")"
+  = COLUMNS "(" { JtColumn "," }+ ")"
 
 JtColumn
   = Identifier i"for" i"ordinality"
@@ -957,7 +957,7 @@ IndexHintClause
   | i"for" i"group" i"by"
 
 IndexList
-  = IndexListElement ("," IndexListElement)*
+  = { IndexListElement "," }+
 
 IndexListElement
   = Identifier
@@ -982,7 +982,7 @@ SavepointStatement
   | i"release" i"savepoint" Identifier
 
 LockStatement
-  = i"lock" (i"tables" | i"table") LockItem ("," LockItem)*
+  = i"lock" (i"tables" | i"table") { LockItem "," }+
   | i"lock" i"instance" i"for" i"backup"
   | i"unlock" (i"tables" | i"table" | i"instance")
 
@@ -1010,7 +1010,7 @@ Xid
 ReplicationStatement
   = i"purge" PurgeOptions
   | ChangeSource
-  | i"reset" ResetOption ("," ResetOption)*
+  | i"reset" { ResetOption "," }+
   | i"reset" i"persist" IfExistsIdentifier?
   | StartReplicaStatement
   | StopReplicaStatement
@@ -1032,7 +1032,7 @@ ChangeSource
   = i"change" i"replication" i"source" i"to" SourceDefinitions Channel?
 
 SourceDefinitions
-  = SourceDefinition ("," SourceDefinition)*
+  = { SourceDefinition "," }+
 
 SourceDefinition
   = i"source_host" "=" TextStringNoLinebreak
@@ -1096,10 +1096,10 @@ SourceFileDef
   | i"relay_log_pos" "=" UlongNumber
 
 ServerIdList
-  = "(" (UlongNumber ("," UlongNumber)*)? ")"
+  = "(" { UlongNumber "," }* ")"
 
 ChangeReplication
-  = i"change" i"replication" i"filter" FilterDefinition ("," FilterDefinition)* Channel?
+  = i"change" i"replication" i"filter" { FilterDefinition "," }+ Channel?
 
 FilterDefinition
   = i"replicate_do_db" "=" "(" FilterDbList? ")"
@@ -1111,19 +1111,19 @@ FilterDefinition
   | i"replicate_rewrite_db" "=" "(" FilterDbPairList? ")"
 
 FilterDbList
-  = SchemaRef ("," SchemaRef)*
+  = { SchemaRef "," }+
 
 FilterTableList
-  = FilterTableRef ("," FilterTableRef)*
+  = { FilterTableRef "," }+
 
 FilterStringList
-  = FilterWildDbTableString ("," FilterWildDbTableString)*
+  = { FilterWildDbTableString "," }+
 
 FilterWildDbTableString
   = TextStringNoLinebreak
 
 FilterDbPairList
-  = SchemaIdentifierPair ("," SchemaIdentifierPair)*
+  = { SchemaIdentifierPair "," }+
 
 StartReplicaStatement
   = i"start" i"replica" ReplicaThreadOptions? (i"until" ReplicaUntil)? UserOption? PasswordOption? DefaultAuthOption? PluginDirOption? Channel?
@@ -1132,7 +1132,7 @@ StopReplicaStatement
   = i"stop" i"replica" ReplicaThreadOptions? Channel?
 
 ReplicaUntil
-  = SourceFileDef ("," SourceFileDef)*
+  = { SourceFileDef "," }+
   | (i"sql_before_gtids" | i"sql_after_gtids") "=" TextString ("," SourceFileDef)*
   | i"sql_after_mts_gaps" ("," SourceFileDef)*
 
@@ -1149,14 +1149,14 @@ PluginDirOption
   = i"plugin_dir" "=" TextString
 
 ReplicaThreadOptions
-  = ReplicaThreadOption ("," ReplicaThreadOption)*
+  = { ReplicaThreadOption "," }+
 
 ReplicaThreadOption
   = i"sql_thread"
   | RELAY_THREAD
 
 GroupReplicationStartOptions
-  = GroupReplicationStartOption ("," GroupReplicationStartOption)*
+  = { GroupReplicationStartOption "," }+
 
 GroupReplicationStartOption
   = GroupReplicationUser
@@ -1185,7 +1185,7 @@ ExecuteStatement
   = i"execute" Identifier (i"using" ExecuteVarList)?
 
 ExecuteVarList
-  = UserVariable ("," UserVariable)*
+  = { UserVariable "," }+
 
 CloneStatement
   = i"clone" i"local" i"data" i"directory" Equal? TextStringLiteral
@@ -1223,7 +1223,7 @@ AlterUserStatement
   | i"alter" i"user" IfExists? User UserRegistration
 
 AlterUserList
-  = AlterUser ("," AlterUser)*
+  = { AlterUser "," }+
 
 AlterUser
   = User IdentifiedByPassword (i"replace" TextStringLiteral)? RetainCurrentPassword?
@@ -1295,7 +1295,7 @@ WithRoles
   | i"with" i"role" i"default"
 
 RenameUserStatement
-  = i"rename" i"user" User i"to" User ("," User i"to" User)*
+  = i"rename" i"user" { (User i"to" User) "," }+
 
 RevokeStatement
   = i"revoke" IfExists? RoleOrPrivilegesList i"from" UserList IgnoreUnknownUser?
@@ -1311,7 +1311,7 @@ AclType
   | i"library"
 
 RoleOrPrivilegesList
-  = RoleOrPrivilege ("," RoleOrPrivilege)*
+  = { RoleOrPrivilege "," }+
 
 // MySQL 9.7.4 sql_yacc.yy:17291: the privilege is REPLICATION SLAVE; REPLICA
 // is not a synonym here.
@@ -1330,7 +1330,7 @@ RoleOrPrivilege
   | (i"create" | i"drop") i"role"
 
 RequireList
-  = RequireListElement (i"and"? RequireListElement)*
+  = { RequireListElement i"and"? }+
 
 RequireListElement
   = i"cipher" TextString
@@ -1347,7 +1347,7 @@ SetRoleStatement
   | i"set" i"role" i"all" (i"except" RoleList)?
 
 RoleList
-  = Role ("," Role)*
+  = { Role "," }+
 
 Role
   = RoleIdentifierOrText UserVariable?
@@ -1384,7 +1384,7 @@ RepairType
 
 UninstallStatement
   = i"uninstall" i"plugin" PluginRef
-  | i"uninstall" i"component" ComponentRef ("," ComponentRef)*
+  | i"uninstall" i"component" { ComponentRef "," }+
 
 InstallStatement
   = i"install" i"plugin" Identifier i"soname" TextStringLiteral
@@ -1402,7 +1402,7 @@ InstallSetValue
   = InstallOptionType? InstallLvalueVariable Equal InstallSetRvalue
 
 InstallSetValueList
-  = i"set" InstallSetValue ("," InstallSetValue)*
+  = i"set" { InstallSetValue "," }+
 
 SetStatement
   = i"set" StartOptionValueList
@@ -1609,7 +1609,7 @@ InDb
   = FromOrIn Identifier
 
 ProfileDefinitions
-  = ProfileDefinition ("," ProfileDefinition)*
+  = { ProfileDefinition "," }+
 
 ProfileDefinition
   = i"block" i"io"
@@ -1620,7 +1620,7 @@ ProfileDefinition
 OtherAdministrativeStatement
   = i"binlog" TextLiteral
   | i"cache" i"index" KeyCacheListOrParts i"in" (Identifier | i"default")
-  | i"flush" NoWriteToBinLog? (FlushTables | FlushOption ("," FlushOption)*)
+  | i"flush" NoWriteToBinLog? (FlushTables | { FlushOption "," }+)
   | i"kill" (i"connection" | i"query")? Expression
   | i"load" i"index" INTO i"cache" PreloadTail
   | i"shutdown"
@@ -1630,7 +1630,7 @@ KeyCacheListOrParts
   | AssignToKeycachePartition
 
 KeyCacheList
-  = AssignToKeycache ("," AssignToKeycache)*
+  = { AssignToKeycache "," }+
 
 AssignToKeycache
   = TableRef CacheKeyList?
@@ -1646,7 +1646,7 @@ KeyUsageElement
   | i"primary"
 
 KeyUsageList
-  = KeyUsageElement ("," KeyUsageElement)*
+  = { KeyUsageElement "," }+
 
 FlushOption
   = (i"privileges" | i"status" | i"user_resources")
@@ -1673,7 +1673,7 @@ PreloadTail
   | PreloadList
 
 PreloadList
-  = PreloadKeys ("," PreloadKeys)*
+  = { PreloadKeys "," }+
 
 PreloadKeys
   = TableRef CacheKeyList? (i"ignore" i"leaves")?
@@ -1691,7 +1691,7 @@ CreateResourceGroup
   = i"create" i"resource" i"group" Identifier i"type" Equal? (i"user" | i"system") ResourceGroupVcpuList? ResourceGroupPriority? ResourceGroupEnableDisable?
 
 ResourceGroupVcpuList
-  = i"vcpu" Equal? VcpuNumOrRange (","? VcpuNumOrRange)*
+  = i"vcpu" Equal? { VcpuNumOrRange ","? }+
 
 VcpuNumOrRange
   = IntegerLiteral ("-" IntegerLiteral)?
@@ -1710,7 +1710,7 @@ SetResourceGroup
   = i"set" i"resource" i"group" Identifier (i"for" ThreadIdList)?
 
 ThreadIdList
-  = RealUlongNumber (","? RealUlongNumber)*
+  = { RealUlongNumber ","? }+
 
 DropResourceGroup
   = i"drop" i"resource" i"group" ResourceGroupRef i"force"?
@@ -1822,7 +1822,7 @@ IdentListArg
   | "(" IdentList ")"
 
 IdentList
-  = SimpleIdentifier ("," SimpleIdentifier)*
+  = { SimpleIdentifier "," }+
 
 FulltextOptions
   = i"in" i"boolean" i"mode"
@@ -1865,7 +1865,7 @@ RuntimeFunctionCall
   | SubstringFunction
   | i"sysdate(" FractionalPrecision? ")"
   | (i"timestampadd" | i"timestampdiff") "(" IntervalTimeStamp "," Expression "," Expression ")"
-  | i"json_duality_object(" JdvTableTags? JdvNameValue ("," JdvNameValue)* ")"
+  | i"json_duality_object(" JdvTableTags? { JdvNameValue "," }+ ")"
   | i"utc_date" Parentheses?
   | i"utc_time" TimeFunctionParameters?
   | i"utc_timestamp" TimeFunctionParameters?
@@ -1928,7 +1928,7 @@ SubstringArguments
   | i"from" Expression (i"for" Expression)?
 
 UdfExprList
-  = UdfExpr ("," UdfExpr)*
+  = { UdfExpr "," }+
 
 UdfExpr
   = Expression SelectAlias?
@@ -1959,7 +1959,7 @@ CastType
   | (i"point" | i"linestring" | i"polygon" | i"multipoint" | i"multilinestring" | i"multipolygon" | GEOMETRYCOLLECTION)
 
 ExprList
-  = Expression ("," Expression)*
+  = { Expression "," }+
 
 Charset
   = CHAR i"set"
@@ -1993,7 +1993,7 @@ JsonConstructorNullClause
   = (i"null" | i"absent") i"on" i"null"
 
 JdvTableTags
-  = i"with" "(" JdvTableTag ("," JdvTableTag)* ")"
+  = i"with" "(" { JdvTableTag "," }+ ")"
   | i"with" JdvTableTag
 
 JdvTableTag
@@ -2006,13 +2006,13 @@ SimpleExprWithParentheses
   = "(" SimpleExpression ")"
 
 OrderList
-  = OrderExpression ("," OrderExpression)*
+  = { OrderExpression "," }+
 
 OrderExpression
   = Expression Direction?
 
 GroupList
-  = GroupingExpression ("," GroupingExpression)*
+  = { GroupingExpression "," }+
 
 GroupingExpression
   = Expression
@@ -2108,7 +2108,7 @@ Sqlstate
   = i"sqlstate" i"value"? TextLiteral
 
 HandlerDeclaration
-  = i"declare" (i"continue" | i"exit") i"handler" i"for" HandlerCondition ("," HandlerCondition)* CompoundStatement
+  = i"declare" (i"continue" | i"exit") i"handler" i"for" { HandlerCondition "," }+ CompoundStatement
 
 HandlerCondition
   = SpCondition
@@ -2130,8 +2130,8 @@ GetDiagnosticsStatement
   = i"get" (i"current" | i"stacked")? i"diagnostics" DiagnosticsInformation
 
 DiagnosticsInformation
-  = StatementInformationItem ("," StatementInformationItem)*
-  | i"condition" SignalAllowedExpr ConditionInformationItem ("," ConditionInformationItem)*
+  = { StatementInformationItem "," }+
+  | i"condition" SignalAllowedExpr { ConditionInformationItem "," }+
 
 SignalAllowedExpr
   = Literal
@@ -2159,10 +2159,10 @@ SignalInformationItemName
   | i"mysql_errno"
 
 SignalStatement
-  = i"signal" (Identifier | Sqlstate) (i"set" SignalInformationItem ("," SignalInformationItem)*)?
+  = i"signal" (Identifier | Sqlstate) (i"set" { SignalInformationItem "," }+)?
 
 ResignalStatement
-  = i"resignal" ((Identifier | Sqlstate))? (i"set" SignalInformationItem ("," SignalInformationItem)*)?
+  = i"resignal" ((Identifier | Sqlstate))? (i"set" { SignalInformationItem "," }+)?
 
 SignalInformationItem
   = SignalInformationItemName "=" SignalAllowedExpr
@@ -2260,13 +2260,13 @@ DeleteOption
   | i"no" i"action"
 
 KeyList
-  = "(" KeyPart ("," KeyPart)* ")"
+  = "(" { KeyPart "," }+ ")"
 
 KeyPart
   = Identifier FieldLength? Direction?
 
 KeyListWithExpression
-  = "(" KeyPartOrExpression ("," KeyPartOrExpression)* ")"
+  = "(" { KeyPartOrExpression "," }+ ")"
 
 KeyPartOrExpression
   = KeyPart
@@ -2382,7 +2382,7 @@ CollationName
   | i"binary"
 
 CreateTableOptions
-  = CreateTableOption (","? CreateTableOption)*
+  = { CreateTableOption ","? }+
 
 CreateTableOptionsEtc
   = CreateTableOptions CreatePartitioningEtc?
@@ -2428,7 +2428,7 @@ CreateTableOption
   | TsOptionAutoextendSize
   | (i"allow_missing_files" | i"auto_refresh" | i"strict_load" | i"verify_key_constraints") Equal? TernaryOption
   | i"auto_refresh_source" Equal? (i"none" | TextStringLiteral)
-  | i"files" Equal? "(" FileAttribute+ ("," FileAttribute+)* ")"
+  | i"files" Equal? "(" { FileAttribute+ "," }+ ")"
   | i"file_format" Equal? "(" OutfileFileInfo* FieldsClause? LinesClause? IgnoreLines? ")"
 
 FileAttribute
@@ -2477,14 +2477,14 @@ PartitionKeyAlgorithm
   = i"algorithm" "=" RealUlongNumber
 
 PartitionDefinitions
-  = "(" PartitionDefinition ("," PartitionDefinition)* ")"
+  = "(" { PartitionDefinition "," }+ ")"
 
 PartitionDefinition
-  = i"partition" Identifier PartitionValues? PartitionOption* ("(" SubpartitionDefinition ("," SubpartitionDefinition)* ")")?
+  = i"partition" Identifier PartitionValues? PartitionOption* ("(" { SubpartitionDefinition "," }+ ")")?
 
 PartitionValuesIn
   = PartitionValueItemListParen
-  | "(" PartitionValueItemListParen ("," PartitionValueItemListParen)* ")"
+  | "(" { PartitionValueItemListParen "," }+ ")"
 
 PartitionOption
   = i"tablespace" "="? Identifier
@@ -2498,7 +2498,7 @@ SubpartitionDefinition
   = i"subpartition" TextOrIdentifier PartitionOption*
 
 PartitionValueItemListParen
-  = "(" PartitionValueItem ("," PartitionValueItem)* ")"
+  = "(" { PartitionValueItem "," }+ ")"
 
 PartitionValueItem
   = BitExpression
@@ -2535,10 +2535,10 @@ SchemaIdentifierPair
   = "(" SchemaRef "," SchemaRef ")"
 
 ViewRefList
-  = ViewRef ("," ViewRef)*
+  = { ViewRef "," }+
 
 UpdateList
-  = UpdateElement ("," UpdateElement)*
+  = { UpdateElement "," }+
 
 UpdateElement
   = ColumnRef "=" (Expression | i"default")
@@ -2574,10 +2574,10 @@ LineTerm
   = (i"terminated" | i"starting") i"by" TextString
 
 UserList
-  = User ("," User)*
+  = { User "," }+
 
 CreateUserList
-  = CreateUser ("," CreateUser)*
+  = { CreateUser "," }+
 
 // MySQL 9.7.4 sql_yacc.yy:17644: opt_initial_auth is nonempty despite its name.
 // Plugin-only authentication remains covered by the first alternative.
@@ -2663,7 +2663,7 @@ ColumnInternalRef
   = Identifier
 
 ColumnInternalRefList
-  = "(" ColumnInternalRef ("," ColumnInternalRef)* ")"
+  = "(" { ColumnInternalRef "," }+ ")"
 
 ColumnRef
   = FieldIdentifier
@@ -2747,10 +2747,10 @@ TableRef
   = QualifiedIdentifier
 
 TableRefList
-  = TableRef ("," TableRef)*
+  = { TableRef "," }+
 
 TableAliasRefList
-  = TableRefWithWildcard ("," TableRefWithWildcard)*
+  = { TableRefWithWildcard "," }+
 
 ParameterName
   = Identifier
@@ -2789,7 +2789,7 @@ Identifier
   | BacktickIdentifier
 
 IdentifierList
-  = Identifier ("," Identifier)*
+  = { Identifier "," }+
 
 IdentifierListWithParentheses
   = "(" IdentifierList ")"
@@ -2835,7 +2835,7 @@ Literal
   | CharsetIntroducer? (HexLiteral | BinaryLiteral)
 
 StringList
-  = "(" TextString ("," TextString)* ")"
+  = "(" { TextString "," }+ ")"
 
 TextStringLiteral
   = SingleQuotedText
@@ -2854,7 +2854,7 @@ TextStringNoLinebreak
   = TextStringLiteral
 
 TextStringLiteralList
-  = TextStringLiteral ("," TextStringLiteral)*
+  = { TextStringLiteral "," }+
 
 NumLiteral
   = Int64Literal
@@ -2918,7 +2918,7 @@ FinalQuery
   | BeginWork
 
 FlushTableList
-  = QualifiedIdentifier ("," QualifiedIdentifier)*
+  = { QualifiedIdentifier "," }+
 
 EventStatus
   = i"enable"
@@ -3213,7 +3213,7 @@ FieldOrVariable
   | UserVariable
 
 FieldOrVariableList
-  = FieldOrVariable ("," FieldOrVariable)*
+  = { FieldOrVariable "," }+
 
 // MySQL rvalue_system_variable rejects GLOBAL/LOCAL/SESSION as the first
 // component of a two-part name, including decoded quoted spellings. The same
@@ -3550,7 +3550,7 @@ TransactionChain
 // snapshots and repeated occurrences of the selected mode remain valid.
 // This is a parse-time language restriction, not an ambiguity preference.
 StartTransactionOptions
-  = StartTransactionSnapshot ("," StartTransactionSnapshot)* #Snapshots
+  = { StartTransactionSnapshot "," }+ #Snapshots
   | (StartTransactionSnapshot ",")* i"read" i"only" ("," StartTransactionOptionList!ReadWrite)* #ReadOnly
   | (StartTransactionSnapshot ",")* i"read" i"write" ("," StartTransactionOptionList!ReadOnly)* #ReadWrite
 

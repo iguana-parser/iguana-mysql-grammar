@@ -7,55 +7,58 @@
             i"create"
             i"user"
             (CreateUserList
-              (CreateUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))
-                    (UserVariable
-                      "@"
-                      (TextStringLiteral SingleQuotedText))))
-                (Identification
-                  (IdentifiedByPassword
-                    i"identified"
-                    i"by"
-                    (TextStringLiteral SingleQuotedText)))))
-            CreateUserTail)))
-      ";")
-    (Query
-      (SimpleStatement
-        (AccountManagementStatement
-          (AlterUserStatement
-            i"alter"
-            i"user"
-            (AlterUserList
-              (AlterUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))
-                    (UserVariable
-                      "@"
-                      (TextStringLiteral SingleQuotedText))))
-                (IdentifiedByRandomPassword i"identified" i"by" i"random" i"password")
-                (RetainCurrentPassword i"retain" i"current" i"password")))
-            CreateUserTail)))
-      ";")
-    (Query
-      (SimpleStatement
-        (AccountManagementStatement
-          (AlterUserStatement
-            i"alter"
-            i"user"
-            (AlterUserList
-              (AlterUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))
-                    (UserVariable
-                      "@"
+              ({CreateUser ","}+
+                (CreateUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))
+                      (UserVariable
+                        "@"
+                        (TextStringLiteral SingleQuotedText))))
+                  (Identification
+                    (IdentifiedByPassword
+                      i"identified"
+                      i"by"
                       (TextStringLiteral SingleQuotedText))))))
+            CreateUserTail)))
+      ";")
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (AlterUserStatement
+            i"alter"
+            i"user"
+            (AlterUserList
+              ({AlterUser ","}+
+                (AlterUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))
+                      (UserVariable
+                        "@"
+                        (TextStringLiteral SingleQuotedText))))
+                  (IdentifiedByRandomPassword i"identified" i"by" i"random" i"password")
+                  (RetainCurrentPassword i"retain" i"current" i"password"))))
+            CreateUserTail)))
+      ";")
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (AlterUserStatement
+            i"alter"
+            i"user"
+            (AlterUserList
+              ({AlterUser ","}+
+                (AlterUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))
+                      (UserVariable
+                        "@"
+                        (TextStringLiteral SingleQuotedText)))))))
             (CreateUserTail
               (AccountLockPasswordExpireOptions*
                 (AccountLockPasswordExpireOptions i"account" i"lock"))))))
@@ -66,21 +69,22 @@
           (RenameUserStatement
             i"rename"
             i"user"
-            (User
-              (UserIdentifierOrText
-                (TextOrIdentifier
-                  (TextStringLiteral SingleQuotedText))
-                (UserVariable
-                  "@"
-                  (TextStringLiteral SingleQuotedText))))
-            i"to"
-            (User
-              (UserIdentifierOrText
-                (TextOrIdentifier
-                  (TextStringLiteral SingleQuotedText))
-                (UserVariable
-                  "@"
-                  (TextStringLiteral SingleQuotedText)))))))
+            ({(User i"to" User) ","}+
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (TextStringLiteral SingleQuotedText))
+                  (UserVariable
+                    "@"
+                    (TextStringLiteral SingleQuotedText))))
+              i"to"
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (TextStringLiteral SingleQuotedText))
+                  (UserVariable
+                    "@"
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")
     (Query
       (SimpleStatement
@@ -108,11 +112,12 @@
             i"user"
             (IfExists i"if" i"exists")
             (UserList
-              (User
-                (UserIdentifierOrText
-                  (TextOrIdentifier
-                    (TextStringLiteral SingleQuotedText))
-                  (UserVariable
-                    "@"
-                    (TextStringLiteral SingleQuotedText))))))))
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))
+                    (UserVariable
+                      "@"
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")))

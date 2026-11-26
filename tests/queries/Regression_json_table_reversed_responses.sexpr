@@ -12,38 +12,40 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (TableFunction
-                            i"json_table"
-                            "("
-                            (Expression
-                              (Literal
-                                (TextLiteral
-                                  (TextLiteralHead
-                                    (TextStringLiteral SingleQuotedText)))))
-                            ","
-                            (TextStringLiteral SingleQuotedText)
-                            (ColumnsClause
-                              COLUMNS
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (TableFunction
+                              i"json_table"
                               "("
-                              (JtColumn
-                                (Identifier IdentifierContextGuard IdentifierWordToken)
-                                (DataType INT)
-                                i"path"
-                                (TextStringLiteral SingleQuotedText)
-                                (OnEmptyOrErrorJsonTable
-                                  (OnError
-                                    (JsonOnResponse i"null")
-                                    i"on"
-                                    i"error")
-                                  (OnEmpty
-                                    (JsonOnResponse i"null")
-                                    i"on"
-                                    i"empty")))
-                              ")")
-                            ")"
-                            (TableAlias
-                              i"as"
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                              (Expression
+                                (Literal
+                                  (TextLiteral
+                                    (TextLiteralHead
+                                      (TextStringLiteral SingleQuotedText)))))
+                              ","
+                              (TextStringLiteral SingleQuotedText)
+                              (ColumnsClause
+                                COLUMNS
+                                "("
+                                ({JtColumn ","}+
+                                  (JtColumn
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                                    (DataType INT)
+                                    i"path"
+                                    (TextStringLiteral SingleQuotedText)
+                                    (OnEmptyOrErrorJsonTable
+                                      (OnError
+                                        (JsonOnResponse i"null")
+                                        i"on"
+                                        i"error")
+                                      (OnEmpty
+                                        (JsonOnResponse i"null")
+                                        i"on"
+                                        i"empty"))))
+                                ")")
+                              ")"
+                              (TableAlias
+                                i"as"
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
       ";")))

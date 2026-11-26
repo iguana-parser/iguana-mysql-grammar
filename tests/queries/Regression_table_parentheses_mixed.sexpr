@@ -12,44 +12,24 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (JoinedTableParens
-                            "("
-                            (TableReference
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (JoinedTableParens
+                              "("
                               (TableReference
-                                (TableFactor
-                                  (TableReferenceListParens
-                                    "("
-                                    (TableReferenceList
-                                      (TableReference
-                                        (TableFactor
-                                          (SingleTable
-                                            (TableRef
-                                              (QualifiedIdentifier
-                                                (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                                    ","
-                                    (TableReference
-                                      (TableFactor
-                                        (SingleTable
-                                          (TableRef
-                                            (QualifiedIdentifier
-                                              (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                    ")")))
-                              (InnerJoinType i"join")
-                              (TableReference
-                                (TableFactor
-                                  (TableReferenceListParens
-                                    "("
+                                (TableReference
+                                  (TableFactor
                                     (TableReferenceListParens
                                       "("
                                       (TableReferenceList
-                                        (TableReference
-                                          (TableFactor
-                                            (SingleTable
-                                              (TableRef
-                                                (QualifiedIdentifier
-                                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                        ({TableReference ","}+
+                                          (TableReference
+                                            (TableFactor
+                                              (SingleTable
+                                                (TableRef
+                                                  (QualifiedIdentifier
+                                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                                       ","
                                       (TableReference
                                         (TableFactor
@@ -57,23 +37,46 @@
                                             (TableRef
                                               (QualifiedIdentifier
                                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                      ")")
-                                    ")")))
-                              (JoinSpecification
-                                i"on"
-                                (Expression
-                                  (BooleanPrimary
-                                    (Expression
-                                      (ExpressionColumnRef
-                                        (QualifiedPair
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)
-                                          (DotIdentifier DotWordIdentifier)))))
-                                  (CompOp "=")
-                                  (Predicate
-                                    (Expression
-                                      (ExpressionColumnRef
-                                        (QualifiedPair
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)
-                                          (DotIdentifier DotWordIdentifier))))))))
-                            ")")))))))))))
+                                      ")")))
+                                (InnerJoinType i"join")
+                                (TableReference
+                                  (TableFactor
+                                    (TableReferenceListParens
+                                      "("
+                                      (TableReferenceListParens
+                                        "("
+                                        (TableReferenceList
+                                          ({TableReference ","}+
+                                            (TableReference
+                                              (TableFactor
+                                                (SingleTable
+                                                  (TableRef
+                                                    (QualifiedIdentifier
+                                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                        ","
+                                        (TableReference
+                                          (TableFactor
+                                            (SingleTable
+                                              (TableRef
+                                                (QualifiedIdentifier
+                                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                        ")")
+                                      ")")))
+                                (JoinSpecification
+                                  i"on"
+                                  (Expression
+                                    (BooleanPrimary
+                                      (Expression
+                                        (ExpressionColumnRef
+                                          (QualifiedPair
+                                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                                            (DotIdentifier DotWordIdentifier)))))
+                                    (CompOp "=")
+                                    (Predicate
+                                      (Expression
+                                        (ExpressionColumnRef
+                                          (QualifiedPair
+                                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                                            (DotIdentifier DotWordIdentifier))))))))
+                              ")"))))))))))))
       ";")))

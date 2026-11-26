@@ -13,10 +13,11 @@
               (InsertValues
                 i"values"
                 (ValueList
-                  "("
-                  (Values
-                    (Expression
-                      (Literal
-                        (NullLiteral i"null"))))
-                  ")"))))))
+                  ({("(" Values? ")") ","}+
+                    "("
+                    (Values
+                      (Expression
+                        (Literal
+                          (NullLiteral i"null"))))
+                    ")")))))))
       ";")))

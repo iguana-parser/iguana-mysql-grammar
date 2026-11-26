@@ -17,12 +17,13 @@
                               (UnquotedIdentifier IdentifierContextGuard UnquotedIdentifierWordToken)))
                           "("
                           (UdfExprList
-                            (UdfExpr
-                              (Expression
-                                (Literal
-                                  (TextLiteral
-                                    (TextLiteralHead
-                                      CharsetIntroducer
-                                      (TextStringLiteral SingleQuotedText)))))))
+                            ({UdfExpr ","}+
+                              (UdfExpr
+                                (Expression
+                                  (Literal
+                                    (TextLiteral
+                                      (TextLiteralHead
+                                        CharsetIntroducer
+                                        (TextStringLiteral SingleQuotedText))))))))
                           ")"))))))))))
       ";")))

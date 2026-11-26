@@ -18,7 +18,8 @@
             (Identifier IdentifierContextGuard IdentifierWordToken)
             i"using"
             (ExecuteVarList
-              (UserVariable AtTextSuffix)))))
+              ({UserVariable ","}+
+                (UserVariable AtTextSuffix))))))
       ";")
     (Query
       (SimpleStatement

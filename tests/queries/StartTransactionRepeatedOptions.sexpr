@@ -7,8 +7,8 @@
             i"start"
             i"transaction"
             (StartTransactionOptions
-              (StartTransactionSnapshot i"with" i"consistent" i"snapshot")
-              (("," StartTransactionSnapshot)*
+              ({StartTransactionSnapshot ","}+
+                (StartTransactionSnapshot i"with" i"consistent" i"snapshot")
                 ","
                 (StartTransactionSnapshot i"with" i"consistent" i"snapshot"))))))
       ";")

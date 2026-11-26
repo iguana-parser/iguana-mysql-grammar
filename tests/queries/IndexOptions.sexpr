@@ -18,9 +18,10 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (KeyListWithExpression
                 "("
-                (KeyPartOrExpression
-                  (KeyPart
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                ({KeyPartOrExpression ","}+
+                  (KeyPartOrExpression
+                    (KeyPart
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
                 ")"))
             (IndexOption*
               (IndexOption
@@ -75,9 +76,10 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (KeyListWithExpression
                 "("
-                (KeyPartOrExpression
-                  (KeyPart
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                ({KeyPartOrExpression ","}+
+                  (KeyPartOrExpression
+                    (KeyPart
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
                 ")"))
             (FulltextIndexOption*
               (FulltextIndexOption
@@ -101,9 +103,10 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (KeyListWithExpression
                 "("
-                (KeyPartOrExpression
-                  (KeyPart
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                ({KeyPartOrExpression ","}+
+                  (KeyPartOrExpression
+                    (KeyPart
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
                 ")"))
             (SpatialIndexOption*
               (SpatialIndexOption

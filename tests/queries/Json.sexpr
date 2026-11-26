@@ -43,12 +43,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -88,12 +89,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -107,43 +109,44 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (TableFunction
-                            i"json_table"
-                            "("
-                            (Expression
-                              (Literal
-                                (TextLiteral
-                                  (TextLiteralHead
-                                    (TextStringLiteral SingleQuotedText)))))
-                            ","
-                            (TextStringLiteral SingleQuotedText)
-                            (ColumnsClause
-                              COLUMNS
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (TableFunction
+                              i"json_table"
                               "("
-                              (JtColumn
-                                (Identifier IdentifierContextGuard IdentifierWordToken)
-                                i"for"
-                                i"ordinality")
-                              (("," JtColumn)*
-                                ","
-                                (JtColumn
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                                  (DataType INT)
-                                  i"path"
-                                  (TextStringLiteral SingleQuotedText)
-                                  (OnEmptyOrErrorJsonTable
-                                    (OnEmptyOrError
-                                      (OnEmpty
-                                        (JsonOnResponse i"null")
-                                        i"on"
-                                        i"empty")))))
-                              ")")
-                            ")"
-                            (TableAlias
-                              i"as"
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                              (Expression
+                                (Literal
+                                  (TextLiteral
+                                    (TextLiteralHead
+                                      (TextStringLiteral SingleQuotedText)))))
+                              ","
+                              (TextStringLiteral SingleQuotedText)
+                              (ColumnsClause
+                                COLUMNS
+                                "("
+                                ({JtColumn ","}+
+                                  (JtColumn
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                                    i"for"
+                                    i"ordinality")
+                                  ","
+                                  (JtColumn
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                                    (DataType INT)
+                                    i"path"
+                                    (TextStringLiteral SingleQuotedText)
+                                    (OnEmptyOrErrorJsonTable
+                                      (OnEmptyOrError
+                                        (OnEmpty
+                                          (JsonOnResponse i"null")
+                                          i"on"
+                                          i"empty")))))
+                                ")")
+                              ")"
+                              (TableAlias
+                                i"as"
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -156,13 +159,13 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
             (TableElementList
-              (TableElement
-                (ColumnDefinition
-                  (ColumnName
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  (FieldDefinition
-                    (DataType i"json"))))
-              (("," TableElement)*
+              ({TableElement ","}+
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType i"json"))))
                 ","
                 (TableElement
                   (ColumnDefinition

@@ -6,7 +6,8 @@
           (RevokeStatement
             i"revoke"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege i"select"))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege i"select")))
             i"on"
             (GrantIdentifier
               (QualifiedPair
@@ -14,8 +15,9 @@
                 (DotIdentifier DotWordIdentifier)))
             i"from"
             (UserList
-              (User
-                (UserIdentifierOrText
-                  (TextOrIdentifier
-                    (TextStringLiteral SingleQuotedText))))))))
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")))

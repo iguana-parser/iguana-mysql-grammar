@@ -27,10 +27,11 @@
                                   i"order"
                                   i"by"
                                   (OrderList
-                                    (OrderExpression
-                                      (Expression
-                                        (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                    ({OrderExpression ","}+
+                                      (OrderExpression
+                                        (Expression
+                                          (ExpressionColumnRef
+                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                                 (WindowFrameClause
                                   (WindowFrameUnits i"rows")
                                   (WindowFrameExtent
@@ -46,12 +47,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -80,10 +82,11 @@
                                   i"order"
                                   i"by"
                                   (OrderList
-                                    (OrderExpression
-                                      (Expression
-                                        (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                    ({OrderExpression ","}+
+                                      (OrderExpression
+                                        (Expression
+                                          (ExpressionColumnRef
+                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                                 (WindowFrameClause
                                   (WindowFrameUnits i"rows")
                                   (WindowFrameExtent
@@ -95,12 +98,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -129,10 +133,11 @@
                                   i"order"
                                   i"by"
                                   (OrderList
-                                    (OrderExpression
-                                      (Expression
-                                        (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                    ({OrderExpression ","}+
+                                      (OrderExpression
+                                        (Expression
+                                          (ExpressionColumnRef
+                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                                 (WindowFrameClause
                                   (WindowFrameUnits i"range")
                                   (WindowFrameExtent
@@ -142,12 +147,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -176,10 +182,11 @@
                                   i"order"
                                   i"by"
                                   (OrderList
-                                    (OrderExpression
-                                      (Expression
-                                        (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                    ({OrderExpression ","}+
+                                      (OrderExpression
+                                        (Expression
+                                          (ExpressionColumnRef
+                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                                 (WindowFrameClause
                                   (WindowFrameUnits i"groups")
                                   (WindowFrameExtent
@@ -198,10 +205,11 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

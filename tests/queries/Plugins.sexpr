@@ -23,13 +23,15 @@
           i"install"
           i"component"
           (TextStringLiteralList
-            (TextStringLiteral SingleQuotedText))))
+            ({TextStringLiteral ","}+
+              (TextStringLiteral SingleQuotedText)))))
       ";")
     (Query
       (SimpleStatement
         (UninstallStatement
           i"uninstall"
           i"component"
-          (ComponentRef
-            (TextStringLiteral SingleQuotedText))))
+          ({ComponentRef ","}+
+            (ComponentRef
+              (TextStringLiteral SingleQuotedText)))))
       ";")))

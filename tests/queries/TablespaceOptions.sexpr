@@ -16,12 +16,12 @@
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText)))))
             (TablespaceOptions
-              (TablespaceOption
-                (TsOptionInitialSize
-                  i"initial_size"
-                  "="
-                  (SizeNumber StorageSizeWord)))
-              ((","? TablespaceOption)*
+              ({TablespaceOption ","?}+
+                (TablespaceOption
+                  (TsOptionInitialSize
+                    i"initial_size"
+                    "="
+                    (SizeNumber StorageSizeWord)))
                 (TablespaceOption
                   (TsOptionAutoextendSize
                     i"autoextend_size"
@@ -84,11 +84,11 @@
                 (TextLiteralHead
                   (TextStringLiteral SingleQuotedText)))
               (AlterTablespaceOptions
-                (AlterTablespaceOption
-                  i"initial_size"
-                  "="
-                  (SizeNumber StorageSizeWord))
-                ((","? AlterTablespaceOption)*
+                ({AlterTablespaceOption ","?}+
+                  (AlterTablespaceOption
+                    i"initial_size"
+                    "="
+                    (SizeNumber StorageSizeWord))
                   ","
                   (AlterTablespaceOption
                     (TsOptionMaxSize
@@ -117,11 +117,12 @@
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (AlterTablespaceAction
               (AlterTablespaceOptions
-                (AlterTablespaceOption
-                  (TsOptionAutoextendSize
-                    i"autoextend_size"
-                    "="
-                    (SizeNumber StorageSizeWord))))))))
+                ({AlterTablespaceOption ","?}+
+                  (AlterTablespaceOption
+                    (TsOptionAutoextendSize
+                      i"autoextend_size"
+                      "="
+                      (SizeNumber StorageSizeWord)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -139,13 +140,14 @@
                 (TextLiteralHead
                   (TextStringLiteral SingleQuotedText))))
             (UndoTableSpaceOptions
-              (UndoTableSpaceOption
-                (TsOptionEngine
-                  i"engine"
-                  "="
-                  (EngineRef
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+              ({UndoTableSpaceOption ","?}+
+                (UndoTableSpaceOption
+                  (TsOptionEngine
+                    i"engine"
+                    "="
+                    (EngineRef
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -159,11 +161,12 @@
             i"set"
             i"inactive"
             (UndoTableSpaceOptions
-              (UndoTableSpaceOption
-                (TsOptionEngine
-                  i"engine"
-                  "="
-                  (EngineRef
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+              ({UndoTableSpaceOption ","?}+
+                (UndoTableSpaceOption
+                  (TsOptionEngine
+                    i"engine"
+                    "="
+                    (EngineRef
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")))

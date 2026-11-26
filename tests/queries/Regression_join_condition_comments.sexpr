@@ -12,14 +12,7 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                        (InnerJoinType i"join")
+                      ({TableReference ","}+
                         (TableReference
                           (TableReference
                             (TableFactor
@@ -29,21 +22,29 @@
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
                           (InnerJoinType i"join")
                           (TableReference
-                            (TableFactor
-                              (SingleTable
-                                (TableRef
-                                  (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (TableReference
+                              (TableFactor
+                                (SingleTable
+                                  (TableRef
+                                    (QualifiedIdentifier
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (InnerJoinType i"join")
+                            (TableReference
+                              (TableFactor
+                                (SingleTable
+                                  (TableRef
+                                    (QualifiedIdentifier
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (JoinSpecification
+                              i"on"
+                              (Expression
+                                (Literal
+                                  (NumLiteral
+                                    (Int64Literal IntegerLiteral))))))
                           (JoinSpecification
                             i"on"
                             (Expression
                               (Literal
                                 (NumLiteral
-                                  (Int64Literal IntegerLiteral))))))
-                        (JoinSpecification
-                          i"on"
-                          (Expression
-                            (Literal
-                              (NumLiteral
-                                (Int64Literal IntegerLiteral))))))))))))))
+                                  (Int64Literal IntegerLiteral)))))))))))))))
       ";")))

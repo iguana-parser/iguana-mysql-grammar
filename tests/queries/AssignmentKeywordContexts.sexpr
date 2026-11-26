@@ -191,19 +191,20 @@
           i"install"
           i"component"
           (TextStringLiteralList
-            (TextStringLiteral SingleQuotedText))
+            ({TextStringLiteral ","}+
+              (TextStringLiteral SingleQuotedText)))
           (InstallSetValueList
             i"set"
-            (InstallSetValue
-              (InstallLvalueVariable
-                (LvalueVariable KeywordQualifiedPair))
-              (Equal "=")
-              (InstallSetRvalue
-                (Expression
-                  (Literal
-                    (NumLiteral
-                      (Int64Literal IntegerLiteral))))))
-            (("," InstallSetValue)*
+            ({InstallSetValue ","}+
+              (InstallSetValue
+                (InstallLvalueVariable
+                  (LvalueVariable KeywordQualifiedPair))
+                (Equal "=")
+                (InstallSetRvalue
+                  (Expression
+                    (Literal
+                      (NumLiteral
+                        (Int64Literal IntegerLiteral))))))
               ","
               (InstallSetValue
                 (InstallLvalueVariable

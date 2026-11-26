@@ -6,32 +6,34 @@
           (QueryExpression
             (WithClause
               i"with"
-              (CommonTableExpression
-                (Identifier IdentifierContextGuard IdentifierWordToken)
-                i"as"
-                (Subquery
-                  "("
-                  (QueryExpressionWithOptLockingClauses
-                    (QueryExpression
-                      (QueryExpressionBody
-                        (QueryPrimary
-                          (QuerySpecification
-                            i"select"
-                            (SelectItemList
-                              (SelectItem
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                            (FromClause
-                              i"from"
-                              (TableReferenceList
-                                (TableReference
-                                  (TableFactor
-                                    (SingleTable
-                                      (TableRef
-                                        (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                  ")")))
+              ({CommonTableExpression ","}+
+                (CommonTableExpression
+                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                  i"as"
+                  (Subquery
+                    "("
+                    (QueryExpressionWithOptLockingClauses
+                      (QueryExpression
+                        (QueryExpressionBody
+                          (QueryPrimary
+                            (QuerySpecification
+                              i"select"
+                              (SelectItemList
+                                (SelectItem
+                                  (Expression
+                                    (ExpressionColumnRef
+                                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                              (FromClause
+                                i"from"
+                                (TableReferenceList
+                                  ({TableReference ","}+
+                                    (TableReference
+                                      (TableFactor
+                                        (SingleTable
+                                          (TableRef
+                                            (QualifiedIdentifier
+                                              (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                    ")"))))
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
@@ -44,10 +46,11 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

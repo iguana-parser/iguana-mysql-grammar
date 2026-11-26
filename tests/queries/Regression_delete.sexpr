@@ -24,9 +24,10 @@
                       (Int64Literal IntegerLiteral))))
                 ","
                 (ExprList
-                  (Expression
-                    (Literal
-                      (NumLiteral
-                        (Int64Literal IntegerLiteral))))))
+                  ({Expression ","}+
+                    (Expression
+                      (Literal
+                        (NumLiteral
+                          (Int64Literal IntegerLiteral)))))))
               ")"))))
       ";")))

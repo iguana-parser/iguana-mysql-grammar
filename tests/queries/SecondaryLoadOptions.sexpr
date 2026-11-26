@@ -17,7 +17,8 @@
                   (IdentifierListWithParentheses
                     "("
                     (IdentifierList
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      ({Identifier ","}+
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
                     ")")))))))
       ";")
     (Query
@@ -49,8 +50,8 @@
                   (IdentifierListWithParentheses
                     "("
                     (IdentifierList
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (("," Identifier)*
+                      ({Identifier ","}+
+                        (Identifier IdentifierContextGuard IdentifierWordToken)
                         ","
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                     ")"))
@@ -95,6 +96,7 @@
                   (IdentifierListWithParentheses
                     "("
                     (IdentifierList
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      ({Identifier ","}+
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
                     ")")))))))
       ";")))

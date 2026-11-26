@@ -16,12 +16,12 @@
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText)))))
             (TablespaceOptions
-              (TablespaceOption
-                (TsOptionInitialSize
-                  i"initial_size"
-                  "="
-                  (SizeNumber StorageSizeWord)))
-              ((","? TablespaceOption)*
+              ({TablespaceOption ","?}+
+                (TablespaceOption
+                  (TsOptionInitialSize
+                    i"initial_size"
+                    "="
+                    (SizeNumber StorageSizeWord)))
                 (TablespaceOption
                   (TsOptionMaxSize
                     i"max_size"

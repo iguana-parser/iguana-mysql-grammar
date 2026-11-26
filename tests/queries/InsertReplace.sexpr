@@ -12,11 +12,11 @@
             (InsertFromConstructor
               "("
               (Fields
-                (InsertIdentifier
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (("," InsertIdentifier)*
+                ({InsertIdentifier ","}+
+                  (InsertIdentifier
+                    (ColumnRef
+                      (FieldIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   ","
                   (InsertIdentifier
                     (ColumnRef
@@ -26,20 +26,20 @@
               (InsertValues
                 i"values"
                 (ValueList
-                  "("
-                  (Values
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral))))
-                    (("," (Expression | i"default"))*
-                      ","
+                  ({("(" Values? ")") ","}+
+                    "("
+                    (Values
                       (Expression
                         (Literal
                           (NumLiteral
-                            (Int64Literal IntegerLiteral))))))
-                  ")"
-                  (("," "(" Values? ")")*
+                            (Int64Literal IntegerLiteral))))
+                      (("," (Expression | i"default"))*
+                        ","
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral))))))
+                    ")"
                     ","
                     "("
                     (Values
@@ -55,17 +55,18 @@
             KEY
             i"update"
             (UpdateList
-              (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                "="
-                (Expression
-                  i"values"
-                  "("
-                  (SimpleIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  ")"))))))
+              ({UpdateElement ","}+
+                (UpdateElement
+                  (ColumnRef
+                    (FieldIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  "="
+                  (Expression
+                    i"values"
+                    "("
+                    (SimpleIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    ")")))))))
       ";")
     (Query
       (SimpleStatement
@@ -78,16 +79,16 @@
           (InsertSource
             i"set"
             (UpdateList
-              (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                "="
-                (Expression
-                  (Literal
-                    (NumLiteral
-                      (Int64Literal IntegerLiteral)))))
-              (("," UpdateElement)*
+              ({UpdateElement ","}+
+                (UpdateElement
+                  (ColumnRef
+                    (FieldIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  "="
+                  (Expression
+                    (Literal
+                      (NumLiteral
+                        (Int64Literal IntegerLiteral)))))
                 ","
                 (UpdateElement
                   (ColumnRef
@@ -111,10 +112,11 @@
             (InsertQueryExpression
               "("
               (Fields
-                (InsertIdentifier
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                ({InsertIdentifier ","}+
+                  (InsertIdentifier
+                    (ColumnRef
+                      (FieldIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
               ")"
               (QueryExpressionWithOptLockingClauses
                 (QueryExpression
@@ -130,12 +132,13 @@
                         (FromClause
                           i"from"
                           (TableReferenceList
-                            (TableReference
-                              (TableFactor
-                                (SingleTable
-                                  (TableRef
-                                    (QualifiedIdentifier
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))
+                            ({TableReference ","}+
+                              (TableReference
+                                (TableFactor
+                                  (SingleTable
+                                    (TableRef
+                                      (QualifiedIdentifier
+                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -149,11 +152,11 @@
             (InsertFromConstructor
               "("
               (Fields
-                (InsertIdentifier
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (("," InsertIdentifier)*
+                ({InsertIdentifier ","}+
+                  (InsertIdentifier
+                    (ColumnRef
+                      (FieldIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   ","
                   (InsertIdentifier
                     (ColumnRef
@@ -163,19 +166,20 @@
               (InsertValues
                 i"values"
                 (ValueList
-                  "("
-                  (Values
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral))))
-                    (("," (Expression | i"default"))*
-                      ","
+                  ({("(" Values? ")") ","}+
+                    "("
+                    (Values
                       (Expression
                         (Literal
                           (NumLiteral
-                            (Int64Literal IntegerLiteral))))))
-                  ")"))))))
+                            (Int64Literal IntegerLiteral))))
+                      (("," (Expression | i"default"))*
+                        ","
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral))))))
+                    ")")))))))
       ";")
     (Query
       (SimpleStatement
@@ -197,10 +201,11 @@
                         (FromClause
                           i"from"
                           (TableReferenceList
-                            (TableReference
-                              (TableFactor
-                                (SingleTable
-                                  (TableRef
-                                    (QualifiedIdentifier
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))
+                            ({TableReference ","}+
+                              (TableReference
+                                (TableFactor
+                                  (SingleTable
+                                    (TableRef
+                                      (QualifiedIdentifier
+                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
       ";")))

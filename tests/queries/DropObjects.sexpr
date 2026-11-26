@@ -8,10 +8,10 @@
             i"table"
             (IfExists i"if" i"exists")
             (TableRefList
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (("," TableRef)*
+              ({TableRef ","}+
+                (TableRef
+                  (QualifiedIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken)))
                 ","
                 (TableRef
                   (QualifiedIdentifier
@@ -25,9 +25,10 @@
             i"view"
             (IfExists i"if" i"exists")
             (ViewRefList
-              (ViewRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+              ({ViewRef ","}+
+                (ViewRef
+                  (QualifiedIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement

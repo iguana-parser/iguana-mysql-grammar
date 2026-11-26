@@ -7,16 +7,17 @@
             i"create"
             i"user"
             (CreateUserList
-              (CreateUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))))
-                (Identification
-                  (IdentifiedByPassword
-                    i"identified"
-                    i"by"
-                    (TextStringLiteral SingleQuotedText)))))
+              ({CreateUser ","}+
+                (CreateUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))))
+                  (Identification
+                    (IdentifiedByPassword
+                      i"identified"
+                      i"by"
+                      (TextStringLiteral SingleQuotedText))))))
             (CreateUserTail
               (RequireClause i"require" i"ssl")
               (ConnectOptions
@@ -44,11 +45,12 @@
             i"alter"
             i"user"
             (AlterUserList
-              (AlterUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))))
-                (DiscardOldPassword i"discard" i"old" i"password")))
+              ({AlterUser ","}+
+                (AlterUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))))
+                  (DiscardOldPassword i"discard" i"old" i"password"))))
             CreateUserTail)))
       ";")))

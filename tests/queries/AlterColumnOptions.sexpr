@@ -12,12 +12,12 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterAlgorithmOption
-                      i"algorithm"
-                      "="
-                      (AlterAlgorithmName AlgorithmNameWord)))
-                  (("," AlterCommandsModifier)*
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterAlgorithmOption
+                        i"algorithm"
+                        "="
+                        (AlterAlgorithmName AlgorithmNameWord)))
                     ","
                     (AlterCommandsModifier
                       (AlterLockOption
@@ -104,9 +104,9 @@
                     i"order"
                     i"by"
                     (AlterOrderList
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (Direction i"desc")
-                      (("," Identifier Direction?)*
+                      ({(Identifier Direction?) ","}+
+                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Direction i"desc")
                         ","
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (Direction i"asc"))))))))))

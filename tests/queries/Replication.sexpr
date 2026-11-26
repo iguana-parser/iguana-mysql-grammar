@@ -9,12 +9,12 @@
             i"source"
             i"to"
             (SourceDefinitions
-              (SourceDefinition
-                i"source_host"
-                "="
-                (TextStringNoLinebreak
-                  (TextStringLiteral SingleQuotedText)))
-              (("," SourceDefinition)*
+              ({SourceDefinition ","}+
+                (SourceDefinition
+                  i"source_host"
+                  "="
+                  (TextStringNoLinebreak
+                    (TextStringLiteral SingleQuotedText)))
                 ","
                 (SourceDefinition
                   i"source_port"
@@ -34,7 +34,8 @@
             i"start"
             i"replica"
             (ReplicaThreadOptions
-              (ReplicaThreadOption i"sql_thread")))))
+              ({ReplicaThreadOption ","}+
+                (ReplicaThreadOption i"sql_thread"))))))
       ";")
     (Query
       (SimpleStatement
@@ -48,25 +49,27 @@
             i"change"
             i"replication"
             i"filter"
-            (FilterDefinition
-              i"replicate_do_db"
-              "="
-              "("
-              (FilterDbList
-                (SchemaRef
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              ")")
-            (("," FilterDefinition)*
+            ({FilterDefinition ","}+
+              (FilterDefinition
+                i"replicate_do_db"
+                "="
+                "("
+                (FilterDbList
+                  ({SchemaRef ","}+
+                    (SchemaRef
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                ")")
               ","
               (FilterDefinition
                 i"replicate_do_table"
                 "="
                 "("
                 (FilterTableList
-                  (FilterTableRef
-                    (QualifiedPair
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (DotIdentifier DotWordIdentifier))))
+                  ({FilterTableRef ","}+
+                    (FilterTableRef
+                      (QualifiedPair
+                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (DotIdentifier DotWordIdentifier)))))
                 ")")))))
       ";")
     (Query
@@ -85,7 +88,8 @@
       (SimpleStatement
         (ReplicationStatement
           i"reset"
-          (ResetOption i"replica" i"all")))
+          ({ResetOption ","}+
+            (ResetOption i"replica" i"all"))))
       ";")
     (Query
       (SimpleStatement

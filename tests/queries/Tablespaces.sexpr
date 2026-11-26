@@ -16,13 +16,14 @@
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText)))))
             (TablespaceOptions
-              (TablespaceOption
-                (TsOptionEngine
-                  i"engine"
-                  "="
-                  (EngineRef
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+              ({TablespaceOption ","?}+
+                (TablespaceOption
+                  (TsOptionEngine
+                    i"engine"
+                    "="
+                    (EngineRef
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement

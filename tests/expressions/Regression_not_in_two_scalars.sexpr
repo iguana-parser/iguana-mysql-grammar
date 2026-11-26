@@ -26,20 +26,21 @@
         ")"))
     ","
     (ExprList
-      (Expression
-        (Subquery
-          "("
-          (QueryExpressionWithOptLockingClauses
-            (QueryExpression
-              (QueryExpressionBody
-                (QueryPrimary
-                  (QuerySpecification
-                    i"select"
-                    (SelectItemList
-                      (SelectItem
-                        (Expression
-                          (Literal
-                            (NumLiteral
-                              (Int64Literal IntegerLiteral)))))))))))
-          ")"))))
+      ({Expression ","}+
+        (Expression
+          (Subquery
+            "("
+            (QueryExpressionWithOptLockingClauses
+              (QueryExpression
+                (QueryExpressionBody
+                  (QueryPrimary
+                    (QuerySpecification
+                      i"select"
+                      (SelectItemList
+                        (SelectItem
+                          (Expression
+                            (Literal
+                              (NumLiteral
+                                (Int64Literal IntegerLiteral)))))))))))
+            ")")))))
   ")")

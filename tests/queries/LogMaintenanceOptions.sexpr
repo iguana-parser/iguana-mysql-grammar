@@ -5,10 +5,10 @@
         (OtherAdministrativeStatement
           i"flush"
           (NoWriteToBinLog i"no_write_to_binlog")
-          (FlushOption
-            (LogType i"binary")
-            i"logs")
-          (("," FlushOption)*
+          ({FlushOption ","}+
+            (FlushOption
+              (LogType i"binary")
+              i"logs")
             ","
             (FlushOption
               (LogType i"engine")
@@ -42,7 +42,8 @@
           (NoWriteToBinLog i"no_write_to_binlog")
           i"table"
           (TableRefList
-            (TableRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+            ({TableRef ","}+
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
       ";")))

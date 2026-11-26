@@ -7,9 +7,10 @@
             i"set"
             i"role"
             (RoleList
-              (Role
-                (RoleIdentifierOrText
-                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))))
+              ({Role ","}+
+                (Role
+                  (RoleIdentifierOrText
+                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -18,9 +19,10 @@
             i"set"
             i"role"
             (RoleList
-              (Role
-                (RoleIdentifierOrText
-                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))))
+              ({Role ","}+
+                (Role
+                  (RoleIdentifierOrText
+                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -29,9 +31,10 @@
             i"set"
             i"role"
             (RoleList
-              (Role
-                (RoleIdentifierOrText
-                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))))
+              ({Role ","}+
+                (Role
+                  (RoleIdentifierOrText
+                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -40,9 +43,10 @@
             i"set"
             i"role"
             (RoleList
-              (Role
-                (RoleIdentifierOrText
-                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))))
+              ({Role ","}+
+                (Role
+                  (RoleIdentifierOrText
+                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -51,7 +55,8 @@
             i"set"
             i"role"
             (RoleList
-              (Role
-                (RoleIdentifierOrText
-                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))))
+              ({Role ","}+
+                (Role
+                  (RoleIdentifierOrText
+                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))
       ";")))

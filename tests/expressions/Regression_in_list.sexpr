@@ -12,7 +12,8 @@
         (Identifier IdentifierContextGuard IdentifierWordToken)))
     ","
     (ExprList
-      (Expression
-        (ExpressionColumnRef
-          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+      ({Expression ","}+
+        (Expression
+          (ExpressionColumnRef
+            (Identifier IdentifierContextGuard IdentifierWordToken))))))
   ")")

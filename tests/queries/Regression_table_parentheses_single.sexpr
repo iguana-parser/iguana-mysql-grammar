@@ -12,16 +12,17 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTableParens
-                            "("
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
                             (SingleTableParens
                               "("
-                              (SingleTable
-                                (TableRef
-                                  (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")")
-                            ")")))))))))))
+                              (SingleTableParens
+                                "("
+                                (SingleTable
+                                  (TableRef
+                                    (QualifiedIdentifier
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                ")")
+                              ")"))))))))))))
       ";")))

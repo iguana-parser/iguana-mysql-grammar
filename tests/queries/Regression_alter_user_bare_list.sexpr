@@ -7,12 +7,12 @@
             i"alter"
             i"user"
             (AlterUserList
-              (AlterUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
-              (("," AlterUser)*
+              ({AlterUser ","}+
+                (AlterUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))))
                 ","
                 (AlterUser
                   (User

@@ -11,13 +11,13 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
             (TableElementList
-              (TableElement
-                (ColumnDefinition
-                  (ColumnName
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  (FieldDefinition
-                    (DataType INT))))
-              (("," TableElement)*
+              ({TableElement ","}+
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -32,9 +32,10 @@
                     KEY
                     (KeyListWithExpression
                       "("
-                      (KeyPartOrExpression
-                        (KeyPart
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      ({KeyPartOrExpression ","}+
+                        (KeyPartOrExpression
+                          (KeyPart
+                            (Identifier IdentifierContextGuard IdentifierWordToken))))
                       ")")))
                 ","
                 (TableElement
@@ -46,9 +47,10 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                     (KeyListWithExpression
                       "("
-                      (KeyPartOrExpression
-                        (KeyPart
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      ({KeyPartOrExpression ","}+
+                        (KeyPartOrExpression
+                          (KeyPart
+                            (Identifier IdentifierContextGuard IdentifierWordToken))))
                       ")")))
                 ","
                 (TableElement
@@ -60,8 +62,9 @@
                     KEY
                     (KeyList
                       "("
-                      (KeyPart
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      ({KeyPart ","}+
+                        (KeyPart
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ")")
                     (References
                       i"references"
@@ -71,7 +74,8 @@
                       (IdentifierListWithParentheses
                         "("
                         (IdentifierList
-                          (Identifier IdentifierContextGuard IdentifierWordToken))
+                          ({Identifier ","}+
+                            (Identifier IdentifierContextGuard IdentifierWordToken)))
                         ")")
                       (OnUpdateDelete
                         i"on"
@@ -117,10 +121,11 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (KeyListWithExpression
                 "("
-                (KeyPartOrExpression
-                  (KeyPart
-                    (Identifier IdentifierContextGuard IdentifierWordToken)
-                    (Direction i"desc")))
+                ({KeyPartOrExpression ","}+
+                  (KeyPartOrExpression
+                    (KeyPart
+                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                      (Direction i"desc"))))
                 ")")))))
       ";")
     (Query
@@ -138,19 +143,20 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (KeyListWithExpression
                 "("
-                (KeyPartOrExpression
-                  (ExprWithParentheses
-                    "("
-                    (Expression
+                ({KeyPartOrExpression ","}+
+                  (KeyPartOrExpression
+                    (ExprWithParentheses
+                      "("
                       (Expression
-                        (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      "+"
-                      (Expression
-                        (Literal
-                          (NumLiteral
-                            (Int64Literal IntegerLiteral)))))
-                    ")"))
+                        (Expression
+                          (ExpressionColumnRef
+                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        "+"
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral)))))
+                      ")")))
                 ")")))))
       ";")
     (Query

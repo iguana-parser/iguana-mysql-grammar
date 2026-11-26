@@ -9,12 +9,12 @@
             i"source"
             i"to"
             (SourceDefinitions
-              (SourceDefinition
-                i"source_user"
-                "="
-                (TextStringNoLinebreak
-                  (TextStringLiteral SingleQuotedText)))
-              (("," SourceDefinition)*
+              ({SourceDefinition ","}+
+                (SourceDefinition
+                  i"source_user"
+                  "="
+                  (TextStringNoLinebreak
+                    (TextStringLiteral SingleQuotedText)))
                 ","
                 (SourceDefinition
                   i"source_password"
@@ -81,12 +81,12 @@
             i"replica"
             i"until"
             (ReplicaUntil
-              (SourceFileDef
-                i"source_log_file"
-                "="
-                (TextStringNoLinebreak
-                  (TextStringLiteral SingleQuotedText)))
-              (("," SourceFileDef)*
+              ({SourceFileDef ","}+
+                (SourceFileDef
+                  i"source_log_file"
+                  "="
+                  (TextStringNoLinebreak
+                    (TextStringLiteral SingleQuotedText)))
                 ","
                 (SourceFileDef
                   i"source_log_pos"
@@ -105,29 +105,31 @@
             i"change"
             i"replication"
             i"filter"
-            (FilterDefinition
-              i"replicate_rewrite_db"
-              "="
-              "("
-              (FilterDbPairList
-                (SchemaIdentifierPair
-                  "("
-                  (SchemaRef
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  ","
-                  (SchemaRef
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  ")"))
-              ")")
-            (("," FilterDefinition)*
+            ({FilterDefinition ","}+
+              (FilterDefinition
+                i"replicate_rewrite_db"
+                "="
+                "("
+                (FilterDbPairList
+                  ({SchemaIdentifierPair ","}+
+                    (SchemaIdentifierPair
+                      "("
+                      (SchemaRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      ","
+                      (SchemaRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      ")")))
+                ")")
               ","
               (FilterDefinition
                 i"replicate_wild_do_table"
                 "="
                 "("
                 (FilterStringList
-                  (FilterWildDbTableString
-                    (TextStringNoLinebreak
-                      (TextStringLiteral SingleQuotedText))))
+                  ({FilterWildDbTableString ","}+
+                    (FilterWildDbTableString
+                      (TextStringNoLinebreak
+                        (TextStringLiteral SingleQuotedText)))))
                 ")")))))
       ";")))

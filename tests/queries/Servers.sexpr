@@ -17,12 +17,12 @@
             (ServerOptions
               i"options"
               "("
-              (ServerOption
-                i"host"
-                (TextLiteral
-                  (TextLiteralHead
-                    (TextStringLiteral SingleQuotedText))))
-              (("," ServerOption)*
+              ({ServerOption ","}+
+                (ServerOption
+                  i"host"
+                  (TextLiteral
+                    (TextLiteralHead
+                      (TextStringLiteral SingleQuotedText))))
                 ","
                 (ServerOption
                   DATABASE
@@ -49,11 +49,12 @@
             (ServerOptions
               i"options"
               "("
-              (ServerOption
-                i"host"
-                (TextLiteral
-                  (TextLiteralHead
-                    (TextStringLiteral SingleQuotedText))))
+              ({ServerOption ","}+
+                (ServerOption
+                  i"host"
+                  (TextLiteral
+                    (TextLiteralHead
+                      (TextStringLiteral SingleQuotedText)))))
               ")"))))
       ";")
     (Query

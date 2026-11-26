@@ -7,23 +7,24 @@
             i"alter"
             i"user"
             (AlterUserList
-              (AlterUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                i"add"
-                (Factor
-                  (NumLiteral
-                    (Int64Literal IntegerLiteral))
-                  i"factor")
-                (Identification
-                  (IdentifiedWithPluginByPassword
-                    i"identified"
-                    i"with"
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    i"by"
-                    (TextStringLiteral SingleQuotedText)))))
+              ({AlterUser ","}+
+                (AlterUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                  i"add"
+                  (Factor
+                    (NumLiteral
+                      (Int64Literal IntegerLiteral))
+                    i"factor")
+                  (Identification
+                    (IdentifiedWithPluginByPassword
+                      i"identified"
+                      i"with"
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      i"by"
+                      (TextStringLiteral SingleQuotedText))))))
             CreateUserTail)))
       ";")))

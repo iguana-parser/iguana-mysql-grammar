@@ -29,10 +29,11 @@
                                   i"order"
                                   i"by"
                                   (OrderList
-                                    (OrderExpression
-                                      (Expression
-                                        (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                    ({OrderExpression ","}+
+                                      (OrderExpression
+                                        (Expression
+                                          (ExpressionColumnRef
+                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                               ")")))))
                     (("," SelectItem)*
                       ","
@@ -56,20 +57,22 @@
                                     i"order"
                                     i"by"
                                     (OrderList
-                                      (OrderExpression
-                                        (Expression
-                                          (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                      ({OrderExpression ","}+
+                                        (OrderExpression
+                                          (Expression
+                                            (ExpressionColumnRef
+                                              (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                                 ")")))))))
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -107,18 +110,20 @@
                                   i"order"
                                   i"by"
                                   (OrderList
-                                    (OrderExpression
-                                      (Expression
-                                        (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                    ({OrderExpression ","}+
+                                      (OrderExpression
+                                        (Expression
+                                          (ExpressionColumnRef
+                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                               ")"))))))
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

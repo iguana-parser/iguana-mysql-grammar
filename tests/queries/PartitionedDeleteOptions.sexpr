@@ -16,7 +16,8 @@
             i"partition"
             "("
             (IdentifierList
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              ({Identifier ","}+
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
             ")")
           (WhereClause
             i"where"
@@ -35,10 +36,11 @@
             i"order"
             i"by"
             (OrderList
-              (OrderExpression
-                (Expression
-                  (ExpressionColumnRef
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+              ({OrderExpression ","}+
+                (OrderExpression
+                  (Expression
+                    (ExpressionColumnRef
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))
           (SimpleLimitClause
             i"limit"
             (LimitOption IntegerLiteral))))

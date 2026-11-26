@@ -12,8 +12,9 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterLockOption i"lock" "=" i"default"))))))))
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterLockOption i"lock" "=" i"default")))))))))
       ";")
     (Query
       (SimpleStatement
@@ -27,11 +28,12 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterLockOption
-                      i"lock"
-                      "="
-                      (AlterLockName LockNameWord)))))))))
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterLockOption
+                        i"lock"
+                        "="
+                        (AlterLockName LockNameWord))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -45,10 +47,11 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterLockOption
-                      i"lock"
-                      (AlterLockName LockNameWord)))))))))
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterLockOption
+                        i"lock"
+                        (AlterLockName LockNameWord))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -62,11 +65,12 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterLockOption
-                      i"lock"
-                      "="
-                      (AlterLockName QuotedLockName)))))))))
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterLockOption
+                        i"lock"
+                        "="
+                        (AlterLockName QuotedLockName))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -80,12 +84,12 @@
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
-                  (AlterCommandsModifier
-                    (AlterAlgorithmOption
-                      i"algorithm"
-                      "="
-                      (AlterAlgorithmName QuotedAlgorithmName)))
-                  (("," AlterCommandsModifier)*
+                  ({AlterCommandsModifier ","}+
+                    (AlterCommandsModifier
+                      (AlterAlgorithmOption
+                        i"algorithm"
+                        "="
+                        (AlterAlgorithmName QuotedAlgorithmName)))
                     ","
                     (AlterCommandsModifier
                       (AlterLockOption

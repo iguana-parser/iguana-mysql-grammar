@@ -140,7 +140,8 @@
           (GrantStatement
             i"grant"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege i"execute"))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege i"execute")))
             i"on"
             (AclType i"library")
             (GrantIdentifier
@@ -150,8 +151,9 @@
             i"to"
             (GrantTargetList
               (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                ({User ","}+
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")))

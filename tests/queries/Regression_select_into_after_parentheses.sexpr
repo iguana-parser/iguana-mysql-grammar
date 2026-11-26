@@ -24,5 +24,6 @@
             (IntoClause
               INTO
               (IntoDestination
-                (UserVariable AtTextSuffix))))))
+                ({(TextOrIdentifier | UserVariable) ","}+
+                  (UserVariable AtTextSuffix)))))))
       ";")))

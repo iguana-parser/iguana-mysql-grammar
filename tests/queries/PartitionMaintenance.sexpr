@@ -33,8 +33,8 @@
                   i"partition"
                   (AllOrPartitionNameList
                     (IdentifierList
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (("," Identifier)*
+                      ({Identifier ","}+
+                        (Identifier IdentifierContextGuard IdentifierWordToken)
                         ","
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
@@ -70,7 +70,8 @@
                   i"partition"
                   (AllOrPartitionNameList
                     (IdentifierList
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      ({Identifier ","}+
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -106,7 +107,8 @@
                   i"partition"
                   (AllOrPartitionNameList
                     (IdentifierList
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      ({Identifier ","}+
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   (RepairType*
                     (RepairType i"quick"))))))))
       ";")
@@ -142,7 +144,8 @@
                   i"partition"
                   (AllOrPartitionNameList
                     (IdentifierList
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      ({Identifier ","}+
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -182,7 +185,8 @@
                   i"partition"
                   (AllOrPartitionNameList
                     (IdentifierList
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      ({Identifier ","}+
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   i"tablespace"))))))
       ";")
     (Query
@@ -201,7 +205,8 @@
                   i"partition"
                   (AllOrPartitionNameList
                     (IdentifierList
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      ({Identifier ","}+
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   i"tablespace"))))))
       ";")
     (Query
@@ -230,14 +235,15 @@
               "("
               (AllOrPartitionNameList
                 (IdentifierList
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  ({Identifier ","}+
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))
               ")"
               (CacheKeyList
                 (KeyOrIndex KEY)
                 "("
                 (KeyUsageList
-                  (KeyUsageElement i"primary")
-                  (("," KeyUsageElement)*
+                  ({KeyUsageElement ","}+
+                    (KeyUsageElement i"primary")
                     ","
                     (KeyUsageElement
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
@@ -265,7 +271,8 @@
               (KeyOrIndex KEY)
               "("
               (KeyUsageList
-                (KeyUsageElement i"primary"))
+                ({KeyUsageElement ","}+
+                  (KeyUsageElement i"primary")))
               ")")
             i"ignore"
             i"leaves")))

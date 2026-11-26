@@ -15,10 +15,11 @@
           i"index"
           (KeyCacheListOrParts
             (KeyCacheList
-              (AssignToKeycache
-                (TableRef
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+              ({AssignToKeycache ","}+
+                (AssignToKeycache
+                  (TableRef
+                    (QualifiedIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))
           i"in"
           i"default"))
       ";")
@@ -31,10 +32,11 @@
           i"cache"
           (PreloadTail
             (PreloadList
-              (PreloadKeys
-                (TableRef
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+              ({PreloadKeys ","}+
+                (PreloadKeys
+                  (TableRef
+                    (QualifiedIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -43,15 +45,17 @@
           (FlushTables
             i"tables"
             (FlushTableList
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+              ({QualifiedIdentifier ","}+
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken))))
             (FlushTablesOptions i"with" i"read" i"lock"))))
       ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
           i"flush"
-          (FlushOption i"privileges")))
+          ({FlushOption ","}+
+            (FlushOption i"privileges"))))
       ";")
     (Query
       (SimpleStatement

@@ -15,9 +15,9 @@
                         (IdentListArg
                           "("
                           (IdentList
-                            (SimpleIdentifier
-                              (Identifier IdentifierContextGuard IdentifierWordToken))
-                            (("," SimpleIdentifier)*
+                            ({SimpleIdentifier ","}+
+                              (SimpleIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))
                               ","
                               (SimpleIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
@@ -47,8 +47,9 @@
                         (IdentListArg
                           "("
                           (IdentList
-                            (SimpleIdentifier
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            ({SimpleIdentifier ","}+
+                              (SimpleIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
                           ")")
                         i"against"
                         "("
@@ -76,8 +77,9 @@
                         (IdentListArg
                           "("
                           (IdentList
-                            (SimpleIdentifier
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            ({SimpleIdentifier ","}+
+                              (SimpleIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
                           ")")
                         i"against"
                         "("
@@ -105,8 +107,9 @@
                         (IdentListArg
                           "("
                           (IdentList
-                            (SimpleIdentifier
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            ({SimpleIdentifier ","}+
+                              (SimpleIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
                           ")")
                         i"against"
                         "("
@@ -133,10 +136,11 @@
                         i"match"
                         (IdentListArg
                           (IdentList
-                            (SimpleIdentifier
-                              (QualifiedPair
-                                (Identifier IdentifierContextGuard IdentifierWordToken)
-                                (DotIdentifier DotWordIdentifier)))))
+                            ({SimpleIdentifier ","}+
+                              (SimpleIdentifier
+                                (QualifiedPair
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                                  (DotIdentifier DotWordIdentifier))))))
                         i"against"
                         "("
                         (BitExpression
@@ -150,10 +154,11 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

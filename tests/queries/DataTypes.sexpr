@@ -11,16 +11,16 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
             (TableElementList
-              (TableElement
-                (ColumnDefinition
-                  (ColumnName
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  (FieldDefinition
-                    (DataType
-                      TINYINT
-                      (FieldOptions
-                        ((i"signed" | i"unsigned" | i"zerofill")+ i"unsigned"))))))
-              (("," TableElement)*
+              ({TableElement ","}+
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        TINYINT
+                        (FieldOptions
+                          ((i"signed" | i"unsigned" | i"zerofill")+ i"unsigned"))))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -137,9 +137,9 @@
                         i"enum"
                         (StringList
                           "("
-                          (TextString
-                            (TextStringLiteral SingleQuotedText))
-                          (("," TextString)*
+                          ({TextString ","}+
+                            (TextString
+                              (TextStringLiteral SingleQuotedText))
                             ","
                             (TextString
                               (TextStringLiteral SingleQuotedText)))
@@ -154,9 +154,9 @@
                         i"set"
                         (StringList
                           "("
-                          (TextString
-                            (TextStringLiteral SingleQuotedText))
-                          (("," TextString)*
+                          ({TextString ","}+
+                            (TextString
+                              (TextStringLiteral SingleQuotedText))
                             ","
                             (TextString
                               (TextStringLiteral SingleQuotedText)))

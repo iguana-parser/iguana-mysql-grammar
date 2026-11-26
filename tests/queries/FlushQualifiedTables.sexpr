@@ -7,9 +7,9 @@
           (FlushTables
             i"tables"
             (FlushTableList
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (("," QualifiedIdentifier)*
+              ({QualifiedIdentifier ","}+
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken))
                 ","
                 (QualifiedIdentifier
                   (QualifiedPair
@@ -26,10 +26,11 @@
           (FlushTables
             i"tables"
             (FlushTableList
-              (QualifiedIdentifier
-                (QualifiedPair
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier))))
+              ({QualifiedIdentifier ","}+
+                (QualifiedIdentifier
+                  (QualifiedPair
+                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (DotIdentifier DotWordIdentifier)))))
             (FlushTablesOptions i"with" i"read" i"lock"))))
       ";")
     (Query
@@ -39,9 +40,10 @@
           (FlushTables
             i"table"
             (FlushTableList
-              (QualifiedIdentifier
-                (QualifiedPair
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier))))
+              ({QualifiedIdentifier ","}+
+                (QualifiedIdentifier
+                  (QualifiedPair
+                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (DotIdentifier DotWordIdentifier)))))
             (FlushTablesOptions i"for" i"export"))))
       ";")))

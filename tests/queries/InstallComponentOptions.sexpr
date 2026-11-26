@@ -6,32 +6,34 @@
           i"install"
           i"component"
           (TextStringLiteralList
-            (TextStringLiteral SingleQuotedText))
+            ({TextStringLiteral ","}+
+              (TextStringLiteral SingleQuotedText)))
           (InstallSetValueList
             i"set"
-            (InstallSetValue
-              (InstallLvalueVariable
-                (LvalueVariable
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier)))
-              (Equal "=")
-              (InstallSetRvalue
-                (Expression
-                  (Expression
-                    (Literal
-                      (NumLiteral
-                        (Int64Literal IntegerLiteral))))
-                  "+"
+            ({InstallSetValue ","}+
+              (InstallSetValue
+                (InstallLvalueVariable
+                  (LvalueVariable
+                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (DotIdentifier DotWordIdentifier)))
+                (Equal "=")
+                (InstallSetRvalue
                   (Expression
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    "*"
+                    "+"
                     (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral)))))))))))
+                      (Expression
+                        (Literal
+                          (NumLiteral
+                            (Int64Literal IntegerLiteral))))
+                      "*"
+                      (Expression
+                        (Literal
+                          (NumLiteral
+                            (Int64Literal IntegerLiteral))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -39,18 +41,19 @@
           i"install"
           i"component"
           (TextStringLiteralList
-            (TextStringLiteral SingleQuotedText))
+            ({TextStringLiteral ","}+
+              (TextStringLiteral SingleQuotedText)))
           (InstallSetValueList
             i"set"
-            (InstallSetValue
-              (InstallOptionType i"global")
-              (InstallLvalueVariable
-                (LvalueVariable
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier)))
-              (Equal "=")
-              (InstallSetRvalue i"on"))
-            (("," InstallSetValue)*
+            ({InstallSetValue ","}+
+              (InstallSetValue
+                (InstallOptionType i"global")
+                (InstallLvalueVariable
+                  (LvalueVariable
+                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (DotIdentifier DotWordIdentifier)))
+                (Equal "=")
+                (InstallSetRvalue i"on"))
               ","
               (InstallSetValue
                 (InstallOptionType i"persist")
@@ -72,21 +75,22 @@
           i"install"
           i"component"
           (TextStringLiteralList
-            (TextStringLiteral SingleQuotedText))
+            ({TextStringLiteral ","}+
+              (TextStringLiteral SingleQuotedText)))
           (InstallSetValueList
             i"set"
-            (InstallSetValue
-              (InstallLvalueVariable
-                (LvalueVariable
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier)))
-              (Equal "=")
-              (InstallSetRvalue
-                (Expression
-                  (Literal
-                    (NumLiteral
-                      (Int64Literal IntegerLiteral))))))
-            (("," InstallSetValue)*
+            ({InstallSetValue ","}+
+              (InstallSetValue
+                (InstallLvalueVariable
+                  (LvalueVariable
+                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (DotIdentifier DotWordIdentifier)))
+                (Equal "=")
+                (InstallSetRvalue
+                  (Expression
+                    (Literal
+                      (NumLiteral
+                        (Int64Literal IntegerLiteral))))))
               ","
               (InstallSetValue
                 (InstallLvalueVariable

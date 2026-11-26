@@ -7,35 +7,37 @@
             i"create"
             i"user"
             (CreateUserList
-              (CreateUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))
-                    (UserVariable
-                      "@"
-                      (TextStringLiteral SingleQuotedText))))
-                (Identification
-                  (IdentifiedByPassword
-                    i"identified"
-                    i"by"
-                    (TextStringLiteral SingleQuotedText)))))
+              ({CreateUser ","}+
+                (CreateUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))
+                      (UserVariable
+                        "@"
+                        (TextStringLiteral SingleQuotedText))))
+                  (Identification
+                    (IdentifiedByPassword
+                      i"identified"
+                      i"by"
+                      (TextStringLiteral SingleQuotedText))))))
             (DefaultRoleClause
               i"default"
               i"role"
               (RoleList
-                (Role
-                  (RoleIdentifierOrText
-                    (TextStringLiteral SingleQuotedText)))))
+                ({Role ","}+
+                  (Role
+                    (RoleIdentifierOrText
+                      (TextStringLiteral SingleQuotedText))))))
             (CreateUserTail
               (RequireClause
                 i"require"
                 (RequireList
-                  (RequireListElement
-                    i"cipher"
-                    (TextString
-                      (TextStringLiteral SingleQuotedText)))
-                  ((i"and"? RequireListElement)*
+                  ({RequireListElement i"and"?}+
+                    (RequireListElement
+                      i"cipher"
+                      (TextString
+                        (TextStringLiteral SingleQuotedText)))
                     i"and"
                     (RequireListElement
                       i"issuer"
@@ -52,7 +54,8 @@
           (GrantStatement
             i"grant"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege i"select"))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege i"select")))
             i"on"
             (AclType i"table")
             (GrantIdentifier
@@ -63,13 +66,14 @@
             i"to"
             (GrantTargetList
               (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))
-                    (UserVariable
-                      "@"
-                      (TextStringLiteral SingleQuotedText))))))
+                ({User ","}+
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))
+                      (UserVariable
+                        "@"
+                        (TextStringLiteral SingleQuotedText)))))))
             (GrantOptions
               i"with"
               (GrantOption i"grant" i"option")))))
@@ -80,7 +84,8 @@
           (GrantStatement
             i"grant"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege i"select"))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege i"select")))
             i"on"
             (GrantIdentifier
               (QualifiedPair
@@ -89,13 +94,14 @@
             i"to"
             (GrantTargetList
               (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))
-                    (UserVariable
-                      "@"
-                      (TextStringLiteral SingleQuotedText))))))
+                ({User ","}+
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))
+                      (UserVariable
+                        "@"
+                        (TextStringLiteral SingleQuotedText)))))))
             (GrantAs
               i"as"
               (User
@@ -109,9 +115,10 @@
                 (ExceptRoleList
                   i"except"
                   (RoleList
-                    (Role
-                      (RoleIdentifierOrText
-                        (TextStringLiteral SingleQuotedText))))))))))
+                    ({Role ","}+
+                      (Role
+                        (RoleIdentifierOrText
+                          (TextStringLiteral SingleQuotedText)))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -120,7 +127,8 @@
             i"revoke"
             (IfExists i"if" i"exists")
             (RoleOrPrivilegesList
-              (RoleOrPrivilege i"select"))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege i"select")))
             i"on"
             (GrantIdentifier
               (QualifiedPair
@@ -128,12 +136,13 @@
                 (DotIdentifier DotWordIdentifier)))
             i"from"
             (UserList
-              (User
-                (UserIdentifierOrText
-                  (TextOrIdentifier
-                    (TextStringLiteral SingleQuotedText))
-                  (UserVariable
-                    "@"
-                    (TextStringLiteral SingleQuotedText)))))
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))
+                    (UserVariable
+                      "@"
+                      (TextStringLiteral SingleQuotedText))))))
             (IgnoreUnknownUser i"ignore" i"unknown" i"user"))))
       ";")))

@@ -80,9 +80,10 @@
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       (KeyListWithExpression
                         "("
-                        (KeyPartOrExpression
-                          (KeyPart
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        ({KeyPartOrExpression ","}+
+                          (KeyPartOrExpression
+                            (KeyPart
+                              (Identifier IdentifierContextGuard IdentifierWordToken))))
                         ")")))
                   (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
                     ","

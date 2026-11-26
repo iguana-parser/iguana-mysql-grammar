@@ -22,26 +22,29 @@
                                 i"partition"
                                 i"by"
                                 (OrderList
-                                  (OrderExpression
-                                    (Expression
-                                      (ExpressionColumnRef
-                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                  ({OrderExpression ","}+
+                                    (OrderExpression
+                                      (Expression
+                                        (ExpressionColumnRef
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
                                 (OrderClause
                                   i"order"
                                   i"by"
                                   (OrderList
-                                    (OrderExpression
-                                      (Expression
-                                        (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                    ({OrderExpression ","}+
+                                      (OrderExpression
+                                        (Expression
+                                          (ExpressionColumnRef
+                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                               ")"))))))
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

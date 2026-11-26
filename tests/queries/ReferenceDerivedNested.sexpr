@@ -26,13 +26,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                      (("," TableReference)*
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
                         ","
                         (TableReference
                           (TableFactor
@@ -58,13 +58,13 @@
                                           (FromClause
                                             i"from"
                                             (TableReferenceList
-                                              (TableReference
-                                                (TableFactor
-                                                  (SingleTable
-                                                    (TableRef
-                                                      (QualifiedIdentifier
-                                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                              (("," TableReference)*
+                                              ({TableReference ","}+
+                                                (TableReference
+                                                  (TableFactor
+                                                    (SingleTable
+                                                      (TableRef
+                                                        (QualifiedIdentifier
+                                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
                                                 ","
                                                 (TableReference
                                                   (TableFactor
@@ -87,12 +87,13 @@
                                                                   (FromClause
                                                                     i"from"
                                                                     (TableReferenceList
-                                                                      (TableReference
-                                                                        (TableFactor
-                                                                          (SingleTable
-                                                                            (TableRef
-                                                                              (QualifiedIdentifier
-                                                                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                                                      ({TableReference ","}+
+                                                                        (TableReference
+                                                                          (TableFactor
+                                                                            (SingleTable
+                                                                              (TableRef
+                                                                                (QualifiedIdentifier
+                                                                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                                                                   (WhereClause
                                                                     i"where"
                                                                     (Expression

@@ -12,37 +12,38 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (TableReferenceListParens
-                            "("
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
                             (TableReferenceListParens
                               "("
                               (TableReferenceListParens
                                 "("
-                                (TableReferenceList
+                                (TableReferenceListParens
+                                  "("
+                                  (TableReferenceList
+                                    ({TableReference ","}+
+                                      (TableReference
+                                        (TableFactor
+                                          (SingleTable
+                                            (TableRef
+                                              (QualifiedIdentifier
+                                                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                      ","
+                                      (TableReference
+                                        (TableFactor
+                                          (SingleTable
+                                            (TableRef
+                                              (QualifiedIdentifier
+                                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                  ","
                                   (TableReference
                                     (TableFactor
                                       (SingleTable
                                         (TableRef
                                           (QualifiedIdentifier
                                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                  (("," TableReference)*
-                                    ","
-                                    (TableReference
-                                      (TableFactor
-                                        (SingleTable
-                                          (TableRef
-                                            (QualifiedIdentifier
-                                              (Identifier IdentifierContextGuard IdentifierWordToken))))))))
-                                ","
-                                (TableReference
-                                  (TableFactor
-                                    (SingleTable
-                                      (TableRef
-                                        (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                  ")")
                                 ")")
-                              ")")
-                            ")")))))))))))
+                              ")"))))))))))))
       ";")))

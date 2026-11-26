@@ -40,11 +40,12 @@
                                 i"order"
                                 i"by"
                                 (OrderList
-                                  (OrderExpression
-                                    (Expression
-                                      (Literal
-                                        (NumLiteral
-                                          (Int64Literal IntegerLiteral)))))))
+                                  ({OrderExpression ","}+
+                                    (OrderExpression
+                                      (Expression
+                                        (Literal
+                                          (NumLiteral
+                                            (Int64Literal IntegerLiteral))))))))
                               (LimitClause
                                 i"limit"
                                 (LimitOptions

@@ -27,12 +27,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -49,21 +50,22 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (KeyListWithExpression
                 "("
-                (KeyPartOrExpression
-                  (ExprWithParentheses
-                    "("
-                    (Expression
-                      i"cast("
+                ({KeyPartOrExpression ","}+
+                  (KeyPartOrExpression
+                    (ExprWithParentheses
+                      "("
                       (Expression
-                        (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken))
-                        (JsonOperator
-                          "->"
-                          (TextStringLiteral SingleQuotedText)))
-                      i"as"
-                      (CastType i"unsigned")
-                      (ArrayCast i"array")
-                      ")")
-                    ")"))
+                        i"cast("
+                        (Expression
+                          (ExpressionColumnRef
+                            (Identifier IdentifierContextGuard IdentifierWordToken))
+                          (JsonOperator
+                            "->"
+                            (TextStringLiteral SingleQuotedText)))
+                        i"as"
+                        (CastType i"unsigned")
+                        (ArrayCast i"array")
+                        ")")
+                      ")")))
                 ")")))))
       ";")))

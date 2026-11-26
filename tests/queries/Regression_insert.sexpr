@@ -12,11 +12,11 @@
             (InsertFromConstructor
               "("
               (Fields
-                (InsertIdentifier
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (("," InsertIdentifier)*
+                ({InsertIdentifier ","}+
+                  (InsertIdentifier
+                    (ColumnRef
+                      (FieldIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   ","
                   (InsertIdentifier
                     (ColumnRef
@@ -26,21 +26,21 @@
               (InsertValues
                 i"values"
                 (ValueList
-                  "("
-                  (Values
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral))))
-                    (("," (Expression | i"default"))*
-                      ","
+                  ({("(" Values? ")") ","}+
+                    "("
+                    (Values
                       (Expression
                         (Literal
-                          (TextLiteral
-                            (TextLiteralHead
-                              (TextStringLiteral SingleQuotedText)))))))
-                  ")"
-                  (("," "(" Values? ")")*
+                          (NumLiteral
+                            (Int64Literal IntegerLiteral))))
+                      (("," (Expression | i"default"))*
+                        ","
+                        (Expression
+                          (Literal
+                            (TextLiteral
+                              (TextLiteralHead
+                                (TextStringLiteral SingleQuotedText)))))))
+                    ")"
                     ","
                     "("
                     (Values

@@ -39,11 +39,11 @@
             (LoadDataFileTargetList
               "("
               (FieldOrVariableList
-                (FieldOrVariable
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (("," FieldOrVariable)*
+                ({FieldOrVariable ","}+
+                  (FieldOrVariable
+                    (ColumnRef
+                      (FieldIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   ","
                   (FieldOrVariable
                     (ColumnRef
@@ -52,14 +52,15 @@
               ")")
             i"set"
             (UpdateList
-              (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                "="
-                (Expression
-                  (RvalueSystemOrUserVariable
-                    (UserVariable AtTextSuffix))))))))
+              ({UpdateElement ","}+
+                (UpdateElement
+                  (ColumnRef
+                    (FieldIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  "="
+                  (Expression
+                    (RvalueSystemOrUserVariable
+                      (UserVariable AtTextSuffix)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -88,5 +89,6 @@
           i"table"
           i"from"
           (TextStringLiteralList
-            (TextStringLiteral SingleQuotedText))))
+            ({TextStringLiteral ","}+
+              (TextStringLiteral SingleQuotedText)))))
       ";")))

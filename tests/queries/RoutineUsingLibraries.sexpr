@@ -23,10 +23,10 @@
               i"using"
               "("
               (LibraryList
-                (LibraryName
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (("," LibraryName)*
+                ({LibraryName ","}+
+                  (LibraryName
+                    (QualifiedIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
                   ","
                   (LibraryName
                     (QualifiedIdentifier
@@ -66,9 +66,10 @@
               i"using"
               "("
               (LibraryList
-                (LibraryName
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                ({LibraryName ","}+
+                  (LibraryName
+                    (QualifiedIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
               ")"
               (RoutineCreateOption*
                 (RoutineCreateOption
@@ -102,9 +103,10 @@
             i"using"
             "("
             (LibraryList
-              (LibraryName
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+              ({LibraryName ","}+
+                (LibraryName
+                  (QualifiedIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
             ")"
             (RoutineOption*
               (RoutineOption
@@ -131,9 +133,10 @@
             i"using"
             "("
             (LibraryList
-              (LibraryName
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+              ({LibraryName ","}+
+                (LibraryName
+                  (QualifiedIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
             ")"
             (RoutineOption*
               (RoutineOption i"language" i"sql")))))

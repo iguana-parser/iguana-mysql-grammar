@@ -12,37 +12,38 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (DerivedTable
-                            (Subquery
-                              "("
-                              (QueryExpressionWithOptLockingClauses
-                                (QueryExpression
-                                  (QueryExpressionBody
-                                    (QueryExpressionParens
-                                      "("
-                                      (QueryExpressionWithOptLockingClauses
-                                        (QueryExpression
-                                          (QueryExpressionBody
-                                            (QueryExpressionParens
-                                              "("
-                                              (QueryExpressionWithOptLockingClauses
-                                                (QueryExpression
-                                                  (QueryExpressionBody
-                                                    (QueryPrimary
-                                                      (QuerySpecification
-                                                        i"select"
-                                                        (SelectItemList
-                                                          (SelectItem
-                                                            (Expression
-                                                              (Literal
-                                                                (NumLiteral
-                                                                  (Int64Literal IntegerLiteral)))))))))))
-                                              ")"))))
-                                      ")"))))
-                              ")")
-                            (TableAlias
-                              i"as"
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (DerivedTable
+                              (Subquery
+                                "("
+                                (QueryExpressionWithOptLockingClauses
+                                  (QueryExpression
+                                    (QueryExpressionBody
+                                      (QueryExpressionParens
+                                        "("
+                                        (QueryExpressionWithOptLockingClauses
+                                          (QueryExpression
+                                            (QueryExpressionBody
+                                              (QueryExpressionParens
+                                                "("
+                                                (QueryExpressionWithOptLockingClauses
+                                                  (QueryExpression
+                                                    (QueryExpressionBody
+                                                      (QueryPrimary
+                                                        (QuerySpecification
+                                                          i"select"
+                                                          (SelectItemList
+                                                            (SelectItem
+                                                              (Expression
+                                                                (Literal
+                                                                  (NumLiteral
+                                                                    (Int64Literal IntegerLiteral)))))))))))
+                                                ")"))))
+                                        ")"))))
+                                ")")
+                              (TableAlias
+                                i"as"
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
       ";")))

@@ -14,7 +14,8 @@
             (ResourceGroupVcpuList
               i"vcpu"
               (Equal "=")
-              (VcpuNumOrRange IntegerLiteral "-" IntegerLiteral))
+              ({VcpuNumOrRange ","?}+
+                (VcpuNumOrRange IntegerLiteral "-" IntegerLiteral)))
             (ResourceGroupPriority
               i"thread_priority"
               (Equal "=")
@@ -43,8 +44,8 @@
             (Identifier IdentifierContextGuard IdentifierWordToken)
             i"for"
             (ThreadIdList
-              (RealUlongNumber IntegerLiteral)
-              ((","? RealUlongNumber)*
+              ({RealUlongNumber ","?}+
+                (RealUlongNumber IntegerLiteral)
                 ","
                 (RealUlongNumber IntegerLiteral))))))
       ";")

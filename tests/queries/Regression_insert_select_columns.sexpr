@@ -12,10 +12,11 @@
             (InsertQueryExpression
               "("
               (Fields
-                (InsertIdentifier
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                ({InsertIdentifier ","}+
+                  (InsertIdentifier
+                    (ColumnRef
+                      (FieldIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
               ")"
               (QueryExpressionWithOptLockingClauses
                 (QueryExpression

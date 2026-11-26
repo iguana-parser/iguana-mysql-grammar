@@ -55,27 +55,28 @@
               (InsertValues
                 i"values"
                 (ValueList
-                  "("
-                  (Values
-                    (Expression
-                      (Literal
-                        (HexLiteral QuotedHexLiteral)))
-                    (("," (Expression | i"default"))*
-                      ","
-                      (Expression
-                        (Literal
-                          (BinaryLiteral QuotedBinaryLiteral)))
-                      ","
+                  ({("(" Values? ")") ","}+
+                    "("
+                    (Values
                       (Expression
                         (Literal
                           (HexLiteral QuotedHexLiteral)))
-                      ","
-                      (Expression
-                        (Literal
-                          (HexLiteral QuotedHexLiteral)))
-                      ","
-                      (Expression
-                        (Literal
-                          (BinaryLiteral QuotedBinaryLiteral)))))
-                  ")"))))))
+                      (("," (Expression | i"default"))*
+                        ","
+                        (Expression
+                          (Literal
+                            (BinaryLiteral QuotedBinaryLiteral)))
+                        ","
+                        (Expression
+                          (Literal
+                            (HexLiteral QuotedHexLiteral)))
+                        ","
+                        (Expression
+                          (Literal
+                            (HexLiteral QuotedHexLiteral)))
+                        ","
+                        (Expression
+                          (Literal
+                            (BinaryLiteral QuotedBinaryLiteral)))))
+                    ")")))))))
       ";")))

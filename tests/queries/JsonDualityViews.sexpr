@@ -24,22 +24,24 @@
                               (Expression
                                 (RuntimeFunctionCall
                                   i"json_duality_object("
-                                  (JdvNameValue
-                                    (TextStringLiteral SingleQuotedText)
-                                    ":"
-                                    (Expression
-                                      (ExpressionColumnRef
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  ({JdvNameValue ","}+
+                                    (JdvNameValue
+                                      (TextStringLiteral SingleQuotedText)
+                                      ":"
+                                      (Expression
+                                        (ExpressionColumnRef
+                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
                                   ")"))))
                           (FromClause
                             i"from"
                             (TableReferenceList
-                              (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+                              ({TableReference ","}+
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -68,18 +70,18 @@
                                   (JdvTableTags
                                     i"with"
                                     "("
-                                    (JdvTableTag i"insert")
-                                    (("," JdvTableTag)*
+                                    ({JdvTableTag ","}+
+                                      (JdvTableTag i"insert")
                                       ","
                                       (JdvTableTag i"no" i"update"))
                                     ")")
-                                  (JdvNameValue
-                                    (TextStringLiteral SingleQuotedText)
-                                    ":"
-                                    (Expression
-                                      (ExpressionColumnRef
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                  (("," JdvNameValue)*
+                                  ({JdvNameValue ","}+
+                                    (JdvNameValue
+                                      (TextStringLiteral SingleQuotedText)
+                                      ":"
+                                      (Expression
+                                        (ExpressionColumnRef
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))
                                     ","
                                     (JdvNameValue
                                       (TextStringLiteral SingleQuotedText)
@@ -91,12 +93,13 @@
                           (FromClause
                             i"from"
                             (TableReferenceList
-                              (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+                              ({TableReference ","}+
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -114,22 +117,24 @@
                           (JdvTableTags
                             i"with"
                             (JdvTableTag i"delete"))
-                          (JdvNameValue
-                            (TextStringLiteral SingleQuotedText)
-                            ":"
-                            (Expression
-                              (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          ({JdvNameValue ","}+
+                            (JdvNameValue
+                              (TextStringLiteral SingleQuotedText)
+                              ":"
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
                           ")"))))
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -147,13 +152,13 @@
                           (JdvTableTags
                             i"with"
                             (JdvTableTag i"no" i"insert"))
-                          (JdvNameValue
-                            (TextStringLiteral SingleQuotedText)
-                            ":"
-                            (Expression
-                              (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          (("," JdvNameValue)*
+                          ({JdvNameValue ","}+
+                            (JdvNameValue
+                              (TextStringLiteral SingleQuotedText)
+                              ":"
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
                             ","
                             (JdvNameValue
                               (TextStringLiteral SingleQuotedText)
@@ -177,34 +182,37 @@
                                                         (Expression
                                                           (RuntimeFunctionCall
                                                             i"json_duality_object("
-                                                            (JdvNameValue
-                                                              (TextStringLiteral SingleQuotedText)
-                                                              ":"
-                                                              (Expression
-                                                                (ExpressionColumnRef
-                                                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                                            ({JdvNameValue ","}+
+                                                              (JdvNameValue
+                                                                (TextStringLiteral SingleQuotedText)
+                                                                ":"
+                                                                (Expression
+                                                                  (ExpressionColumnRef
+                                                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
                                                             ")")))
                                                       ")")))))
                                             (FromClause
                                               i"from"
                                               (TableReferenceList
-                                                (TableReference
-                                                  (TableFactor
-                                                    (SingleTable
-                                                      (TableRef
-                                                        (QualifiedIdentifier
-                                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                                                ({TableReference ","}+
+                                                  (TableReference
+                                                    (TableFactor
+                                                      (SingleTable
+                                                        (TableRef
+                                                          (QualifiedIdentifier
+                                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
                                   ")"))))
                           ")"))))
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -222,10 +230,11 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

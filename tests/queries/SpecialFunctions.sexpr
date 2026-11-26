@@ -157,22 +157,22 @@
                               (ExprListWithParentheses
                                 "("
                                 (ExprList
-                                  (Expression
-                                    (RuntimeFunctionCall
-                                      (GeometryFunction
-                                        i"point"
-                                        "("
-                                        (Expression
-                                          (Literal
-                                            (NumLiteral
-                                              (Int64Literal IntegerLiteral))))
-                                        ","
-                                        (Expression
-                                          (Literal
-                                            (NumLiteral
-                                              (Int64Literal IntegerLiteral))))
-                                        ")")))
-                                  (("," Expression)*
+                                  ({Expression ","}+
+                                    (Expression
+                                      (RuntimeFunctionCall
+                                        (GeometryFunction
+                                          i"point"
+                                          "("
+                                          (Expression
+                                            (Literal
+                                              (NumLiteral
+                                                (Int64Literal IntegerLiteral))))
+                                          ","
+                                          (Expression
+                                            (Literal
+                                              (NumLiteral
+                                                (Int64Literal IntegerLiteral))))
+                                          ")")))
                                     ","
                                     (Expression
                                       (RuntimeFunctionCall

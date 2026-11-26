@@ -9,11 +9,11 @@
             i"source"
             i"to"
             (SourceDefinitions
-              (SourceDefinition
-                i"source_compression_algorithms"
-                "="
-                (TextStringLiteral SingleQuotedText))
-              (("," SourceDefinition)*
+              ({SourceDefinition ","}+
+                (SourceDefinition
+                  i"source_compression_algorithms"
+                  "="
+                  (TextStringLiteral SingleQuotedText))
                 ","
                 (SourceDefinition
                   i"get_source_public_key"

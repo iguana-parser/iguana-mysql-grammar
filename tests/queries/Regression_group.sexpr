@@ -21,20 +21,22 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                   (GroupByClause
                     i"group"
                     i"by"
                     (GroupList
-                      (GroupingExpression
-                        (Expression
-                          (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                      ({GroupingExpression ","}+
+                        (GroupingExpression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                   (HavingClause
                     i"having"
                     (Expression
@@ -51,10 +53,11 @@
               i"order"
               i"by"
               (OrderList
-                (OrderExpression
-                  (Expression
-                    (ExpressionColumnRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                ({OrderExpression ","}+
+                  (OrderExpression
+                    (Expression
+                      (ExpressionColumnRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))
             (LimitClause
               i"limit"
               (LimitOptions

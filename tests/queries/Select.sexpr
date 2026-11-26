@@ -30,12 +30,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                   (WhereClause
                     i"where"
                     (Expression
@@ -53,11 +54,11 @@
                     i"group"
                     i"by"
                     (GroupList
-                      (GroupingExpression
-                        (Expression
-                          (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))
-                      (("," GroupingExpression)*
+                      ({GroupingExpression ","}+
+                        (GroupingExpression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken))))
                         ","
                         (GroupingExpression
                           (Expression
@@ -79,11 +80,12 @@
               i"order"
               i"by"
               (OrderList
-                (OrderExpression
-                  (Expression
-                    (ExpressionColumnRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  (Direction i"desc"))))
+                ({OrderExpression ","}+
+                  (OrderExpression
+                    (Expression
+                      (ExpressionColumnRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    (Direction i"desc")))))
             (LimitClause
               i"limit"
               (LimitOptions
@@ -111,12 +113,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -138,12 +141,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
           (LockingClauseList
             (LockingClause+
               (LockingClause
@@ -167,12 +171,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
           (LockingClauseList
             (LockingClause+
               (LockingClause

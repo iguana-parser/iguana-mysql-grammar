@@ -19,11 +19,12 @@
                     i"order"
                     i"by"
                     (OrderList
-                      (OrderExpression
-                        (Expression
-                          (ExpressionColumnRef
-                            (QualifiedPair
-                              (Identifier IdentifierContextGuard IdentifierWordToken)
-                              (DotIdentifier DotWordIdentifier))))
-                        (Direction i"asc"))))))))))
+                      ({OrderExpression ","}+
+                        (OrderExpression
+                          (Expression
+                            (ExpressionColumnRef
+                              (QualifiedPair
+                                (Identifier IdentifierContextGuard IdentifierWordToken)
+                                (DotIdentifier DotWordIdentifier))))
+                          (Direction i"asc")))))))))))
       ";")))

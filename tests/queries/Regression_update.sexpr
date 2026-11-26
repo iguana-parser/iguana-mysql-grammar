@@ -5,28 +5,30 @@
         (UpdateStatement
           i"update"
           (TableReferenceList
-            (TableReference
-              (TableFactor
-                (SingleTable
-                  (TableRef
-                    (QualifiedIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+            ({TableReference ","}+
+              (TableReference
+                (TableFactor
+                  (SingleTable
+                    (TableRef
+                      (QualifiedIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))
           i"set"
           (UpdateList
-            (UpdateElement
-              (ColumnRef
-                (FieldIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              "="
-              (Expression
-                (Expression
-                  (ExpressionColumnRef
+            ({UpdateElement ","}+
+              (UpdateElement
+                (ColumnRef
+                  (FieldIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                "+"
+                "="
                 (Expression
-                  (Literal
-                    (NumLiteral
-                      (Int64Literal IntegerLiteral)))))))
+                  (Expression
+                    (ExpressionColumnRef
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  "+"
+                  (Expression
+                    (Literal
+                      (NumLiteral
+                        (Int64Literal IntegerLiteral))))))))
           (WhereClause
             i"where"
             (Expression

@@ -9,12 +9,12 @@
             i"source"
             i"to"
             (SourceDefinitions
-              (SourceDefinition
-                i"source_ssl_key"
-                "="
-                (TextStringNoLinebreak
-                  (TextStringLiteral SingleQuotedText)))
-              (("," SourceDefinition)*
+              ({SourceDefinition ","}+
+                (SourceDefinition
+                  i"source_ssl_key"
+                  "="
+                  (TextStringNoLinebreak
+                    (TextStringLiteral SingleQuotedText)))
                 ","
                 (SourceDefinition
                   i"source_ssl_crlpath"

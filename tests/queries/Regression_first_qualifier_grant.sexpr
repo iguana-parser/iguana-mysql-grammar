@@ -6,15 +6,17 @@
           (GrantStatement
             i"grant"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege i"select"))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege i"select")))
             i"on"
             (GrantIdentifier
               (QualifiedPair KeywordQualifiedPair))
             i"to"
             (GrantTargetList
               (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText)))))))))
+                ({User ","}+
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))))))))))
       ";")))

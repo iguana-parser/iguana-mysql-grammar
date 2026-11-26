@@ -15,8 +15,8 @@
             (IdentifierListWithParentheses
               "("
               (IdentifierList
-                (Identifier IdentifierContextGuard IdentifierWordToken)
-                (("," Identifier)*
+                ({Identifier ","}+
+                  (Identifier IdentifierContextGuard IdentifierWordToken)
                   ","
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               ")"))
@@ -24,11 +24,11 @@
             (InsertFromConstructor
               "("
               (Fields
-                (InsertIdentifier
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (("," InsertIdentifier)*
+                ({InsertIdentifier ","}+
+                  (InsertIdentifier
+                    (ColumnRef
+                      (FieldIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   ","
                   (InsertIdentifier
                     (ColumnRef
@@ -38,27 +38,28 @@
               (InsertValues
                 i"values"
                 (ValueList
-                  "("
-                  (Values
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral))))
-                    (("," (Expression | i"default"))*
-                      ","
+                  ({("(" Values? ")") ","}+
+                    "("
+                    (Values
                       (Expression
                         (Literal
                           (NumLiteral
-                            (Int64Literal IntegerLiteral))))))
-                  ")")))
+                            (Int64Literal IntegerLiteral))))
+                      (("," (Expression | i"default"))*
+                        ","
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral))))))
+                    ")"))))
             (ValuesReference
               i"as"
               (Identifier IdentifierContextGuard IdentifierWordToken)
               (ColumnInternalRefList
                 "("
-                (ColumnInternalRef
-                  (Identifier IdentifierContextGuard IdentifierWordToken))
-                (("," ColumnInternalRef)*
+                ({ColumnInternalRef ","}+
+                  (ColumnInternalRef
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
                   ","
                   (ColumnInternalRef
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -69,19 +70,20 @@
             KEY
             i"update"
             (UpdateList
-              (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                "="
-                (Expression
-                  (Expression
-                    (ExpressionColumnRef
+              ({UpdateElement ","}+
+                (UpdateElement
+                  (ColumnRef
+                    (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  "+"
+                  "="
                   (Expression
-                    (ExpressionColumnRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                    (Expression
+                      (ExpressionColumnRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    "+"
+                    (Expression
+                      (ExpressionColumnRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -95,16 +97,16 @@
           (InsertSource
             i"set"
             (UpdateList
-              (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                "="
-                (Expression
-                  (Literal
-                    (NumLiteral
-                      (Int64Literal IntegerLiteral)))))
-              (("," UpdateElement)*
+              ({UpdateElement ","}+
+                (UpdateElement
+                  (ColumnRef
+                    (FieldIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  "="
+                  (Expression
+                    (Literal
+                      (NumLiteral
+                        (Int64Literal IntegerLiteral)))))
                 ","
                 (UpdateElement
                   (ColumnRef
@@ -124,14 +126,15 @@
             KEY
             i"update"
             (UpdateList
-              (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                "="
-                (Expression
-                  (ExpressionColumnRef
-                    (QualifiedPair
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (DotIdentifier DotWordIdentifier)))))))))
+              ({UpdateElement ","}+
+                (UpdateElement
+                  (ColumnRef
+                    (FieldIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  "="
+                  (Expression
+                    (ExpressionColumnRef
+                      (QualifiedPair
+                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (DotIdentifier DotWordIdentifier))))))))))
       ";")))

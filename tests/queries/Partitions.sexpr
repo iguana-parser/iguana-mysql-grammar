@@ -11,12 +11,13 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
             (TableElementList
-              (TableElement
-                (ColumnDefinition
-                  (ColumnName
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  (FieldDefinition
-                    (DataType INT)))))
+              ({TableElement ","}+
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT))))))
             ")"
             (CreateTableOptionsEtc
               (CreatePartitioningEtc
@@ -33,23 +34,24 @@
                     ")")
                   (PartitionDefinitions
                     "("
-                    (PartitionDefinition
-                      i"partition"
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (PartitionValues
-                        i"values"
-                        i"less"
-                        i"than"
-                        (PartitionValueItemListParen
-                          "("
-                          (PartitionValueItem
-                            (BitExpression
-                              (Expression
-                                (Literal
-                                  (NumLiteral
-                                    (Int64Literal IntegerLiteral))))))
-                          ")")))
-                    (("," PartitionDefinition)*
+                    ({PartitionDefinition ","}+
+                      (PartitionDefinition
+                        i"partition"
+                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (PartitionValues
+                          i"values"
+                          i"less"
+                          i"than"
+                          (PartitionValueItemListParen
+                            "("
+                            ({PartitionValueItem ","}+
+                              (PartitionValueItem
+                                (BitExpression
+                                  (Expression
+                                    (Literal
+                                      (NumLiteral
+                                        (Int64Literal IntegerLiteral)))))))
+                            ")")))
                       ","
                       (PartitionDefinition
                         i"partition"
@@ -68,12 +70,13 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
             (TableElementList
-              (TableElement
-                (ColumnDefinition
-                  (ColumnName
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  (FieldDefinition
-                    (DataType INT)))))
+              ({TableElement ","}+
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT))))))
             ")"
             (CreateTableOptionsEtc
               (CreatePartitioningEtc
@@ -106,27 +109,29 @@
                   i"reorganize"
                   i"partition"
                   (IdentifierList
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                    ({Identifier ","}+
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
                   INTO
                   (PartitionDefinitions
                     "("
-                    (PartitionDefinition
-                      i"partition"
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (PartitionValues
-                        i"values"
-                        i"less"
-                        i"than"
-                        (PartitionValueItemListParen
-                          "("
-                          (PartitionValueItem
-                            (BitExpression
-                              (Expression
-                                (Literal
-                                  (NumLiteral
-                                    (Int64Literal IntegerLiteral))))))
-                          ")")))
-                    (("," PartitionDefinition)*
+                    ({PartitionDefinition ","}+
+                      (PartitionDefinition
+                        i"partition"
+                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (PartitionValues
+                          i"values"
+                          i"less"
+                          i"than"
+                          (PartitionValueItemListParen
+                            "("
+                            ({PartitionValueItem ","}+
+                              (PartitionValueItem
+                                (BitExpression
+                                  (Expression
+                                    (Literal
+                                      (NumLiteral
+                                        (Int64Literal IntegerLiteral)))))))
+                            ")")))
                       ","
                       (PartitionDefinition
                         i"partition"
@@ -137,12 +142,13 @@
                           i"than"
                           (PartitionValueItemListParen
                             "("
-                            (PartitionValueItem
-                              (BitExpression
-                                (Expression
-                                  (Literal
-                                    (NumLiteral
-                                      (Int64Literal IntegerLiteral))))))
+                            ({PartitionValueItem ","}+
+                              (PartitionValueItem
+                                (BitExpression
+                                  (Expression
+                                    (Literal
+                                      (NumLiteral
+                                        (Int64Literal IntegerLiteral)))))))
                             ")"))))
                     ")")))))))
       ";")))

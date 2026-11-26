@@ -17,12 +17,13 @@
                           (FromClause
                             i"from"
                             (TableReferenceList
-                              (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                              ({TableReference ","}+
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                           (WhereClause
                             i"where"
                             (Expression
@@ -48,12 +49,13 @@
                                             (FromClause
                                               i"from"
                                               (TableReferenceList
-                                                (TableReference
-                                                  (TableFactor
-                                                    (SingleTable
-                                                      (TableRef
-                                                        (QualifiedIdentifier
-                                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+                                                ({TableReference ","}+
+                                                  (TableReference
+                                                    (TableFactor
+                                                      (SingleTable
+                                                        (TableRef
+                                                          (QualifiedIdentifier
+                                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
                                       i"union"
                                       (QueryExpressionBody
                                         (QueryPrimary
@@ -67,32 +69,34 @@
                                             (FromClause
                                               i"from"
                                               (TableReferenceList
-                                                (TableReference
-                                                  (TableFactor
-                                                    (SingleTable
-                                                      (TableRef
-                                                        (QualifiedIdentifier
-                                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
+                                                ({TableReference ","}+
+                                                  (TableReference
+                                                    (TableFactor
+                                                      (SingleTable
+                                                        (TableRef
+                                                          (QualifiedIdentifier
+                                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
                                     (OrderClause
                                       i"order"
                                       i"by"
                                       (OrderList
-                                        (OrderExpression
-                                          (Expression
-                                            (Subquery
-                                              "("
-                                              (QueryExpressionWithOptLockingClauses
-                                                (QueryExpression
-                                                  (QueryExpressionBody
-                                                    (QueryPrimary
-                                                      (QuerySpecification
-                                                        i"select"
-                                                        (SelectItemList
-                                                          (SelectItem
-                                                            (Expression
-                                                              (ExpressionColumnRef
-                                                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-                                              ")")))))))
+                                        ({OrderExpression ","}+
+                                          (OrderExpression
+                                            (Expression
+                                              (Subquery
+                                                "("
+                                                (QueryExpressionWithOptLockingClauses
+                                                  (QueryExpression
+                                                    (QueryExpressionBody
+                                                      (QueryPrimary
+                                                        (QuerySpecification
+                                                          i"select"
+                                                          (SelectItemList
+                                                            (SelectItem
+                                                              (Expression
+                                                                (ExpressionColumnRef
+                                                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                                                ")"))))))))
                                 ")"))))))
                     i"union"
                     (QueryExpressionBody
@@ -103,30 +107,32 @@
                           (FromClause
                             i"from"
                             (TableReferenceList
-                              (TableReference
-                                (TableFactor
-                                  (SingleTable
-                                    (TableRef
-                                      (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
+                              ({TableReference ","}+
+                                (TableReference
+                                  (TableFactor
+                                    (SingleTable
+                                      (TableRef
+                                        (QualifiedIdentifier
+                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
                   (OrderClause
                     i"order"
                     i"by"
                     (OrderList
-                      (OrderExpression
-                        (Expression
-                          (Subquery
-                            "("
-                            (QueryExpressionWithOptLockingClauses
-                              (QueryExpression
-                                (QueryExpressionBody
-                                  (QueryPrimary
-                                    (QuerySpecification
-                                      i"select"
-                                      (SelectItemList
-                                        (SelectItem
-                                          (Expression
-                                            (ExpressionColumnRef
-                                              (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-                            ")")))))))))))
+                      ({OrderExpression ","}+
+                        (OrderExpression
+                          (Expression
+                            (Subquery
+                              "("
+                              (QueryExpressionWithOptLockingClauses
+                                (QueryExpression
+                                  (QueryExpressionBody
+                                    (QueryPrimary
+                                      (QuerySpecification
+                                        i"select"
+                                        (SelectItemList
+                                          (SelectItem
+                                            (Expression
+                                              (ExpressionColumnRef
+                                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                              ")"))))))))))))
       ";")))

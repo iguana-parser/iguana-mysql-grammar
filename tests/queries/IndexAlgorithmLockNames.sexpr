@@ -15,9 +15,10 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (KeyListWithExpression
                 "("
-                (KeyPartOrExpression
-                  (KeyPart
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                ({KeyPartOrExpression ","}+
+                  (KeyPartOrExpression
+                    (KeyPart
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
                 ")"))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
@@ -45,9 +46,10 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (KeyListWithExpression
                 "("
-                (KeyPartOrExpression
-                  (KeyPart
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                ({KeyPartOrExpression ","}+
+                  (KeyPartOrExpression
+                    (KeyPart
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
                 ")"))
             (IndexLockAndAlgorithm
               (AlterLockOption
@@ -75,9 +77,10 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (KeyListWithExpression
                 "("
-                (KeyPartOrExpression
-                  (KeyPart
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                ({KeyPartOrExpression ","}+
+                  (KeyPartOrExpression
+                    (KeyPart
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
                 ")"))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
@@ -124,9 +127,10 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (KeyListWithExpression
                 "("
-                (KeyPartOrExpression
-                  (KeyPart
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                ({KeyPartOrExpression ","}+
+                  (KeyPartOrExpression
+                    (KeyPart
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
                 ")"))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption

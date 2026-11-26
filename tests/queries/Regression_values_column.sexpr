@@ -13,28 +13,30 @@
               (InsertValues
                 i"values"
                 (ValueList
-                  "("
-                  (Values
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral)))))
-                  ")"))))
+                  ({("(" Values? ")") ","}+
+                    "("
+                    (Values
+                      (Expression
+                        (Literal
+                          (NumLiteral
+                            (Int64Literal IntegerLiteral)))))
+                    ")")))))
           (InsertUpdateList
             i"on"
             i"duplicate"
             KEY
             i"update"
             (UpdateList
-              (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                "="
-                (Expression
-                  i"values"
-                  "("
-                  (SimpleIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  ")"))))))
+              ({UpdateElement ","}+
+                (UpdateElement
+                  (ColumnRef
+                    (FieldIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  "="
+                  (Expression
+                    i"values"
+                    "("
+                    (SimpleIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    ")")))))))
       ";")))

@@ -7,23 +7,24 @@
             i"create"
             i"user"
             (CreateUserList
-              (CreateUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (Identification
-                  (IdentifiedByPassword
-                    i"identified"
-                    i"by"
-                    (TextStringLiteral SingleQuotedText)))
-                (CreateUserWithMfa
-                  i"and"
-                  (Identification
-                    (IdentifiedWithPlugin
-                      i"identified"
-                      i"with"
+              ({CreateUser ","}+
+                (CreateUser
+                  (User
+                    (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                  (Identification
+                    (IdentifiedByPassword
+                      i"identified"
+                      i"by"
+                      (TextStringLiteral SingleQuotedText)))
+                  (CreateUserWithMfa
+                    i"and"
+                    (Identification
+                      (IdentifiedWithPlugin
+                        i"identified"
+                        i"with"
+                        (TextOrIdentifier
+                          (Identifier IdentifierContextGuard IdentifierWordToken))))))))
             CreateUserTail)))
       ";")))

@@ -179,7 +179,8 @@
           i"show"
           i"profile"
           (ProfileDefinitions
-            (ProfileDefinition i"cpu"))
+            ({ProfileDefinition ","}+
+              (ProfileDefinition i"cpu")))
           i"for"
           i"query"
           IntegerLiteral))

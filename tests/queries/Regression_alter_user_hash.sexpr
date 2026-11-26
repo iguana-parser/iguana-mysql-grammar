@@ -7,18 +7,19 @@
             i"alter"
             i"user"
             (AlterUserList
-              (AlterUser
-                (User
-                  (UserIdentifierOrText
+              ({AlterUser ","}+
+                (AlterUser
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                  (IdentifiedWithPluginAsAuth
+                    i"identified"
+                    i"with"
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (IdentifiedWithPluginAsAuth
-                  i"identified"
-                  i"with"
-                  (TextOrIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  i"as"
-                  (TextStringHash
-                    (TextStringLiteral SingleQuotedText)))))
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    i"as"
+                    (TextStringHash
+                      (TextStringLiteral SingleQuotedText))))))
             CreateUserTail)))
       ";")))

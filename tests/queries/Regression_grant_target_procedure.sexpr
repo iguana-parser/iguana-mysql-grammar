@@ -6,7 +6,8 @@
           (GrantStatement
             i"grant"
             (RoleOrPrivilegesList
-              (RoleOrPrivilege i"execute"))
+              ({RoleOrPrivilege ","}+
+                (RoleOrPrivilege i"execute")))
             i"on"
             (AclType i"procedure")
             (GrantIdentifier
@@ -16,8 +17,9 @@
             i"to"
             (GrantTargetList
               (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText)))))))))
+                ({User ","}+
+                  (User
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))))))))))
       ";")))

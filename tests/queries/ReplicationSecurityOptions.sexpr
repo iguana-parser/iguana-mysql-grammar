@@ -9,12 +9,12 @@
             i"source"
             i"to"
             (SourceDefinitions
-              (SourceDefinition
-                i"source_bind"
-                "="
-                (TextStringNoLinebreak
-                  (TextStringLiteral SingleQuotedText)))
-              (("," SourceDefinition)*
+              ({SourceDefinition ","}+
+                (SourceDefinition
+                  i"source_bind"
+                  "="
+                  (TextStringNoLinebreak
+                    (TextStringLiteral SingleQuotedText)))
                 ","
                 (SourceDefinition
                   i"source_retry_count"
@@ -86,17 +86,17 @@
             i"source"
             i"to"
             (SourceDefinitions
-              (SourceDefinition
-                i"privilege_checks_user"
-                "="
-                (PrivilegeCheckDef
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))
-                    (UserVariable
-                      "@"
-                      (TextStringLiteral SingleQuotedText)))))
-              (("," SourceDefinition)*
+              ({SourceDefinition ","}+
+                (SourceDefinition
+                  i"privilege_checks_user"
+                  "="
+                  (PrivilegeCheckDef
+                    (UserIdentifierOrText
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))
+                      (UserVariable
+                        "@"
+                        (TextStringLiteral SingleQuotedText)))))
                 ","
                 (SourceDefinition
                   i"require_row_format"
@@ -118,8 +118,8 @@
                   "="
                   (ServerIdList
                     "("
-                    (UlongNumber IntegerLiteral)
-                    (("," UlongNumber)*
+                    ({UlongNumber ","}*
+                      (UlongNumber IntegerLiteral)
                       ","
                       (UlongNumber IntegerLiteral))
                     ")")))))))

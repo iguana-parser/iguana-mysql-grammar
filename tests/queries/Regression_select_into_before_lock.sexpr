@@ -17,16 +17,18 @@
                     (FromClause
                       i"from"
                       (TableReferenceList
-                        (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
+                        ({TableReference ","}+
+                          (TableReference
+                            (TableFactor
+                              (SingleTable
+                                (TableRef
+                                  (QualifiedIdentifier
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
             (IntoClause
               INTO
               (IntoDestination
-                (UserVariable AtTextSuffix)))
+                ({(TextOrIdentifier | UserVariable) ","}+
+                  (UserVariable AtTextSuffix))))
             (LockingClauseList
               (LockingClause+
                 (LockingClause

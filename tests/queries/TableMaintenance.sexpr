@@ -6,9 +6,10 @@
           i"analyze"
           i"table"
           (TableRefList
-            (TableRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+            ({TableRef ","}+
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
       ";")
     (Query
       (SimpleStatement
@@ -16,15 +17,17 @@
           i"analyze"
           i"table"
           (TableRefList
-            (TableRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))
+            ({TableRef ","}+
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
           (Histogram
             i"update"
             i"histogram"
             i"on"
             (IdentifierList
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              ({Identifier ","}+
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
             (HistogramUpdateParam
               (HistogramNumBuckets i"with" IntegerLiteral i"buckets")))))
       ";")
@@ -34,9 +37,10 @@
           i"check"
           i"table"
           (TableRefList
-            (TableRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))
+            ({TableRef ","}+
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
           (CheckOption*
             (CheckOption i"quick"))))
       ";")
@@ -46,9 +50,10 @@
           i"checksum"
           i"table"
           (TableRefList
-            (TableRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))
+            ({TableRef ","}+
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
           i"extended"))
       ";")
     (Query
@@ -57,9 +62,10 @@
           i"optimize"
           i"table"
           (TableRefList
-            (TableRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+            ({TableRef ","}+
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
       ";")
     (Query
       (SimpleStatement
@@ -67,9 +73,10 @@
           i"repair"
           i"table"
           (TableRefList
-            (TableRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))
+            ({TableRef ","}+
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
           (RepairType*
             (RepairType i"quick"))))
       ";")))

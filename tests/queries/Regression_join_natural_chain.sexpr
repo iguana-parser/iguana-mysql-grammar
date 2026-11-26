@@ -12,24 +12,25 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
+                      ({TableReference ","}+
                         (TableReference
                           (TableReference
+                            (TableReference
+                              (TableFactor
+                                (SingleTable
+                                  (TableRef
+                                    (QualifiedIdentifier
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (NaturalJoinType i"natural" i"join")
                             (TableFactor
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                          (NaturalJoinType i"natural" i"join")
+                          (NaturalJoinType i"natural" i"left" i"join")
                           (TableFactor
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                        (NaturalJoinType i"natural" i"left" i"join")
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

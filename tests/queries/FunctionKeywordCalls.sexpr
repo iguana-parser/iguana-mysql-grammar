@@ -87,18 +87,20 @@
                             (UnqualifiedFunctionName ContextualFunctionName)
                             "("
                             (UdfExprList
-                              (UdfExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                              ({UdfExpr ","}+
+                                (UdfExpr
+                                  (Expression
+                                    (ExpressionColumnRef
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
                             ")")))))
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

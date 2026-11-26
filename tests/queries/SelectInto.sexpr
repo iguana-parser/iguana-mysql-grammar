@@ -16,16 +16,18 @@
                   (IntoClause
                     INTO
                     (IntoDestination
-                      (UserVariable AtTextSuffix)))
+                      ({(TextOrIdentifier | UserVariable) ","}+
+                        (UserVariable AtTextSuffix))))
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -44,16 +46,18 @@
                     (FromClause
                       i"from"
                       (TableReferenceList
-                        (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
+                        ({TableReference ","}+
+                          (TableReference
+                            (TableFactor
+                              (SingleTable
+                                (TableRef
+                                  (QualifiedIdentifier
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
             (IntoClause
               INTO
               (IntoDestination
-                (UserVariable AtTextSuffix))))))
+                ({(TextOrIdentifier | UserVariable) ","}+
+                  (UserVariable AtTextSuffix)))))))
       ";")
     (Query
       (SimpleStatement
@@ -72,12 +76,13 @@
                     (FromClause
                       i"from"
                       (TableReferenceList
-                        (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
+                        ({TableReference ","}+
+                          (TableReference
+                            (TableFactor
+                              (SingleTable
+                                (TableRef
+                                  (QualifiedIdentifier
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
             (IntoClause
               INTO
               (IntoDestination
@@ -113,10 +118,11 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
       ";")))

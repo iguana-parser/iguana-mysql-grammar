@@ -12,14 +12,7 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                        (InnerJoinType i"join")
+                      ({TableReference ","}+
                         (TableReference
                           (TableReference
                             (TableFactor
@@ -29,23 +22,33 @@
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
                           (InnerJoinType i"join")
                           (TableReference
-                            (TableFactor
-                              (SingleTable
-                                (TableRef
-                                  (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (TableReference
+                              (TableFactor
+                                (SingleTable
+                                  (TableRef
+                                    (QualifiedIdentifier
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (InnerJoinType i"join")
+                            (TableReference
+                              (TableFactor
+                                (SingleTable
+                                  (TableRef
+                                    (QualifiedIdentifier
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (JoinSpecification
+                              i"using"
+                              (IdentifierListWithParentheses
+                                "("
+                                (IdentifierList
+                                  ({Identifier ","}+
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                ")")))
                           (JoinSpecification
                             i"using"
                             (IdentifierListWithParentheses
                               "("
                               (IdentifierList
-                                (Identifier IdentifierContextGuard IdentifierWordToken))
-                              ")")))
-                        (JoinSpecification
-                          i"using"
-                          (IdentifierListWithParentheses
-                            "("
-                            (IdentifierList
-                              (Identifier IdentifierContextGuard IdentifierWordToken))
-                            ")")))))))))))
+                                ({Identifier ","}+
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                              ")"))))))))))))
       ";")))

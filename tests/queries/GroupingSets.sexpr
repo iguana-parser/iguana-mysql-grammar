@@ -16,82 +16,28 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                   (GroupByClause
                     i"group"
                     i"by"
                     i"grouping"
                     i"sets"
                     "("
-                    (GroupingSet
-                      "("
-                      (GroupList
-                        (GroupingExpression
-                          (Expression
-                            (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                      ")")
-                    (("," GroupingSet)*
-                      ","
-                      (GroupingSet "(" ")"))
-                    ")")))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (SelectStatement
-          (QueryExpression
-            (QueryExpressionBody
-              (QueryPrimary
-                (QuerySpecification
-                  i"select"
-                  (SelectItemList
-                    (SelectItem
-                      (Expression
-                        (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                  (FromClause
-                    i"from"
-                    (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
-                  (GroupByClause
-                    i"group"
-                    i"by"
-                    i"grouping"
-                    i"sets"
-                    "("
-                    (GroupingSet
-                      "("
-                      (GroupList
-                        (GroupingExpression
-                          (Expression
-                            (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        (("," GroupingExpression)*
-                          ","
-                          (GroupingExpression
-                            (Expression
-                              (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                      ")")
-                    (("," GroupingSet)*
-                      ","
+                    ({GroupingSet ","}+
                       (GroupingSet
                         "("
                         (GroupList
-                          (GroupingExpression
-                            (Expression
-                              (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          ({GroupingExpression ","}+
+                            (GroupingExpression
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
                         ")")
                       ","
                       (GroupingSet "(" ")"))
@@ -113,23 +59,82 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                  (GroupByClause
+                    i"group"
+                    i"by"
+                    i"grouping"
+                    i"sets"
+                    "("
+                    ({GroupingSet ","}+
+                      (GroupingSet
+                        "("
+                        (GroupList
+                          ({GroupingExpression ","}+
+                            (GroupingExpression
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ","
+                            (GroupingExpression
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                        ")")
+                      ","
+                      (GroupingSet
+                        "("
+                        (GroupList
+                          ({GroupingExpression ","}+
+                            (GroupingExpression
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                        ")")
+                      ","
+                      (GroupingSet "(" ")"))
+                    ")")))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  i"select"
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (FromClause
+                    i"from"
+                    (TableReferenceList
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                   (GroupByClause
                     i"group"
                     i"by"
                     i"cube"
                     "("
                     (GroupList
-                      (GroupingExpression
-                        (Expression
-                          (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))
-                      (("," GroupingExpression)*
+                      ({GroupingExpression ","}+
+                        (GroupingExpression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken))))
                         ","
                         (GroupingExpression
                           (Expression

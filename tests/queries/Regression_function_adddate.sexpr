@@ -30,11 +30,11 @@
                             (UnqualifiedFunctionName ContextualFunctionName)
                             "("
                             (UdfExprList
-                              (UdfExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              (("," UdfExpr)*
+                              ({UdfExpr ","}+
+                                (UdfExpr
+                                  (Expression
+                                    (ExpressionColumnRef
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))
                                 ","
                                 (UdfExpr
                                   (Expression

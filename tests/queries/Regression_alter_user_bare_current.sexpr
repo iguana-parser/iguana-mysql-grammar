@@ -7,9 +7,10 @@
             i"alter"
             i"user"
             (AlterUserList
-              (AlterUser
-                (User
-                  i"current_user"
-                  (Parentheses "(" ")"))))
+              ({AlterUser ","}+
+                (AlterUser
+                  (User
+                    i"current_user"
+                    (Parentheses "(" ")")))))
             CreateUserTail)))
       ";")))

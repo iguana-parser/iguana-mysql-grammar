@@ -16,11 +16,11 @@
             (LoadDataFileTargetList
               "("
               (FieldOrVariableList
-                (FieldOrVariable
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (("," FieldOrVariable)*
+                ({FieldOrVariable ","}+
+                  (FieldOrVariable
+                    (ColumnRef
+                      (FieldIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))
                   ","
                   (FieldOrVariable
                     (UserVariable EmptyAtName))))

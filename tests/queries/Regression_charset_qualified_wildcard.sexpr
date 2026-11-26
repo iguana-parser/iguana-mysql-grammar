@@ -19,12 +19,13 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (QualifiedPair
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                                  (DotIdentifier DotWordIdentifier)))))))))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (QualifiedPair
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                                    (DotIdentifier DotWordIdentifier))))))))))))))))
       ";")))

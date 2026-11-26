@@ -15,12 +15,12 @@
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText)))
             (LogfileGroupOptions
-              (LogfileGroupOption
-                (TsOptionUndoRedoBufferSize
-                  i"undo_buffer_size"
-                  "="
-                  (SizeNumber StorageSizeWord)))
-              ((","? LogfileGroupOption)*
+              ({LogfileGroupOption ","?}+
+                (LogfileGroupOption
+                  (TsOptionUndoRedoBufferSize
+                    i"undo_buffer_size"
+                    "="
+                    (SizeNumber StorageSizeWord)))
                 (LogfileGroupOption
                   (TsOptionEngine
                     i"engine"
@@ -44,13 +44,14 @@
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText)))
             (AlterLogfileGroupOptions
-              (AlterLogfileGroupOption
-                (TsOptionEngine
-                  i"engine"
-                  "="
-                  (EngineRef
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+              ({AlterLogfileGroupOption ","?}+
+                (AlterLogfileGroupOption
+                  (TsOptionEngine
+                    i"engine"
+                    "="
+                    (EngineRef
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -61,11 +62,12 @@
             i"group"
             (LogfileGroupRef
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            (DropLogfileGroupOption
-              (TsOptionEngine
-                i"engine"
-                "="
-                (EngineRef
-                  (TextOrIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+            ({DropLogfileGroupOption ","?}*
+              (DropLogfileGroupOption
+                (TsOptionEngine
+                  i"engine"
+                  "="
+                  (EngineRef
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
       ";")))

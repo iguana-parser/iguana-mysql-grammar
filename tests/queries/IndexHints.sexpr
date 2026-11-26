@@ -12,22 +12,24 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
-                        (TableFactor
-                          (SingleTable
-                            (TableRef
-                              (QualifiedIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
-                            (IndexHintList
-                              (IndexHint+
-                                (IndexHint
-                                  i"use"
-                                  (KeyOrIndex i"index")
-                                  "("
-                                  (IndexList
-                                    (IndexListElement
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                                  ")"))))))))
+                      ({TableReference ","}+
+                        (TableReference
+                          (TableFactor
+                            (SingleTable
+                              (TableRef
+                                (QualifiedIdentifier
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                              (IndexHintList
+                                (IndexHint+
+                                  (IndexHint
+                                    i"use"
+                                    (KeyOrIndex i"index")
+                                    "("
+                                    (IndexList
+                                      ({IndexListElement ","}+
+                                        (IndexListElement
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                    ")")))))))))
                   (WhereClause
                     i"where"
                     (Expression
@@ -54,54 +56,57 @@
                   (FromClause
                     i"from"
                     (TableReferenceList
-                      (TableReference
+                      ({TableReference ","}+
                         (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              (IndexHintList
-                                (IndexHint+
-                                  (IndexHint
-                                    (IndexHintType i"force")
-                                    (KeyOrIndex i"index")
-                                    (IndexHintClause i"for" i"join")
-                                    "("
-                                    (IndexList
-                                      (IndexListElement i"primary"))
-                                    ")"))))))
-                        (InnerJoinType i"join")
-                        (TableReference
-                          (TableFactor
-                            (SingleTable
-                              (TableRef
-                                (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              (IndexHintList
-                                (IndexHint+
-                                  (IndexHint
-                                    (IndexHintType i"ignore")
-                                    (KeyOrIndex i"index")
-                                    "("
-                                    (IndexList
-                                      (IndexListElement
-                                        (Identifier IdentifierContextGuard IdentifierWordToken)))
-                                    ")"))))))
-                        (JoinSpecification
-                          i"on"
-                          (Expression
-                            (BooleanPrimary
-                              (Expression
-                                (ExpressionColumnRef
-                                  (QualifiedPair
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)
-                                    (DotIdentifier DotWordIdentifier)))))
-                            (CompOp "=")
-                            (Predicate
-                              (Expression
-                                (ExpressionColumnRef
-                                  (QualifiedPair
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)
-                                    (DotIdentifier DotWordIdentifier))))))))))))))))
+                          (TableReference
+                            (TableFactor
+                              (SingleTable
+                                (TableRef
+                                  (QualifiedIdentifier
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (IndexHintList
+                                  (IndexHint+
+                                    (IndexHint
+                                      (IndexHintType i"force")
+                                      (KeyOrIndex i"index")
+                                      (IndexHintClause i"for" i"join")
+                                      "("
+                                      (IndexList
+                                        ({IndexListElement ","}+
+                                          (IndexListElement i"primary")))
+                                      ")"))))))
+                          (InnerJoinType i"join")
+                          (TableReference
+                            (TableFactor
+                              (SingleTable
+                                (TableRef
+                                  (QualifiedIdentifier
+                                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (IndexHintList
+                                  (IndexHint+
+                                    (IndexHint
+                                      (IndexHintType i"ignore")
+                                      (KeyOrIndex i"index")
+                                      "("
+                                      (IndexList
+                                        ({IndexListElement ","}+
+                                          (IndexListElement
+                                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                      ")"))))))
+                          (JoinSpecification
+                            i"on"
+                            (Expression
+                              (BooleanPrimary
+                                (Expression
+                                  (ExpressionColumnRef
+                                    (QualifiedPair
+                                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                                      (DotIdentifier DotWordIdentifier)))))
+                              (CompOp "=")
+                              (Predicate
+                                (Expression
+                                  (ExpressionColumnRef
+                                    (QualifiedPair
+                                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                                      (DotIdentifier DotWordIdentifier)))))))))))))))))
       ";")))

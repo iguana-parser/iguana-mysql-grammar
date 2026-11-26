@@ -41,8 +41,9 @@
                             i"exit"
                             i"handler"
                             i"for"
-                            (HandlerCondition
-                              (Identifier IdentifierContextGuard IdentifierWordToken))
+                            ({HandlerCondition ","}+
+                              (HandlerCondition
+                                (Identifier IdentifierContextGuard IdentifierWordToken)))
                             (CompoundStatement
                               (UnlabeledBlock
                                 (BeginEndBlock
@@ -61,10 +62,11 @@
                                                 (Literal
                                                   (NumLiteral
                                                     (Int64Literal IntegerLiteral))))
-                                              (ConditionInformationItem
-                                                (UserVariable AtTextSuffix)
-                                                "="
-                                                (SignalInformationItemName i"message_text"))))))
+                                              ({ConditionInformationItem ","}+
+                                                (ConditionInformationItem
+                                                  (UserVariable AtTextSuffix)
+                                                  "="
+                                                  (SignalInformationItemName i"message_text")))))))
                                       ";"
                                       (CompoundStatement
                                         (SimpleStatement
