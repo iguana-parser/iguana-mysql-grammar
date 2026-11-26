@@ -207927,22 +207927,22 @@ pub mod data {
         }
     };
     // GroupAlterStatement1
-    // 0: AlterTable #Option1
-    // 1: AlterDatabase #Option2
+    // 0: AlterTable
+    // 1: AlterDatabase
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"procedure" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout ProcedureRef Layout Opt_249 #Option3
+    // \u{80}-\u{ffff}] Layout ProcedureRef Layout Opt_249
     // 3: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"function" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout FunctionRef Layout Opt_249 #Option4
-    // 4: AlterView #Option5
-    // 5: AlterEvent #Option6
-    // 6: AlterTablespace #Option7
-    // 7: AlterUndoTablespace #Option8
-    // 8: AlterLogfileGroup #Option9
-    // 9: AlterServer #Option10
-    // 10: AlterInstanceStatement #Option11
+    // Layout FunctionRef Layout Opt_249
+    // 4: AlterView
+    // 5: AlterEvent
+    // 6: AlterTablespace
+    // 7: AlterUndoTablespace
+    // 8: AlterLogfileGroup
+    // 9: AlterServer
+    // 10: AlterInstanceStatement
     // 11: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"library" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout QualifiedIdentifier Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"comment" !>> [$
-    // 0-9 A-Z _ a-z \u{80}-\u{ffff}] Layout TextStringLiteral #Option12
+    // 0-9 A-Z _ a-z \u{80}-\u{ffff}] Layout TextStringLiteral
     pub static PREDICTION_GROUP_ALTER_STATEMENT1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 4), (TerminalId(31), 5)];
@@ -208122,9 +208122,9 @@ pub mod data {
         }
     };
     // GroupAlterPartition1
-    // 0: PartitionDefinitions #Option1
+    // 0: PartitionDefinitions
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"partitions" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout RealUlongNumber #Option2
+    // \u{80}-\u{ffff}] Layout RealUlongNumber
     pub static PREDICTION_GROUP_ALTER_PARTITION1: Prediction = {
         // "("
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(231), 0)];
@@ -208266,8 +208266,8 @@ pub mod data {
         }
     };
     // GroupAlterListItem1
-    // 0: Identifier Layout FieldDefinition Layout Opt_215 Layout Opt_23 #Option1
-    // 1: "(" Layout TableElementList Layout ")" #Option2
+    // 0: Identifier Layout FieldDefinition Layout Opt_215 Layout Opt_23
+    // 1: "(" Layout TableElementList Layout ")"
     pub static PREDICTION_GROUP_ALTER_LIST_ITEM1: Prediction = {
         // IdentifierWordToken
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(134), 0)];
@@ -208411,18 +208411,17 @@ pub mod data {
         }
     };
     // GroupAlterListItem2
-    // 0: Opt_22 Layout ColumnInternalRef Layout Opt_251 #Option1
+    // 0: Opt_22 Layout ColumnInternalRef Layout Opt_251
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"foreign" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< KEY !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout ColumnInternalRef #Option2
+    // Layout ColumnInternalRef
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"primary" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< KEY !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option3
-    // 3: KeyOrIndex Layout IndexRef #Option4
+    // 3: KeyOrIndex Layout IndexRef
     // 4: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"check" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Identifier #Option5
+    // Layout Identifier
     // 5: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"constraint" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Identifier #Option6
+    // \u{80}-\u{ffff}] Layout Identifier
     pub static PREDICTION_GROUP_ALTER_LIST_ITEM2: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0)];
@@ -208589,20 +208588,20 @@ pub mod data {
     // GroupAlterListItem3
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"set" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"default" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Alt_116 #Option1
+    // \u{80}-\u{ffff}] Layout Alt_116
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"drop" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"default" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] #Option2
+    // \u{80}-\u{ffff}]
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"set" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Visibility #Option3
+    // Layout Visibility
     // 3: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"set" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"masking" !>> [$ 0-9 A-Z _ a-z
     // \u{80}-\u{ffff}] Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"policy" !>> [$ 0-9 A-Z _
-    // a-z \u{80}-\u{ffff}] Layout Identifier #Option4
+    // a-z \u{80}-\u{ffff}] Layout Identifier
     // 4: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"drop" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"masking" !>> [$ 0-9 A-Z _ a-z
     // \u{80}-\u{ffff}] Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"policy" !>> [$ 0-9 A-Z _
-    // a-z \u{80}-\u{ffff}] #Option5
+    // a-z \u{80}-\u{ffff}]
     pub static PREDICTION_GROUP_ALTER_LIST_ITEM3: Prediction = {
         // i"drop"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(182), 1), (TerminalId(182), 4)];
@@ -208749,11 +208748,11 @@ pub mod data {
     };
     // GroupAlterTablespace1
     // 0: Alt_117 Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"datafile" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout TextLiteral Layout Opt_252 #Option1
+    // \u{80}-\u{ffff}] Layout TextLiteral Layout Opt_252
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"rename" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"to" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Identifier #Option2
-    // 2: AlterTablespaceOptions #Option3
+    // Layout Identifier
+    // 2: AlterTablespaceOptions
     pub static PREDICTION_GROUP_ALTER_TABLESPACE1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 2)];
@@ -208921,11 +208920,11 @@ pub mod data {
         }
     };
     // GroupCreateTable1
-    // 0: Opt_254 Layout Opt_255 #Option1
+    // 0: Opt_254 Layout Opt_255
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"like" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout TableRef #Option2
+    // Layout TableRef
     // 2: "(" Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"like" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout TableRef Layout ")" #Option3
+    // \u{80}-\u{ffff}] Layout TableRef Layout ")"
     pub static PREDICTION_GROUP_CREATE_TABLE1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0)];
@@ -209159,13 +209158,12 @@ pub mod data {
     // GroupCreateIndex1
     // 0: Opt_256 Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"index" !>> [$ 0-9 A-Z _ a-z
     // \u{80}-\u{ffff}] Layout IndexName Layout Opt_257 Layout CreateIndexTarget Layout Star_72
-    // #Option1
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"fulltext" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"index" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout IndexName Layout CreateIndexTarget Layout Star_73 #Option2
+    // \u{80}-\u{ffff}] Layout IndexName Layout CreateIndexTarget Layout Star_73
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"spatial" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"index" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout IndexName Layout CreateIndexTarget Layout Star_74 #Option3
+    // \u{80}-\u{ffff}] Layout IndexName Layout CreateIndexTarget Layout Star_74
     pub static PREDICTION_GROUP_CREATE_INDEX1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0)];
@@ -209320,9 +209318,8 @@ pub mod data {
     };
     // GroupDeleteStatement1
     // 0: TableAliasRefList Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"using" !>> [$ 0-9 A-Z
-    // _ a-z \u{80}-\u{ffff}] Layout TableReferenceList Layout Opt_107 #Option1
+    // _ a-z \u{80}-\u{ffff}] Layout TableReferenceList Layout Opt_107
     // 1: TableRef Layout Opt_258 Layout Opt_259 Layout Opt_107 Layout Opt_80 Layout Opt_108
-    // #Option2
     pub static PREDICTION_GROUP_DELETE_STATEMENT1: Prediction = {
         // IdentifierWordToken
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(134), 0), (TerminalId(134), 1)];
@@ -209472,9 +209469,9 @@ pub mod data {
     };
     // GroupDeleteStatement2
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"from" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout GroupDeleteStatement1 #Option1
+    // Layout GroupDeleteStatement1
     // 1: TableAliasRefList Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"from" !>> [$ 0-9 A-Z _
-    // a-z \u{80}-\u{ffff}] Layout TableReferenceList Layout Opt_107 #Option2
+    // a-z \u{80}-\u{ffff}] Layout TableReferenceList Layout Opt_107
     pub static PREDICTION_GROUP_DELETE_STATEMENT2: Prediction = {
         // IdentifierWordToken
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(134), 1)];
@@ -209625,9 +209622,8 @@ pub mod data {
     };
     // GroupHandlerStatement1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"close" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option1
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"read" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout HandlerReadOrScan Layout Opt_107 Layout Opt_81 #Option2
+    // Layout HandlerReadOrScan Layout Opt_107 Layout Opt_81
     pub static PREDICTION_GROUP_HANDLER_STATEMENT1: Prediction = {
         // i"close"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(690), 0)];
@@ -209770,8 +209766,8 @@ pub mod data {
     };
     // GroupHandlerStatement2
     // 0: TableRef Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"open" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Opt_96 #Option1
-    // 1: Identifier Layout GroupHandlerStatement1 #Option2
+    // \u{80}-\u{ffff}] Layout Opt_96
+    // 1: Identifier Layout GroupHandlerStatement1
     pub static PREDICTION_GROUP_HANDLER_STATEMENT2: Prediction = {
         // IdentifierWordToken
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(134), 0), (TerminalId(134), 1)];
@@ -209919,8 +209915,8 @@ pub mod data {
         }
     };
     // GroupHandlerReadOrScan1
-    // 0: Alt_118 #Option1
-    // 1: Alt_119 Layout "(" Layout Values Layout ")" #Option2
+    // 0: Alt_118
+    // 1: Alt_119 Layout "(" Layout Values Layout ")"
     pub static PREDICTION_GROUP_HANDLER_READ_OR_SCAN1: Prediction = {
         // "<=", "<"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(564), 1), (TerminalId(565), 1)];
@@ -210072,10 +210068,10 @@ pub mod data {
         }
     };
     // GroupInsertStatement1
-    // 0: InsertFromConstructor Layout Opt_260 #Option1
+    // 0: InsertFromConstructor Layout Opt_260
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"set" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout UpdateList Layout Opt_260 #Option2
-    // 2: InsertQueryExpression #Option3
+    // Layout UpdateList Layout Opt_260
+    // 2: InsertQueryExpression
     pub static PREDICTION_GROUP_INSERT_STATEMENT1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0), (TerminalId(31), 2)];
@@ -210235,10 +210231,10 @@ pub mod data {
         }
     };
     // GroupReplaceStatement1
-    // 0: InsertFromConstructor #Option1
+    // 0: InsertFromConstructor
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"set" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout UpdateList #Option2
-    // 2: InsertQueryExpression #Option3
+    // Layout UpdateList
+    // 2: InsertQueryExpression
     pub static PREDICTION_GROUP_REPLACE_STATEMENT1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0), (TerminalId(31), 2)];
@@ -210399,14 +210395,14 @@ pub mod data {
     };
     // GroupIntoClause1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"outfile" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Alt_120 Layout Star_80 Layout Opt_233 Layout Opt_234 #Option1
+    // Layout Alt_120 Layout Star_80 Layout Opt_233 Layout Opt_234
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"outfile" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"with" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"parameters" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout JsonAttribute #Option4
+    // \u{80}-\u{ffff}] Layout JsonAttribute
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"dumpfile" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout TextStringLiteral #Option2
-    // 3: Alt_122 Layout Star_97 #Option3
+    // Layout TextStringLiteral
+    // 3: Alt_122 Layout Star_97
     pub static PREDICTION_GROUP_INTO_CLAUSE1: Prediction = {
         // DoubleQuotedText
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(54), 3)];
@@ -210566,17 +210562,17 @@ pub mod data {
         }
     };
     // GroupXaStatement1
-    // 0: Alt_123 Layout Xid Layout Opt_261 #Option1
+    // 0: Alt_123 Layout Xid Layout Opt_261
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"end" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Xid Layout Opt_262 #Option2
+    // Layout Xid Layout Opt_262
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"prepare" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Xid #Option3
+    // Layout Xid
     // 3: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"commit" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Xid Layout Opt_264 #Option4
+    // Layout Xid Layout Opt_264
     // 4: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"rollback" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Xid #Option5
+    // Layout Xid
     // 5: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"recover" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Opt_265 #Option6
+    // Layout Opt_265
     pub static PREDICTION_GROUP_XA_STATEMENT1: Prediction = {
         // i"begin"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(384), 0)];
@@ -210727,9 +210723,9 @@ pub mod data {
     };
     // GroupPurgeOptions1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"to" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout TextLiteral #Option1
+    // Layout TextLiteral
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"before" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Expression(0, 0) #Option2
+    // Layout Expression(0, 0)
     pub static PREDICTION_GROUP_PURGE_OPTIONS1: Prediction = {
         // i"before"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(288), 1)];
@@ -210871,10 +210867,10 @@ pub mod data {
         }
     };
     // GroupReplicaUntil1
-    // 0: SourceFileDef #Option1
-    // 1: Alt_125 Layout "=" Layout TextString #Option2
+    // 0: SourceFileDef
+    // 1: Alt_125 Layout "=" Layout TextString
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"sql_after_mts_gaps" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] #Option3
+    // \u{80}-\u{ffff}]
     pub static PREDICTION_GROUP_REPLICA_UNTIL1: Prediction = {
         // i"relay_log_file", i"relay_log_pos"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(441), 0), (TerminalId(442), 0)];
@@ -211026,13 +211022,13 @@ pub mod data {
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"local" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"data" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"directory" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Opt_129 Layout TextStringLiteral #Option1
+    // \u{80}-\u{ffff}] Layout Opt_129 Layout TextStringLiteral
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"instance" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"from" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout User Layout ":" Layout UlongNumber Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<<
     // i"identified" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] Layout [$ 0-9 A-Z _ a-z
     // \u{80}-\u{ffff}] !<< i"by" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] Layout TextStringLiteral
-    // Layout Opt_266 #Option2
+    // Layout Opt_266
     pub static PREDICTION_GROUP_CLONE_STATEMENT1: Prediction = {
         // i"instance"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(389), 1)];
@@ -211174,19 +211170,19 @@ pub mod data {
         }
     };
     // GroupAlterUser4
-    // 0: IdentifiedByPassword Layout GroupAlterUser1 #Option1
-    // 1: IdentifiedByRandomPassword Layout GroupAlterUser2 #Option2
-    // 2: IdentifiedWithPlugin #Option3
-    // 3: IdentifiedWithPluginAsAuth Layout Opt_150 #Option4
-    // 4: IdentifiedWithPluginByPassword Layout GroupAlterUser3 #Option5
-    // 5: IdentifiedWithPluginByRandomPassword Layout Opt_150 #Option6
-    // 6: Opt_267 #Option7
+    // 0: IdentifiedByPassword Layout GroupAlterUser1
+    // 1: IdentifiedByRandomPassword Layout GroupAlterUser2
+    // 2: IdentifiedWithPlugin
+    // 3: IdentifiedWithPluginAsAuth Layout Opt_150
+    // 4: IdentifiedWithPluginByPassword Layout GroupAlterUser3
+    // 5: IdentifiedWithPluginByRandomPassword Layout Opt_150
+    // 6: Opt_267
     // 7: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"add" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Factor Layout Identification Layout Opt_268 #Option8
+    // Layout Factor Layout Identification Layout Opt_268
     // 8: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"modify" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Factor Layout Identification Layout Opt_269 #Option9
+    // Layout Factor Layout Identification Layout Opt_269
     // 9: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"drop" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Factor Layout Opt_270 #Option10
+    // Layout Factor Layout Opt_270
     pub static PREDICTION_GROUP_ALTER_USER4: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 6)];
@@ -211367,8 +211363,8 @@ pub mod data {
         }
     };
     // GroupRequireClause1
-    // 0: RequireList #Option1
-    // 1: Alt_127 #Option2
+    // 0: RequireList
+    // 1: Alt_127
     pub static PREDICTION_GROUP_REQUIRE_CLAUSE1: Prediction = {
         // i"cipher"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(484), 0)];
@@ -211517,13 +211513,13 @@ pub mod data {
     };
     // GroupConnectOptions1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"max_queries_per_hour" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout UlongNumber #Option1
+    // \u{80}-\u{ffff}] Layout UlongNumber
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"max_updates_per_hour" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout UlongNumber #Option2
+    // \u{80}-\u{ffff}] Layout UlongNumber
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"max_connections_per_hour" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout UlongNumber #Option3
+    // \u{80}-\u{ffff}] Layout UlongNumber
     // 3: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"max_user_connections" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout UlongNumber #Option4
+    // \u{80}-\u{ffff}] Layout UlongNumber
     pub static PREDICTION_GROUP_CONNECT_OPTIONS1: Prediction = {
         // i"max_queries_per_hour", i"max_updates_per_hour", i"max_connections_per_hour",
         // i"max_user_connections"
@@ -211671,11 +211667,9 @@ pub mod data {
     // GroupAccountLockPasswordExpireOptions1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"interval" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout RealUlongNumber Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< DAY !>> [$ 0-9 A-Z _
-    // a-z \u{80}-\u{ffff}] #Option1
+    // a-z \u{80}-\u{ffff}]
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"never" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option2
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"default" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option3
     pub static PREDICTION_GROUP_ACCOUNT_LOCK_PASSWORD_EXPIRE_OPTIONS1: Prediction = {
         // i"default"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(203), 2)];
@@ -211820,9 +211814,8 @@ pub mod data {
     };
     // GroupAccountLockPasswordExpireOptions2
     // 0: RealUlongNumber Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< DAY !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] #Option1
+    // \u{80}-\u{ffff}]
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"default" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option2
     pub static PREDICTION_GROUP_ACCOUNT_LOCK_PASSWORD_EXPIRE_OPTIONS2: Prediction = {
         // UnquotedHexLiteral, IntegerLiteral, LongLiteral, UnsignedLongLiteral
         const TERMINALS_1: &[(TerminalId, u16)] = &[
@@ -211980,15 +211973,15 @@ pub mod data {
     };
     // GroupAccountLockPasswordExpireOptions3
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"expire" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Opt_271 #Option1
+    // Layout Opt_271
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"history" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Alt_128 #Option2
+    // Layout Alt_128
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"reuse" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"interval" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout GroupAccountLockPasswordExpireOptions2 #Option3
+    // \u{80}-\u{ffff}] Layout GroupAccountLockPasswordExpireOptions2
     // 3: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"require" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"current" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Opt_272 #Option4
+    // \u{80}-\u{ffff}] Layout Opt_272
     pub static PREDICTION_GROUP_ACCOUNT_LOCK_PASSWORD_EXPIRE_OPTIONS3: Prediction = {
         // i"expire"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(828), 0)];
@@ -212132,9 +212125,9 @@ pub mod data {
         }
     };
     // GroupGrantStatement1
-    // 0: RoleOrPrivilegesList #Option1
+    // 0: RoleOrPrivilegesList
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"all" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Opt_273 #Option2
+    // Layout Opt_273
     pub static PREDICTION_GROUP_GRANT_STATEMENT1: Prediction = {
         // DoubleQuotedText
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(54), 0)];
@@ -212342,15 +212335,15 @@ pub mod data {
     };
     // GroupGrantStatement2
     // 0: RoleOrPrivilegesList Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"to" !>> [$ 0-9 A-Z
-    // _ a-z \u{80}-\u{ffff}] Layout UserList Layout Opt_274 #Option1
+    // _ a-z \u{80}-\u{ffff}] Layout UserList Layout Opt_274
     // 1: GroupGrantStatement1 Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"on" !>> [$ 0-9 A-Z
     // _ a-z \u{80}-\u{ffff}] Layout Opt_275 Layout GrantIdentifier Layout [$ 0-9 A-Z _ a-z
     // \u{80}-\u{ffff}] !<< i"to" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] Layout GrantTargetList
-    // Layout Opt_276 Layout Opt_277 #Option2
+    // Layout Opt_276 Layout Opt_277
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"proxy" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"on" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout User Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"to" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout GrantTargetList Layout Opt_278 #Option3
+    // \u{80}-\u{ffff}] Layout GrantTargetList Layout Opt_278
     pub static PREDICTION_GROUP_GRANT_STATEMENT2: Prediction = {
         // DoubleQuotedText
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(54), 0), (TerminalId(54), 1)];
@@ -212609,13 +212602,11 @@ pub mod data {
         }
     };
     // GroupWithRoles1
-    // 0: RoleList #Option1
+    // 0: RoleList
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"all" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Opt_279 #Option2
+    // Layout Opt_279
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"none" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option3
     // 3: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"default" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option4
     pub static PREDICTION_GROUP_WITH_ROLES1: Prediction = {
         // DoubleQuotedText
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(54), 0)];
@@ -212768,10 +212759,10 @@ pub mod data {
     };
     // GroupRevokeStatement1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"on" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Opt_275 Layout GrantIdentifier #Option1
+    // Layout Opt_275 Layout GrantIdentifier
     // 1: "," Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"grant" !>> [$ 0-9 A-Z _ a-z
     // \u{80}-\u{ffff}] Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"option" !>> [$ 0-9 A-Z _
-    // a-z \u{80}-\u{ffff}] #Option2
+    // a-z \u{80}-\u{ffff}]
     pub static PREDICTION_GROUP_REVOKE_STATEMENT1: Prediction = {
         // ","
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(168), 1)];
@@ -212914,18 +212905,17 @@ pub mod data {
     };
     // GroupRevokeStatement2
     // 0: RoleOrPrivilegesList Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"from" !>> [$ 0-9
-    // A-Z _ a-z \u{80}-\u{ffff}] Layout UserList #Option1
+    // A-Z _ a-z \u{80}-\u{ffff}] Layout UserList
     // 1: RoleOrPrivilegesList Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"on" !>> [$ 0-9 A-Z
     // _ a-z \u{80}-\u{ffff}] Layout Opt_275 Layout GrantIdentifier Layout [$ 0-9 A-Z _ a-z
     // \u{80}-\u{ffff}] !<< i"from" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] Layout UserList
-    // #Option2
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"all" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout Opt_273 Layout GroupRevokeStatement1 Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<<
-    // i"from" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] Layout UserList #Option3
+    // i"from" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] Layout UserList
     // 3: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"proxy" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"on" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout User Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"from" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout UserList #Option4
+    // \u{80}-\u{ffff}] Layout UserList
     pub static PREDICTION_GROUP_REVOKE_STATEMENT2: Prediction = {
         // DoubleQuotedText
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(54), 0), (TerminalId(54), 1)];
@@ -213184,8 +213174,8 @@ pub mod data {
         }
     };
     // GroupRoleOrPrivilege2
-    // 0: RoleIdentifierOrText Layout Opt_34 #Option1
-    // 1: RoleIdentifierOrText Layout UserVariable #Option2
+    // 0: RoleIdentifierOrText Layout Opt_34
+    // 1: RoleIdentifierOrText Layout UserVariable
     pub static PREDICTION_GROUP_ROLE_OR_PRIVILEGE2: Prediction = {
         // DoubleQuotedText
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(54), 0), (TerminalId(54), 1)];
@@ -213333,9 +213323,9 @@ pub mod data {
     // GroupInstallStatement1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"plugin" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout Identifier Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"soname" !>> [$ 0-9 A-Z _
-    // a-z \u{80}-\u{ffff}] Layout TextStringLiteral #Option1
+    // a-z \u{80}-\u{ffff}] Layout TextStringLiteral
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"component" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout TextStringLiteralList Layout Opt_280 #Option2
+    // \u{80}-\u{ffff}] Layout TextStringLiteralList Layout Opt_280
     pub static PREDICTION_GROUP_INSTALL_STATEMENT1: Prediction = {
         // i"component"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(834), 1)];
@@ -213477,10 +213467,9 @@ pub mod data {
         }
     };
     // GroupOptionValueNoOptionType1
-    // 0: Equal Layout Expression(0, 0) #Option1
-    // 1: CharsetName Layout Opt_25 #Option2
+    // 0: Equal Layout Expression(0, 0)
+    // 1: CharsetName Layout Opt_25
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"default" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option3
     pub static PREDICTION_GROUP_OPTION_VALUE_NO_OPTION_TYPE1: Prediction = {
         // DoubleQuotedText
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(54), 1)];
@@ -213634,8 +213623,8 @@ pub mod data {
         }
     };
     // GroupOtherAdministrativeStatement1
-    // 0: FlushTables #Option1
-    // 1: FlushOption Layout Star_99 #Option2
+    // 0: FlushTables
+    // 1: FlushOption Layout Star_99
     pub static PREDICTION_GROUP_OTHER_ADMINISTRATIVE_STATEMENT1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 1)];
@@ -213804,8 +213793,7 @@ pub mod data {
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"with" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"read" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"lock" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option1
-    // 1: FlushTableList Layout Opt_281 #Option2
+    // 1: FlushTableList Layout Opt_281
     pub static PREDICTION_GROUP_FLUSH_TABLES1: Prediction = {
         // IdentifierWordToken
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(134), 1)];
@@ -213956,11 +213944,11 @@ pub mod data {
     };
     // GroupSumExpr1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"bit_and(" Layout InSumExpr Layout ")" Layout
-    // Opt_179 #Option1
+    // Opt_179
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"bit_or(" Layout InSumExpr Layout ")" Layout
-    // Opt_179 #Option2
+    // Opt_179
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"bit_xor(" Layout InSumExpr Layout ")" Layout
-    // Opt_179 #Option3
+    // Opt_179
     pub static PREDICTION_GROUP_SUM_EXPR1: Prediction = {
         // i"bit_and(", i"bit_or(", i"bit_xor("
         const TERMINALS_1: &[(TerminalId, u16)] = &[
@@ -214104,10 +214092,10 @@ pub mod data {
         }
     };
     // GroupSumExpr2
-    // 0: Opt_115 Layout "*" #Option1
-    // 1: InSumExpr #Option2
+    // 0: Opt_115 Layout "*"
+    // 1: InSumExpr
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< DISTINCT !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout ExprList #Option3
+    // Layout ExprList
     pub static PREDICTION_GROUP_SUM_EXPR2: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0), (TerminalId(31), 1)];
@@ -214645,9 +214633,9 @@ pub mod data {
     };
     // GroupSumExpr3
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"min(" Layout Opt_178 Layout InSumExpr Layout
-    // ")" Layout Opt_179 #Option1
+    // ")" Layout Opt_179
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"max(" Layout Opt_178 Layout InSumExpr Layout
-    // ")" Layout Opt_179 #Option2
+    // ")" Layout Opt_179
     pub static PREDICTION_GROUP_SUM_EXPR3: Prediction = {
         // i"min(", i"max("
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(842), 0), (TerminalId(843), 1)];
@@ -214787,14 +214775,14 @@ pub mod data {
         }
     };
     // GroupSumExpr4
-    // 0: Alt_132 Layout InSumExpr Layout ")" Layout Opt_179 #Option1
-    // 1: Alt_133 Layout InSumExpr Layout ")" Layout Opt_179 #Option2
+    // 0: Alt_132 Layout InSumExpr Layout ")" Layout Opt_179
+    // 1: Alt_133 Layout InSumExpr Layout ")" Layout Opt_179
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"stddev_samp(" Layout InSumExpr Layout ")"
-    // Layout Opt_179 #Option3
+    // Layout Opt_179
     // 3: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"var_samp(" Layout InSumExpr Layout ")" Layout
-    // Opt_179 #Option4
+    // Opt_179
     // 4: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"sum(" Layout InSumExpr Layout ")" Layout
-    // Opt_179 #Option5
+    // Opt_179
     pub static PREDICTION_GROUP_SUM_EXPR4: Prediction = {
         // i"sum(", i"stddev(", i"stddev_pop(", i"std(", i"stddev_samp("
         const TERMINALS_1: &[(TerminalId, u16)] = &[
@@ -214946,9 +214934,9 @@ pub mod data {
         }
     };
     // GroupRuntimeFunctionCall1
-    // 0: Expression(0, 0) #Option1
+    // 0: Expression(0, 0)
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"interval" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Expression(0, 0) Layout Interval #Option2
+    // Layout Expression(0, 0) Layout Interval
     pub static PREDICTION_GROUP_RUNTIME_FUNCTION_CALL1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0)];
@@ -215477,9 +215465,9 @@ pub mod data {
         }
     };
     // GroupRuntimeFunctionCall2
-    // 0: Expression(0, 0) #Option1
+    // 0: Expression(0, 0)
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"interval" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Expression(0, 0) Layout Interval #Option2
+    // Layout Expression(0, 0) Layout Interval
     pub static PREDICTION_GROUP_RUNTIME_FUNCTION_CALL2: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0)];
@@ -216009,9 +215997,9 @@ pub mod data {
     };
     // GroupRuntimeFunctionCall3
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"adddate(" Layout Expression(0, 0) Layout ","
-    // Layout GroupRuntimeFunctionCall1 Layout ")" #Option1
+    // Layout GroupRuntimeFunctionCall1 Layout ")"
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"subdate(" Layout Expression(0, 0) Layout ","
-    // Layout GroupRuntimeFunctionCall2 Layout ")" #Option2
+    // Layout GroupRuntimeFunctionCall2 Layout ")"
     pub static PREDICTION_GROUP_RUNTIME_FUNCTION_CALL3: Prediction = {
         // i"adddate("
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(851), 0)];
@@ -216155,10 +216143,10 @@ pub mod data {
     // GroupRuntimeFunctionCall4
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"date_add(" Layout Expression(0, 0) Layout ","
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"interval" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Expression(0, 0) Layout Interval Layout ")" #Option1
+    // \u{80}-\u{ffff}] Layout Expression(0, 0) Layout Interval Layout ")"
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"date_sub(" Layout Expression(0, 0) Layout ","
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"interval" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Expression(0, 0) Layout Interval Layout ")" #Option2
+    // \u{80}-\u{ffff}] Layout Expression(0, 0) Layout Interval Layout ")"
     pub static PREDICTION_GROUP_RUNTIME_FUNCTION_CALL4: Prediction = {
         // i"date_add(", i"date_sub("
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(853), 0), (TerminalId(854), 1)];
@@ -216298,12 +216286,11 @@ pub mod data {
         }
     };
     // GroupRuntimeFunctionCall6
-    // 0: Opt_282 #Option1
+    // 0: Opt_282
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"as" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"binary" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout WsNumCodepoints #Option2
+    // \u{80}-\u{ffff}] Layout WsNumCodepoints
     // 2: "," Layout UlongNumber Layout "," Layout UlongNumber Layout "," Layout UlongNumber
-    // #Option3
     pub static PREDICTION_GROUP_RUNTIME_FUNCTION_CALL6: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0)];
@@ -216457,16 +216444,16 @@ pub mod data {
         }
     };
     // GroupTrimFunction1
-    // 0: Expression(0, 0) Layout Opt_283 #Option1
+    // 0: Expression(0, 0) Layout Opt_283
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"leading" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout Opt_201 Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"from" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Expression(0, 0) #Option2
+    // \u{80}-\u{ffff}] Layout Expression(0, 0)
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"trailing" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout Opt_201 Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"from" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Expression(0, 0) #Option3
+    // \u{80}-\u{ffff}] Layout Expression(0, 0)
     // 3: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"both" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout Opt_201 Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"from" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Expression(0, 0) #Option4
+    // \u{80}-\u{ffff}] Layout Expression(0, 0)
     pub static PREDICTION_GROUP_TRIM_FUNCTION1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0)];
@@ -216997,9 +216984,9 @@ pub mod data {
         }
     };
     // GroupSubstringFunction1
-    // 0: "," Layout Expression(0, 0) Layout Opt_190 #Option1
+    // 0: "," Layout Expression(0, 0) Layout Opt_190
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"from" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Expression(0, 0) Layout Opt_284 #Option2
+    // Layout Expression(0, 0) Layout Opt_284
     pub static PREDICTION_GROUP_SUBSTRING_FUNCTION1: Prediction = {
         // ","
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(168), 0)];
@@ -217142,9 +217129,9 @@ pub mod data {
     };
     // GroupIfBody1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"elseif" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout IfBody #Option1
+    // Layout IfBody
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"else" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout CompoundStatementList #Option2
+    // Layout CompoundStatementList
     pub static PREDICTION_GROUP_IF_BODY1: Prediction = {
         // i"else", i"elseif"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(638), 1), (TerminalId(859), 0)];
@@ -217284,10 +217271,9 @@ pub mod data {
         }
     };
     // GroupGetDiagnosticsStatement1
-    // 0: StatementInformationItem Layout Star_100 #Option1
+    // 0: StatementInformationItem Layout Star_100
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"condition" !>> [$ 0-9 A-Z _ a-z
     // \u{80}-\u{ffff}] Layout SignalAllowedExpr Layout ConditionInformationItem Layout Star_101
-    // #Option2
     pub static PREDICTION_GROUP_GET_DIAGNOSTICS_STATEMENT1: Prediction = {
         // IdentifierWordToken
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(134), 0)];
@@ -217439,9 +217425,8 @@ pub mod data {
     // GroupTableConstraintDef1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"primary" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< KEY !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option1
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"unique" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Opt_217 #Option2
+    // Layout Opt_217
     pub static PREDICTION_GROUP_TABLE_CONSTRAINT_DEF1: Prediction = {
         // i"primary"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(325), 0)];
@@ -217584,11 +217569,10 @@ pub mod data {
     };
     // GroupTableConstraintDef2
     // 0: GroupTableConstraintDef1 Layout Opt_216 Layout KeyListWithExpression Layout Star_72
-    // #Option1
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"foreign" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< KEY !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Opt_50 Layout KeyList Layout References #Option2
-    // 2: CheckConstraint Layout Opt_285 #Option3
+    // Layout Opt_50 Layout KeyList Layout References
+    // 2: CheckConstraint Layout Opt_285
     pub static PREDICTION_GROUP_TABLE_CONSTRAINT_DEF2: Prediction = {
         // i"check"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(186), 2)];
@@ -217734,9 +217718,9 @@ pub mod data {
         }
     };
     // GroupFieldDefinition1
-    // 0: Star_102 #Option1
+    // 0: Star_102
     // 1: Opt_25 Layout Opt_286 Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"as" !>> [$ 0-9 A-Z
-    // _ a-z \u{80}-\u{ffff}] Layout ExprWithParentheses Layout Opt_287 Layout Star_102 #Option2
+    // _ a-z \u{80}-\u{ffff}] Layout ExprWithParentheses Layout Opt_287 Layout Star_102
     pub static PREDICTION_GROUP_FIELD_DEFINITION1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 0), (TerminalId(31), 1)];
@@ -217941,11 +217925,11 @@ pub mod data {
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"on" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"update" !>> [$ 0-9 A-Z _ a-z
     // \u{80}-\u{ffff}] Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< NOW !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout Opt_192 #Option1
+    // \u{80}-\u{ffff}] Layout Opt_192
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"on" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"update" !>> [$ 0-9 A-Z _ a-z
     // \u{80}-\u{ffff}] Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"now(" Layout Opt_191
-    // Layout ")" #Option2
+    // Layout ")"
     pub static PREDICTION_GROUP_COLUMN_ATTRIBUTE1: Prediction = {
         // i"on"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(159), 0), (TerminalId(159), 1)];
@@ -218086,9 +218070,9 @@ pub mod data {
     };
     // GroupNow1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< NOW !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] Layout
-    // FunctionDatetimePrecision #Option1
-    // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"now(" Layout ")" #Option2
-    // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"now(" Layout IntegerLiteral Layout ")" #Option3
+    // FunctionDatetimePrecision
+    // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"now(" Layout ")"
+    // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"now(" Layout IntegerLiteral Layout ")"
     pub static PREDICTION_GROUP_NOW1: Prediction = {
         // NOW
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(102), 0)];
@@ -218232,10 +218216,10 @@ pub mod data {
     // GroupReferences1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"on" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"update" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout DeleteOption Layout Opt_288 #Option1
+    // \u{80}-\u{ffff}] Layout DeleteOption Layout Opt_288
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"on" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"delete" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] Layout DeleteOption Layout Opt_289 #Option2
+    // \u{80}-\u{ffff}] Layout DeleteOption Layout Opt_289
     pub static PREDICTION_GROUP_REFERENCES1: Prediction = {
         // i"on"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(159), 0), (TerminalId(159), 1)];
@@ -218376,9 +218360,8 @@ pub mod data {
     };
     // GroupDataType1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"real" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option1
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< DOUBLE !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Opt_229 #Option2
+    // Layout Opt_229
     pub static PREDICTION_GROUP_DATA_TYPE1: Prediction = {
         // DOUBLE
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(108), 1)];
@@ -218522,19 +218505,16 @@ pub mod data {
     // GroupDataType3
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"national" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< VARCHAR !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option1
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"nvarchar" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option2
     // 2: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"nchar" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< VARCHAR !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // #Option3
     // 3: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"national" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< CHAR !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"varying" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] #Option4
+    // \u{80}-\u{ffff}]
     // 4: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"nchar" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"varying" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] #Option5
+    // \u{80}-\u{ffff}]
     pub static PREDICTION_GROUP_DATA_TYPE3: Prediction = {
         // i"nchar", i"national", i"nvarchar"
         const TERMINALS_1: &[(TerminalId, u16)] = &[
@@ -218680,9 +218660,9 @@ pub mod data {
         }
     };
     // GroupPartitionTypeDef1
-    // 0: "(" Layout BitExpression(0, 0, 0) Layout ")" #Option1
+    // 0: "(" Layout BitExpression(0, 0, 0) Layout ")"
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< COLUMNS !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout "(" Layout Opt_241 Layout ")" #Option2
+    // Layout "(" Layout Opt_241 Layout ")"
     pub static PREDICTION_GROUP_PARTITION_TYPE_DEF1: Prediction = {
         // "("
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(231), 0)];
@@ -218825,9 +218805,9 @@ pub mod data {
     };
     // GroupSubPartitions1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"hash" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout "(" Layout BitExpression(0, 0, 0) Layout ")" #Option1
+    // Layout "(" Layout BitExpression(0, 0, 0) Layout ")"
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< KEY !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] Layout
-    // Opt_240 Layout IdentifierListWithParentheses #Option2
+    // Opt_240 Layout IdentifierListWithParentheses
     pub static PREDICTION_GROUP_SUB_PARTITIONS1: Prediction = {
         // i"hash"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(715), 0)];
@@ -218972,10 +218952,10 @@ pub mod data {
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"values" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"less" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"than" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Alt_135 #Option1
+    // Layout Alt_135
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"values" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"in" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout PartitionValuesIn #Option2
+    // Layout PartitionValuesIn
     pub static PREDICTION_GROUP_PARTITION_DEFINITION1: Prediction = {
         // i"values"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(315), 0), (TerminalId(315), 1)];
@@ -234181,9 +234161,9 @@ pub mod data {
         }
     };
     // GroupAlterUserStatement3
-    // 0: AlterUserList Layout CreateUserTail #Option1
-    // 1: UserFunction Layout GroupAlterUserStatement1 #Option2
-    // 2: User Layout GroupAlterUserStatement2 #Option3
+    // 0: AlterUserList Layout CreateUserTail
+    // 1: UserFunction Layout GroupAlterUserStatement1
+    // 2: User Layout GroupAlterUserStatement2
     pub static PREDICTION_GROUP_ALTER_USER_STATEMENT3: Prediction = {
         // DoubleQuotedText
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(54), 0), (TerminalId(54), 2)];
@@ -234349,12 +234329,12 @@ pub mod data {
         }
     };
     // GroupAlterUserStatement1
-    // 0: Alt_148 Layout Opt_149 Layout Opt_150 #Option1
+    // 0: Alt_148 Layout Opt_149 Layout Opt_150
     // 1: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"discard" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"old" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"password" !>> [$ 0-9 A-Z _ a-z
-    // \u{80}-\u{ffff}] #Option2
-    // 2: UserRegistration #Option3
+    // \u{80}-\u{ffff}]
+    // 2: UserRegistration
     pub static PREDICTION_GROUP_ALTER_USER_STATEMENT1: Prediction = {
         // DecimalLiteral, FloatLiteral
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(73), 2), (TerminalId(75), 2)];
@@ -234515,8 +234495,8 @@ pub mod data {
     // GroupAlterUserStatement2
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"default" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     // Layout [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"role" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Alt_149 #Option1
-    // 1: UserRegistration #Option2
+    // Layout Alt_149
+    // 1: UserRegistration
     pub static PREDICTION_GROUP_ALTER_USER_STATEMENT2: Prediction = {
         // DecimalLiteral, FloatLiteral
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(73), 1), (TerminalId(75), 1)];
@@ -234673,9 +234653,9 @@ pub mod data {
         }
     };
     // GroupCreateUser1
-    // 0: Identification Layout Opt_301 #Option1
-    // 1: IdentifiedWithPlugin Layout InitialAuth #Option2
-    // 2: CreateUserWithMfa #Option3
+    // 0: Identification Layout Opt_301
+    // 1: IdentifiedWithPlugin Layout InitialAuth
+    // 2: CreateUserWithMfa
     pub static PREDICTION_GROUP_CREATE_USER1: Prediction = {
         // i"and"
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(347), 2)];
@@ -238866,8 +238846,8 @@ pub mod data {
     };
     // GroupSavepointStatement1
     // 0: [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}] !<< i"to" !>> [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    // Layout Opt_327 Layout Identifier #Option1
-    // 1: TransactionCompletion #Option2
+    // Layout Opt_327 Layout Identifier
+    // 1: TransactionCompletion
     pub static PREDICTION_GROUP_SAVEPOINT_STATEMENT1: Prediction = {
         // WhiteSpace
         const TERMINALS_1: &[(TerminalId, u16)] = &[(TerminalId(31), 1)];

@@ -41818,19 +41818,18 @@ pub enum FlushTableList<'a> {
 }
 #[derive(Debug)]
 pub enum GroupAlterStatement1<'a> {
-    // GroupAlterStatement1 = AlterTable #Option1
-    Option1 {
+    // GroupAlterStatement1 = AlterTable
+    Alt0 {
         alter_table: &'a AlterTable<'a>,
         span: Span,
     },
-    // GroupAlterStatement1 = AlterDatabase #Option2
-    Option2 {
+    // GroupAlterStatement1 = AlterDatabase
+    Alt1 {
         alter_database: &'a AlterDatabase<'a>,
         span: Span,
     },
     // GroupAlterStatement1 = i"procedure" Layout ProcedureRef Layout RoutineAlterOptions?
-    // #Option3
-    Option3 {
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         procedure_ref: &'a ProcedureRef<'a>,
@@ -41838,8 +41837,8 @@ pub enum GroupAlterStatement1<'a> {
         routine_alter_options: &'a Opt249<'a>,
         span: Span,
     },
-    // GroupAlterStatement1 = i"function" Layout FunctionRef Layout RoutineAlterOptions? #Option4
-    Option4 {
+    // GroupAlterStatement1 = i"function" Layout FunctionRef Layout RoutineAlterOptions?
+    Alt3 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         function_ref: &'a FunctionRef<'a>,
@@ -41847,44 +41846,44 @@ pub enum GroupAlterStatement1<'a> {
         routine_alter_options: &'a Opt249<'a>,
         span: Span,
     },
-    // GroupAlterStatement1 = AlterView #Option5
-    Option5 {
+    // GroupAlterStatement1 = AlterView
+    Alt4 {
         alter_view: &'a AlterView<'a>,
         span: Span,
     },
-    // GroupAlterStatement1 = AlterEvent #Option6
-    Option6 {
+    // GroupAlterStatement1 = AlterEvent
+    Alt5 {
         alter_event: &'a AlterEvent<'a>,
         span: Span,
     },
-    // GroupAlterStatement1 = AlterTablespace #Option7
-    Option7 {
+    // GroupAlterStatement1 = AlterTablespace
+    Alt6 {
         alter_tablespace: &'a AlterTablespace<'a>,
         span: Span,
     },
-    // GroupAlterStatement1 = AlterUndoTablespace #Option8
-    Option8 {
+    // GroupAlterStatement1 = AlterUndoTablespace
+    Alt7 {
         alter_undo_tablespace: &'a AlterUndoTablespace<'a>,
         span: Span,
     },
-    // GroupAlterStatement1 = AlterLogfileGroup #Option9
-    Option9 {
+    // GroupAlterStatement1 = AlterLogfileGroup
+    Alt8 {
         alter_logfile_group: &'a AlterLogfileGroup<'a>,
         span: Span,
     },
-    // GroupAlterStatement1 = AlterServer #Option10
-    Option10 {
+    // GroupAlterStatement1 = AlterServer
+    Alt9 {
         alter_server: &'a AlterServer<'a>,
         span: Span,
     },
-    // GroupAlterStatement1 = AlterInstanceStatement #Option11
-    Option11 {
+    // GroupAlterStatement1 = AlterInstanceStatement
+    Alt10 {
         alter_instance_statement: &'a AlterInstanceStatement<'a>,
         span: Span,
     },
     // GroupAlterStatement1 = i"library" Layout QualifiedIdentifier Layout i"comment" Layout
-    // TextStringLiteral #Option12
-    Option12 {
+    // TextStringLiteral
+    Alt11 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         qualified_identifier: &'a QualifiedIdentifier<'a>,
@@ -41898,13 +41897,13 @@ pub enum GroupAlterStatement1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupAlterEvent1<'a> {
-    // GroupAlterEvent1 = i"enable" #Option1
-    Option1 {
+    // GroupAlterEvent1 = i"enable"
+    Alt0 {
         lit_0: Token,
         span: Span,
     },
-    // GroupAlterEvent1 = i"disable" Layout (i"on" Replica)? #Option2
-    Option2 {
+    // GroupAlterEvent1 = i"disable" Layout (i"on" Replica)?
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         opt_250: &'a Opt250<'a>,
@@ -41914,13 +41913,13 @@ pub enum GroupAlterEvent1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupAlterPartition1<'a> {
-    // GroupAlterPartition1 = PartitionDefinitions #Option1
-    Option1 {
+    // GroupAlterPartition1 = PartitionDefinitions
+    Alt0 {
         partition_definitions: &'a PartitionDefinitions<'a>,
         span: Span,
     },
-    // GroupAlterPartition1 = i"partitions" Layout RealUlongNumber #Option2
-    Option2 {
+    // GroupAlterPartition1 = i"partitions" Layout RealUlongNumber
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         real_ulong_number: &'a RealUlongNumber<'a>,
@@ -41931,8 +41930,8 @@ pub enum GroupAlterPartition1<'a> {
 #[derive(Debug)]
 pub enum GroupAlterListItem1<'a> {
     // GroupAlterListItem1 = Identifier Layout FieldDefinition Layout CheckOrReferences? Layout
-    // Place? #Option1
-    Option1 {
+    // Place?
+    Alt0 {
         identifier: &'a Identifier<'a>,
         layout_1: &'a Layout<'a>,
         field_definition: &'a FieldDefinition<'a>,
@@ -41942,8 +41941,8 @@ pub enum GroupAlterListItem1<'a> {
         place: &'a Opt23<'a>,
         span: Span,
     },
-    // GroupAlterListItem1 = "(" Layout TableElementList Layout ")" #Option2
-    Option2 {
+    // GroupAlterListItem1 = "(" Layout TableElementList Layout ")"
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         table_element_list: &'a TableElementList<'a>,
@@ -41955,8 +41954,8 @@ pub enum GroupAlterListItem1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupAlterListItem2<'a> {
-    // GroupAlterListItem2 = i"column"? Layout ColumnInternalRef Layout Restrict? #Option1
-    Option1 {
+    // GroupAlterListItem2 = i"column"? Layout ColumnInternalRef Layout Restrict?
+    Alt0 {
         opt_22: &'a Opt22<'a>,
         layout_1: &'a Layout<'a>,
         column_internal_ref: &'a ColumnInternalRef<'a>,
@@ -41964,8 +41963,8 @@ pub enum GroupAlterListItem2<'a> {
         restrict: &'a Opt251<'a>,
         span: Span,
     },
-    // GroupAlterListItem2 = i"foreign" Layout KEY Layout ColumnInternalRef #Option2
-    Option2 {
+    // GroupAlterListItem2 = i"foreign" Layout KEY Layout ColumnInternalRef
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         key: Token,
@@ -41973,29 +41972,29 @@ pub enum GroupAlterListItem2<'a> {
         column_internal_ref: &'a ColumnInternalRef<'a>,
         span: Span,
     },
-    // GroupAlterListItem2 = i"primary" Layout KEY #Option3
-    Option3 {
+    // GroupAlterListItem2 = i"primary" Layout KEY
+    Alt2 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         key: Token,
         span: Span,
     },
-    // GroupAlterListItem2 = KeyOrIndex Layout IndexRef #Option4
-    Option4 {
+    // GroupAlterListItem2 = KeyOrIndex Layout IndexRef
+    Alt3 {
         key_or_index: &'a KeyOrIndex<'a>,
         layout: &'a Layout<'a>,
         index_ref: &'a IndexRef<'a>,
         span: Span,
     },
-    // GroupAlterListItem2 = i"check" Layout Identifier #Option5
-    Option5 {
+    // GroupAlterListItem2 = i"check" Layout Identifier
+    Alt4 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         identifier: &'a Identifier<'a>,
         span: Span,
     },
-    // GroupAlterListItem2 = i"constraint" Layout Identifier #Option6
-    Option6 {
+    // GroupAlterListItem2 = i"constraint" Layout Identifier
+    Alt5 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         identifier: &'a Identifier<'a>,
@@ -42006,8 +42005,8 @@ pub enum GroupAlterListItem2<'a> {
 #[derive(Debug)]
 pub enum GroupAlterListItem3<'a> {
     // GroupAlterListItem3 = i"set" Layout i"default" Layout (ExprWithParentheses |
-    // SignedLiteralOrNull) #Option1
-    Option1 {
+    // SignedLiteralOrNull)
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42015,22 +42014,22 @@ pub enum GroupAlterListItem3<'a> {
         alt_116: &'a Alt116<'a>,
         span: Span,
     },
-    // GroupAlterListItem3 = i"drop" Layout i"default" #Option2
-    Option2 {
+    // GroupAlterListItem3 = i"drop" Layout i"default"
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
         span: Span,
     },
-    // GroupAlterListItem3 = i"set" Layout Visibility #Option3
-    Option3 {
+    // GroupAlterListItem3 = i"set" Layout Visibility
+    Alt2 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         visibility: &'a Visibility<'a>,
         span: Span,
     },
-    // GroupAlterListItem3 = i"set" Layout i"masking" Layout i"policy" Layout Identifier #Option4
-    Option4 {
+    // GroupAlterListItem3 = i"set" Layout i"masking" Layout i"policy" Layout Identifier
+    Alt3 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42040,8 +42039,8 @@ pub enum GroupAlterListItem3<'a> {
         identifier: &'a Identifier<'a>,
         span: Span,
     },
-    // GroupAlterListItem3 = i"drop" Layout i"masking" Layout i"policy" #Option5
-    Option5 {
+    // GroupAlterListItem3 = i"drop" Layout i"masking" Layout i"policy"
+    Alt4 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42054,8 +42053,8 @@ pub enum GroupAlterListItem3<'a> {
 #[derive(Debug)]
 pub enum GroupAlterTablespace1<'a> {
     // GroupAlterTablespace1 = (i"add" | i"drop") Layout i"datafile" Layout TextLiteral Layout
-    // AlterTablespaceOptions? #Option1
-    Option1 {
+    // AlterTablespaceOptions?
+    Alt0 {
         alt_117: &'a Alt117<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42065,8 +42064,8 @@ pub enum GroupAlterTablespace1<'a> {
         alter_tablespace_options: &'a Opt252<'a>,
         span: Span,
     },
-    // GroupAlterTablespace1 = i"rename" Layout i"to" Layout Identifier #Option2
-    Option2 {
+    // GroupAlterTablespace1 = i"rename" Layout i"to" Layout Identifier
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42074,8 +42073,8 @@ pub enum GroupAlterTablespace1<'a> {
         identifier: &'a Identifier<'a>,
         span: Span,
     },
-    // GroupAlterTablespace1 = AlterTablespaceOptions #Option3
-    Option3 {
+    // GroupAlterTablespace1 = AlterTablespaceOptions
+    Alt2 {
         alter_tablespace_options: &'a AlterTablespaceOptions<'a>,
         span: Span,
     },
@@ -42084,8 +42083,7 @@ pub enum GroupAlterTablespace1<'a> {
 #[derive(Debug)]
 pub enum GroupAlterInstanceStatement1<'a> {
     // GroupAlterInstanceStatement1 = i"no" Layout i"rollback" Layout i"on" Layout i"error"
-    // #Option1
-    Option1 {
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42096,8 +42094,8 @@ pub enum GroupAlterInstanceStatement1<'a> {
         span: Span,
     },
     // GroupAlterInstanceStatement1 = i"for" Layout i"channel" Layout Identifier Layout (i"no"
-    // i"rollback" i"on" i"error")? #Option2
-    Option2 {
+    // i"rollback" i"on" i"error")?
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42111,22 +42109,22 @@ pub enum GroupAlterInstanceStatement1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupCreateTable1<'a> {
-    // GroupCreateTable1 = ("(" TableElementList ")")? Layout CreateTableOptionsEtc? #Option1
-    Option1 {
+    // GroupCreateTable1 = ("(" TableElementList ")")? Layout CreateTableOptionsEtc?
+    Alt0 {
         opt_254: &'a Opt254<'a>,
         layout: &'a Layout<'a>,
         create_table_options_etc: &'a Opt255<'a>,
         span: Span,
     },
-    // GroupCreateTable1 = i"like" Layout TableRef #Option2
-    Option2 {
+    // GroupCreateTable1 = i"like" Layout TableRef
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         table_ref: &'a TableRef<'a>,
         span: Span,
     },
-    // GroupCreateTable1 = "(" Layout i"like" Layout TableRef Layout ")" #Option3
-    Option3 {
+    // GroupCreateTable1 = "(" Layout i"like" Layout TableRef Layout ")"
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42141,8 +42139,8 @@ pub enum GroupCreateTable1<'a> {
 #[derive(Debug)]
 pub enum GroupCreateIndex1<'a> {
     // GroupCreateIndex1 = i"unique"? Layout i"index" Layout IndexName Layout IndexTypeClause?
-    // Layout CreateIndexTarget Layout IndexOption* #Option1
-    Option1 {
+    // Layout CreateIndexTarget Layout IndexOption*
+    Alt0 {
         opt_256: &'a Opt256<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42157,8 +42155,8 @@ pub enum GroupCreateIndex1<'a> {
         span: Span,
     },
     // GroupCreateIndex1 = i"fulltext" Layout i"index" Layout IndexName Layout CreateIndexTarget
-    // Layout FulltextIndexOption* #Option2
-    Option2 {
+    // Layout FulltextIndexOption*
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42171,8 +42169,8 @@ pub enum GroupCreateIndex1<'a> {
         span: Span,
     },
     // GroupCreateIndex1 = i"spatial" Layout i"index" Layout IndexName Layout CreateIndexTarget
-    // Layout SpatialIndexOption* #Option3
-    Option3 {
+    // Layout SpatialIndexOption*
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42188,13 +42186,13 @@ pub enum GroupCreateIndex1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupCreateEvent1<'a> {
-    // GroupCreateEvent1 = i"enable" #Option1
-    Option1 {
+    // GroupCreateEvent1 = i"enable"
+    Alt0 {
         lit_0: Token,
         span: Span,
     },
-    // GroupCreateEvent1 = i"disable" Layout (i"on" Replica)? #Option2
-    Option2 {
+    // GroupCreateEvent1 = i"disable" Layout (i"on" Replica)?
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         opt_250: &'a Opt250<'a>,
@@ -42205,8 +42203,8 @@ pub enum GroupCreateEvent1<'a> {
 #[derive(Debug)]
 pub enum GroupDeleteStatement1<'a> {
     // GroupDeleteStatement1 = TableAliasRefList Layout i"using" Layout TableReferenceList Layout
-    // WhereClause? #Option1
-    Option1 {
+    // WhereClause?
+    Alt0 {
         table_alias_ref_list: &'a TableAliasRefList<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42217,8 +42215,8 @@ pub enum GroupDeleteStatement1<'a> {
         span: Span,
     },
     // GroupDeleteStatement1 = TableRef Layout (TableAlias)? Layout PartitionDelete? Layout
-    // WhereClause? Layout OrderClause? Layout SimpleLimitClause? #Option2
-    Option2 {
+    // WhereClause? Layout OrderClause? Layout SimpleLimitClause?
+    Alt1 {
         table_ref: &'a TableRef<'a>,
         layout_1: &'a Layout<'a>,
         opt_258: &'a Opt258<'a>,
@@ -42236,16 +42234,16 @@ pub enum GroupDeleteStatement1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupDeleteStatement2<'a> {
-    // GroupDeleteStatement2 = i"from" Layout GroupDeleteStatement1 #Option1
-    Option1 {
+    // GroupDeleteStatement2 = i"from" Layout GroupDeleteStatement1
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         group_delete_statement1: &'a GroupDeleteStatement1<'a>,
         span: Span,
     },
     // GroupDeleteStatement2 = TableAliasRefList Layout i"from" Layout TableReferenceList Layout
-    // WhereClause? #Option2
-    Option2 {
+    // WhereClause?
+    Alt1 {
         table_alias_ref_list: &'a TableAliasRefList<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42259,14 +42257,14 @@ pub enum GroupDeleteStatement2<'a> {
 }
 #[derive(Debug)]
 pub enum GroupHandlerStatement1<'a> {
-    // GroupHandlerStatement1 = i"close" #Option1
-    Option1 {
+    // GroupHandlerStatement1 = i"close"
+    Alt0 {
         lit_0: Token,
         span: Span,
     },
     // GroupHandlerStatement1 = i"read" Layout HandlerReadOrScan Layout WhereClause? Layout
-    // LimitClause? #Option2
-    Option2 {
+    // LimitClause?
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         handler_read_or_scan: &'a HandlerReadOrScan<'a>,
@@ -42280,8 +42278,8 @@ pub enum GroupHandlerStatement1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupHandlerStatement2<'a> {
-    // GroupHandlerStatement2 = TableRef Layout i"open" Layout TableAlias? #Option1
-    Option1 {
+    // GroupHandlerStatement2 = TableRef Layout i"open" Layout TableAlias?
+    Alt0 {
         table_ref: &'a TableRef<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42289,8 +42287,8 @@ pub enum GroupHandlerStatement2<'a> {
         table_alias: &'a Opt96<'a>,
         span: Span,
     },
-    // GroupHandlerStatement2 = Identifier Layout GroupHandlerStatement1 #Option2
-    Option2 {
+    // GroupHandlerStatement2 = Identifier Layout GroupHandlerStatement1
+    Alt1 {
         identifier: &'a Identifier<'a>,
         layout: &'a Layout<'a>,
         group_handler_statement1: &'a GroupHandlerStatement1<'a>,
@@ -42300,14 +42298,14 @@ pub enum GroupHandlerStatement2<'a> {
 }
 #[derive(Debug)]
 pub enum GroupHandlerReadOrScan1<'a> {
-    // GroupHandlerReadOrScan1 = (i"first" | i"next" | i"prev" | i"last") #Option1
-    Option1 {
+    // GroupHandlerReadOrScan1 = (i"first" | i"next" | i"prev" | i"last")
+    Alt0 {
         alt_118: &'a Alt118<'a>,
         span: Span,
     },
     // GroupHandlerReadOrScan1 = ("=" | "<" | ">" | "<=" | ">=") Layout "(" Layout Values Layout
-    // ")" #Option2
-    Option2 {
+    // ")"
+    Alt1 {
         alt_119: &'a Alt119<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42321,15 +42319,15 @@ pub enum GroupHandlerReadOrScan1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupInsertStatement1<'a> {
-    // GroupInsertStatement1 = InsertFromConstructor Layout ValuesReference? #Option1
-    Option1 {
+    // GroupInsertStatement1 = InsertFromConstructor Layout ValuesReference?
+    Alt0 {
         insert_from_constructor: &'a InsertFromConstructor<'a>,
         layout: &'a Layout<'a>,
         values_reference: &'a Opt260<'a>,
         span: Span,
     },
-    // GroupInsertStatement1 = i"set" Layout UpdateList Layout ValuesReference? #Option2
-    Option2 {
+    // GroupInsertStatement1 = i"set" Layout UpdateList Layout ValuesReference?
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         update_list: &'a UpdateList<'a>,
@@ -42337,8 +42335,8 @@ pub enum GroupInsertStatement1<'a> {
         values_reference: &'a Opt260<'a>,
         span: Span,
     },
-    // GroupInsertStatement1 = InsertQueryExpression #Option3
-    Option3 {
+    // GroupInsertStatement1 = InsertQueryExpression
+    Alt2 {
         insert_query_expression: &'a InsertQueryExpression<'a>,
         span: Span,
     },
@@ -42346,20 +42344,20 @@ pub enum GroupInsertStatement1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupReplaceStatement1<'a> {
-    // GroupReplaceStatement1 = InsertFromConstructor #Option1
-    Option1 {
+    // GroupReplaceStatement1 = InsertFromConstructor
+    Alt0 {
         insert_from_constructor: &'a InsertFromConstructor<'a>,
         span: Span,
     },
-    // GroupReplaceStatement1 = i"set" Layout UpdateList #Option2
-    Option2 {
+    // GroupReplaceStatement1 = i"set" Layout UpdateList
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         update_list: &'a UpdateList<'a>,
         span: Span,
     },
-    // GroupReplaceStatement1 = InsertQueryExpression #Option3
-    Option3 {
+    // GroupReplaceStatement1 = InsertQueryExpression
+    Alt2 {
         insert_query_expression: &'a InsertQueryExpression<'a>,
         span: Span,
     },
@@ -42368,8 +42366,8 @@ pub enum GroupReplaceStatement1<'a> {
 #[derive(Debug)]
 pub enum GroupIntoClause1<'a> {
     // GroupIntoClause1 = i"outfile" Layout (TextStringLiteral | (i"uri" | i"url") TextString)
-    // Layout OutfileFileInfo* Layout FieldsClause? Layout LinesClause? #Option1
-    Option1 {
+    // Layout OutfileFileInfo* Layout FieldsClause? Layout LinesClause?
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         alt_120: &'a Alt120<'a>,
@@ -42382,8 +42380,7 @@ pub enum GroupIntoClause1<'a> {
         span: Span,
     },
     // GroupIntoClause1 = i"outfile" Layout i"with" Layout i"parameters" Layout JsonAttribute
-    // #Option4
-    Option4 {
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42393,16 +42390,16 @@ pub enum GroupIntoClause1<'a> {
         json_attribute: &'a JsonAttribute<'a>,
         span: Span,
     },
-    // GroupIntoClause1 = i"dumpfile" Layout TextStringLiteral #Option2
-    Option2 {
+    // GroupIntoClause1 = i"dumpfile" Layout TextStringLiteral
+    Alt2 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         text_string_literal: &'a TextStringLiteral<'a>,
         span: Span,
     },
     // GroupIntoClause1 = (TextOrIdentifier | UserVariable) Layout ("," (TextOrIdentifier |
-    // UserVariable))* #Option3
-    Option3 {
+    // UserVariable))*
+    Alt3 {
         alt_122: &'a Alt122<'a>,
         layout: &'a Layout<'a>,
         star_97: &'a Star97<'a>,
@@ -42412,25 +42409,25 @@ pub enum GroupIntoClause1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupWindowFrameExclusion1<'a> {
-    // GroupWindowFrameExclusion1 = i"current" Layout i"row" #Option1
-    Option1 {
+    // GroupWindowFrameExclusion1 = i"current" Layout i"row"
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
         span: Span,
     },
-    // GroupWindowFrameExclusion1 = i"group" #Option2
-    Option2 {
+    // GroupWindowFrameExclusion1 = i"group"
+    Alt1 {
         lit_0: Token,
         span: Span,
     },
-    // GroupWindowFrameExclusion1 = i"ties" #Option3
-    Option3 {
+    // GroupWindowFrameExclusion1 = i"ties"
+    Alt2 {
         lit_0: Token,
         span: Span,
     },
-    // GroupWindowFrameExclusion1 = i"no" Layout i"others" #Option4
-    Option4 {
+    // GroupWindowFrameExclusion1 = i"no" Layout i"others"
+    Alt3 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
@@ -42440,20 +42437,20 @@ pub enum GroupWindowFrameExclusion1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupIndexHintClause1<'a> {
-    // GroupIndexHintClause1 = i"join" #Option1
-    Option1 {
+    // GroupIndexHintClause1 = i"join"
+    Alt0 {
         lit_0: Token,
         span: Span,
     },
-    // GroupIndexHintClause1 = i"order" Layout i"by" #Option2
-    Option2 {
+    // GroupIndexHintClause1 = i"order" Layout i"by"
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
         span: Span,
     },
-    // GroupIndexHintClause1 = i"group" Layout i"by" #Option3
-    Option3 {
+    // GroupIndexHintClause1 = i"group" Layout i"by"
+    Alt2 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
@@ -42464,8 +42461,7 @@ pub enum GroupIndexHintClause1<'a> {
 #[derive(Debug)]
 pub enum GroupXaStatement1<'a> {
     // GroupXaStatement1 = (i"start" | i"begin") Layout Xid Layout ((i"join" | i"resume"))?
-    // #Option1
-    Option1 {
+    Alt0 {
         alt_123: &'a Alt123<'a>,
         layout_1: &'a Layout<'a>,
         xid: &'a Xid<'a>,
@@ -42473,8 +42469,8 @@ pub enum GroupXaStatement1<'a> {
         opt_261: &'a Opt261<'a>,
         span: Span,
     },
-    // GroupXaStatement1 = i"end" Layout Xid Layout (i"suspend" (i"for" i"migrate")?)? #Option2
-    Option2 {
+    // GroupXaStatement1 = i"end" Layout Xid Layout (i"suspend" (i"for" i"migrate")?)?
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         xid: &'a Xid<'a>,
@@ -42482,15 +42478,15 @@ pub enum GroupXaStatement1<'a> {
         opt_262: &'a Opt262<'a>,
         span: Span,
     },
-    // GroupXaStatement1 = i"prepare" Layout Xid #Option3
-    Option3 {
+    // GroupXaStatement1 = i"prepare" Layout Xid
+    Alt2 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         xid: &'a Xid<'a>,
         span: Span,
     },
-    // GroupXaStatement1 = i"commit" Layout Xid Layout (i"one" i"phase")? #Option4
-    Option4 {
+    // GroupXaStatement1 = i"commit" Layout Xid Layout (i"one" i"phase")?
+    Alt3 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         xid: &'a Xid<'a>,
@@ -42498,15 +42494,15 @@ pub enum GroupXaStatement1<'a> {
         opt_264: &'a Opt264<'a>,
         span: Span,
     },
-    // GroupXaStatement1 = i"rollback" Layout Xid #Option5
-    Option5 {
+    // GroupXaStatement1 = i"rollback" Layout Xid
+    Alt4 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         xid: &'a Xid<'a>,
         span: Span,
     },
-    // GroupXaStatement1 = i"recover" Layout XaConvert? #Option6
-    Option6 {
+    // GroupXaStatement1 = i"recover" Layout XaConvert?
+    Alt5 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         xa_convert: &'a Opt265<'a>,
@@ -42516,15 +42512,15 @@ pub enum GroupXaStatement1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupPurgeOptions1<'a> {
-    // GroupPurgeOptions1 = i"to" Layout TextLiteral #Option1
-    Option1 {
+    // GroupPurgeOptions1 = i"to" Layout TextLiteral
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         text_literal: &'a TextLiteral<'a>,
         span: Span,
     },
-    // GroupPurgeOptions1 = i"before" Layout Expression #Option2
-    Option2 {
+    // GroupPurgeOptions1 = i"before" Layout Expression
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         expression: &'a Expression<'a>,
@@ -42534,14 +42530,14 @@ pub enum GroupPurgeOptions1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupReplicaUntil1<'a> {
-    // GroupReplicaUntil1 = SourceFileDef #Option1
-    Option1 {
+    // GroupReplicaUntil1 = SourceFileDef
+    Alt0 {
         source_file_def: &'a SourceFileDef<'a>,
         span: Span,
     },
     // GroupReplicaUntil1 = (i"sql_before_gtids" | i"sql_after_gtids") Layout "=" Layout
-    // TextString #Option2
-    Option2 {
+    // TextString
+    Alt1 {
         alt_125: &'a Alt125<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42549,8 +42545,8 @@ pub enum GroupReplicaUntil1<'a> {
         text_string: &'a TextString<'a>,
         span: Span,
     },
-    // GroupReplicaUntil1 = i"sql_after_mts_gaps" #Option3
-    Option3 {
+    // GroupReplicaUntil1 = i"sql_after_mts_gaps"
+    Alt2 {
         lit_0: Token,
         span: Span,
     },
@@ -42559,8 +42555,8 @@ pub enum GroupReplicaUntil1<'a> {
 #[derive(Debug)]
 pub enum GroupCloneStatement1<'a> {
     // GroupCloneStatement1 = i"local" Layout i"data" Layout i"directory" Layout Equal? Layout
-    // TextStringLiteral #Option1
-    Option1 {
+    // TextStringLiteral
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42574,8 +42570,7 @@ pub enum GroupCloneStatement1<'a> {
     },
     // GroupCloneStatement1 = i"instance" Layout i"from" Layout User Layout ":" Layout
     // UlongNumber Layout i"identified" Layout i"by" Layout TextStringLiteral Layout DataDirSSL?
-    // #Option2
-    Option2 {
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42600,8 +42595,7 @@ pub enum GroupCloneStatement1<'a> {
 #[derive(Debug)]
 pub enum GroupAlterUser1<'a> {
     // GroupAlterUser1 = i"replace" Layout TextStringLiteral Layout RetainCurrentPassword?
-    // #Option1
-    Option1 {
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         text_string_literal: &'a TextStringLiteral<'a>,
@@ -42609,8 +42603,8 @@ pub enum GroupAlterUser1<'a> {
         retain_current_password: &'a Opt150<'a>,
         span: Span,
     },
-    // GroupAlterUser1 = RetainCurrentPassword? #Option2
-    Option2 {
+    // GroupAlterUser1 = RetainCurrentPassword?
+    Alt1 {
         retain_current_password: &'a Opt150<'a>,
         span: Span,
     },
@@ -42618,14 +42612,13 @@ pub enum GroupAlterUser1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupAlterUser2<'a> {
-    // GroupAlterUser2 = RetainCurrentPassword? #Option1
-    Option1 {
+    // GroupAlterUser2 = RetainCurrentPassword?
+    Alt0 {
         retain_current_password: &'a Opt150<'a>,
         span: Span,
     },
     // GroupAlterUser2 = i"replace" Layout TextStringLiteral Layout RetainCurrentPassword?
-    // #Option2
-    Option2 {
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         text_string_literal: &'a TextStringLiteral<'a>,
@@ -42638,8 +42631,7 @@ pub enum GroupAlterUser2<'a> {
 #[derive(Debug)]
 pub enum GroupAlterUser3<'a> {
     // GroupAlterUser3 = i"replace" Layout TextStringLiteral Layout RetainCurrentPassword?
-    // #Option1
-    Option1 {
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         text_string_literal: &'a TextStringLiteral<'a>,
@@ -42647,8 +42639,8 @@ pub enum GroupAlterUser3<'a> {
         retain_current_password: &'a Opt150<'a>,
         span: Span,
     },
-    // GroupAlterUser3 = RetainCurrentPassword? #Option2
-    Option2 {
+    // GroupAlterUser3 = RetainCurrentPassword?
+    Alt1 {
         retain_current_password: &'a Opt150<'a>,
         span: Span,
     },
@@ -42656,55 +42648,54 @@ pub enum GroupAlterUser3<'a> {
 }
 #[derive(Debug)]
 pub enum GroupAlterUser4<'a> {
-    // GroupAlterUser4 = IdentifiedByPassword Layout GroupAlterUser1 #Option1
-    Option1 {
+    // GroupAlterUser4 = IdentifiedByPassword Layout GroupAlterUser1
+    Alt0 {
         identified_by_password: &'a IdentifiedByPassword<'a>,
         layout: &'a Layout<'a>,
         group_alter_user1: &'a GroupAlterUser1<'a>,
         span: Span,
     },
-    // GroupAlterUser4 = IdentifiedByRandomPassword Layout GroupAlterUser2 #Option2
-    Option2 {
+    // GroupAlterUser4 = IdentifiedByRandomPassword Layout GroupAlterUser2
+    Alt1 {
         identified_by_random_password: &'a IdentifiedByRandomPassword<'a>,
         layout: &'a Layout<'a>,
         group_alter_user2: &'a GroupAlterUser2<'a>,
         span: Span,
     },
-    // GroupAlterUser4 = IdentifiedWithPlugin #Option3
-    Option3 {
+    // GroupAlterUser4 = IdentifiedWithPlugin
+    Alt2 {
         identified_with_plugin: &'a IdentifiedWithPlugin<'a>,
         span: Span,
     },
-    // GroupAlterUser4 = IdentifiedWithPluginAsAuth Layout RetainCurrentPassword? #Option4
-    Option4 {
+    // GroupAlterUser4 = IdentifiedWithPluginAsAuth Layout RetainCurrentPassword?
+    Alt3 {
         identified_with_plugin_as_auth: &'a IdentifiedWithPluginAsAuth<'a>,
         layout: &'a Layout<'a>,
         retain_current_password: &'a Opt150<'a>,
         span: Span,
     },
-    // GroupAlterUser4 = IdentifiedWithPluginByPassword Layout GroupAlterUser3 #Option5
-    Option5 {
+    // GroupAlterUser4 = IdentifiedWithPluginByPassword Layout GroupAlterUser3
+    Alt4 {
         identified_with_plugin_by_password: &'a IdentifiedWithPluginByPassword<'a>,
         layout: &'a Layout<'a>,
         group_alter_user3: &'a GroupAlterUser3<'a>,
         span: Span,
     },
     // GroupAlterUser4 = IdentifiedWithPluginByRandomPassword Layout RetainCurrentPassword?
-    // #Option6
-    Option6 {
+    Alt5 {
         identified_with_plugin_by_random_password: &'a IdentifiedWithPluginByRandomPassword<'a>,
         layout: &'a Layout<'a>,
         retain_current_password: &'a Opt150<'a>,
         span: Span,
     },
-    // GroupAlterUser4 = DiscardOldPassword? #Option7
-    Option7 {
+    // GroupAlterUser4 = DiscardOldPassword?
+    Alt6 {
         discard_old_password: &'a Opt267<'a>,
         span: Span,
     },
     // GroupAlterUser4 = i"add" Layout Factor Layout Identification Layout (i"add" Factor
-    // Identification)? #Option8
-    Option8 {
+    // Identification)?
+    Alt7 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         factor: &'a Factor<'a>,
@@ -42715,8 +42706,8 @@ pub enum GroupAlterUser4<'a> {
         span: Span,
     },
     // GroupAlterUser4 = i"modify" Layout Factor Layout Identification Layout (i"modify" Factor
-    // Identification)? #Option9
-    Option9 {
+    // Identification)?
+    Alt8 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         factor: &'a Factor<'a>,
@@ -42726,8 +42717,8 @@ pub enum GroupAlterUser4<'a> {
         opt_269: &'a Opt269<'a>,
         span: Span,
     },
-    // GroupAlterUser4 = i"drop" Layout Factor Layout (i"drop" Factor)? #Option10
-    Option10 {
+    // GroupAlterUser4 = i"drop" Layout Factor Layout (i"drop" Factor)?
+    Alt9 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         factor: &'a Factor<'a>,
@@ -42739,15 +42730,15 @@ pub enum GroupAlterUser4<'a> {
 }
 #[derive(Debug)]
 pub enum GroupUserFunction1<'a> {
-    // GroupUserFunction1 = i"user" Layout Parentheses #Option1
-    Option1 {
+    // GroupUserFunction1 = i"user" Layout Parentheses
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         parentheses: &'a Parentheses<'a>,
         span: Span,
     },
-    // GroupUserFunction1 = (i"session_user(" | i"system_user(") Layout ")" #Option2
-    Option2 {
+    // GroupUserFunction1 = (i"session_user(" | i"system_user(") Layout ")"
+    Alt1 {
         alt_126: &'a Alt126<'a>,
         layout: &'a Layout<'a>,
         lit_2: Token,
@@ -42757,13 +42748,13 @@ pub enum GroupUserFunction1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupRequireClause1<'a> {
-    // GroupRequireClause1 = RequireList #Option1
-    Option1 {
+    // GroupRequireClause1 = RequireList
+    Alt0 {
         require_list: &'a RequireList<'a>,
         span: Span,
     },
-    // GroupRequireClause1 = (i"ssl" | i"x509" | i"none") #Option2
-    Option2 {
+    // GroupRequireClause1 = (i"ssl" | i"x509" | i"none")
+    Alt1 {
         alt_127: &'a Alt127<'a>,
         span: Span,
     },
@@ -42771,29 +42762,29 @@ pub enum GroupRequireClause1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupConnectOptions1<'a> {
-    // GroupConnectOptions1 = i"max_queries_per_hour" Layout UlongNumber #Option1
-    Option1 {
+    // GroupConnectOptions1 = i"max_queries_per_hour" Layout UlongNumber
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         ulong_number: &'a UlongNumber<'a>,
         span: Span,
     },
-    // GroupConnectOptions1 = i"max_updates_per_hour" Layout UlongNumber #Option2
-    Option2 {
+    // GroupConnectOptions1 = i"max_updates_per_hour" Layout UlongNumber
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         ulong_number: &'a UlongNumber<'a>,
         span: Span,
     },
-    // GroupConnectOptions1 = i"max_connections_per_hour" Layout UlongNumber #Option3
-    Option3 {
+    // GroupConnectOptions1 = i"max_connections_per_hour" Layout UlongNumber
+    Alt2 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         ulong_number: &'a UlongNumber<'a>,
         span: Span,
     },
-    // GroupConnectOptions1 = i"max_user_connections" Layout UlongNumber #Option4
-    Option4 {
+    // GroupConnectOptions1 = i"max_user_connections" Layout UlongNumber
+    Alt3 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         ulong_number: &'a UlongNumber<'a>,
@@ -42804,8 +42795,7 @@ pub enum GroupConnectOptions1<'a> {
 #[derive(Debug)]
 pub enum GroupAccountLockPasswordExpireOptions1<'a> {
     // GroupAccountLockPasswordExpireOptions1 = i"interval" Layout RealUlongNumber Layout DAY
-    // #Option1
-    Option1 {
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         real_ulong_number: &'a RealUlongNumber<'a>,
@@ -42813,13 +42803,13 @@ pub enum GroupAccountLockPasswordExpireOptions1<'a> {
         day: Token,
         span: Span,
     },
-    // GroupAccountLockPasswordExpireOptions1 = i"never" #Option2
-    Option2 {
+    // GroupAccountLockPasswordExpireOptions1 = i"never"
+    Alt1 {
         lit_0: Token,
         span: Span,
     },
-    // GroupAccountLockPasswordExpireOptions1 = i"default" #Option3
-    Option3 {
+    // GroupAccountLockPasswordExpireOptions1 = i"default"
+    Alt2 {
         lit_0: Token,
         span: Span,
     },
@@ -42827,15 +42817,15 @@ pub enum GroupAccountLockPasswordExpireOptions1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupAccountLockPasswordExpireOptions2<'a> {
-    // GroupAccountLockPasswordExpireOptions2 = RealUlongNumber Layout DAY #Option1
-    Option1 {
+    // GroupAccountLockPasswordExpireOptions2 = RealUlongNumber Layout DAY
+    Alt0 {
         real_ulong_number: &'a RealUlongNumber<'a>,
         layout: &'a Layout<'a>,
         day: Token,
         span: Span,
     },
-    // GroupAccountLockPasswordExpireOptions2 = i"default" #Option2
-    Option2 {
+    // GroupAccountLockPasswordExpireOptions2 = i"default"
+    Alt1 {
         lit_0: Token,
         span: Span,
     },
@@ -42844,24 +42834,23 @@ pub enum GroupAccountLockPasswordExpireOptions2<'a> {
 #[derive(Debug)]
 pub enum GroupAccountLockPasswordExpireOptions3<'a> {
     // GroupAccountLockPasswordExpireOptions3 = i"expire" Layout
-    // GroupAccountLockPasswordExpireOptions1? #Option1
-    Option1 {
+    // GroupAccountLockPasswordExpireOptions1?
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         group_account_lock_password_expire_options1: &'a Opt271<'a>,
         span: Span,
     },
     // GroupAccountLockPasswordExpireOptions3 = i"history" Layout (RealUlongNumber | i"default")
-    // #Option2
-    Option2 {
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         alt_128: &'a Alt128<'a>,
         span: Span,
     },
     // GroupAccountLockPasswordExpireOptions3 = i"reuse" Layout i"interval" Layout
-    // GroupAccountLockPasswordExpireOptions2 #Option3
-    Option3 {
+    // GroupAccountLockPasswordExpireOptions2
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42870,8 +42859,8 @@ pub enum GroupAccountLockPasswordExpireOptions3<'a> {
         span: Span,
     },
     // GroupAccountLockPasswordExpireOptions3 = i"require" Layout i"current" Layout ((i"default"
-    // | i"optional"))? #Option4
-    Option4 {
+    // | i"optional"))?
+    Alt3 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42883,13 +42872,13 @@ pub enum GroupAccountLockPasswordExpireOptions3<'a> {
 }
 #[derive(Debug)]
 pub enum GroupGrantStatement1<'a> {
-    // GroupGrantStatement1 = RoleOrPrivilegesList #Option1
-    Option1 {
+    // GroupGrantStatement1 = RoleOrPrivilegesList
+    Alt0 {
         role_or_privileges_list: &'a RoleOrPrivilegesList<'a>,
         span: Span,
     },
-    // GroupGrantStatement1 = i"all" Layout i"privileges"? #Option2
-    Option2 {
+    // GroupGrantStatement1 = i"all" Layout i"privileges"?
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         opt_273: &'a Opt273<'a>,
@@ -42900,8 +42889,8 @@ pub enum GroupGrantStatement1<'a> {
 #[derive(Debug)]
 pub enum GroupGrantStatement2<'a> {
     // GroupGrantStatement2 = RoleOrPrivilegesList Layout i"to" Layout UserList Layout (i"with"
-    // i"admin" i"option")? #Option1
-    Option1 {
+    // i"admin" i"option")?
+    Alt0 {
         role_or_privileges_list: &'a RoleOrPrivilegesList<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42913,8 +42902,7 @@ pub enum GroupGrantStatement2<'a> {
     },
     // GroupGrantStatement2 = GroupGrantStatement1 Layout i"on" Layout AclType? Layout
     // GrantIdentifier Layout i"to" Layout GrantTargetList Layout GrantOptions? Layout GrantAs?
-    // #Option2
-    Option2 {
+    Alt1 {
         group_grant_statement1: &'a GroupGrantStatement1<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42933,8 +42921,8 @@ pub enum GroupGrantStatement2<'a> {
         span: Span,
     },
     // GroupGrantStatement2 = i"proxy" Layout i"on" Layout User Layout i"to" Layout
-    // GrantTargetList Layout (i"with" i"grant" i"option")? #Option3
-    Option3 {
+    // GrantTargetList Layout (i"with" i"grant" i"option")?
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -42952,25 +42940,25 @@ pub enum GroupGrantStatement2<'a> {
 }
 #[derive(Debug)]
 pub enum GroupWithRoles1<'a> {
-    // GroupWithRoles1 = RoleList #Option1
-    Option1 {
+    // GroupWithRoles1 = RoleList
+    Alt0 {
         role_list: &'a RoleList<'a>,
         span: Span,
     },
-    // GroupWithRoles1 = i"all" Layout ExceptRoleList? #Option2
-    Option2 {
+    // GroupWithRoles1 = i"all" Layout ExceptRoleList?
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         except_role_list: &'a Opt279<'a>,
         span: Span,
     },
-    // GroupWithRoles1 = i"none" #Option3
-    Option3 {
+    // GroupWithRoles1 = i"none"
+    Alt2 {
         lit_0: Token,
         span: Span,
     },
-    // GroupWithRoles1 = i"default" #Option4
-    Option4 {
+    // GroupWithRoles1 = i"default"
+    Alt3 {
         lit_0: Token,
         span: Span,
     },
@@ -42978,8 +42966,8 @@ pub enum GroupWithRoles1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupRevokeStatement1<'a> {
-    // GroupRevokeStatement1 = i"on" Layout AclType? Layout GrantIdentifier #Option1
-    Option1 {
+    // GroupRevokeStatement1 = i"on" Layout AclType? Layout GrantIdentifier
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         acl_type: &'a Opt275<'a>,
@@ -42987,8 +42975,8 @@ pub enum GroupRevokeStatement1<'a> {
         grant_identifier: &'a GrantIdentifier<'a>,
         span: Span,
     },
-    // GroupRevokeStatement1 = "," Layout i"grant" Layout i"option" #Option2
-    Option2 {
+    // GroupRevokeStatement1 = "," Layout i"grant" Layout i"option"
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43000,8 +42988,8 @@ pub enum GroupRevokeStatement1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupRevokeStatement2<'a> {
-    // GroupRevokeStatement2 = RoleOrPrivilegesList Layout i"from" Layout UserList #Option1
-    Option1 {
+    // GroupRevokeStatement2 = RoleOrPrivilegesList Layout i"from" Layout UserList
+    Alt0 {
         role_or_privileges_list: &'a RoleOrPrivilegesList<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43010,8 +42998,8 @@ pub enum GroupRevokeStatement2<'a> {
         span: Span,
     },
     // GroupRevokeStatement2 = RoleOrPrivilegesList Layout i"on" Layout AclType? Layout
-    // GrantIdentifier Layout i"from" Layout UserList #Option2
-    Option2 {
+    // GrantIdentifier Layout i"from" Layout UserList
+    Alt1 {
         role_or_privileges_list: &'a RoleOrPrivilegesList<'a>,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43026,8 +43014,8 @@ pub enum GroupRevokeStatement2<'a> {
         span: Span,
     },
     // GroupRevokeStatement2 = i"all" Layout i"privileges"? Layout GroupRevokeStatement1 Layout
-    // i"from" Layout UserList #Option3
-    Option3 {
+    // i"from" Layout UserList
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         opt_273: &'a Opt273<'a>,
@@ -43040,8 +43028,7 @@ pub enum GroupRevokeStatement2<'a> {
         span: Span,
     },
     // GroupRevokeStatement2 = i"proxy" Layout i"on" Layout User Layout i"from" Layout UserList
-    // #Option4
-    Option4 {
+    Alt3 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43057,15 +43044,15 @@ pub enum GroupRevokeStatement2<'a> {
 }
 #[derive(Debug)]
 pub enum GroupRoleOrPrivilege2<'a> {
-    // GroupRoleOrPrivilege2 = RoleIdentifierOrText Layout ColumnInternalRefList? #Option1
-    Option1 {
+    // GroupRoleOrPrivilege2 = RoleIdentifierOrText Layout ColumnInternalRefList?
+    Alt0 {
         role_identifier_or_text: &'a RoleIdentifierOrText<'a>,
         layout: &'a Layout<'a>,
         column_internal_ref_list: &'a Opt34<'a>,
         span: Span,
     },
-    // GroupRoleOrPrivilege2 = RoleIdentifierOrText Layout UserVariable #Option2
-    Option2 {
+    // GroupRoleOrPrivilege2 = RoleIdentifierOrText Layout UserVariable
+    Alt1 {
         role_identifier_or_text: &'a RoleIdentifierOrText<'a>,
         layout: &'a Layout<'a>,
         user_variable: &'a UserVariable<'a>,
@@ -43075,15 +43062,15 @@ pub enum GroupRoleOrPrivilege2<'a> {
 }
 #[derive(Debug)]
 pub enum GroupRoleOrPrivilege3<'a> {
-    // GroupRoleOrPrivilege3 = i"temporary" Layout i"tables" #Option1
-    Option1 {
+    // GroupRoleOrPrivilege3 = i"temporary" Layout i"tables"
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
         span: Span,
     },
-    // GroupRoleOrPrivilege3 = (i"routine" | i"tablespace" | i"user" | i"view") #Option2
-    Option2 {
+    // GroupRoleOrPrivilege3 = (i"routine" | i"tablespace" | i"user" | i"view")
+    Alt1 {
         alt_130: &'a Alt130<'a>,
         span: Span,
     },
@@ -43091,16 +43078,15 @@ pub enum GroupRoleOrPrivilege3<'a> {
 }
 #[derive(Debug)]
 pub enum GroupUninstallStatement1<'a> {
-    // GroupUninstallStatement1 = i"plugin" Layout PluginRef #Option1
-    Option1 {
+    // GroupUninstallStatement1 = i"plugin" Layout PluginRef
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         plugin_ref: &'a PluginRef<'a>,
         span: Span,
     },
     // GroupUninstallStatement1 = i"component" Layout ComponentRef Layout ("," ComponentRef)*
-    // #Option2
-    Option2 {
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         component_ref: &'a ComponentRef<'a>,
@@ -43113,8 +43099,8 @@ pub enum GroupUninstallStatement1<'a> {
 #[derive(Debug)]
 pub enum GroupInstallStatement1<'a> {
     // GroupInstallStatement1 = i"plugin" Layout Identifier Layout i"soname" Layout
-    // TextStringLiteral #Option1
-    Option1 {
+    // TextStringLiteral
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         identifier: &'a Identifier<'a>,
@@ -43125,8 +43111,8 @@ pub enum GroupInstallStatement1<'a> {
         span: Span,
     },
     // GroupInstallStatement1 = i"component" Layout TextStringLiteralList Layout
-    // InstallSetValueList? #Option2
-    Option2 {
+    // InstallSetValueList?
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         text_string_literal_list: &'a TextStringLiteralList<'a>,
@@ -43138,22 +43124,22 @@ pub enum GroupInstallStatement1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupIsolationLevel1<'a> {
-    // GroupIsolationLevel1 = i"repeatable" Layout i"read" #Option1
-    Option1 {
+    // GroupIsolationLevel1 = i"repeatable" Layout i"read"
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
         span: Span,
     },
-    // GroupIsolationLevel1 = i"read" Layout (i"committed" | i"uncommitted") #Option2
-    Option2 {
+    // GroupIsolationLevel1 = i"read" Layout (i"committed" | i"uncommitted")
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         alt_131: &'a Alt131<'a>,
         span: Span,
     },
-    // GroupIsolationLevel1 = i"serializable" #Option3
-    Option3 {
+    // GroupIsolationLevel1 = i"serializable"
+    Alt2 {
         lit_0: Token,
         span: Span,
     },
@@ -43161,22 +43147,22 @@ pub enum GroupIsolationLevel1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupOptionValueNoOptionType1<'a> {
-    // GroupOptionValueNoOptionType1 = Equal Layout Expression #Option1
-    Option1 {
+    // GroupOptionValueNoOptionType1 = Equal Layout Expression
+    Alt0 {
         equal: &'a Equal<'a>,
         layout: &'a Layout<'a>,
         expression: &'a Expression<'a>,
         span: Span,
     },
-    // GroupOptionValueNoOptionType1 = CharsetName Layout Collate? #Option2
-    Option2 {
+    // GroupOptionValueNoOptionType1 = CharsetName Layout Collate?
+    Alt1 {
         charset_name: &'a CharsetName<'a>,
         layout: &'a Layout<'a>,
         collate: &'a Opt25<'a>,
         span: Span,
     },
-    // GroupOptionValueNoOptionType1 = i"default" #Option3
-    Option3 {
+    // GroupOptionValueNoOptionType1 = i"default"
+    Alt2 {
         lit_0: Token,
         span: Span,
     },
@@ -43184,13 +43170,13 @@ pub enum GroupOptionValueNoOptionType1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupOtherAdministrativeStatement1<'a> {
-    // GroupOtherAdministrativeStatement1 = FlushTables #Option1
-    Option1 {
+    // GroupOtherAdministrativeStatement1 = FlushTables
+    Alt0 {
         flush_tables: &'a FlushTables<'a>,
         span: Span,
     },
-    // GroupOtherAdministrativeStatement1 = FlushOption Layout ("," FlushOption)* #Option2
-    Option2 {
+    // GroupOtherAdministrativeStatement1 = FlushOption Layout ("," FlushOption)*
+    Alt1 {
         flush_option: &'a FlushOption<'a>,
         layout: &'a Layout<'a>,
         star_99: &'a Star99<'a>,
@@ -43200,8 +43186,8 @@ pub enum GroupOtherAdministrativeStatement1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupFlushTables1<'a> {
-    // GroupFlushTables1 = i"with" Layout i"read" Layout i"lock" #Option1
-    Option1 {
+    // GroupFlushTables1 = i"with" Layout i"read" Layout i"lock"
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43209,8 +43195,8 @@ pub enum GroupFlushTables1<'a> {
         lit_4: Token,
         span: Span,
     },
-    // GroupFlushTables1 = FlushTableList Layout FlushTablesOptions? #Option2
-    Option2 {
+    // GroupFlushTables1 = FlushTableList Layout FlushTablesOptions?
+    Alt1 {
         flush_table_list: &'a FlushTableList<'a>,
         layout: &'a Layout<'a>,
         flush_tables_options: &'a Opt281<'a>,
@@ -43220,8 +43206,8 @@ pub enum GroupFlushTables1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupSumExpr1<'a> {
-    // GroupSumExpr1 = i"bit_and(" Layout InSumExpr Layout ")" Layout WindowingClause? #Option1
-    Option1 {
+    // GroupSumExpr1 = i"bit_and(" Layout InSumExpr Layout ")" Layout WindowingClause?
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         in_sum_expr: &'a InSumExpr<'a>,
@@ -43231,8 +43217,8 @@ pub enum GroupSumExpr1<'a> {
         windowing_clause: &'a Opt179<'a>,
         span: Span,
     },
-    // GroupSumExpr1 = i"bit_or(" Layout InSumExpr Layout ")" Layout WindowingClause? #Option2
-    Option2 {
+    // GroupSumExpr1 = i"bit_or(" Layout InSumExpr Layout ")" Layout WindowingClause?
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         in_sum_expr: &'a InSumExpr<'a>,
@@ -43242,8 +43228,8 @@ pub enum GroupSumExpr1<'a> {
         windowing_clause: &'a Opt179<'a>,
         span: Span,
     },
-    // GroupSumExpr1 = i"bit_xor(" Layout InSumExpr Layout ")" Layout WindowingClause? #Option3
-    Option3 {
+    // GroupSumExpr1 = i"bit_xor(" Layout InSumExpr Layout ")" Layout WindowingClause?
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         in_sum_expr: &'a InSumExpr<'a>,
@@ -43257,20 +43243,20 @@ pub enum GroupSumExpr1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupSumExpr2<'a> {
-    // GroupSumExpr2 = i"all"? Layout "*" #Option1
-    Option1 {
+    // GroupSumExpr2 = i"all"? Layout "*"
+    Alt0 {
         opt_115: &'a Opt115<'a>,
         layout: &'a Layout<'a>,
         lit_2: Token,
         span: Span,
     },
-    // GroupSumExpr2 = InSumExpr #Option2
-    Option2 {
+    // GroupSumExpr2 = InSumExpr
+    Alt1 {
         in_sum_expr: &'a InSumExpr<'a>,
         span: Span,
     },
-    // GroupSumExpr2 = DISTINCT Layout ExprList #Option3
-    Option3 {
+    // GroupSumExpr2 = DISTINCT Layout ExprList
+    Alt2 {
         distinct: Token,
         layout: &'a Layout<'a>,
         expr_list: &'a ExprList<'a>,
@@ -43281,8 +43267,8 @@ pub enum GroupSumExpr2<'a> {
 #[derive(Debug)]
 pub enum GroupSumExpr3<'a> {
     // GroupSumExpr3 = i"min(" Layout DISTINCT? Layout InSumExpr Layout ")" Layout
-    // WindowingClause? #Option1
-    Option1 {
+    // WindowingClause?
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         opt_178: &'a Opt178<'a>,
@@ -43295,8 +43281,8 @@ pub enum GroupSumExpr3<'a> {
         span: Span,
     },
     // GroupSumExpr3 = i"max(" Layout DISTINCT? Layout InSumExpr Layout ")" Layout
-    // WindowingClause? #Option2
-    Option2 {
+    // WindowingClause?
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         opt_178: &'a Opt178<'a>,
@@ -43313,8 +43299,8 @@ pub enum GroupSumExpr3<'a> {
 #[derive(Debug)]
 pub enum GroupSumExpr4<'a> {
     // GroupSumExpr4 = (i"stddev(" | i"stddev_pop(" | i"std(") Layout InSumExpr Layout ")" Layout
-    // WindowingClause? #Option1
-    Option1 {
+    // WindowingClause?
+    Alt0 {
         alt_132: &'a Alt132<'a>,
         layout_1: &'a Layout<'a>,
         in_sum_expr: &'a InSumExpr<'a>,
@@ -43325,8 +43311,8 @@ pub enum GroupSumExpr4<'a> {
         span: Span,
     },
     // GroupSumExpr4 = (i"variance(" | i"var_pop(") Layout InSumExpr Layout ")" Layout
-    // WindowingClause? #Option2
-    Option2 {
+    // WindowingClause?
+    Alt1 {
         alt_133: &'a Alt133<'a>,
         layout_1: &'a Layout<'a>,
         in_sum_expr: &'a InSumExpr<'a>,
@@ -43337,8 +43323,7 @@ pub enum GroupSumExpr4<'a> {
         span: Span,
     },
     // GroupSumExpr4 = i"stddev_samp(" Layout InSumExpr Layout ")" Layout WindowingClause?
-    // #Option3
-    Option3 {
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         in_sum_expr: &'a InSumExpr<'a>,
@@ -43348,8 +43333,8 @@ pub enum GroupSumExpr4<'a> {
         windowing_clause: &'a Opt179<'a>,
         span: Span,
     },
-    // GroupSumExpr4 = i"var_samp(" Layout InSumExpr Layout ")" Layout WindowingClause? #Option4
-    Option4 {
+    // GroupSumExpr4 = i"var_samp(" Layout InSumExpr Layout ")" Layout WindowingClause?
+    Alt3 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         in_sum_expr: &'a InSumExpr<'a>,
@@ -43359,8 +43344,8 @@ pub enum GroupSumExpr4<'a> {
         windowing_clause: &'a Opt179<'a>,
         span: Span,
     },
-    // GroupSumExpr4 = i"sum(" Layout InSumExpr Layout ")" Layout WindowingClause? #Option5
-    Option5 {
+    // GroupSumExpr4 = i"sum(" Layout InSumExpr Layout ")" Layout WindowingClause?
+    Alt4 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         in_sum_expr: &'a InSumExpr<'a>,
@@ -43374,13 +43359,13 @@ pub enum GroupSumExpr4<'a> {
 }
 #[derive(Debug)]
 pub enum GroupRuntimeFunctionCall1<'a> {
-    // GroupRuntimeFunctionCall1 = Expression #Option1
-    Option1 {
+    // GroupRuntimeFunctionCall1 = Expression
+    Alt0 {
         expression: &'a Expression<'a>,
         span: Span,
     },
-    // GroupRuntimeFunctionCall1 = i"interval" Layout Expression Layout Interval #Option2
-    Option2 {
+    // GroupRuntimeFunctionCall1 = i"interval" Layout Expression Layout Interval
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression: &'a Expression<'a>,
@@ -43392,13 +43377,13 @@ pub enum GroupRuntimeFunctionCall1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupRuntimeFunctionCall2<'a> {
-    // GroupRuntimeFunctionCall2 = Expression #Option1
-    Option1 {
+    // GroupRuntimeFunctionCall2 = Expression
+    Alt0 {
         expression: &'a Expression<'a>,
         span: Span,
     },
-    // GroupRuntimeFunctionCall2 = i"interval" Layout Expression Layout Interval #Option2
-    Option2 {
+    // GroupRuntimeFunctionCall2 = i"interval" Layout Expression Layout Interval
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression: &'a Expression<'a>,
@@ -43411,8 +43396,8 @@ pub enum GroupRuntimeFunctionCall2<'a> {
 #[derive(Debug)]
 pub enum GroupRuntimeFunctionCall3<'a> {
     // GroupRuntimeFunctionCall3 = i"adddate(" Layout Expression Layout "," Layout
-    // GroupRuntimeFunctionCall1 Layout ")" #Option1
-    Option1 {
+    // GroupRuntimeFunctionCall1 Layout ")"
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression: &'a Expression<'a>,
@@ -43425,8 +43410,8 @@ pub enum GroupRuntimeFunctionCall3<'a> {
         span: Span,
     },
     // GroupRuntimeFunctionCall3 = i"subdate(" Layout Expression Layout "," Layout
-    // GroupRuntimeFunctionCall2 Layout ")" #Option2
-    Option2 {
+    // GroupRuntimeFunctionCall2 Layout ")"
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression: &'a Expression<'a>,
@@ -43443,8 +43428,8 @@ pub enum GroupRuntimeFunctionCall3<'a> {
 #[derive(Debug)]
 pub enum GroupRuntimeFunctionCall4<'a> {
     // GroupRuntimeFunctionCall4 = i"date_add(" Layout Expression Layout "," Layout i"interval"
-    // Layout Expression Layout Interval Layout ")" #Option1
-    Option1 {
+    // Layout Expression Layout Interval Layout ")"
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression_2: &'a Expression<'a>,
@@ -43461,8 +43446,8 @@ pub enum GroupRuntimeFunctionCall4<'a> {
         span: Span,
     },
     // GroupRuntimeFunctionCall4 = i"date_sub(" Layout Expression Layout "," Layout i"interval"
-    // Layout Expression Layout Interval Layout ")" #Option2
-    Option2 {
+    // Layout Expression Layout Interval Layout ")"
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression_2: &'a Expression<'a>,
@@ -43482,15 +43467,15 @@ pub enum GroupRuntimeFunctionCall4<'a> {
 }
 #[derive(Debug)]
 pub enum GroupRuntimeFunctionCall5<'a> {
-    // GroupRuntimeFunctionCall5 = NOW Layout TimeFunctionParameters? #Option1
-    Option1 {
+    // GroupRuntimeFunctionCall5 = NOW Layout TimeFunctionParameters?
+    Alt0 {
         now: Token,
         layout: &'a Layout<'a>,
         time_function_parameters: &'a Opt192<'a>,
         span: Span,
     },
-    // GroupRuntimeFunctionCall5 = i"now(" Layout FractionalPrecision? Layout ")" #Option2
-    Option2 {
+    // GroupRuntimeFunctionCall5 = i"now(" Layout FractionalPrecision? Layout ")"
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         fractional_precision: &'a Opt191<'a>,
@@ -43502,13 +43487,13 @@ pub enum GroupRuntimeFunctionCall5<'a> {
 }
 #[derive(Debug)]
 pub enum GroupRuntimeFunctionCall6<'a> {
-    // GroupRuntimeFunctionCall6 = (i"as" CHAR WsNumCodepoints)? #Option1
-    Option1 {
+    // GroupRuntimeFunctionCall6 = (i"as" CHAR WsNumCodepoints)?
+    Alt0 {
         opt_282: &'a Opt282<'a>,
         span: Span,
     },
-    // GroupRuntimeFunctionCall6 = i"as" Layout i"binary" Layout WsNumCodepoints #Option2
-    Option2 {
+    // GroupRuntimeFunctionCall6 = i"as" Layout i"binary" Layout WsNumCodepoints
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43517,8 +43502,8 @@ pub enum GroupRuntimeFunctionCall6<'a> {
         span: Span,
     },
     // GroupRuntimeFunctionCall6 = "," Layout UlongNumber Layout "," Layout UlongNumber Layout
-    // "," Layout UlongNumber #Option3
-    Option3 {
+    // "," Layout UlongNumber
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         ulong_number_2: &'a UlongNumber<'a>,
@@ -43536,16 +43521,15 @@ pub enum GroupRuntimeFunctionCall6<'a> {
 }
 #[derive(Debug)]
 pub enum GroupTrimFunction1<'a> {
-    // GroupTrimFunction1 = Expression Layout (i"from" Expression)? #Option1
-    Option1 {
+    // GroupTrimFunction1 = Expression Layout (i"from" Expression)?
+    Alt0 {
         expression: &'a Expression<'a>,
         layout: &'a Layout<'a>,
         opt_283: &'a Opt283<'a>,
         span: Span,
     },
     // GroupTrimFunction1 = i"leading" Layout Expression? Layout i"from" Layout Expression
-    // #Option2
-    Option2 {
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression_2: &'a Opt201<'a>,
@@ -43556,8 +43540,7 @@ pub enum GroupTrimFunction1<'a> {
         span: Span,
     },
     // GroupTrimFunction1 = i"trailing" Layout Expression? Layout i"from" Layout Expression
-    // #Option3
-    Option3 {
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression_2: &'a Opt201<'a>,
@@ -43567,8 +43550,8 @@ pub enum GroupTrimFunction1<'a> {
         expression_6: &'a Expression<'a>,
         span: Span,
     },
-    // GroupTrimFunction1 = i"both" Layout Expression? Layout i"from" Layout Expression #Option4
-    Option4 {
+    // GroupTrimFunction1 = i"both" Layout Expression? Layout i"from" Layout Expression
+    Alt3 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression_2: &'a Opt201<'a>,
@@ -43582,8 +43565,8 @@ pub enum GroupTrimFunction1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupSubstringFunction1<'a> {
-    // GroupSubstringFunction1 = "," Layout Expression Layout ("," Expression)? #Option1
-    Option1 {
+    // GroupSubstringFunction1 = "," Layout Expression Layout ("," Expression)?
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression: &'a Expression<'a>,
@@ -43591,8 +43574,8 @@ pub enum GroupSubstringFunction1<'a> {
         opt_190: &'a Opt190<'a>,
         span: Span,
     },
-    // GroupSubstringFunction1 = i"from" Layout Expression Layout (i"for" Expression)? #Option2
-    Option2 {
+    // GroupSubstringFunction1 = i"from" Layout Expression Layout (i"for" Expression)?
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         expression: &'a Expression<'a>,
@@ -43604,15 +43587,15 @@ pub enum GroupSubstringFunction1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupIfBody1<'a> {
-    // GroupIfBody1 = i"elseif" Layout IfBody #Option1
-    Option1 {
+    // GroupIfBody1 = i"elseif" Layout IfBody
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         if_body: &'a IfBody<'a>,
         span: Span,
     },
-    // GroupIfBody1 = i"else" Layout CompoundStatementList #Option2
-    Option2 {
+    // GroupIfBody1 = i"else" Layout CompoundStatementList
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         compound_statement_list: &'a CompoundStatementList<'a>,
@@ -43623,16 +43606,16 @@ pub enum GroupIfBody1<'a> {
 #[derive(Debug)]
 pub enum GroupGetDiagnosticsStatement1<'a> {
     // GroupGetDiagnosticsStatement1 = StatementInformationItem Layout (","
-    // StatementInformationItem)* #Option1
-    Option1 {
+    // StatementInformationItem)*
+    Alt0 {
         statement_information_item: &'a StatementInformationItem<'a>,
         layout: &'a Layout<'a>,
         star_100: &'a Star100<'a>,
         span: Span,
     },
     // GroupGetDiagnosticsStatement1 = i"condition" Layout SignalAllowedExpr Layout
-    // ConditionInformationItem Layout ("," ConditionInformationItem)* #Option2
-    Option2 {
+    // ConditionInformationItem Layout ("," ConditionInformationItem)*
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         signal_allowed_expr: &'a SignalAllowedExpr<'a>,
@@ -43646,15 +43629,15 @@ pub enum GroupGetDiagnosticsStatement1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupTableConstraintDef1<'a> {
-    // GroupTableConstraintDef1 = i"primary" Layout KEY #Option1
-    Option1 {
+    // GroupTableConstraintDef1 = i"primary" Layout KEY
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         key: Token,
         span: Span,
     },
-    // GroupTableConstraintDef1 = i"unique" Layout KeyOrIndex? #Option2
-    Option2 {
+    // GroupTableConstraintDef1 = i"unique" Layout KeyOrIndex?
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         key_or_index: &'a Opt217<'a>,
@@ -43665,8 +43648,8 @@ pub enum GroupTableConstraintDef1<'a> {
 #[derive(Debug)]
 pub enum GroupTableConstraintDef2<'a> {
     // GroupTableConstraintDef2 = GroupTableConstraintDef1 Layout IndexNameAndType? Layout
-    // KeyListWithExpression Layout IndexOption* #Option1
-    Option1 {
+    // KeyListWithExpression Layout IndexOption*
+    Alt0 {
         group_table_constraint_def1: &'a GroupTableConstraintDef1<'a>,
         layout_1: &'a Layout<'a>,
         index_name_and_type: &'a Opt216<'a>,
@@ -43677,8 +43660,8 @@ pub enum GroupTableConstraintDef2<'a> {
         span: Span,
     },
     // GroupTableConstraintDef2 = i"foreign" Layout KEY Layout IndexName? Layout KeyList Layout
-    // References #Option2
-    Option2 {
+    // References
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         key: Token,
@@ -43690,8 +43673,8 @@ pub enum GroupTableConstraintDef2<'a> {
         references: &'a References<'a>,
         span: Span,
     },
-    // GroupTableConstraintDef2 = CheckConstraint Layout ConstraintEnforcement? #Option3
-    Option3 {
+    // GroupTableConstraintDef2 = CheckConstraint Layout ConstraintEnforcement?
+    Alt2 {
         check_constraint: &'a CheckConstraint<'a>,
         layout: &'a Layout<'a>,
         constraint_enforcement: &'a Opt285<'a>,
@@ -43701,14 +43684,14 @@ pub enum GroupTableConstraintDef2<'a> {
 }
 #[derive(Debug)]
 pub enum GroupFieldDefinition1<'a> {
-    // GroupFieldDefinition1 = ColumnAttribute* #Option1
-    Option1 {
+    // GroupFieldDefinition1 = ColumnAttribute*
+    Alt0 {
         column_attributes: &'a Star102<'a>,
         span: Span,
     },
     // GroupFieldDefinition1 = Collate? Layout (i"generated" i"always")? Layout i"as" Layout
-    // ExprWithParentheses Layout ((i"virtual" | i"stored"))? Layout ColumnAttribute* #Option2
-    Option2 {
+    // ExprWithParentheses Layout ((i"virtual" | i"stored"))? Layout ColumnAttribute*
+    Alt1 {
         collate: &'a Opt25<'a>,
         layout_1: &'a Layout<'a>,
         opt_286: &'a Opt286<'a>,
@@ -43727,8 +43710,7 @@ pub enum GroupFieldDefinition1<'a> {
 #[derive(Debug)]
 pub enum GroupColumnAttribute1<'a> {
     // GroupColumnAttribute1 = i"on" Layout i"update" Layout NOW Layout TimeFunctionParameters?
-    // #Option1
-    Option1 {
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43739,8 +43721,8 @@ pub enum GroupColumnAttribute1<'a> {
         span: Span,
     },
     // GroupColumnAttribute1 = i"on" Layout i"update" Layout i"now(" Layout FractionalPrecision?
-    // Layout ")" #Option2
-    Option2 {
+    // Layout ")"
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43756,22 +43738,22 @@ pub enum GroupColumnAttribute1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupNow1<'a> {
-    // GroupNow1 = NOW Layout FunctionDatetimePrecision #Option1
-    Option1 {
+    // GroupNow1 = NOW Layout FunctionDatetimePrecision
+    Alt0 {
         now: Token,
         layout: &'a Layout<'a>,
         function_datetime_precision: &'a FunctionDatetimePrecision<'a>,
         span: Span,
     },
-    // GroupNow1 = i"now(" Layout ")" #Option2
-    Option2 {
+    // GroupNow1 = i"now(" Layout ")"
+    Alt1 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
         span: Span,
     },
-    // GroupNow1 = i"now(" Layout IntegerLiteral Layout ")" #Option3
-    Option3 {
+    // GroupNow1 = i"now(" Layout IntegerLiteral Layout ")"
+    Alt2 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         integer_literal: Token,
@@ -43784,8 +43766,8 @@ pub enum GroupNow1<'a> {
 #[derive(Debug)]
 pub enum GroupReferences1<'a> {
     // GroupReferences1 = i"on" Layout i"update" Layout DeleteOption Layout (i"on" i"delete"
-    // DeleteOption)? #Option1
-    Option1 {
+    // DeleteOption)?
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43796,8 +43778,8 @@ pub enum GroupReferences1<'a> {
         span: Span,
     },
     // GroupReferences1 = i"on" Layout i"delete" Layout DeleteOption Layout (i"on" i"update"
-    // DeleteOption)? #Option2
-    Option2 {
+    // DeleteOption)?
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43811,13 +43793,13 @@ pub enum GroupReferences1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupDataType1<'a> {
-    // GroupDataType1 = i"real" #Option1
-    Option1 {
+    // GroupDataType1 = i"real"
+    Alt0 {
         lit_0: Token,
         span: Span,
     },
-    // GroupDataType1 = DOUBLE Layout i"precision"? #Option2
-    Option2 {
+    // GroupDataType1 = DOUBLE Layout i"precision"?
+    Alt1 {
         double: Token,
         layout: &'a Layout<'a>,
         opt_229: &'a Opt229<'a>,
@@ -43827,15 +43809,15 @@ pub enum GroupDataType1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupDataType2<'a> {
-    // GroupDataType2 = CHAR Layout i"varying" #Option1
-    Option1 {
+    // GroupDataType2 = CHAR Layout i"varying"
+    Alt0 {
         char: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
         span: Span,
     },
-    // GroupDataType2 = VARCHAR #Option2
-    Option2 {
+    // GroupDataType2 = VARCHAR
+    Alt1 {
         varchar: Token,
         span: Span,
     },
@@ -43843,27 +43825,27 @@ pub enum GroupDataType2<'a> {
 }
 #[derive(Debug)]
 pub enum GroupDataType3<'a> {
-    // GroupDataType3 = i"national" Layout VARCHAR #Option1
-    Option1 {
+    // GroupDataType3 = i"national" Layout VARCHAR
+    Alt0 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         varchar: Token,
         span: Span,
     },
-    // GroupDataType3 = i"nvarchar" #Option2
-    Option2 {
+    // GroupDataType3 = i"nvarchar"
+    Alt1 {
         lit_0: Token,
         span: Span,
     },
-    // GroupDataType3 = i"nchar" Layout VARCHAR #Option3
-    Option3 {
+    // GroupDataType3 = i"nchar" Layout VARCHAR
+    Alt2 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         varchar: Token,
         span: Span,
     },
-    // GroupDataType3 = i"national" Layout CHAR Layout i"varying" #Option4
-    Option4 {
+    // GroupDataType3 = i"national" Layout CHAR Layout i"varying"
+    Alt3 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         char: Token,
@@ -43871,8 +43853,8 @@ pub enum GroupDataType3<'a> {
         lit_4: Token,
         span: Span,
     },
-    // GroupDataType3 = i"nchar" Layout i"varying" #Option5
-    Option5 {
+    // GroupDataType3 = i"nchar" Layout i"varying"
+    Alt4 {
         lit_0: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
@@ -43882,15 +43864,15 @@ pub enum GroupDataType3<'a> {
 }
 #[derive(Debug)]
 pub enum GroupDataType4<'a> {
-    // GroupDataType4 = CHAR Layout i"varying" #Option1
-    Option1 {
+    // GroupDataType4 = CHAR Layout i"varying"
+    Alt0 {
         char: Token,
         layout: &'a Layout<'a>,
         lit_2: Token,
         span: Span,
     },
-    // GroupDataType4 = VARCHAR #Option2
-    Option2 {
+    // GroupDataType4 = VARCHAR
+    Alt1 {
         varchar: Token,
         span: Span,
     },
@@ -43898,8 +43880,8 @@ pub enum GroupDataType4<'a> {
 }
 #[derive(Debug)]
 pub enum GroupPartitionTypeDef1<'a> {
-    // GroupPartitionTypeDef1 = "(" Layout BitExpression Layout ")" #Option1
-    Option1 {
+    // GroupPartitionTypeDef1 = "(" Layout BitExpression Layout ")"
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         bit_expression: &'a BitExpression<'a>,
@@ -43907,8 +43889,8 @@ pub enum GroupPartitionTypeDef1<'a> {
         lit_4: Token,
         span: Span,
     },
-    // GroupPartitionTypeDef1 = COLUMNS Layout "(" Layout IdentifierList? Layout ")" #Option2
-    Option2 {
+    // GroupPartitionTypeDef1 = COLUMNS Layout "(" Layout IdentifierList? Layout ")"
+    Alt1 {
         columns: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43922,8 +43904,8 @@ pub enum GroupPartitionTypeDef1<'a> {
 }
 #[derive(Debug)]
 pub enum GroupSubPartitions1<'a> {
-    // GroupSubPartitions1 = i"hash" Layout "(" Layout BitExpression Layout ")" #Option1
-    Option1 {
+    // GroupSubPartitions1 = i"hash" Layout "(" Layout BitExpression Layout ")"
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43934,8 +43916,8 @@ pub enum GroupSubPartitions1<'a> {
         span: Span,
     },
     // GroupSubPartitions1 = KEY Layout PartitionKeyAlgorithm? Layout
-    // IdentifierListWithParentheses #Option2
-    Option2 {
+    // IdentifierListWithParentheses
+    Alt1 {
         key: Token,
         layout_1: &'a Layout<'a>,
         partition_key_algorithm: &'a Opt240<'a>,
@@ -43948,8 +43930,8 @@ pub enum GroupSubPartitions1<'a> {
 #[derive(Debug)]
 pub enum GroupPartitionDefinition1<'a> {
     // GroupPartitionDefinition1 = i"values" Layout i"less" Layout i"than" Layout
-    // (PartitionValueItemListParen | i"maxvalue") #Option1
-    Option1 {
+    // (PartitionValueItemListParen | i"maxvalue")
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -43959,8 +43941,8 @@ pub enum GroupPartitionDefinition1<'a> {
         alt_135: &'a Alt135<'a>,
         span: Span,
     },
-    // GroupPartitionDefinition1 = i"values" Layout i"in" Layout PartitionValuesIn #Option2
-    Option2 {
+    // GroupPartitionDefinition1 = i"values" Layout i"in" Layout PartitionValuesIn
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -45259,22 +45241,22 @@ pub enum ScopedRvalueName<'a> {
 }
 #[derive(Debug)]
 pub enum GroupAlterUserStatement3<'a> {
-    // GroupAlterUserStatement3 = AlterUserList Layout CreateUserTail #Option1
-    Option1 {
+    // GroupAlterUserStatement3 = AlterUserList Layout CreateUserTail
+    Alt0 {
         alter_user_list: &'a AlterUserList<'a>,
         layout: &'a Layout<'a>,
         create_user_tail: &'a CreateUserTail<'a>,
         span: Span,
     },
-    // GroupAlterUserStatement3 = UserFunction Layout GroupAlterUserStatement1 #Option2
-    Option2 {
+    // GroupAlterUserStatement3 = UserFunction Layout GroupAlterUserStatement1
+    Alt1 {
         user_function: &'a UserFunction<'a>,
         layout: &'a Layout<'a>,
         group_alter_user_statement1: &'a GroupAlterUserStatement1<'a>,
         span: Span,
     },
-    // GroupAlterUserStatement3 = User Layout GroupAlterUserStatement2 #Option3
-    Option3 {
+    // GroupAlterUserStatement3 = User Layout GroupAlterUserStatement2
+    Alt2 {
         user: &'a User<'a>,
         layout: &'a Layout<'a>,
         group_alter_user_statement2: &'a GroupAlterUserStatement2<'a>,
@@ -45285,8 +45267,8 @@ pub enum GroupAlterUserStatement3<'a> {
 #[derive(Debug)]
 pub enum GroupAlterUserStatement1<'a> {
     // GroupAlterUserStatement1 = (IdentifiedByRandomPassword | IdentifiedByPassword) Layout
-    // ReplacePassword? Layout RetainCurrentPassword? #Option1
-    Option1 {
+    // ReplacePassword? Layout RetainCurrentPassword?
+    Alt0 {
         alt_148: &'a Alt148<'a>,
         layout_1: &'a Layout<'a>,
         replace_password: &'a Opt149<'a>,
@@ -45294,8 +45276,8 @@ pub enum GroupAlterUserStatement1<'a> {
         retain_current_password: &'a Opt150<'a>,
         span: Span,
     },
-    // GroupAlterUserStatement1 = i"discard" Layout i"old" Layout i"password" #Option2
-    Option2 {
+    // GroupAlterUserStatement1 = i"discard" Layout i"old" Layout i"password"
+    Alt1 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -45303,8 +45285,8 @@ pub enum GroupAlterUserStatement1<'a> {
         lit_4: Token,
         span: Span,
     },
-    // GroupAlterUserStatement1 = UserRegistration #Option3
-    Option3 {
+    // GroupAlterUserStatement1 = UserRegistration
+    Alt2 {
         user_registration: &'a UserRegistration<'a>,
         span: Span,
     },
@@ -45313,8 +45295,7 @@ pub enum GroupAlterUserStatement1<'a> {
 #[derive(Debug)]
 pub enum GroupAlterUserStatement2<'a> {
     // GroupAlterUserStatement2 = i"default" Layout i"role" Layout (i"all" | i"none" | RoleList)
-    // #Option1
-    Option1 {
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         lit_2: Token,
@@ -45322,8 +45303,8 @@ pub enum GroupAlterUserStatement2<'a> {
         alt_149: &'a Alt149<'a>,
         span: Span,
     },
-    // GroupAlterUserStatement2 = UserRegistration #Option2
-    Option2 {
+    // GroupAlterUserStatement2 = UserRegistration
+    Alt1 {
         user_registration: &'a UserRegistration<'a>,
         span: Span,
     },
@@ -45331,22 +45312,22 @@ pub enum GroupAlterUserStatement2<'a> {
 }
 #[derive(Debug)]
 pub enum GroupCreateUser1<'a> {
-    // GroupCreateUser1 = Identification Layout CreateUserWithMfa? #Option1
-    Option1 {
+    // GroupCreateUser1 = Identification Layout CreateUserWithMfa?
+    Alt0 {
         identification: &'a Identification<'a>,
         layout: &'a Layout<'a>,
         create_user_with_mfa: &'a Opt301<'a>,
         span: Span,
     },
-    // GroupCreateUser1 = IdentifiedWithPlugin Layout InitialAuth #Option2
-    Option2 {
+    // GroupCreateUser1 = IdentifiedWithPlugin Layout InitialAuth
+    Alt1 {
         identified_with_plugin: &'a IdentifiedWithPlugin<'a>,
         layout: &'a Layout<'a>,
         initial_auth: &'a InitialAuth<'a>,
         span: Span,
     },
-    // GroupCreateUser1 = CreateUserWithMfa #Option3
-    Option3 {
+    // GroupCreateUser1 = CreateUserWithMfa
+    Alt2 {
         create_user_with_mfa: &'a CreateUserWithMfa<'a>,
         span: Span,
     },
@@ -46209,8 +46190,8 @@ pub enum TransactionStatement<'a> {
 }
 #[derive(Debug)]
 pub enum GroupSavepointStatement1<'a> {
-    // GroupSavepointStatement1 = i"to" Layout i"savepoint"? Layout Identifier #Option1
-    Option1 {
+    // GroupSavepointStatement1 = i"to" Layout i"savepoint"? Layout Identifier
+    Alt0 {
         lit_0: Token,
         layout_1: &'a Layout<'a>,
         opt_327: &'a Opt327<'a>,
@@ -46218,8 +46199,8 @@ pub enum GroupSavepointStatement1<'a> {
         identifier: &'a Identifier<'a>,
         span: Span,
     },
-    // GroupSavepointStatement1 = TransactionCompletion #Option2
-    Option2 {
+    // GroupSavepointStatement1 = TransactionCompletion
+    Alt1 {
         transaction_completion: &'a TransactionCompletion<'a>,
         span: Span,
     },
@@ -106223,153 +106204,139 @@ impl<'a> GroupAlterStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterStatement1::Option1 { alter_table, .. }, 0) => {
+            (GroupAlterStatement1::Alt0 { alter_table, .. }, 0) => {
                 Some(ParseTree::AlterTable(alter_table))
             }
-            (GroupAlterStatement1::Option1 { .. }, _) => None,
-            (GroupAlterStatement1::Option2 { alter_database, .. }, 0) => {
+            (GroupAlterStatement1::Alt0 { .. }, _) => None,
+            (GroupAlterStatement1::Alt1 { alter_database, .. }, 0) => {
                 Some(ParseTree::AlterDatabase(alter_database))
             }
-            (GroupAlterStatement1::Option2 { .. }, _) => None,
-            (GroupAlterStatement1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterStatement1::Option3 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupAlterStatement1::Option3 { procedure_ref, .. }, 2) => {
+            (GroupAlterStatement1::Alt1 { .. }, _) => None,
+            (GroupAlterStatement1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterStatement1::Alt2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterStatement1::Alt2 { procedure_ref, .. }, 2) => {
                 Some(ParseTree::ProcedureRef(procedure_ref))
             }
-            (GroupAlterStatement1::Option3 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
+            (GroupAlterStatement1::Alt2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupAlterStatement1::Option3 {
+                GroupAlterStatement1::Alt2 {
                     routine_alter_options,
                     ..
                 },
                 4,
             ) => Some(ParseTree::Opt249(routine_alter_options)),
-            (GroupAlterStatement1::Option3 { .. }, _) => None,
-            (GroupAlterStatement1::Option4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterStatement1::Option4 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupAlterStatement1::Option4 { function_ref, .. }, 2) => {
+            (GroupAlterStatement1::Alt2 { .. }, _) => None,
+            (GroupAlterStatement1::Alt3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterStatement1::Alt3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterStatement1::Alt3 { function_ref, .. }, 2) => {
                 Some(ParseTree::FunctionRef(function_ref))
             }
-            (GroupAlterStatement1::Option4 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
+            (GroupAlterStatement1::Alt3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupAlterStatement1::Option4 {
+                GroupAlterStatement1::Alt3 {
                     routine_alter_options,
                     ..
                 },
                 4,
             ) => Some(ParseTree::Opt249(routine_alter_options)),
-            (GroupAlterStatement1::Option4 { .. }, _) => None,
-            (GroupAlterStatement1::Option5 { alter_view, .. }, 0) => {
+            (GroupAlterStatement1::Alt3 { .. }, _) => None,
+            (GroupAlterStatement1::Alt4 { alter_view, .. }, 0) => {
                 Some(ParseTree::AlterView(alter_view))
             }
-            (GroupAlterStatement1::Option5 { .. }, _) => None,
-            (GroupAlterStatement1::Option6 { alter_event, .. }, 0) => {
+            (GroupAlterStatement1::Alt4 { .. }, _) => None,
+            (GroupAlterStatement1::Alt5 { alter_event, .. }, 0) => {
                 Some(ParseTree::AlterEvent(alter_event))
             }
-            (GroupAlterStatement1::Option6 { .. }, _) => None,
+            (GroupAlterStatement1::Alt5 { .. }, _) => None,
             (
-                GroupAlterStatement1::Option7 {
+                GroupAlterStatement1::Alt6 {
                     alter_tablespace, ..
                 },
                 0,
             ) => Some(ParseTree::AlterTablespace(alter_tablespace)),
-            (GroupAlterStatement1::Option7 { .. }, _) => None,
+            (GroupAlterStatement1::Alt6 { .. }, _) => None,
             (
-                GroupAlterStatement1::Option8 {
+                GroupAlterStatement1::Alt7 {
                     alter_undo_tablespace,
                     ..
                 },
                 0,
             ) => Some(ParseTree::AlterUndoTablespace(alter_undo_tablespace)),
-            (GroupAlterStatement1::Option8 { .. }, _) => None,
+            (GroupAlterStatement1::Alt7 { .. }, _) => None,
             (
-                GroupAlterStatement1::Option9 {
+                GroupAlterStatement1::Alt8 {
                     alter_logfile_group,
                     ..
                 },
                 0,
             ) => Some(ParseTree::AlterLogfileGroup(alter_logfile_group)),
-            (GroupAlterStatement1::Option9 { .. }, _) => None,
-            (GroupAlterStatement1::Option10 { alter_server, .. }, 0) => {
+            (GroupAlterStatement1::Alt8 { .. }, _) => None,
+            (GroupAlterStatement1::Alt9 { alter_server, .. }, 0) => {
                 Some(ParseTree::AlterServer(alter_server))
             }
-            (GroupAlterStatement1::Option10 { .. }, _) => None,
+            (GroupAlterStatement1::Alt9 { .. }, _) => None,
             (
-                GroupAlterStatement1::Option11 {
+                GroupAlterStatement1::Alt10 {
                     alter_instance_statement,
                     ..
                 },
                 0,
             ) => Some(ParseTree::AlterInstanceStatement(alter_instance_statement)),
-            (GroupAlterStatement1::Option11 { .. }, _) => None,
-            (GroupAlterStatement1::Option12 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterStatement1::Option12 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
+            (GroupAlterStatement1::Alt10 { .. }, _) => None,
+            (GroupAlterStatement1::Alt11 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterStatement1::Alt11 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupAlterStatement1::Option12 {
+                GroupAlterStatement1::Alt11 {
                     qualified_identifier,
                     ..
                 },
                 2,
             ) => Some(ParseTree::QualifiedIdentifier(qualified_identifier)),
-            (GroupAlterStatement1::Option12 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupAlterStatement1::Option12 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupAlterStatement1::Option12 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
+            (GroupAlterStatement1::Alt11 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterStatement1::Alt11 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupAlterStatement1::Alt11 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupAlterStatement1::Option12 {
+                GroupAlterStatement1::Alt11 {
                     text_string_literal,
                     ..
                 },
                 6,
             ) => Some(ParseTree::TextStringLiteral(text_string_literal)),
-            (GroupAlterStatement1::Option12 { .. }, _) => None,
+            (GroupAlterStatement1::Alt11 { .. }, _) => None,
             (GroupAlterStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterStatement1::Option1 { .. } => 1usize,
-            GroupAlterStatement1::Option2 { .. } => 1usize,
-            GroupAlterStatement1::Option3 { .. } => 5usize,
-            GroupAlterStatement1::Option4 { .. } => 5usize,
-            GroupAlterStatement1::Option5 { .. } => 1usize,
-            GroupAlterStatement1::Option6 { .. } => 1usize,
-            GroupAlterStatement1::Option7 { .. } => 1usize,
-            GroupAlterStatement1::Option8 { .. } => 1usize,
-            GroupAlterStatement1::Option9 { .. } => 1usize,
-            GroupAlterStatement1::Option10 { .. } => 1usize,
-            GroupAlterStatement1::Option11 { .. } => 1usize,
-            GroupAlterStatement1::Option12 { .. } => 7usize,
+            GroupAlterStatement1::Alt0 { .. } => 1usize,
+            GroupAlterStatement1::Alt1 { .. } => 1usize,
+            GroupAlterStatement1::Alt2 { .. } => 5usize,
+            GroupAlterStatement1::Alt3 { .. } => 5usize,
+            GroupAlterStatement1::Alt4 { .. } => 1usize,
+            GroupAlterStatement1::Alt5 { .. } => 1usize,
+            GroupAlterStatement1::Alt6 { .. } => 1usize,
+            GroupAlterStatement1::Alt7 { .. } => 1usize,
+            GroupAlterStatement1::Alt8 { .. } => 1usize,
+            GroupAlterStatement1::Alt9 { .. } => 1usize,
+            GroupAlterStatement1::Alt10 { .. } => 1usize,
+            GroupAlterStatement1::Alt11 { .. } => 7usize,
             GroupAlterStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterStatement1::Option1 { span, .. } => *span,
-            GroupAlterStatement1::Option2 { span, .. } => *span,
-            GroupAlterStatement1::Option3 { span, .. } => *span,
-            GroupAlterStatement1::Option4 { span, .. } => *span,
-            GroupAlterStatement1::Option5 { span, .. } => *span,
-            GroupAlterStatement1::Option6 { span, .. } => *span,
-            GroupAlterStatement1::Option7 { span, .. } => *span,
-            GroupAlterStatement1::Option8 { span, .. } => *span,
-            GroupAlterStatement1::Option9 { span, .. } => *span,
-            GroupAlterStatement1::Option10 { span, .. } => *span,
-            GroupAlterStatement1::Option11 { span, .. } => *span,
-            GroupAlterStatement1::Option12 { span, .. } => *span,
+            GroupAlterStatement1::Alt0 { span, .. } => *span,
+            GroupAlterStatement1::Alt1 { span, .. } => *span,
+            GroupAlterStatement1::Alt2 { span, .. } => *span,
+            GroupAlterStatement1::Alt3 { span, .. } => *span,
+            GroupAlterStatement1::Alt4 { span, .. } => *span,
+            GroupAlterStatement1::Alt5 { span, .. } => *span,
+            GroupAlterStatement1::Alt6 { span, .. } => *span,
+            GroupAlterStatement1::Alt7 { span, .. } => *span,
+            GroupAlterStatement1::Alt8 { span, .. } => *span,
+            GroupAlterStatement1::Alt9 { span, .. } => *span,
+            GroupAlterStatement1::Alt10 { span, .. } => *span,
+            GroupAlterStatement1::Alt11 { span, .. } => *span,
             GroupAlterStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -106389,26 +106356,26 @@ impl<'a> GroupAlterEvent1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterEvent1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterEvent1::Option1 { .. }, _) => None,
-            (GroupAlterEvent1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterEvent1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupAlterEvent1::Option2 { opt_250, .. }, 2) => Some(ParseTree::Opt250(opt_250)),
-            (GroupAlterEvent1::Option2 { .. }, _) => None,
+            (GroupAlterEvent1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterEvent1::Alt0 { .. }, _) => None,
+            (GroupAlterEvent1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterEvent1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterEvent1::Alt1 { opt_250, .. }, 2) => Some(ParseTree::Opt250(opt_250)),
+            (GroupAlterEvent1::Alt1 { .. }, _) => None,
             (GroupAlterEvent1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterEvent1::Option1 { .. } => 1usize,
-            GroupAlterEvent1::Option2 { .. } => 3usize,
+            GroupAlterEvent1::Alt0 { .. } => 1usize,
+            GroupAlterEvent1::Alt1 { .. } => 3usize,
             GroupAlterEvent1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterEvent1::Option1 { span, .. } => *span,
-            GroupAlterEvent1::Option2 { span, .. } => *span,
+            GroupAlterEvent1::Alt0 { span, .. } => *span,
+            GroupAlterEvent1::Alt1 { span, .. } => *span,
             GroupAlterEvent1::Amb(alts) => alts[0].span(),
         }
     }
@@ -106429,36 +106396,36 @@ impl<'a> GroupAlterPartition1<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupAlterPartition1::Option1 {
+                GroupAlterPartition1::Alt0 {
                     partition_definitions,
                     ..
                 },
                 0,
             ) => Some(ParseTree::PartitionDefinitions(partition_definitions)),
-            (GroupAlterPartition1::Option1 { .. }, _) => None,
-            (GroupAlterPartition1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterPartition1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterPartition1::Alt0 { .. }, _) => None,
+            (GroupAlterPartition1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterPartition1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupAlterPartition1::Option2 {
+                GroupAlterPartition1::Alt1 {
                     real_ulong_number, ..
                 },
                 2,
             ) => Some(ParseTree::RealUlongNumber(real_ulong_number)),
-            (GroupAlterPartition1::Option2 { .. }, _) => None,
+            (GroupAlterPartition1::Alt1 { .. }, _) => None,
             (GroupAlterPartition1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterPartition1::Option1 { .. } => 1usize,
-            GroupAlterPartition1::Option2 { .. } => 3usize,
+            GroupAlterPartition1::Alt0 { .. } => 1usize,
+            GroupAlterPartition1::Alt1 { .. } => 3usize,
             GroupAlterPartition1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterPartition1::Option1 { span, .. } => *span,
-            GroupAlterPartition1::Option2 { span, .. } => *span,
+            GroupAlterPartition1::Alt0 { span, .. } => *span,
+            GroupAlterPartition1::Alt1 { span, .. } => *span,
             GroupAlterPartition1::Amb(alts) => alts[0].span(),
         }
     }
@@ -106478,52 +106445,52 @@ impl<'a> GroupAlterListItem1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterListItem1::Option1 { identifier, .. }, 0) => {
+            (GroupAlterListItem1::Alt0 { identifier, .. }, 0) => {
                 Some(ParseTree::Identifier(identifier))
             }
-            (GroupAlterListItem1::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterListItem1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupAlterListItem1::Option1 {
+                GroupAlterListItem1::Alt0 {
                     field_definition, ..
                 },
                 2,
             ) => Some(ParseTree::FieldDefinition(field_definition)),
-            (GroupAlterListItem1::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterListItem1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupAlterListItem1::Option1 {
+                GroupAlterListItem1::Alt0 {
                     check_or_references,
                     ..
                 },
                 4,
             ) => Some(ParseTree::Opt215(check_or_references)),
-            (GroupAlterListItem1::Option1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupAlterListItem1::Option1 { place, .. }, 6) => Some(ParseTree::Opt23(place)),
-            (GroupAlterListItem1::Option1 { .. }, _) => None,
-            (GroupAlterListItem1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterListItem1::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterListItem1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupAlterListItem1::Alt0 { place, .. }, 6) => Some(ParseTree::Opt23(place)),
+            (GroupAlterListItem1::Alt0 { .. }, _) => None,
+            (GroupAlterListItem1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterListItem1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupAlterListItem1::Option2 {
+                GroupAlterListItem1::Alt1 {
                     table_element_list, ..
                 },
                 2,
             ) => Some(ParseTree::TableElementList(table_element_list)),
-            (GroupAlterListItem1::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupAlterListItem1::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupAlterListItem1::Option2 { .. }, _) => None,
+            (GroupAlterListItem1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterListItem1::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupAlterListItem1::Alt1 { .. }, _) => None,
             (GroupAlterListItem1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterListItem1::Option1 { .. } => 7usize,
-            GroupAlterListItem1::Option2 { .. } => 5usize,
+            GroupAlterListItem1::Alt0 { .. } => 7usize,
+            GroupAlterListItem1::Alt1 { .. } => 5usize,
             GroupAlterListItem1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterListItem1::Option1 { span, .. } => *span,
-            GroupAlterListItem1::Option2 { span, .. } => *span,
+            GroupAlterListItem1::Alt0 { span, .. } => *span,
+            GroupAlterListItem1::Alt1 { span, .. } => *span,
             GroupAlterListItem1::Amb(alts) => alts[0].span(),
         }
     }
@@ -106543,76 +106510,76 @@ impl<'a> GroupAlterListItem2<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterListItem2::Option1 { opt_22, .. }, 0) => Some(ParseTree::Opt22(opt_22)),
-            (GroupAlterListItem2::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterListItem2::Alt0 { opt_22, .. }, 0) => Some(ParseTree::Opt22(opt_22)),
+            (GroupAlterListItem2::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupAlterListItem2::Option1 {
+                GroupAlterListItem2::Alt0 {
                     column_internal_ref,
                     ..
                 },
                 2,
             ) => Some(ParseTree::ColumnInternalRef(column_internal_ref)),
-            (GroupAlterListItem2::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupAlterListItem2::Option1 { restrict, .. }, 4) => Some(ParseTree::Opt251(restrict)),
-            (GroupAlterListItem2::Option1 { .. }, _) => None,
-            (GroupAlterListItem2::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterListItem2::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupAlterListItem2::Option2 { key, .. }, 2) => Some(ParseTree::Token(*key)),
-            (GroupAlterListItem2::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterListItem2::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterListItem2::Alt0 { restrict, .. }, 4) => Some(ParseTree::Opt251(restrict)),
+            (GroupAlterListItem2::Alt0 { .. }, _) => None,
+            (GroupAlterListItem2::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterListItem2::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterListItem2::Alt1 { key, .. }, 2) => Some(ParseTree::Token(*key)),
+            (GroupAlterListItem2::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupAlterListItem2::Option2 {
+                GroupAlterListItem2::Alt1 {
                     column_internal_ref,
                     ..
                 },
                 4,
             ) => Some(ParseTree::ColumnInternalRef(column_internal_ref)),
-            (GroupAlterListItem2::Option2 { .. }, _) => None,
-            (GroupAlterListItem2::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterListItem2::Option3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupAlterListItem2::Option3 { key, .. }, 2) => Some(ParseTree::Token(*key)),
-            (GroupAlterListItem2::Option3 { .. }, _) => None,
-            (GroupAlterListItem2::Option4 { key_or_index, .. }, 0) => {
+            (GroupAlterListItem2::Alt1 { .. }, _) => None,
+            (GroupAlterListItem2::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterListItem2::Alt2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterListItem2::Alt2 { key, .. }, 2) => Some(ParseTree::Token(*key)),
+            (GroupAlterListItem2::Alt2 { .. }, _) => None,
+            (GroupAlterListItem2::Alt3 { key_or_index, .. }, 0) => {
                 Some(ParseTree::KeyOrIndex(key_or_index))
             }
-            (GroupAlterListItem2::Option4 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupAlterListItem2::Option4 { index_ref, .. }, 2) => {
+            (GroupAlterListItem2::Alt3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterListItem2::Alt3 { index_ref, .. }, 2) => {
                 Some(ParseTree::IndexRef(index_ref))
             }
-            (GroupAlterListItem2::Option4 { .. }, _) => None,
-            (GroupAlterListItem2::Option5 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterListItem2::Option5 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupAlterListItem2::Option5 { identifier, .. }, 2) => {
+            (GroupAlterListItem2::Alt3 { .. }, _) => None,
+            (GroupAlterListItem2::Alt4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterListItem2::Alt4 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterListItem2::Alt4 { identifier, .. }, 2) => {
                 Some(ParseTree::Identifier(identifier))
             }
-            (GroupAlterListItem2::Option5 { .. }, _) => None,
-            (GroupAlterListItem2::Option6 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterListItem2::Option6 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupAlterListItem2::Option6 { identifier, .. }, 2) => {
+            (GroupAlterListItem2::Alt4 { .. }, _) => None,
+            (GroupAlterListItem2::Alt5 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterListItem2::Alt5 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterListItem2::Alt5 { identifier, .. }, 2) => {
                 Some(ParseTree::Identifier(identifier))
             }
-            (GroupAlterListItem2::Option6 { .. }, _) => None,
+            (GroupAlterListItem2::Alt5 { .. }, _) => None,
             (GroupAlterListItem2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterListItem2::Option1 { .. } => 5usize,
-            GroupAlterListItem2::Option2 { .. } => 5usize,
-            GroupAlterListItem2::Option3 { .. } => 3usize,
-            GroupAlterListItem2::Option4 { .. } => 3usize,
-            GroupAlterListItem2::Option5 { .. } => 3usize,
-            GroupAlterListItem2::Option6 { .. } => 3usize,
+            GroupAlterListItem2::Alt0 { .. } => 5usize,
+            GroupAlterListItem2::Alt1 { .. } => 5usize,
+            GroupAlterListItem2::Alt2 { .. } => 3usize,
+            GroupAlterListItem2::Alt3 { .. } => 3usize,
+            GroupAlterListItem2::Alt4 { .. } => 3usize,
+            GroupAlterListItem2::Alt5 { .. } => 3usize,
             GroupAlterListItem2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterListItem2::Option1 { span, .. } => *span,
-            GroupAlterListItem2::Option2 { span, .. } => *span,
-            GroupAlterListItem2::Option3 { span, .. } => *span,
-            GroupAlterListItem2::Option4 { span, .. } => *span,
-            GroupAlterListItem2::Option5 { span, .. } => *span,
-            GroupAlterListItem2::Option6 { span, .. } => *span,
+            GroupAlterListItem2::Alt0 { span, .. } => *span,
+            GroupAlterListItem2::Alt1 { span, .. } => *span,
+            GroupAlterListItem2::Alt2 { span, .. } => *span,
+            GroupAlterListItem2::Alt3 { span, .. } => *span,
+            GroupAlterListItem2::Alt4 { span, .. } => *span,
+            GroupAlterListItem2::Alt5 { span, .. } => *span,
             GroupAlterListItem2::Amb(alts) => alts[0].span(),
         }
     }
@@ -106632,58 +106599,58 @@ impl<'a> GroupAlterListItem3<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterListItem3::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterListItem3::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupAlterListItem3::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupAlterListItem3::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupAlterListItem3::Option1 { alt_116, .. }, 4) => Some(ParseTree::Alt116(alt_116)),
-            (GroupAlterListItem3::Option1 { .. }, _) => None,
-            (GroupAlterListItem3::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterListItem3::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupAlterListItem3::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupAlterListItem3::Option2 { .. }, _) => None,
-            (GroupAlterListItem3::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterListItem3::Option3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupAlterListItem3::Option3 { visibility, .. }, 2) => {
+            (GroupAlterListItem3::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterListItem3::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterListItem3::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupAlterListItem3::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterListItem3::Alt0 { alt_116, .. }, 4) => Some(ParseTree::Alt116(alt_116)),
+            (GroupAlterListItem3::Alt0 { .. }, _) => None,
+            (GroupAlterListItem3::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterListItem3::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterListItem3::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupAlterListItem3::Alt1 { .. }, _) => None,
+            (GroupAlterListItem3::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterListItem3::Alt2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterListItem3::Alt2 { visibility, .. }, 2) => {
                 Some(ParseTree::Visibility(visibility))
             }
-            (GroupAlterListItem3::Option3 { .. }, _) => None,
-            (GroupAlterListItem3::Option4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterListItem3::Option4 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupAlterListItem3::Option4 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupAlterListItem3::Option4 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupAlterListItem3::Option4 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupAlterListItem3::Option4 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupAlterListItem3::Option4 { identifier, .. }, 6) => {
+            (GroupAlterListItem3::Alt2 { .. }, _) => None,
+            (GroupAlterListItem3::Alt3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterListItem3::Alt3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterListItem3::Alt3 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupAlterListItem3::Alt3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterListItem3::Alt3 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupAlterListItem3::Alt3 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupAlterListItem3::Alt3 { identifier, .. }, 6) => {
                 Some(ParseTree::Identifier(identifier))
             }
-            (GroupAlterListItem3::Option4 { .. }, _) => None,
-            (GroupAlterListItem3::Option5 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterListItem3::Option5 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupAlterListItem3::Option5 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupAlterListItem3::Option5 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupAlterListItem3::Option5 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupAlterListItem3::Option5 { .. }, _) => None,
+            (GroupAlterListItem3::Alt3 { .. }, _) => None,
+            (GroupAlterListItem3::Alt4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterListItem3::Alt4 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterListItem3::Alt4 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupAlterListItem3::Alt4 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterListItem3::Alt4 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupAlterListItem3::Alt4 { .. }, _) => None,
             (GroupAlterListItem3::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterListItem3::Option1 { .. } => 5usize,
-            GroupAlterListItem3::Option2 { .. } => 3usize,
-            GroupAlterListItem3::Option3 { .. } => 3usize,
-            GroupAlterListItem3::Option4 { .. } => 7usize,
-            GroupAlterListItem3::Option5 { .. } => 5usize,
+            GroupAlterListItem3::Alt0 { .. } => 5usize,
+            GroupAlterListItem3::Alt1 { .. } => 3usize,
+            GroupAlterListItem3::Alt2 { .. } => 3usize,
+            GroupAlterListItem3::Alt3 { .. } => 7usize,
+            GroupAlterListItem3::Alt4 { .. } => 5usize,
             GroupAlterListItem3::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterListItem3::Option1 { span, .. } => *span,
-            GroupAlterListItem3::Option2 { span, .. } => *span,
-            GroupAlterListItem3::Option3 { span, .. } => *span,
-            GroupAlterListItem3::Option4 { span, .. } => *span,
-            GroupAlterListItem3::Option5 { span, .. } => *span,
+            GroupAlterListItem3::Alt0 { span, .. } => *span,
+            GroupAlterListItem3::Alt1 { span, .. } => *span,
+            GroupAlterListItem3::Alt2 { span, .. } => *span,
+            GroupAlterListItem3::Alt3 { span, .. } => *span,
+            GroupAlterListItem3::Alt4 { span, .. } => *span,
             GroupAlterListItem3::Amb(alts) => alts[0].span(),
         }
     }
@@ -106703,64 +106670,54 @@ impl<'a> GroupAlterTablespace1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterTablespace1::Option1 { alt_117, .. }, 0) => Some(ParseTree::Alt117(alt_117)),
-            (GroupAlterTablespace1::Option1 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupAlterTablespace1::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupAlterTablespace1::Option1 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupAlterTablespace1::Option1 { text_literal, .. }, 4) => {
+            (GroupAlterTablespace1::Alt0 { alt_117, .. }, 0) => Some(ParseTree::Alt117(alt_117)),
+            (GroupAlterTablespace1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterTablespace1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupAlterTablespace1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterTablespace1::Alt0 { text_literal, .. }, 4) => {
                 Some(ParseTree::TextLiteral(text_literal))
             }
-            (GroupAlterTablespace1::Option1 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
+            (GroupAlterTablespace1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupAlterTablespace1::Option1 {
+                GroupAlterTablespace1::Alt0 {
                     alter_tablespace_options,
                     ..
                 },
                 6,
             ) => Some(ParseTree::Opt252(alter_tablespace_options)),
-            (GroupAlterTablespace1::Option1 { .. }, _) => None,
-            (GroupAlterTablespace1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterTablespace1::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupAlterTablespace1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupAlterTablespace1::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupAlterTablespace1::Option2 { identifier, .. }, 4) => {
+            (GroupAlterTablespace1::Alt0 { .. }, _) => None,
+            (GroupAlterTablespace1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterTablespace1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterTablespace1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupAlterTablespace1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterTablespace1::Alt1 { identifier, .. }, 4) => {
                 Some(ParseTree::Identifier(identifier))
             }
-            (GroupAlterTablespace1::Option2 { .. }, _) => None,
+            (GroupAlterTablespace1::Alt1 { .. }, _) => None,
             (
-                GroupAlterTablespace1::Option3 {
+                GroupAlterTablespace1::Alt2 {
                     alter_tablespace_options,
                     ..
                 },
                 0,
             ) => Some(ParseTree::AlterTablespaceOptions(alter_tablespace_options)),
-            (GroupAlterTablespace1::Option3 { .. }, _) => None,
+            (GroupAlterTablespace1::Alt2 { .. }, _) => None,
             (GroupAlterTablespace1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterTablespace1::Option1 { .. } => 7usize,
-            GroupAlterTablespace1::Option2 { .. } => 5usize,
-            GroupAlterTablespace1::Option3 { .. } => 1usize,
+            GroupAlterTablespace1::Alt0 { .. } => 7usize,
+            GroupAlterTablespace1::Alt1 { .. } => 5usize,
+            GroupAlterTablespace1::Alt2 { .. } => 1usize,
             GroupAlterTablespace1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterTablespace1::Option1 { span, .. } => *span,
-            GroupAlterTablespace1::Option2 { span, .. } => *span,
-            GroupAlterTablespace1::Option3 { span, .. } => *span,
+            GroupAlterTablespace1::Alt0 { span, .. } => *span,
+            GroupAlterTablespace1::Alt1 { span, .. } => *span,
+            GroupAlterTablespace1::Alt2 { span, .. } => *span,
             GroupAlterTablespace1::Amb(alts) => alts[0].span(),
         }
     }
@@ -106780,64 +106737,52 @@ impl<'a> GroupAlterInstanceStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterInstanceStatement1::Option1 { lit_0, .. }, 0) => {
-                Some(ParseTree::Token(*lit_0))
-            }
-            (GroupAlterInstanceStatement1::Option1 { layout_1, .. }, 1) => {
+            (GroupAlterInstanceStatement1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterInstanceStatement1::Alt0 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupAlterInstanceStatement1::Option1 { lit_2, .. }, 2) => {
-                Some(ParseTree::Token(*lit_2))
-            }
-            (GroupAlterInstanceStatement1::Option1 { layout_3, .. }, 3) => {
+            (GroupAlterInstanceStatement1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupAlterInstanceStatement1::Alt0 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupAlterInstanceStatement1::Option1 { lit_4, .. }, 4) => {
-                Some(ParseTree::Token(*lit_4))
-            }
-            (GroupAlterInstanceStatement1::Option1 { layout_5, .. }, 5) => {
+            (GroupAlterInstanceStatement1::Alt0 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupAlterInstanceStatement1::Alt0 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
-            (GroupAlterInstanceStatement1::Option1 { lit_6, .. }, 6) => {
-                Some(ParseTree::Token(*lit_6))
-            }
-            (GroupAlterInstanceStatement1::Option1 { .. }, _) => None,
-            (GroupAlterInstanceStatement1::Option2 { lit_0, .. }, 0) => {
-                Some(ParseTree::Token(*lit_0))
-            }
-            (GroupAlterInstanceStatement1::Option2 { layout_1, .. }, 1) => {
+            (GroupAlterInstanceStatement1::Alt0 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupAlterInstanceStatement1::Alt0 { .. }, _) => None,
+            (GroupAlterInstanceStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterInstanceStatement1::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupAlterInstanceStatement1::Option2 { lit_2, .. }, 2) => {
-                Some(ParseTree::Token(*lit_2))
-            }
-            (GroupAlterInstanceStatement1::Option2 { layout_3, .. }, 3) => {
+            (GroupAlterInstanceStatement1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupAlterInstanceStatement1::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupAlterInstanceStatement1::Option2 { identifier, .. }, 4) => {
+            (GroupAlterInstanceStatement1::Alt1 { identifier, .. }, 4) => {
                 Some(ParseTree::Identifier(identifier))
             }
-            (GroupAlterInstanceStatement1::Option2 { layout_5, .. }, 5) => {
+            (GroupAlterInstanceStatement1::Alt1 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
-            (GroupAlterInstanceStatement1::Option2 { opt_253, .. }, 6) => {
+            (GroupAlterInstanceStatement1::Alt1 { opt_253, .. }, 6) => {
                 Some(ParseTree::Opt253(opt_253))
             }
-            (GroupAlterInstanceStatement1::Option2 { .. }, _) => None,
+            (GroupAlterInstanceStatement1::Alt1 { .. }, _) => None,
             (GroupAlterInstanceStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterInstanceStatement1::Option1 { .. } => 7usize,
-            GroupAlterInstanceStatement1::Option2 { .. } => 7usize,
+            GroupAlterInstanceStatement1::Alt0 { .. } => 7usize,
+            GroupAlterInstanceStatement1::Alt1 { .. } => 7usize,
             GroupAlterInstanceStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterInstanceStatement1::Option1 { span, .. } => *span,
-            GroupAlterInstanceStatement1::Option2 { span, .. } => *span,
+            GroupAlterInstanceStatement1::Alt0 { span, .. } => *span,
+            GroupAlterInstanceStatement1::Alt1 { span, .. } => *span,
             GroupAlterInstanceStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -106857,48 +106802,44 @@ impl<'a> GroupCreateTable1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupCreateTable1::Option1 { opt_254, .. }, 0) => Some(ParseTree::Opt254(opt_254)),
-            (GroupCreateTable1::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupCreateTable1::Alt0 { opt_254, .. }, 0) => Some(ParseTree::Opt254(opt_254)),
+            (GroupCreateTable1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupCreateTable1::Option1 {
+                GroupCreateTable1::Alt0 {
                     create_table_options_etc,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt255(create_table_options_etc)),
-            (GroupCreateTable1::Option1 { .. }, _) => None,
-            (GroupCreateTable1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupCreateTable1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupCreateTable1::Option2 { table_ref, .. }, 2) => {
-                Some(ParseTree::TableRef(table_ref))
-            }
-            (GroupCreateTable1::Option2 { .. }, _) => None,
-            (GroupCreateTable1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupCreateTable1::Option3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupCreateTable1::Option3 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupCreateTable1::Option3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupCreateTable1::Option3 { table_ref, .. }, 4) => {
-                Some(ParseTree::TableRef(table_ref))
-            }
-            (GroupCreateTable1::Option3 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupCreateTable1::Option3 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupCreateTable1::Option3 { .. }, _) => None,
+            (GroupCreateTable1::Alt0 { .. }, _) => None,
+            (GroupCreateTable1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupCreateTable1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupCreateTable1::Alt1 { table_ref, .. }, 2) => Some(ParseTree::TableRef(table_ref)),
+            (GroupCreateTable1::Alt1 { .. }, _) => None,
+            (GroupCreateTable1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupCreateTable1::Alt2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupCreateTable1::Alt2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupCreateTable1::Alt2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupCreateTable1::Alt2 { table_ref, .. }, 4) => Some(ParseTree::TableRef(table_ref)),
+            (GroupCreateTable1::Alt2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupCreateTable1::Alt2 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupCreateTable1::Alt2 { .. }, _) => None,
             (GroupCreateTable1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupCreateTable1::Option1 { .. } => 3usize,
-            GroupCreateTable1::Option2 { .. } => 3usize,
-            GroupCreateTable1::Option3 { .. } => 7usize,
+            GroupCreateTable1::Alt0 { .. } => 3usize,
+            GroupCreateTable1::Alt1 { .. } => 3usize,
+            GroupCreateTable1::Alt2 { .. } => 7usize,
             GroupCreateTable1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupCreateTable1::Option1 { span, .. } => *span,
-            GroupCreateTable1::Option2 { span, .. } => *span,
-            GroupCreateTable1::Option3 { span, .. } => *span,
+            GroupCreateTable1::Alt0 { span, .. } => *span,
+            GroupCreateTable1::Alt1 { span, .. } => *span,
+            GroupCreateTable1::Alt2 { span, .. } => *span,
             GroupCreateTable1::Amb(alts) => alts[0].span(),
         }
     }
@@ -106918,97 +106859,97 @@ impl<'a> GroupCreateIndex1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupCreateIndex1::Option1 { opt_256, .. }, 0) => Some(ParseTree::Opt256(opt_256)),
-            (GroupCreateIndex1::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupCreateIndex1::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupCreateIndex1::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupCreateIndex1::Option1 { index_name, .. }, 4) => {
+            (GroupCreateIndex1::Alt0 { opt_256, .. }, 0) => Some(ParseTree::Opt256(opt_256)),
+            (GroupCreateIndex1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupCreateIndex1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupCreateIndex1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupCreateIndex1::Alt0 { index_name, .. }, 4) => {
                 Some(ParseTree::IndexName(index_name))
             }
-            (GroupCreateIndex1::Option1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupCreateIndex1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupCreateIndex1::Option1 {
+                GroupCreateIndex1::Alt0 {
                     index_type_clause, ..
                 },
                 6,
             ) => Some(ParseTree::Opt257(index_type_clause)),
-            (GroupCreateIndex1::Option1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupCreateIndex1::Alt0 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
             (
-                GroupCreateIndex1::Option1 {
+                GroupCreateIndex1::Alt0 {
                     create_index_target,
                     ..
                 },
                 8,
             ) => Some(ParseTree::CreateIndexTarget(create_index_target)),
-            (GroupCreateIndex1::Option1 { layout_9, .. }, 9) => Some(ParseTree::Layout(layout_9)),
-            (GroupCreateIndex1::Option1 { index_options, .. }, 10) => {
+            (GroupCreateIndex1::Alt0 { layout_9, .. }, 9) => Some(ParseTree::Layout(layout_9)),
+            (GroupCreateIndex1::Alt0 { index_options, .. }, 10) => {
                 Some(ParseTree::Star72(index_options))
             }
-            (GroupCreateIndex1::Option1 { .. }, _) => None,
-            (GroupCreateIndex1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupCreateIndex1::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupCreateIndex1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupCreateIndex1::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupCreateIndex1::Option2 { index_name, .. }, 4) => {
+            (GroupCreateIndex1::Alt0 { .. }, _) => None,
+            (GroupCreateIndex1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupCreateIndex1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupCreateIndex1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupCreateIndex1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupCreateIndex1::Alt1 { index_name, .. }, 4) => {
                 Some(ParseTree::IndexName(index_name))
             }
-            (GroupCreateIndex1::Option2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupCreateIndex1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupCreateIndex1::Option2 {
+                GroupCreateIndex1::Alt1 {
                     create_index_target,
                     ..
                 },
                 6,
             ) => Some(ParseTree::CreateIndexTarget(create_index_target)),
-            (GroupCreateIndex1::Option2 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupCreateIndex1::Alt1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
             (
-                GroupCreateIndex1::Option2 {
+                GroupCreateIndex1::Alt1 {
                     fulltext_index_options,
                     ..
                 },
                 8,
             ) => Some(ParseTree::Star73(fulltext_index_options)),
-            (GroupCreateIndex1::Option2 { .. }, _) => None,
-            (GroupCreateIndex1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupCreateIndex1::Option3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupCreateIndex1::Option3 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupCreateIndex1::Option3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupCreateIndex1::Option3 { index_name, .. }, 4) => {
+            (GroupCreateIndex1::Alt1 { .. }, _) => None,
+            (GroupCreateIndex1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupCreateIndex1::Alt2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupCreateIndex1::Alt2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupCreateIndex1::Alt2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupCreateIndex1::Alt2 { index_name, .. }, 4) => {
                 Some(ParseTree::IndexName(index_name))
             }
-            (GroupCreateIndex1::Option3 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupCreateIndex1::Alt2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupCreateIndex1::Option3 {
+                GroupCreateIndex1::Alt2 {
                     create_index_target,
                     ..
                 },
                 6,
             ) => Some(ParseTree::CreateIndexTarget(create_index_target)),
-            (GroupCreateIndex1::Option3 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupCreateIndex1::Alt2 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
             (
-                GroupCreateIndex1::Option3 {
+                GroupCreateIndex1::Alt2 {
                     spatial_index_options,
                     ..
                 },
                 8,
             ) => Some(ParseTree::Star74(spatial_index_options)),
-            (GroupCreateIndex1::Option3 { .. }, _) => None,
+            (GroupCreateIndex1::Alt2 { .. }, _) => None,
             (GroupCreateIndex1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupCreateIndex1::Option1 { .. } => 11usize,
-            GroupCreateIndex1::Option2 { .. } => 9usize,
-            GroupCreateIndex1::Option3 { .. } => 9usize,
+            GroupCreateIndex1::Alt0 { .. } => 11usize,
+            GroupCreateIndex1::Alt1 { .. } => 9usize,
+            GroupCreateIndex1::Alt2 { .. } => 9usize,
             GroupCreateIndex1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupCreateIndex1::Option1 { span, .. } => *span,
-            GroupCreateIndex1::Option2 { span, .. } => *span,
-            GroupCreateIndex1::Option3 { span, .. } => *span,
+            GroupCreateIndex1::Alt0 { span, .. } => *span,
+            GroupCreateIndex1::Alt1 { span, .. } => *span,
+            GroupCreateIndex1::Alt2 { span, .. } => *span,
             GroupCreateIndex1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107028,26 +106969,26 @@ impl<'a> GroupCreateEvent1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupCreateEvent1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupCreateEvent1::Option1 { .. }, _) => None,
-            (GroupCreateEvent1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupCreateEvent1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupCreateEvent1::Option2 { opt_250, .. }, 2) => Some(ParseTree::Opt250(opt_250)),
-            (GroupCreateEvent1::Option2 { .. }, _) => None,
+            (GroupCreateEvent1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupCreateEvent1::Alt0 { .. }, _) => None,
+            (GroupCreateEvent1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupCreateEvent1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupCreateEvent1::Alt1 { opt_250, .. }, 2) => Some(ParseTree::Opt250(opt_250)),
+            (GroupCreateEvent1::Alt1 { .. }, _) => None,
             (GroupCreateEvent1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupCreateEvent1::Option1 { .. } => 1usize,
-            GroupCreateEvent1::Option2 { .. } => 3usize,
+            GroupCreateEvent1::Alt0 { .. } => 1usize,
+            GroupCreateEvent1::Alt1 { .. } => 3usize,
             GroupCreateEvent1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupCreateEvent1::Option1 { span, .. } => *span,
-            GroupCreateEvent1::Option2 { span, .. } => *span,
+            GroupCreateEvent1::Alt0 { span, .. } => *span,
+            GroupCreateEvent1::Alt1 { span, .. } => *span,
             GroupCreateEvent1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107068,86 +107009,70 @@ impl<'a> GroupDeleteStatement1<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupDeleteStatement1::Option1 {
+                GroupDeleteStatement1::Alt0 {
                     table_alias_ref_list,
                     ..
                 },
                 0,
             ) => Some(ParseTree::TableAliasRefList(table_alias_ref_list)),
-            (GroupDeleteStatement1::Option1 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupDeleteStatement1::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupDeleteStatement1::Option1 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
+            (GroupDeleteStatement1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupDeleteStatement1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupDeleteStatement1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupDeleteStatement1::Option1 {
+                GroupDeleteStatement1::Alt0 {
                     table_reference_list,
                     ..
                 },
                 4,
             ) => Some(ParseTree::TableReferenceList(table_reference_list)),
-            (GroupDeleteStatement1::Option1 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupDeleteStatement1::Option1 { where_clause, .. }, 6) => {
+            (GroupDeleteStatement1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupDeleteStatement1::Alt0 { where_clause, .. }, 6) => {
                 Some(ParseTree::Opt107(where_clause))
             }
-            (GroupDeleteStatement1::Option1 { .. }, _) => None,
-            (GroupDeleteStatement1::Option2 { table_ref, .. }, 0) => {
+            (GroupDeleteStatement1::Alt0 { .. }, _) => None,
+            (GroupDeleteStatement1::Alt1 { table_ref, .. }, 0) => {
                 Some(ParseTree::TableRef(table_ref))
             }
-            (GroupDeleteStatement1::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupDeleteStatement1::Option2 { opt_258, .. }, 2) => Some(ParseTree::Opt258(opt_258)),
-            (GroupDeleteStatement1::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
+            (GroupDeleteStatement1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupDeleteStatement1::Alt1 { opt_258, .. }, 2) => Some(ParseTree::Opt258(opt_258)),
+            (GroupDeleteStatement1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupDeleteStatement1::Option2 {
+                GroupDeleteStatement1::Alt1 {
                     partition_delete, ..
                 },
                 4,
             ) => Some(ParseTree::Opt259(partition_delete)),
-            (GroupDeleteStatement1::Option2 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupDeleteStatement1::Option2 { where_clause, .. }, 6) => {
+            (GroupDeleteStatement1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupDeleteStatement1::Alt1 { where_clause, .. }, 6) => {
                 Some(ParseTree::Opt107(where_clause))
             }
-            (GroupDeleteStatement1::Option2 { layout_7, .. }, 7) => {
-                Some(ParseTree::Layout(layout_7))
-            }
-            (GroupDeleteStatement1::Option2 { order_clause, .. }, 8) => {
+            (GroupDeleteStatement1::Alt1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupDeleteStatement1::Alt1 { order_clause, .. }, 8) => {
                 Some(ParseTree::Opt80(order_clause))
             }
-            (GroupDeleteStatement1::Option2 { layout_9, .. }, 9) => {
-                Some(ParseTree::Layout(layout_9))
-            }
+            (GroupDeleteStatement1::Alt1 { layout_9, .. }, 9) => Some(ParseTree::Layout(layout_9)),
             (
-                GroupDeleteStatement1::Option2 {
+                GroupDeleteStatement1::Alt1 {
                     simple_limit_clause,
                     ..
                 },
                 10,
             ) => Some(ParseTree::Opt108(simple_limit_clause)),
-            (GroupDeleteStatement1::Option2 { .. }, _) => None,
+            (GroupDeleteStatement1::Alt1 { .. }, _) => None,
             (GroupDeleteStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupDeleteStatement1::Option1 { .. } => 7usize,
-            GroupDeleteStatement1::Option2 { .. } => 11usize,
+            GroupDeleteStatement1::Alt0 { .. } => 7usize,
+            GroupDeleteStatement1::Alt1 { .. } => 11usize,
             GroupDeleteStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupDeleteStatement1::Option1 { span, .. } => *span,
-            GroupDeleteStatement1::Option2 { span, .. } => *span,
+            GroupDeleteStatement1::Alt0 { span, .. } => *span,
+            GroupDeleteStatement1::Alt1 { span, .. } => *span,
             GroupDeleteStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107167,58 +107092,52 @@ impl<'a> GroupDeleteStatement2<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupDeleteStatement2::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupDeleteStatement2::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupDeleteStatement2::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupDeleteStatement2::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupDeleteStatement2::Option1 {
+                GroupDeleteStatement2::Alt0 {
                     group_delete_statement1,
                     ..
                 },
                 2,
             ) => Some(ParseTree::GroupDeleteStatement1(group_delete_statement1)),
-            (GroupDeleteStatement2::Option1 { .. }, _) => None,
+            (GroupDeleteStatement2::Alt0 { .. }, _) => None,
             (
-                GroupDeleteStatement2::Option2 {
+                GroupDeleteStatement2::Alt1 {
                     table_alias_ref_list,
                     ..
                 },
                 0,
             ) => Some(ParseTree::TableAliasRefList(table_alias_ref_list)),
-            (GroupDeleteStatement2::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupDeleteStatement2::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupDeleteStatement2::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
+            (GroupDeleteStatement2::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupDeleteStatement2::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupDeleteStatement2::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupDeleteStatement2::Option2 {
+                GroupDeleteStatement2::Alt1 {
                     table_reference_list,
                     ..
                 },
                 4,
             ) => Some(ParseTree::TableReferenceList(table_reference_list)),
-            (GroupDeleteStatement2::Option2 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupDeleteStatement2::Option2 { where_clause, .. }, 6) => {
+            (GroupDeleteStatement2::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupDeleteStatement2::Alt1 { where_clause, .. }, 6) => {
                 Some(ParseTree::Opt107(where_clause))
             }
-            (GroupDeleteStatement2::Option2 { .. }, _) => None,
+            (GroupDeleteStatement2::Alt1 { .. }, _) => None,
             (GroupDeleteStatement2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupDeleteStatement2::Option1 { .. } => 3usize,
-            GroupDeleteStatement2::Option2 { .. } => 7usize,
+            GroupDeleteStatement2::Alt0 { .. } => 3usize,
+            GroupDeleteStatement2::Alt1 { .. } => 7usize,
             GroupDeleteStatement2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupDeleteStatement2::Option1 { span, .. } => *span,
-            GroupDeleteStatement2::Option2 { span, .. } => *span,
+            GroupDeleteStatement2::Alt0 { span, .. } => *span,
+            GroupDeleteStatement2::Alt1 { span, .. } => *span,
             GroupDeleteStatement2::Amb(alts) => alts[0].span(),
         }
     }
@@ -107238,46 +107157,40 @@ impl<'a> GroupHandlerStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupHandlerStatement1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupHandlerStatement1::Option1 { .. }, _) => None,
-            (GroupHandlerStatement1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupHandlerStatement1::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
+            (GroupHandlerStatement1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupHandlerStatement1::Alt0 { .. }, _) => None,
+            (GroupHandlerStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupHandlerStatement1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupHandlerStatement1::Option2 {
+                GroupHandlerStatement1::Alt1 {
                     handler_read_or_scan,
                     ..
                 },
                 2,
             ) => Some(ParseTree::HandlerReadOrScan(handler_read_or_scan)),
-            (GroupHandlerStatement1::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupHandlerStatement1::Option2 { where_clause, .. }, 4) => {
+            (GroupHandlerStatement1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupHandlerStatement1::Alt1 { where_clause, .. }, 4) => {
                 Some(ParseTree::Opt107(where_clause))
             }
-            (GroupHandlerStatement1::Option2 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupHandlerStatement1::Option2 { limit_clause, .. }, 6) => {
+            (GroupHandlerStatement1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupHandlerStatement1::Alt1 { limit_clause, .. }, 6) => {
                 Some(ParseTree::Opt81(limit_clause))
             }
-            (GroupHandlerStatement1::Option2 { .. }, _) => None,
+            (GroupHandlerStatement1::Alt1 { .. }, _) => None,
             (GroupHandlerStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupHandlerStatement1::Option1 { .. } => 1usize,
-            GroupHandlerStatement1::Option2 { .. } => 7usize,
+            GroupHandlerStatement1::Alt0 { .. } => 1usize,
+            GroupHandlerStatement1::Alt1 { .. } => 7usize,
             GroupHandlerStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupHandlerStatement1::Option1 { span, .. } => *span,
-            GroupHandlerStatement1::Option2 { span, .. } => *span,
+            GroupHandlerStatement1::Alt0 { span, .. } => *span,
+            GroupHandlerStatement1::Alt1 { span, .. } => *span,
             GroupHandlerStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107297,46 +107210,42 @@ impl<'a> GroupHandlerStatement2<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupHandlerStatement2::Option1 { table_ref, .. }, 0) => {
+            (GroupHandlerStatement2::Alt0 { table_ref, .. }, 0) => {
                 Some(ParseTree::TableRef(table_ref))
             }
-            (GroupHandlerStatement2::Option1 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupHandlerStatement2::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupHandlerStatement2::Option1 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupHandlerStatement2::Option1 { table_alias, .. }, 4) => {
+            (GroupHandlerStatement2::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupHandlerStatement2::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupHandlerStatement2::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupHandlerStatement2::Alt0 { table_alias, .. }, 4) => {
                 Some(ParseTree::Opt96(table_alias))
             }
-            (GroupHandlerStatement2::Option1 { .. }, _) => None,
-            (GroupHandlerStatement2::Option2 { identifier, .. }, 0) => {
+            (GroupHandlerStatement2::Alt0 { .. }, _) => None,
+            (GroupHandlerStatement2::Alt1 { identifier, .. }, 0) => {
                 Some(ParseTree::Identifier(identifier))
             }
-            (GroupHandlerStatement2::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupHandlerStatement2::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupHandlerStatement2::Option2 {
+                GroupHandlerStatement2::Alt1 {
                     group_handler_statement1,
                     ..
                 },
                 2,
             ) => Some(ParseTree::GroupHandlerStatement1(group_handler_statement1)),
-            (GroupHandlerStatement2::Option2 { .. }, _) => None,
+            (GroupHandlerStatement2::Alt1 { .. }, _) => None,
             (GroupHandlerStatement2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupHandlerStatement2::Option1 { .. } => 5usize,
-            GroupHandlerStatement2::Option2 { .. } => 3usize,
+            GroupHandlerStatement2::Alt0 { .. } => 5usize,
+            GroupHandlerStatement2::Alt1 { .. } => 3usize,
             GroupHandlerStatement2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupHandlerStatement2::Option1 { span, .. } => *span,
-            GroupHandlerStatement2::Option2 { span, .. } => *span,
+            GroupHandlerStatement2::Alt0 { span, .. } => *span,
+            GroupHandlerStatement2::Alt1 { span, .. } => *span,
             GroupHandlerStatement2::Amb(alts) => alts[0].span(),
         }
     }
@@ -107356,40 +107265,36 @@ impl<'a> GroupHandlerReadOrScan1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupHandlerReadOrScan1::Option1 { alt_118, .. }, 0) => {
-                Some(ParseTree::Alt118(alt_118))
-            }
-            (GroupHandlerReadOrScan1::Option1 { .. }, _) => None,
-            (GroupHandlerReadOrScan1::Option2 { alt_119, .. }, 0) => {
-                Some(ParseTree::Alt119(alt_119))
-            }
-            (GroupHandlerReadOrScan1::Option2 { layout_1, .. }, 1) => {
+            (GroupHandlerReadOrScan1::Alt0 { alt_118, .. }, 0) => Some(ParseTree::Alt118(alt_118)),
+            (GroupHandlerReadOrScan1::Alt0 { .. }, _) => None,
+            (GroupHandlerReadOrScan1::Alt1 { alt_119, .. }, 0) => Some(ParseTree::Alt119(alt_119)),
+            (GroupHandlerReadOrScan1::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupHandlerReadOrScan1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupHandlerReadOrScan1::Option2 { layout_3, .. }, 3) => {
+            (GroupHandlerReadOrScan1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupHandlerReadOrScan1::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupHandlerReadOrScan1::Option2 { values, .. }, 4) => Some(ParseTree::Values(values)),
-            (GroupHandlerReadOrScan1::Option2 { layout_5, .. }, 5) => {
+            (GroupHandlerReadOrScan1::Alt1 { values, .. }, 4) => Some(ParseTree::Values(values)),
+            (GroupHandlerReadOrScan1::Alt1 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
-            (GroupHandlerReadOrScan1::Option2 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupHandlerReadOrScan1::Option2 { .. }, _) => None,
+            (GroupHandlerReadOrScan1::Alt1 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupHandlerReadOrScan1::Alt1 { .. }, _) => None,
             (GroupHandlerReadOrScan1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupHandlerReadOrScan1::Option1 { .. } => 1usize,
-            GroupHandlerReadOrScan1::Option2 { .. } => 7usize,
+            GroupHandlerReadOrScan1::Alt0 { .. } => 1usize,
+            GroupHandlerReadOrScan1::Alt1 { .. } => 7usize,
             GroupHandlerReadOrScan1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupHandlerReadOrScan1::Option1 { span, .. } => *span,
-            GroupHandlerReadOrScan1::Option2 { span, .. } => *span,
+            GroupHandlerReadOrScan1::Alt0 { span, .. } => *span,
+            GroupHandlerReadOrScan1::Alt1 { span, .. } => *span,
             GroupHandlerReadOrScan1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107410,61 +107315,57 @@ impl<'a> GroupInsertStatement1<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupInsertStatement1::Option1 {
+                GroupInsertStatement1::Alt0 {
                     insert_from_constructor,
                     ..
                 },
                 0,
             ) => Some(ParseTree::InsertFromConstructor(insert_from_constructor)),
-            (GroupInsertStatement1::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupInsertStatement1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupInsertStatement1::Option1 {
+                GroupInsertStatement1::Alt0 {
                     values_reference, ..
                 },
                 2,
             ) => Some(ParseTree::Opt260(values_reference)),
-            (GroupInsertStatement1::Option1 { .. }, _) => None,
-            (GroupInsertStatement1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupInsertStatement1::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupInsertStatement1::Option2 { update_list, .. }, 2) => {
+            (GroupInsertStatement1::Alt0 { .. }, _) => None,
+            (GroupInsertStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupInsertStatement1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupInsertStatement1::Alt1 { update_list, .. }, 2) => {
                 Some(ParseTree::UpdateList(update_list))
             }
-            (GroupInsertStatement1::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
+            (GroupInsertStatement1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupInsertStatement1::Option2 {
+                GroupInsertStatement1::Alt1 {
                     values_reference, ..
                 },
                 4,
             ) => Some(ParseTree::Opt260(values_reference)),
-            (GroupInsertStatement1::Option2 { .. }, _) => None,
+            (GroupInsertStatement1::Alt1 { .. }, _) => None,
             (
-                GroupInsertStatement1::Option3 {
+                GroupInsertStatement1::Alt2 {
                     insert_query_expression,
                     ..
                 },
                 0,
             ) => Some(ParseTree::InsertQueryExpression(insert_query_expression)),
-            (GroupInsertStatement1::Option3 { .. }, _) => None,
+            (GroupInsertStatement1::Alt2 { .. }, _) => None,
             (GroupInsertStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupInsertStatement1::Option1 { .. } => 3usize,
-            GroupInsertStatement1::Option2 { .. } => 5usize,
-            GroupInsertStatement1::Option3 { .. } => 1usize,
+            GroupInsertStatement1::Alt0 { .. } => 3usize,
+            GroupInsertStatement1::Alt1 { .. } => 5usize,
+            GroupInsertStatement1::Alt2 { .. } => 1usize,
             GroupInsertStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupInsertStatement1::Option1 { span, .. } => *span,
-            GroupInsertStatement1::Option2 { span, .. } => *span,
-            GroupInsertStatement1::Option3 { span, .. } => *span,
+            GroupInsertStatement1::Alt0 { span, .. } => *span,
+            GroupInsertStatement1::Alt1 { span, .. } => *span,
+            GroupInsertStatement1::Alt2 { span, .. } => *span,
             GroupInsertStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107485,43 +107386,43 @@ impl<'a> GroupReplaceStatement1<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupReplaceStatement1::Option1 {
+                GroupReplaceStatement1::Alt0 {
                     insert_from_constructor,
                     ..
                 },
                 0,
             ) => Some(ParseTree::InsertFromConstructor(insert_from_constructor)),
-            (GroupReplaceStatement1::Option1 { .. }, _) => None,
-            (GroupReplaceStatement1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupReplaceStatement1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupReplaceStatement1::Option2 { update_list, .. }, 2) => {
+            (GroupReplaceStatement1::Alt0 { .. }, _) => None,
+            (GroupReplaceStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupReplaceStatement1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupReplaceStatement1::Alt1 { update_list, .. }, 2) => {
                 Some(ParseTree::UpdateList(update_list))
             }
-            (GroupReplaceStatement1::Option2 { .. }, _) => None,
+            (GroupReplaceStatement1::Alt1 { .. }, _) => None,
             (
-                GroupReplaceStatement1::Option3 {
+                GroupReplaceStatement1::Alt2 {
                     insert_query_expression,
                     ..
                 },
                 0,
             ) => Some(ParseTree::InsertQueryExpression(insert_query_expression)),
-            (GroupReplaceStatement1::Option3 { .. }, _) => None,
+            (GroupReplaceStatement1::Alt2 { .. }, _) => None,
             (GroupReplaceStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupReplaceStatement1::Option1 { .. } => 1usize,
-            GroupReplaceStatement1::Option2 { .. } => 3usize,
-            GroupReplaceStatement1::Option3 { .. } => 1usize,
+            GroupReplaceStatement1::Alt0 { .. } => 1usize,
+            GroupReplaceStatement1::Alt1 { .. } => 3usize,
+            GroupReplaceStatement1::Alt2 { .. } => 1usize,
             GroupReplaceStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupReplaceStatement1::Option1 { span, .. } => *span,
-            GroupReplaceStatement1::Option2 { span, .. } => *span,
-            GroupReplaceStatement1::Option3 { span, .. } => *span,
+            GroupReplaceStatement1::Alt0 { span, .. } => *span,
+            GroupReplaceStatement1::Alt1 { span, .. } => *span,
+            GroupReplaceStatement1::Alt2 { span, .. } => *span,
             GroupReplaceStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107541,67 +107442,67 @@ impl<'a> GroupIntoClause1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupIntoClause1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIntoClause1::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupIntoClause1::Option1 { alt_120, .. }, 2) => Some(ParseTree::Alt120(alt_120)),
-            (GroupIntoClause1::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupIntoClause1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIntoClause1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupIntoClause1::Alt0 { alt_120, .. }, 2) => Some(ParseTree::Alt120(alt_120)),
+            (GroupIntoClause1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupIntoClause1::Option1 {
+                GroupIntoClause1::Alt0 {
                     outfile_file_infos, ..
                 },
                 4,
             ) => Some(ParseTree::Star80(outfile_file_infos)),
-            (GroupIntoClause1::Option1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupIntoClause1::Option1 { fields_clause, .. }, 6) => {
+            (GroupIntoClause1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupIntoClause1::Alt0 { fields_clause, .. }, 6) => {
                 Some(ParseTree::Opt233(fields_clause))
             }
-            (GroupIntoClause1::Option1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
-            (GroupIntoClause1::Option1 { lines_clause, .. }, 8) => {
+            (GroupIntoClause1::Alt0 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupIntoClause1::Alt0 { lines_clause, .. }, 8) => {
                 Some(ParseTree::Opt234(lines_clause))
             }
-            (GroupIntoClause1::Option1 { .. }, _) => None,
-            (GroupIntoClause1::Option4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIntoClause1::Option4 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupIntoClause1::Option4 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupIntoClause1::Option4 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupIntoClause1::Option4 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupIntoClause1::Option4 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupIntoClause1::Option4 { json_attribute, .. }, 6) => {
+            (GroupIntoClause1::Alt0 { .. }, _) => None,
+            (GroupIntoClause1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIntoClause1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupIntoClause1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupIntoClause1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupIntoClause1::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupIntoClause1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupIntoClause1::Alt1 { json_attribute, .. }, 6) => {
                 Some(ParseTree::JsonAttribute(json_attribute))
             }
-            (GroupIntoClause1::Option4 { .. }, _) => None,
-            (GroupIntoClause1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIntoClause1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupIntoClause1::Alt1 { .. }, _) => None,
+            (GroupIntoClause1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIntoClause1::Alt2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupIntoClause1::Option2 {
+                GroupIntoClause1::Alt2 {
                     text_string_literal,
                     ..
                 },
                 2,
             ) => Some(ParseTree::TextStringLiteral(text_string_literal)),
-            (GroupIntoClause1::Option2 { .. }, _) => None,
-            (GroupIntoClause1::Option3 { alt_122, .. }, 0) => Some(ParseTree::Alt122(alt_122)),
-            (GroupIntoClause1::Option3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupIntoClause1::Option3 { star_97, .. }, 2) => Some(ParseTree::Star97(star_97)),
-            (GroupIntoClause1::Option3 { .. }, _) => None,
+            (GroupIntoClause1::Alt2 { .. }, _) => None,
+            (GroupIntoClause1::Alt3 { alt_122, .. }, 0) => Some(ParseTree::Alt122(alt_122)),
+            (GroupIntoClause1::Alt3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupIntoClause1::Alt3 { star_97, .. }, 2) => Some(ParseTree::Star97(star_97)),
+            (GroupIntoClause1::Alt3 { .. }, _) => None,
             (GroupIntoClause1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupIntoClause1::Option1 { .. } => 9usize,
-            GroupIntoClause1::Option4 { .. } => 7usize,
-            GroupIntoClause1::Option2 { .. } => 3usize,
-            GroupIntoClause1::Option3 { .. } => 3usize,
+            GroupIntoClause1::Alt0 { .. } => 9usize,
+            GroupIntoClause1::Alt1 { .. } => 7usize,
+            GroupIntoClause1::Alt2 { .. } => 3usize,
+            GroupIntoClause1::Alt3 { .. } => 3usize,
             GroupIntoClause1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupIntoClause1::Option1 { span, .. } => *span,
-            GroupIntoClause1::Option4 { span, .. } => *span,
-            GroupIntoClause1::Option2 { span, .. } => *span,
-            GroupIntoClause1::Option3 { span, .. } => *span,
+            GroupIntoClause1::Alt0 { span, .. } => *span,
+            GroupIntoClause1::Alt1 { span, .. } => *span,
+            GroupIntoClause1::Alt2 { span, .. } => *span,
+            GroupIntoClause1::Alt3 { span, .. } => *span,
             GroupIntoClause1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107621,52 +107522,36 @@ impl<'a> GroupWindowFrameExclusion1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupWindowFrameExclusion1::Option1 { lit_0, .. }, 0) => {
-                Some(ParseTree::Token(*lit_0))
-            }
-            (GroupWindowFrameExclusion1::Option1 { layout, .. }, 1) => {
-                Some(ParseTree::Layout(layout))
-            }
-            (GroupWindowFrameExclusion1::Option1 { lit_2, .. }, 2) => {
-                Some(ParseTree::Token(*lit_2))
-            }
-            (GroupWindowFrameExclusion1::Option1 { .. }, _) => None,
-            (GroupWindowFrameExclusion1::Option2 { lit_0, .. }, 0) => {
-                Some(ParseTree::Token(*lit_0))
-            }
-            (GroupWindowFrameExclusion1::Option2 { .. }, _) => None,
-            (GroupWindowFrameExclusion1::Option3 { lit_0, .. }, 0) => {
-                Some(ParseTree::Token(*lit_0))
-            }
-            (GroupWindowFrameExclusion1::Option3 { .. }, _) => None,
-            (GroupWindowFrameExclusion1::Option4 { lit_0, .. }, 0) => {
-                Some(ParseTree::Token(*lit_0))
-            }
-            (GroupWindowFrameExclusion1::Option4 { layout, .. }, 1) => {
-                Some(ParseTree::Layout(layout))
-            }
-            (GroupWindowFrameExclusion1::Option4 { lit_2, .. }, 2) => {
-                Some(ParseTree::Token(*lit_2))
-            }
-            (GroupWindowFrameExclusion1::Option4 { .. }, _) => None,
+            (GroupWindowFrameExclusion1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupWindowFrameExclusion1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupWindowFrameExclusion1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupWindowFrameExclusion1::Alt0 { .. }, _) => None,
+            (GroupWindowFrameExclusion1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupWindowFrameExclusion1::Alt1 { .. }, _) => None,
+            (GroupWindowFrameExclusion1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupWindowFrameExclusion1::Alt2 { .. }, _) => None,
+            (GroupWindowFrameExclusion1::Alt3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupWindowFrameExclusion1::Alt3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupWindowFrameExclusion1::Alt3 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupWindowFrameExclusion1::Alt3 { .. }, _) => None,
             (GroupWindowFrameExclusion1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupWindowFrameExclusion1::Option1 { .. } => 3usize,
-            GroupWindowFrameExclusion1::Option2 { .. } => 1usize,
-            GroupWindowFrameExclusion1::Option3 { .. } => 1usize,
-            GroupWindowFrameExclusion1::Option4 { .. } => 3usize,
+            GroupWindowFrameExclusion1::Alt0 { .. } => 3usize,
+            GroupWindowFrameExclusion1::Alt1 { .. } => 1usize,
+            GroupWindowFrameExclusion1::Alt2 { .. } => 1usize,
+            GroupWindowFrameExclusion1::Alt3 { .. } => 3usize,
             GroupWindowFrameExclusion1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupWindowFrameExclusion1::Option1 { span, .. } => *span,
-            GroupWindowFrameExclusion1::Option2 { span, .. } => *span,
-            GroupWindowFrameExclusion1::Option3 { span, .. } => *span,
-            GroupWindowFrameExclusion1::Option4 { span, .. } => *span,
+            GroupWindowFrameExclusion1::Alt0 { span, .. } => *span,
+            GroupWindowFrameExclusion1::Alt1 { span, .. } => *span,
+            GroupWindowFrameExclusion1::Alt2 { span, .. } => *span,
+            GroupWindowFrameExclusion1::Alt3 { span, .. } => *span,
             GroupWindowFrameExclusion1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107686,32 +107571,32 @@ impl<'a> GroupIndexHintClause1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupIndexHintClause1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIndexHintClause1::Option1 { .. }, _) => None,
-            (GroupIndexHintClause1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIndexHintClause1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupIndexHintClause1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupIndexHintClause1::Option2 { .. }, _) => None,
-            (GroupIndexHintClause1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIndexHintClause1::Option3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupIndexHintClause1::Option3 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupIndexHintClause1::Option3 { .. }, _) => None,
+            (GroupIndexHintClause1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIndexHintClause1::Alt0 { .. }, _) => None,
+            (GroupIndexHintClause1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIndexHintClause1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupIndexHintClause1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupIndexHintClause1::Alt1 { .. }, _) => None,
+            (GroupIndexHintClause1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIndexHintClause1::Alt2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupIndexHintClause1::Alt2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupIndexHintClause1::Alt2 { .. }, _) => None,
             (GroupIndexHintClause1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupIndexHintClause1::Option1 { .. } => 1usize,
-            GroupIndexHintClause1::Option2 { .. } => 3usize,
-            GroupIndexHintClause1::Option3 { .. } => 3usize,
+            GroupIndexHintClause1::Alt0 { .. } => 1usize,
+            GroupIndexHintClause1::Alt1 { .. } => 3usize,
+            GroupIndexHintClause1::Alt2 { .. } => 3usize,
             GroupIndexHintClause1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupIndexHintClause1::Option1 { span, .. } => *span,
-            GroupIndexHintClause1::Option2 { span, .. } => *span,
-            GroupIndexHintClause1::Option3 { span, .. } => *span,
+            GroupIndexHintClause1::Alt0 { span, .. } => *span,
+            GroupIndexHintClause1::Alt1 { span, .. } => *span,
+            GroupIndexHintClause1::Alt2 { span, .. } => *span,
             GroupIndexHintClause1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107731,60 +107616,58 @@ impl<'a> GroupXaStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupXaStatement1::Option1 { alt_123, .. }, 0) => Some(ParseTree::Alt123(alt_123)),
-            (GroupXaStatement1::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupXaStatement1::Option1 { xid, .. }, 2) => Some(ParseTree::Xid(xid)),
-            (GroupXaStatement1::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupXaStatement1::Option1 { opt_261, .. }, 4) => Some(ParseTree::Opt261(opt_261)),
-            (GroupXaStatement1::Option1 { .. }, _) => None,
-            (GroupXaStatement1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupXaStatement1::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupXaStatement1::Option2 { xid, .. }, 2) => Some(ParseTree::Xid(xid)),
-            (GroupXaStatement1::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupXaStatement1::Option2 { opt_262, .. }, 4) => Some(ParseTree::Opt262(opt_262)),
-            (GroupXaStatement1::Option2 { .. }, _) => None,
-            (GroupXaStatement1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupXaStatement1::Option3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupXaStatement1::Option3 { xid, .. }, 2) => Some(ParseTree::Xid(xid)),
-            (GroupXaStatement1::Option3 { .. }, _) => None,
-            (GroupXaStatement1::Option4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupXaStatement1::Option4 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupXaStatement1::Option4 { xid, .. }, 2) => Some(ParseTree::Xid(xid)),
-            (GroupXaStatement1::Option4 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupXaStatement1::Option4 { opt_264, .. }, 4) => Some(ParseTree::Opt264(opt_264)),
-            (GroupXaStatement1::Option4 { .. }, _) => None,
-            (GroupXaStatement1::Option5 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupXaStatement1::Option5 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupXaStatement1::Option5 { xid, .. }, 2) => Some(ParseTree::Xid(xid)),
-            (GroupXaStatement1::Option5 { .. }, _) => None,
-            (GroupXaStatement1::Option6 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupXaStatement1::Option6 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupXaStatement1::Option6 { xa_convert, .. }, 2) => {
-                Some(ParseTree::Opt265(xa_convert))
-            }
-            (GroupXaStatement1::Option6 { .. }, _) => None,
+            (GroupXaStatement1::Alt0 { alt_123, .. }, 0) => Some(ParseTree::Alt123(alt_123)),
+            (GroupXaStatement1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupXaStatement1::Alt0 { xid, .. }, 2) => Some(ParseTree::Xid(xid)),
+            (GroupXaStatement1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupXaStatement1::Alt0 { opt_261, .. }, 4) => Some(ParseTree::Opt261(opt_261)),
+            (GroupXaStatement1::Alt0 { .. }, _) => None,
+            (GroupXaStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupXaStatement1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupXaStatement1::Alt1 { xid, .. }, 2) => Some(ParseTree::Xid(xid)),
+            (GroupXaStatement1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupXaStatement1::Alt1 { opt_262, .. }, 4) => Some(ParseTree::Opt262(opt_262)),
+            (GroupXaStatement1::Alt1 { .. }, _) => None,
+            (GroupXaStatement1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupXaStatement1::Alt2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupXaStatement1::Alt2 { xid, .. }, 2) => Some(ParseTree::Xid(xid)),
+            (GroupXaStatement1::Alt2 { .. }, _) => None,
+            (GroupXaStatement1::Alt3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupXaStatement1::Alt3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupXaStatement1::Alt3 { xid, .. }, 2) => Some(ParseTree::Xid(xid)),
+            (GroupXaStatement1::Alt3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupXaStatement1::Alt3 { opt_264, .. }, 4) => Some(ParseTree::Opt264(opt_264)),
+            (GroupXaStatement1::Alt3 { .. }, _) => None,
+            (GroupXaStatement1::Alt4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupXaStatement1::Alt4 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupXaStatement1::Alt4 { xid, .. }, 2) => Some(ParseTree::Xid(xid)),
+            (GroupXaStatement1::Alt4 { .. }, _) => None,
+            (GroupXaStatement1::Alt5 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupXaStatement1::Alt5 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupXaStatement1::Alt5 { xa_convert, .. }, 2) => Some(ParseTree::Opt265(xa_convert)),
+            (GroupXaStatement1::Alt5 { .. }, _) => None,
             (GroupXaStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupXaStatement1::Option1 { .. } => 5usize,
-            GroupXaStatement1::Option2 { .. } => 5usize,
-            GroupXaStatement1::Option3 { .. } => 3usize,
-            GroupXaStatement1::Option4 { .. } => 5usize,
-            GroupXaStatement1::Option5 { .. } => 3usize,
-            GroupXaStatement1::Option6 { .. } => 3usize,
+            GroupXaStatement1::Alt0 { .. } => 5usize,
+            GroupXaStatement1::Alt1 { .. } => 5usize,
+            GroupXaStatement1::Alt2 { .. } => 3usize,
+            GroupXaStatement1::Alt3 { .. } => 5usize,
+            GroupXaStatement1::Alt4 { .. } => 3usize,
+            GroupXaStatement1::Alt5 { .. } => 3usize,
             GroupXaStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupXaStatement1::Option1 { span, .. } => *span,
-            GroupXaStatement1::Option2 { span, .. } => *span,
-            GroupXaStatement1::Option3 { span, .. } => *span,
-            GroupXaStatement1::Option4 { span, .. } => *span,
-            GroupXaStatement1::Option5 { span, .. } => *span,
-            GroupXaStatement1::Option6 { span, .. } => *span,
+            GroupXaStatement1::Alt0 { span, .. } => *span,
+            GroupXaStatement1::Alt1 { span, .. } => *span,
+            GroupXaStatement1::Alt2 { span, .. } => *span,
+            GroupXaStatement1::Alt3 { span, .. } => *span,
+            GroupXaStatement1::Alt4 { span, .. } => *span,
+            GroupXaStatement1::Alt5 { span, .. } => *span,
             GroupXaStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107804,32 +107687,32 @@ impl<'a> GroupPurgeOptions1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupPurgeOptions1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupPurgeOptions1::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupPurgeOptions1::Option1 { text_literal, .. }, 2) => {
+            (GroupPurgeOptions1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupPurgeOptions1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupPurgeOptions1::Alt0 { text_literal, .. }, 2) => {
                 Some(ParseTree::TextLiteral(text_literal))
             }
-            (GroupPurgeOptions1::Option1 { .. }, _) => None,
-            (GroupPurgeOptions1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupPurgeOptions1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupPurgeOptions1::Option2 { expression, .. }, 2) => {
+            (GroupPurgeOptions1::Alt0 { .. }, _) => None,
+            (GroupPurgeOptions1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupPurgeOptions1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupPurgeOptions1::Alt1 { expression, .. }, 2) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupPurgeOptions1::Option2 { .. }, _) => None,
+            (GroupPurgeOptions1::Alt1 { .. }, _) => None,
             (GroupPurgeOptions1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupPurgeOptions1::Option1 { .. } => 3usize,
-            GroupPurgeOptions1::Option2 { .. } => 3usize,
+            GroupPurgeOptions1::Alt0 { .. } => 3usize,
+            GroupPurgeOptions1::Alt1 { .. } => 3usize,
             GroupPurgeOptions1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupPurgeOptions1::Option1 { span, .. } => *span,
-            GroupPurgeOptions1::Option2 { span, .. } => *span,
+            GroupPurgeOptions1::Alt0 { span, .. } => *span,
+            GroupPurgeOptions1::Alt1 { span, .. } => *span,
             GroupPurgeOptions1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107850,38 +107733,38 @@ impl<'a> GroupReplicaUntil1<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupReplicaUntil1::Option1 {
+                GroupReplicaUntil1::Alt0 {
                     source_file_def, ..
                 },
                 0,
             ) => Some(ParseTree::SourceFileDef(source_file_def)),
-            (GroupReplicaUntil1::Option1 { .. }, _) => None,
-            (GroupReplicaUntil1::Option2 { alt_125, .. }, 0) => Some(ParseTree::Alt125(alt_125)),
-            (GroupReplicaUntil1::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupReplicaUntil1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupReplicaUntil1::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupReplicaUntil1::Option2 { text_string, .. }, 4) => {
+            (GroupReplicaUntil1::Alt0 { .. }, _) => None,
+            (GroupReplicaUntil1::Alt1 { alt_125, .. }, 0) => Some(ParseTree::Alt125(alt_125)),
+            (GroupReplicaUntil1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupReplicaUntil1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupReplicaUntil1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupReplicaUntil1::Alt1 { text_string, .. }, 4) => {
                 Some(ParseTree::TextString(text_string))
             }
-            (GroupReplicaUntil1::Option2 { .. }, _) => None,
-            (GroupReplicaUntil1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupReplicaUntil1::Option3 { .. }, _) => None,
+            (GroupReplicaUntil1::Alt1 { .. }, _) => None,
+            (GroupReplicaUntil1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupReplicaUntil1::Alt2 { .. }, _) => None,
             (GroupReplicaUntil1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupReplicaUntil1::Option1 { .. } => 1usize,
-            GroupReplicaUntil1::Option2 { .. } => 5usize,
-            GroupReplicaUntil1::Option3 { .. } => 1usize,
+            GroupReplicaUntil1::Alt0 { .. } => 1usize,
+            GroupReplicaUntil1::Alt1 { .. } => 5usize,
+            GroupReplicaUntil1::Alt2 { .. } => 1usize,
             GroupReplicaUntil1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupReplicaUntil1::Option1 { span, .. } => *span,
-            GroupReplicaUntil1::Option2 { span, .. } => *span,
-            GroupReplicaUntil1::Option3 { span, .. } => *span,
+            GroupReplicaUntil1::Alt0 { span, .. } => *span,
+            GroupReplicaUntil1::Alt1 { span, .. } => *span,
+            GroupReplicaUntil1::Alt2 { span, .. } => *span,
             GroupReplicaUntil1::Amb(alts) => alts[0].span(),
         }
     }
@@ -107901,88 +107784,70 @@ impl<'a> GroupCloneStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupCloneStatement1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupCloneStatement1::Option1 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupCloneStatement1::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupCloneStatement1::Option1 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupCloneStatement1::Option1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupCloneStatement1::Option1 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupCloneStatement1::Option1 { equal, .. }, 6) => Some(ParseTree::Opt129(equal)),
-            (GroupCloneStatement1::Option1 { layout_7, .. }, 7) => {
-                Some(ParseTree::Layout(layout_7))
-            }
+            (GroupCloneStatement1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupCloneStatement1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupCloneStatement1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupCloneStatement1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupCloneStatement1::Alt0 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupCloneStatement1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupCloneStatement1::Alt0 { equal, .. }, 6) => Some(ParseTree::Opt129(equal)),
+            (GroupCloneStatement1::Alt0 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
             (
-                GroupCloneStatement1::Option1 {
+                GroupCloneStatement1::Alt0 {
                     text_string_literal,
                     ..
                 },
                 8,
             ) => Some(ParseTree::TextStringLiteral(text_string_literal)),
-            (GroupCloneStatement1::Option1 { .. }, _) => None,
-            (GroupCloneStatement1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupCloneStatement1::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupCloneStatement1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupCloneStatement1::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupCloneStatement1::Option2 { user, .. }, 4) => Some(ParseTree::User(user)),
-            (GroupCloneStatement1::Option2 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupCloneStatement1::Option2 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupCloneStatement1::Option2 { layout_7, .. }, 7) => {
-                Some(ParseTree::Layout(layout_7))
-            }
-            (GroupCloneStatement1::Option2 { ulong_number, .. }, 8) => {
+            (GroupCloneStatement1::Alt0 { .. }, _) => None,
+            (GroupCloneStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupCloneStatement1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupCloneStatement1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupCloneStatement1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupCloneStatement1::Alt1 { user, .. }, 4) => Some(ParseTree::User(user)),
+            (GroupCloneStatement1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupCloneStatement1::Alt1 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupCloneStatement1::Alt1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupCloneStatement1::Alt1 { ulong_number, .. }, 8) => {
                 Some(ParseTree::UlongNumber(ulong_number))
             }
-            (GroupCloneStatement1::Option2 { layout_9, .. }, 9) => {
-                Some(ParseTree::Layout(layout_9))
-            }
-            (GroupCloneStatement1::Option2 { lit_10, .. }, 10) => Some(ParseTree::Token(*lit_10)),
-            (GroupCloneStatement1::Option2 { layout_11, .. }, 11) => {
+            (GroupCloneStatement1::Alt1 { layout_9, .. }, 9) => Some(ParseTree::Layout(layout_9)),
+            (GroupCloneStatement1::Alt1 { lit_10, .. }, 10) => Some(ParseTree::Token(*lit_10)),
+            (GroupCloneStatement1::Alt1 { layout_11, .. }, 11) => {
                 Some(ParseTree::Layout(layout_11))
             }
-            (GroupCloneStatement1::Option2 { lit_12, .. }, 12) => Some(ParseTree::Token(*lit_12)),
-            (GroupCloneStatement1::Option2 { layout_13, .. }, 13) => {
+            (GroupCloneStatement1::Alt1 { lit_12, .. }, 12) => Some(ParseTree::Token(*lit_12)),
+            (GroupCloneStatement1::Alt1 { layout_13, .. }, 13) => {
                 Some(ParseTree::Layout(layout_13))
             }
             (
-                GroupCloneStatement1::Option2 {
+                GroupCloneStatement1::Alt1 {
                     text_string_literal,
                     ..
                 },
                 14,
             ) => Some(ParseTree::TextStringLiteral(text_string_literal)),
-            (GroupCloneStatement1::Option2 { layout_15, .. }, 15) => {
+            (GroupCloneStatement1::Alt1 { layout_15, .. }, 15) => {
                 Some(ParseTree::Layout(layout_15))
             }
-            (GroupCloneStatement1::Option2 { data_dir_ssl, .. }, 16) => {
+            (GroupCloneStatement1::Alt1 { data_dir_ssl, .. }, 16) => {
                 Some(ParseTree::Opt266(data_dir_ssl))
             }
-            (GroupCloneStatement1::Option2 { .. }, _) => None,
+            (GroupCloneStatement1::Alt1 { .. }, _) => None,
             (GroupCloneStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupCloneStatement1::Option1 { .. } => 9usize,
-            GroupCloneStatement1::Option2 { .. } => 17usize,
+            GroupCloneStatement1::Alt0 { .. } => 9usize,
+            GroupCloneStatement1::Alt1 { .. } => 17usize,
             GroupCloneStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupCloneStatement1::Option1 { span, .. } => *span,
-            GroupCloneStatement1::Option2 { span, .. } => *span,
+            GroupCloneStatement1::Alt0 { span, .. } => *span,
+            GroupCloneStatement1::Alt1 { span, .. } => *span,
             GroupCloneStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -108002,46 +107867,46 @@ impl<'a> GroupAlterUser1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterUser1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterUser1::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterUser1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterUser1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupAlterUser1::Option1 {
+                GroupAlterUser1::Alt0 {
                     text_string_literal,
                     ..
                 },
                 2,
             ) => Some(ParseTree::TextStringLiteral(text_string_literal)),
-            (GroupAlterUser1::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterUser1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupAlterUser1::Option1 {
+                GroupAlterUser1::Alt0 {
                     retain_current_password,
                     ..
                 },
                 4,
             ) => Some(ParseTree::Opt150(retain_current_password)),
-            (GroupAlterUser1::Option1 { .. }, _) => None,
+            (GroupAlterUser1::Alt0 { .. }, _) => None,
             (
-                GroupAlterUser1::Option2 {
+                GroupAlterUser1::Alt1 {
                     retain_current_password,
                     ..
                 },
                 0,
             ) => Some(ParseTree::Opt150(retain_current_password)),
-            (GroupAlterUser1::Option2 { .. }, _) => None,
+            (GroupAlterUser1::Alt1 { .. }, _) => None,
             (GroupAlterUser1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterUser1::Option1 { .. } => 5usize,
-            GroupAlterUser1::Option2 { .. } => 1usize,
+            GroupAlterUser1::Alt0 { .. } => 5usize,
+            GroupAlterUser1::Alt1 { .. } => 1usize,
             GroupAlterUser1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterUser1::Option1 { span, .. } => *span,
-            GroupAlterUser1::Option2 { span, .. } => *span,
+            GroupAlterUser1::Alt0 { span, .. } => *span,
+            GroupAlterUser1::Alt1 { span, .. } => *span,
             GroupAlterUser1::Amb(alts) => alts[0].span(),
         }
     }
@@ -108062,45 +107927,45 @@ impl<'a> GroupAlterUser2<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupAlterUser2::Option1 {
+                GroupAlterUser2::Alt0 {
                     retain_current_password,
                     ..
                 },
                 0,
             ) => Some(ParseTree::Opt150(retain_current_password)),
-            (GroupAlterUser2::Option1 { .. }, _) => None,
-            (GroupAlterUser2::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterUser2::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterUser2::Alt0 { .. }, _) => None,
+            (GroupAlterUser2::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterUser2::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupAlterUser2::Option2 {
+                GroupAlterUser2::Alt1 {
                     text_string_literal,
                     ..
                 },
                 2,
             ) => Some(ParseTree::TextStringLiteral(text_string_literal)),
-            (GroupAlterUser2::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterUser2::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupAlterUser2::Option2 {
+                GroupAlterUser2::Alt1 {
                     retain_current_password,
                     ..
                 },
                 4,
             ) => Some(ParseTree::Opt150(retain_current_password)),
-            (GroupAlterUser2::Option2 { .. }, _) => None,
+            (GroupAlterUser2::Alt1 { .. }, _) => None,
             (GroupAlterUser2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterUser2::Option1 { .. } => 1usize,
-            GroupAlterUser2::Option2 { .. } => 5usize,
+            GroupAlterUser2::Alt0 { .. } => 1usize,
+            GroupAlterUser2::Alt1 { .. } => 5usize,
             GroupAlterUser2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterUser2::Option1 { span, .. } => *span,
-            GroupAlterUser2::Option2 { span, .. } => *span,
+            GroupAlterUser2::Alt0 { span, .. } => *span,
+            GroupAlterUser2::Alt1 { span, .. } => *span,
             GroupAlterUser2::Amb(alts) => alts[0].span(),
         }
     }
@@ -108120,46 +107985,46 @@ impl<'a> GroupAlterUser3<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterUser3::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterUser3::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterUser3::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterUser3::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupAlterUser3::Option1 {
+                GroupAlterUser3::Alt0 {
                     text_string_literal,
                     ..
                 },
                 2,
             ) => Some(ParseTree::TextStringLiteral(text_string_literal)),
-            (GroupAlterUser3::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterUser3::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupAlterUser3::Option1 {
+                GroupAlterUser3::Alt0 {
                     retain_current_password,
                     ..
                 },
                 4,
             ) => Some(ParseTree::Opt150(retain_current_password)),
-            (GroupAlterUser3::Option1 { .. }, _) => None,
+            (GroupAlterUser3::Alt0 { .. }, _) => None,
             (
-                GroupAlterUser3::Option2 {
+                GroupAlterUser3::Alt1 {
                     retain_current_password,
                     ..
                 },
                 0,
             ) => Some(ParseTree::Opt150(retain_current_password)),
-            (GroupAlterUser3::Option2 { .. }, _) => None,
+            (GroupAlterUser3::Alt1 { .. }, _) => None,
             (GroupAlterUser3::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterUser3::Option1 { .. } => 5usize,
-            GroupAlterUser3::Option2 { .. } => 1usize,
+            GroupAlterUser3::Alt0 { .. } => 5usize,
+            GroupAlterUser3::Alt1 { .. } => 1usize,
             GroupAlterUser3::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterUser3::Option1 { span, .. } => *span,
-            GroupAlterUser3::Option2 { span, .. } => *span,
+            GroupAlterUser3::Alt0 { span, .. } => *span,
+            GroupAlterUser3::Alt1 { span, .. } => *span,
             GroupAlterUser3::Amb(alts) => alts[0].span(),
         }
     }
@@ -108180,22 +108045,22 @@ impl<'a> GroupAlterUser4<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupAlterUser4::Option1 {
+                GroupAlterUser4::Alt0 {
                     identified_by_password,
                     ..
                 },
                 0,
             ) => Some(ParseTree::IdentifiedByPassword(identified_by_password)),
-            (GroupAlterUser4::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterUser4::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupAlterUser4::Option1 {
+                GroupAlterUser4::Alt0 {
                     group_alter_user1, ..
                 },
                 2,
             ) => Some(ParseTree::GroupAlterUser1(group_alter_user1)),
-            (GroupAlterUser4::Option1 { .. }, _) => None,
+            (GroupAlterUser4::Alt0 { .. }, _) => None,
             (
-                GroupAlterUser4::Option2 {
+                GroupAlterUser4::Alt1 {
                     identified_by_random_password,
                     ..
                 },
@@ -108203,24 +108068,24 @@ impl<'a> GroupAlterUser4<'a> {
             ) => Some(ParseTree::IdentifiedByRandomPassword(
                 identified_by_random_password,
             )),
-            (GroupAlterUser4::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterUser4::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupAlterUser4::Option2 {
+                GroupAlterUser4::Alt1 {
                     group_alter_user2, ..
                 },
                 2,
             ) => Some(ParseTree::GroupAlterUser2(group_alter_user2)),
-            (GroupAlterUser4::Option2 { .. }, _) => None,
+            (GroupAlterUser4::Alt1 { .. }, _) => None,
             (
-                GroupAlterUser4::Option3 {
+                GroupAlterUser4::Alt2 {
                     identified_with_plugin,
                     ..
                 },
                 0,
             ) => Some(ParseTree::IdentifiedWithPlugin(identified_with_plugin)),
-            (GroupAlterUser4::Option3 { .. }, _) => None,
+            (GroupAlterUser4::Alt2 { .. }, _) => None,
             (
-                GroupAlterUser4::Option4 {
+                GroupAlterUser4::Alt3 {
                     identified_with_plugin_as_auth,
                     ..
                 },
@@ -108228,17 +108093,17 @@ impl<'a> GroupAlterUser4<'a> {
             ) => Some(ParseTree::IdentifiedWithPluginAsAuth(
                 identified_with_plugin_as_auth,
             )),
-            (GroupAlterUser4::Option4 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterUser4::Alt3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupAlterUser4::Option4 {
+                GroupAlterUser4::Alt3 {
                     retain_current_password,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt150(retain_current_password)),
-            (GroupAlterUser4::Option4 { .. }, _) => None,
+            (GroupAlterUser4::Alt3 { .. }, _) => None,
             (
-                GroupAlterUser4::Option5 {
+                GroupAlterUser4::Alt4 {
                     identified_with_plugin_by_password,
                     ..
                 },
@@ -108246,16 +108111,16 @@ impl<'a> GroupAlterUser4<'a> {
             ) => Some(ParseTree::IdentifiedWithPluginByPassword(
                 identified_with_plugin_by_password,
             )),
-            (GroupAlterUser4::Option5 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterUser4::Alt4 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupAlterUser4::Option5 {
+                GroupAlterUser4::Alt4 {
                     group_alter_user3, ..
                 },
                 2,
             ) => Some(ParseTree::GroupAlterUser3(group_alter_user3)),
-            (GroupAlterUser4::Option5 { .. }, _) => None,
+            (GroupAlterUser4::Alt4 { .. }, _) => None,
             (
-                GroupAlterUser4::Option6 {
+                GroupAlterUser4::Alt5 {
                     identified_with_plugin_by_random_password,
                     ..
                 },
@@ -108263,79 +108128,79 @@ impl<'a> GroupAlterUser4<'a> {
             ) => Some(ParseTree::IdentifiedWithPluginByRandomPassword(
                 identified_with_plugin_by_random_password,
             )),
-            (GroupAlterUser4::Option6 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupAlterUser4::Alt5 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupAlterUser4::Option6 {
+                GroupAlterUser4::Alt5 {
                     retain_current_password,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt150(retain_current_password)),
-            (GroupAlterUser4::Option6 { .. }, _) => None,
+            (GroupAlterUser4::Alt5 { .. }, _) => None,
             (
-                GroupAlterUser4::Option7 {
+                GroupAlterUser4::Alt6 {
                     discard_old_password,
                     ..
                 },
                 0,
             ) => Some(ParseTree::Opt267(discard_old_password)),
-            (GroupAlterUser4::Option7 { .. }, _) => None,
-            (GroupAlterUser4::Option8 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterUser4::Option8 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupAlterUser4::Option8 { factor, .. }, 2) => Some(ParseTree::Factor(factor)),
-            (GroupAlterUser4::Option8 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupAlterUser4::Option8 { identification, .. }, 4) => {
+            (GroupAlterUser4::Alt6 { .. }, _) => None,
+            (GroupAlterUser4::Alt7 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterUser4::Alt7 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterUser4::Alt7 { factor, .. }, 2) => Some(ParseTree::Factor(factor)),
+            (GroupAlterUser4::Alt7 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterUser4::Alt7 { identification, .. }, 4) => {
                 Some(ParseTree::Identification(identification))
             }
-            (GroupAlterUser4::Option8 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupAlterUser4::Option8 { opt_268, .. }, 6) => Some(ParseTree::Opt268(opt_268)),
-            (GroupAlterUser4::Option8 { .. }, _) => None,
-            (GroupAlterUser4::Option9 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterUser4::Option9 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupAlterUser4::Option9 { factor, .. }, 2) => Some(ParseTree::Factor(factor)),
-            (GroupAlterUser4::Option9 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupAlterUser4::Option9 { identification, .. }, 4) => {
+            (GroupAlterUser4::Alt7 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupAlterUser4::Alt7 { opt_268, .. }, 6) => Some(ParseTree::Opt268(opt_268)),
+            (GroupAlterUser4::Alt7 { .. }, _) => None,
+            (GroupAlterUser4::Alt8 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterUser4::Alt8 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterUser4::Alt8 { factor, .. }, 2) => Some(ParseTree::Factor(factor)),
+            (GroupAlterUser4::Alt8 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterUser4::Alt8 { identification, .. }, 4) => {
                 Some(ParseTree::Identification(identification))
             }
-            (GroupAlterUser4::Option9 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupAlterUser4::Option9 { opt_269, .. }, 6) => Some(ParseTree::Opt269(opt_269)),
-            (GroupAlterUser4::Option9 { .. }, _) => None,
-            (GroupAlterUser4::Option10 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterUser4::Option10 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupAlterUser4::Option10 { factor, .. }, 2) => Some(ParseTree::Factor(factor)),
-            (GroupAlterUser4::Option10 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupAlterUser4::Option10 { opt_270, .. }, 4) => Some(ParseTree::Opt270(opt_270)),
-            (GroupAlterUser4::Option10 { .. }, _) => None,
+            (GroupAlterUser4::Alt8 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupAlterUser4::Alt8 { opt_269, .. }, 6) => Some(ParseTree::Opt269(opt_269)),
+            (GroupAlterUser4::Alt8 { .. }, _) => None,
+            (GroupAlterUser4::Alt9 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterUser4::Alt9 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupAlterUser4::Alt9 { factor, .. }, 2) => Some(ParseTree::Factor(factor)),
+            (GroupAlterUser4::Alt9 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupAlterUser4::Alt9 { opt_270, .. }, 4) => Some(ParseTree::Opt270(opt_270)),
+            (GroupAlterUser4::Alt9 { .. }, _) => None,
             (GroupAlterUser4::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterUser4::Option1 { .. } => 3usize,
-            GroupAlterUser4::Option2 { .. } => 3usize,
-            GroupAlterUser4::Option3 { .. } => 1usize,
-            GroupAlterUser4::Option4 { .. } => 3usize,
-            GroupAlterUser4::Option5 { .. } => 3usize,
-            GroupAlterUser4::Option6 { .. } => 3usize,
-            GroupAlterUser4::Option7 { .. } => 1usize,
-            GroupAlterUser4::Option8 { .. } => 7usize,
-            GroupAlterUser4::Option9 { .. } => 7usize,
-            GroupAlterUser4::Option10 { .. } => 5usize,
+            GroupAlterUser4::Alt0 { .. } => 3usize,
+            GroupAlterUser4::Alt1 { .. } => 3usize,
+            GroupAlterUser4::Alt2 { .. } => 1usize,
+            GroupAlterUser4::Alt3 { .. } => 3usize,
+            GroupAlterUser4::Alt4 { .. } => 3usize,
+            GroupAlterUser4::Alt5 { .. } => 3usize,
+            GroupAlterUser4::Alt6 { .. } => 1usize,
+            GroupAlterUser4::Alt7 { .. } => 7usize,
+            GroupAlterUser4::Alt8 { .. } => 7usize,
+            GroupAlterUser4::Alt9 { .. } => 5usize,
             GroupAlterUser4::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterUser4::Option1 { span, .. } => *span,
-            GroupAlterUser4::Option2 { span, .. } => *span,
-            GroupAlterUser4::Option3 { span, .. } => *span,
-            GroupAlterUser4::Option4 { span, .. } => *span,
-            GroupAlterUser4::Option5 { span, .. } => *span,
-            GroupAlterUser4::Option6 { span, .. } => *span,
-            GroupAlterUser4::Option7 { span, .. } => *span,
-            GroupAlterUser4::Option8 { span, .. } => *span,
-            GroupAlterUser4::Option9 { span, .. } => *span,
-            GroupAlterUser4::Option10 { span, .. } => *span,
+            GroupAlterUser4::Alt0 { span, .. } => *span,
+            GroupAlterUser4::Alt1 { span, .. } => *span,
+            GroupAlterUser4::Alt2 { span, .. } => *span,
+            GroupAlterUser4::Alt3 { span, .. } => *span,
+            GroupAlterUser4::Alt4 { span, .. } => *span,
+            GroupAlterUser4::Alt5 { span, .. } => *span,
+            GroupAlterUser4::Alt6 { span, .. } => *span,
+            GroupAlterUser4::Alt7 { span, .. } => *span,
+            GroupAlterUser4::Alt8 { span, .. } => *span,
+            GroupAlterUser4::Alt9 { span, .. } => *span,
             GroupAlterUser4::Amb(alts) => alts[0].span(),
         }
     }
@@ -108355,30 +108220,30 @@ impl<'a> GroupUserFunction1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupUserFunction1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupUserFunction1::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupUserFunction1::Option1 { parentheses, .. }, 2) => {
+            (GroupUserFunction1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupUserFunction1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupUserFunction1::Alt0 { parentheses, .. }, 2) => {
                 Some(ParseTree::Parentheses(parentheses))
             }
-            (GroupUserFunction1::Option1 { .. }, _) => None,
-            (GroupUserFunction1::Option2 { alt_126, .. }, 0) => Some(ParseTree::Alt126(alt_126)),
-            (GroupUserFunction1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupUserFunction1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupUserFunction1::Option2 { .. }, _) => None,
+            (GroupUserFunction1::Alt0 { .. }, _) => None,
+            (GroupUserFunction1::Alt1 { alt_126, .. }, 0) => Some(ParseTree::Alt126(alt_126)),
+            (GroupUserFunction1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupUserFunction1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupUserFunction1::Alt1 { .. }, _) => None,
             (GroupUserFunction1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupUserFunction1::Option1 { .. } => 3usize,
-            GroupUserFunction1::Option2 { .. } => 3usize,
+            GroupUserFunction1::Alt0 { .. } => 3usize,
+            GroupUserFunction1::Alt1 { .. } => 3usize,
             GroupUserFunction1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupUserFunction1::Option1 { span, .. } => *span,
-            GroupUserFunction1::Option2 { span, .. } => *span,
+            GroupUserFunction1::Alt0 { span, .. } => *span,
+            GroupUserFunction1::Alt1 { span, .. } => *span,
             GroupUserFunction1::Amb(alts) => alts[0].span(),
         }
     }
@@ -108398,26 +108263,26 @@ impl<'a> GroupRequireClause1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupRequireClause1::Option1 { require_list, .. }, 0) => {
+            (GroupRequireClause1::Alt0 { require_list, .. }, 0) => {
                 Some(ParseTree::RequireList(require_list))
             }
-            (GroupRequireClause1::Option1 { .. }, _) => None,
-            (GroupRequireClause1::Option2 { alt_127, .. }, 0) => Some(ParseTree::Alt127(alt_127)),
-            (GroupRequireClause1::Option2 { .. }, _) => None,
+            (GroupRequireClause1::Alt0 { .. }, _) => None,
+            (GroupRequireClause1::Alt1 { alt_127, .. }, 0) => Some(ParseTree::Alt127(alt_127)),
+            (GroupRequireClause1::Alt1 { .. }, _) => None,
             (GroupRequireClause1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRequireClause1::Option1 { .. } => 1usize,
-            GroupRequireClause1::Option2 { .. } => 1usize,
+            GroupRequireClause1::Alt0 { .. } => 1usize,
+            GroupRequireClause1::Alt1 { .. } => 1usize,
             GroupRequireClause1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRequireClause1::Option1 { span, .. } => *span,
-            GroupRequireClause1::Option2 { span, .. } => *span,
+            GroupRequireClause1::Alt0 { span, .. } => *span,
+            GroupRequireClause1::Alt1 { span, .. } => *span,
             GroupRequireClause1::Amb(alts) => alts[0].span(),
         }
     }
@@ -108437,48 +108302,48 @@ impl<'a> GroupConnectOptions1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupConnectOptions1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupConnectOptions1::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupConnectOptions1::Option1 { ulong_number, .. }, 2) => {
+            (GroupConnectOptions1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupConnectOptions1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupConnectOptions1::Alt0 { ulong_number, .. }, 2) => {
                 Some(ParseTree::UlongNumber(ulong_number))
             }
-            (GroupConnectOptions1::Option1 { .. }, _) => None,
-            (GroupConnectOptions1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupConnectOptions1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupConnectOptions1::Option2 { ulong_number, .. }, 2) => {
+            (GroupConnectOptions1::Alt0 { .. }, _) => None,
+            (GroupConnectOptions1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupConnectOptions1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupConnectOptions1::Alt1 { ulong_number, .. }, 2) => {
                 Some(ParseTree::UlongNumber(ulong_number))
             }
-            (GroupConnectOptions1::Option2 { .. }, _) => None,
-            (GroupConnectOptions1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupConnectOptions1::Option3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupConnectOptions1::Option3 { ulong_number, .. }, 2) => {
+            (GroupConnectOptions1::Alt1 { .. }, _) => None,
+            (GroupConnectOptions1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupConnectOptions1::Alt2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupConnectOptions1::Alt2 { ulong_number, .. }, 2) => {
                 Some(ParseTree::UlongNumber(ulong_number))
             }
-            (GroupConnectOptions1::Option3 { .. }, _) => None,
-            (GroupConnectOptions1::Option4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupConnectOptions1::Option4 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupConnectOptions1::Option4 { ulong_number, .. }, 2) => {
+            (GroupConnectOptions1::Alt2 { .. }, _) => None,
+            (GroupConnectOptions1::Alt3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupConnectOptions1::Alt3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupConnectOptions1::Alt3 { ulong_number, .. }, 2) => {
                 Some(ParseTree::UlongNumber(ulong_number))
             }
-            (GroupConnectOptions1::Option4 { .. }, _) => None,
+            (GroupConnectOptions1::Alt3 { .. }, _) => None,
             (GroupConnectOptions1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupConnectOptions1::Option1 { .. } => 3usize,
-            GroupConnectOptions1::Option2 { .. } => 3usize,
-            GroupConnectOptions1::Option3 { .. } => 3usize,
-            GroupConnectOptions1::Option4 { .. } => 3usize,
+            GroupConnectOptions1::Alt0 { .. } => 3usize,
+            GroupConnectOptions1::Alt1 { .. } => 3usize,
+            GroupConnectOptions1::Alt2 { .. } => 3usize,
+            GroupConnectOptions1::Alt3 { .. } => 3usize,
             GroupConnectOptions1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupConnectOptions1::Option1 { span, .. } => *span,
-            GroupConnectOptions1::Option2 { span, .. } => *span,
-            GroupConnectOptions1::Option3 { span, .. } => *span,
-            GroupConnectOptions1::Option4 { span, .. } => *span,
+            GroupConnectOptions1::Alt0 { span, .. } => *span,
+            GroupConnectOptions1::Alt1 { span, .. } => *span,
+            GroupConnectOptions1::Alt2 { span, .. } => *span,
+            GroupConnectOptions1::Alt3 { span, .. } => *span,
             GroupConnectOptions1::Amb(alts) => alts[0].span(),
         }
     }
@@ -108498,49 +108363,49 @@ impl<'a> GroupAccountLockPasswordExpireOptions1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAccountLockPasswordExpireOptions1::Option1 { lit_0, .. }, 0) => {
+            (GroupAccountLockPasswordExpireOptions1::Alt0 { lit_0, .. }, 0) => {
                 Some(ParseTree::Token(*lit_0))
             }
-            (GroupAccountLockPasswordExpireOptions1::Option1 { layout_1, .. }, 1) => {
+            (GroupAccountLockPasswordExpireOptions1::Alt0 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
             (
-                GroupAccountLockPasswordExpireOptions1::Option1 {
+                GroupAccountLockPasswordExpireOptions1::Alt0 {
                     real_ulong_number, ..
                 },
                 2,
             ) => Some(ParseTree::RealUlongNumber(real_ulong_number)),
-            (GroupAccountLockPasswordExpireOptions1::Option1 { layout_3, .. }, 3) => {
+            (GroupAccountLockPasswordExpireOptions1::Alt0 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupAccountLockPasswordExpireOptions1::Option1 { day, .. }, 4) => {
+            (GroupAccountLockPasswordExpireOptions1::Alt0 { day, .. }, 4) => {
                 Some(ParseTree::Token(*day))
             }
-            (GroupAccountLockPasswordExpireOptions1::Option1 { .. }, _) => None,
-            (GroupAccountLockPasswordExpireOptions1::Option2 { lit_0, .. }, 0) => {
+            (GroupAccountLockPasswordExpireOptions1::Alt0 { .. }, _) => None,
+            (GroupAccountLockPasswordExpireOptions1::Alt1 { lit_0, .. }, 0) => {
                 Some(ParseTree::Token(*lit_0))
             }
-            (GroupAccountLockPasswordExpireOptions1::Option2 { .. }, _) => None,
-            (GroupAccountLockPasswordExpireOptions1::Option3 { lit_0, .. }, 0) => {
+            (GroupAccountLockPasswordExpireOptions1::Alt1 { .. }, _) => None,
+            (GroupAccountLockPasswordExpireOptions1::Alt2 { lit_0, .. }, 0) => {
                 Some(ParseTree::Token(*lit_0))
             }
-            (GroupAccountLockPasswordExpireOptions1::Option3 { .. }, _) => None,
+            (GroupAccountLockPasswordExpireOptions1::Alt2 { .. }, _) => None,
             (GroupAccountLockPasswordExpireOptions1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAccountLockPasswordExpireOptions1::Option1 { .. } => 5usize,
-            GroupAccountLockPasswordExpireOptions1::Option2 { .. } => 1usize,
-            GroupAccountLockPasswordExpireOptions1::Option3 { .. } => 1usize,
+            GroupAccountLockPasswordExpireOptions1::Alt0 { .. } => 5usize,
+            GroupAccountLockPasswordExpireOptions1::Alt1 { .. } => 1usize,
+            GroupAccountLockPasswordExpireOptions1::Alt2 { .. } => 1usize,
             GroupAccountLockPasswordExpireOptions1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAccountLockPasswordExpireOptions1::Option1 { span, .. } => *span,
-            GroupAccountLockPasswordExpireOptions1::Option2 { span, .. } => *span,
-            GroupAccountLockPasswordExpireOptions1::Option3 { span, .. } => *span,
+            GroupAccountLockPasswordExpireOptions1::Alt0 { span, .. } => *span,
+            GroupAccountLockPasswordExpireOptions1::Alt1 { span, .. } => *span,
+            GroupAccountLockPasswordExpireOptions1::Alt2 { span, .. } => *span,
             GroupAccountLockPasswordExpireOptions1::Amb(alts) => alts[0].span(),
         }
     }
@@ -108561,36 +108426,36 @@ impl<'a> GroupAccountLockPasswordExpireOptions2<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupAccountLockPasswordExpireOptions2::Option1 {
+                GroupAccountLockPasswordExpireOptions2::Alt0 {
                     real_ulong_number, ..
                 },
                 0,
             ) => Some(ParseTree::RealUlongNumber(real_ulong_number)),
-            (GroupAccountLockPasswordExpireOptions2::Option1 { layout, .. }, 1) => {
+            (GroupAccountLockPasswordExpireOptions2::Alt0 { layout, .. }, 1) => {
                 Some(ParseTree::Layout(layout))
             }
-            (GroupAccountLockPasswordExpireOptions2::Option1 { day, .. }, 2) => {
+            (GroupAccountLockPasswordExpireOptions2::Alt0 { day, .. }, 2) => {
                 Some(ParseTree::Token(*day))
             }
-            (GroupAccountLockPasswordExpireOptions2::Option1 { .. }, _) => None,
-            (GroupAccountLockPasswordExpireOptions2::Option2 { lit_0, .. }, 0) => {
+            (GroupAccountLockPasswordExpireOptions2::Alt0 { .. }, _) => None,
+            (GroupAccountLockPasswordExpireOptions2::Alt1 { lit_0, .. }, 0) => {
                 Some(ParseTree::Token(*lit_0))
             }
-            (GroupAccountLockPasswordExpireOptions2::Option2 { .. }, _) => None,
+            (GroupAccountLockPasswordExpireOptions2::Alt1 { .. }, _) => None,
             (GroupAccountLockPasswordExpireOptions2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAccountLockPasswordExpireOptions2::Option1 { .. } => 3usize,
-            GroupAccountLockPasswordExpireOptions2::Option2 { .. } => 1usize,
+            GroupAccountLockPasswordExpireOptions2::Alt0 { .. } => 3usize,
+            GroupAccountLockPasswordExpireOptions2::Alt1 { .. } => 1usize,
             GroupAccountLockPasswordExpireOptions2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAccountLockPasswordExpireOptions2::Option1 { span, .. } => *span,
-            GroupAccountLockPasswordExpireOptions2::Option2 { span, .. } => *span,
+            GroupAccountLockPasswordExpireOptions2::Alt0 { span, .. } => *span,
+            GroupAccountLockPasswordExpireOptions2::Alt1 { span, .. } => *span,
             GroupAccountLockPasswordExpireOptions2::Amb(alts) => alts[0].span(),
         }
     }
@@ -108610,14 +108475,14 @@ impl<'a> GroupAccountLockPasswordExpireOptions3<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAccountLockPasswordExpireOptions3::Option1 { lit_0, .. }, 0) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt0 { lit_0, .. }, 0) => {
                 Some(ParseTree::Token(*lit_0))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option1 { layout, .. }, 1) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt0 { layout, .. }, 1) => {
                 Some(ParseTree::Layout(layout))
             }
             (
-                GroupAccountLockPasswordExpireOptions3::Option1 {
+                GroupAccountLockPasswordExpireOptions3::Alt0 {
                     group_account_lock_password_expire_options1,
                     ..
                 },
@@ -108625,31 +108490,31 @@ impl<'a> GroupAccountLockPasswordExpireOptions3<'a> {
             ) => Some(ParseTree::Opt271(
                 group_account_lock_password_expire_options1,
             )),
-            (GroupAccountLockPasswordExpireOptions3::Option1 { .. }, _) => None,
-            (GroupAccountLockPasswordExpireOptions3::Option2 { lit_0, .. }, 0) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt0 { .. }, _) => None,
+            (GroupAccountLockPasswordExpireOptions3::Alt1 { lit_0, .. }, 0) => {
                 Some(ParseTree::Token(*lit_0))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option2 { layout, .. }, 1) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt1 { layout, .. }, 1) => {
                 Some(ParseTree::Layout(layout))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option2 { alt_128, .. }, 2) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt1 { alt_128, .. }, 2) => {
                 Some(ParseTree::Alt128(alt_128))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option2 { .. }, _) => None,
-            (GroupAccountLockPasswordExpireOptions3::Option3 { lit_0, .. }, 0) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt1 { .. }, _) => None,
+            (GroupAccountLockPasswordExpireOptions3::Alt2 { lit_0, .. }, 0) => {
                 Some(ParseTree::Token(*lit_0))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option3 { layout_1, .. }, 1) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt2 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option3 { lit_2, .. }, 2) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt2 { lit_2, .. }, 2) => {
                 Some(ParseTree::Token(*lit_2))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option3 { layout_3, .. }, 3) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt2 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
             (
-                GroupAccountLockPasswordExpireOptions3::Option3 {
+                GroupAccountLockPasswordExpireOptions3::Alt2 {
                     group_account_lock_password_expire_options2,
                     ..
                 },
@@ -108657,41 +108522,41 @@ impl<'a> GroupAccountLockPasswordExpireOptions3<'a> {
             ) => Some(ParseTree::GroupAccountLockPasswordExpireOptions2(
                 group_account_lock_password_expire_options2,
             )),
-            (GroupAccountLockPasswordExpireOptions3::Option3 { .. }, _) => None,
-            (GroupAccountLockPasswordExpireOptions3::Option4 { lit_0, .. }, 0) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt2 { .. }, _) => None,
+            (GroupAccountLockPasswordExpireOptions3::Alt3 { lit_0, .. }, 0) => {
                 Some(ParseTree::Token(*lit_0))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option4 { layout_1, .. }, 1) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt3 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option4 { lit_2, .. }, 2) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt3 { lit_2, .. }, 2) => {
                 Some(ParseTree::Token(*lit_2))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option4 { layout_3, .. }, 3) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt3 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option4 { opt_272, .. }, 4) => {
+            (GroupAccountLockPasswordExpireOptions3::Alt3 { opt_272, .. }, 4) => {
                 Some(ParseTree::Opt272(opt_272))
             }
-            (GroupAccountLockPasswordExpireOptions3::Option4 { .. }, _) => None,
+            (GroupAccountLockPasswordExpireOptions3::Alt3 { .. }, _) => None,
             (GroupAccountLockPasswordExpireOptions3::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAccountLockPasswordExpireOptions3::Option1 { .. } => 3usize,
-            GroupAccountLockPasswordExpireOptions3::Option2 { .. } => 3usize,
-            GroupAccountLockPasswordExpireOptions3::Option3 { .. } => 5usize,
-            GroupAccountLockPasswordExpireOptions3::Option4 { .. } => 5usize,
+            GroupAccountLockPasswordExpireOptions3::Alt0 { .. } => 3usize,
+            GroupAccountLockPasswordExpireOptions3::Alt1 { .. } => 3usize,
+            GroupAccountLockPasswordExpireOptions3::Alt2 { .. } => 5usize,
+            GroupAccountLockPasswordExpireOptions3::Alt3 { .. } => 5usize,
             GroupAccountLockPasswordExpireOptions3::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAccountLockPasswordExpireOptions3::Option1 { span, .. } => *span,
-            GroupAccountLockPasswordExpireOptions3::Option2 { span, .. } => *span,
-            GroupAccountLockPasswordExpireOptions3::Option3 { span, .. } => *span,
-            GroupAccountLockPasswordExpireOptions3::Option4 { span, .. } => *span,
+            GroupAccountLockPasswordExpireOptions3::Alt0 { span, .. } => *span,
+            GroupAccountLockPasswordExpireOptions3::Alt1 { span, .. } => *span,
+            GroupAccountLockPasswordExpireOptions3::Alt2 { span, .. } => *span,
+            GroupAccountLockPasswordExpireOptions3::Alt3 { span, .. } => *span,
             GroupAccountLockPasswordExpireOptions3::Amb(alts) => alts[0].span(),
         }
     }
@@ -108712,31 +108577,31 @@ impl<'a> GroupGrantStatement1<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupGrantStatement1::Option1 {
+                GroupGrantStatement1::Alt0 {
                     role_or_privileges_list,
                     ..
                 },
                 0,
             ) => Some(ParseTree::RoleOrPrivilegesList(role_or_privileges_list)),
-            (GroupGrantStatement1::Option1 { .. }, _) => None,
-            (GroupGrantStatement1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupGrantStatement1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupGrantStatement1::Option2 { opt_273, .. }, 2) => Some(ParseTree::Opt273(opt_273)),
-            (GroupGrantStatement1::Option2 { .. }, _) => None,
+            (GroupGrantStatement1::Alt0 { .. }, _) => None,
+            (GroupGrantStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupGrantStatement1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupGrantStatement1::Alt1 { opt_273, .. }, 2) => Some(ParseTree::Opt273(opt_273)),
+            (GroupGrantStatement1::Alt1 { .. }, _) => None,
             (GroupGrantStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupGrantStatement1::Option1 { .. } => 1usize,
-            GroupGrantStatement1::Option2 { .. } => 3usize,
+            GroupGrantStatement1::Alt0 { .. } => 1usize,
+            GroupGrantStatement1::Alt1 { .. } => 3usize,
             GroupGrantStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupGrantStatement1::Option1 { span, .. } => *span,
-            GroupGrantStatement1::Option2 { span, .. } => *span,
+            GroupGrantStatement1::Alt0 { span, .. } => *span,
+            GroupGrantStatement1::Alt1 { span, .. } => *span,
             GroupGrantStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -108757,122 +108622,92 @@ impl<'a> GroupGrantStatement2<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupGrantStatement2::Option1 {
+                GroupGrantStatement2::Alt0 {
                     role_or_privileges_list,
                     ..
                 },
                 0,
             ) => Some(ParseTree::RoleOrPrivilegesList(role_or_privileges_list)),
-            (GroupGrantStatement2::Option1 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupGrantStatement2::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupGrantStatement2::Option1 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupGrantStatement2::Option1 { user_list, .. }, 4) => {
+            (GroupGrantStatement2::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupGrantStatement2::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupGrantStatement2::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupGrantStatement2::Alt0 { user_list, .. }, 4) => {
                 Some(ParseTree::UserList(user_list))
             }
-            (GroupGrantStatement2::Option1 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupGrantStatement2::Option1 { opt_274, .. }, 6) => Some(ParseTree::Opt274(opt_274)),
-            (GroupGrantStatement2::Option1 { .. }, _) => None,
+            (GroupGrantStatement2::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupGrantStatement2::Alt0 { opt_274, .. }, 6) => Some(ParseTree::Opt274(opt_274)),
+            (GroupGrantStatement2::Alt0 { .. }, _) => None,
             (
-                GroupGrantStatement2::Option2 {
+                GroupGrantStatement2::Alt1 {
                     group_grant_statement1,
                     ..
                 },
                 0,
             ) => Some(ParseTree::GroupGrantStatement1(group_grant_statement1)),
-            (GroupGrantStatement2::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupGrantStatement2::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupGrantStatement2::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupGrantStatement2::Option2 { acl_type, .. }, 4) => {
-                Some(ParseTree::Opt275(acl_type))
-            }
-            (GroupGrantStatement2::Option2 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
+            (GroupGrantStatement2::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupGrantStatement2::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupGrantStatement2::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupGrantStatement2::Alt1 { acl_type, .. }, 4) => Some(ParseTree::Opt275(acl_type)),
+            (GroupGrantStatement2::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupGrantStatement2::Option2 {
+                GroupGrantStatement2::Alt1 {
                     grant_identifier, ..
                 },
                 6,
             ) => Some(ParseTree::GrantIdentifier(grant_identifier)),
-            (GroupGrantStatement2::Option2 { layout_7, .. }, 7) => {
-                Some(ParseTree::Layout(layout_7))
-            }
-            (GroupGrantStatement2::Option2 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
-            (GroupGrantStatement2::Option2 { layout_9, .. }, 9) => {
-                Some(ParseTree::Layout(layout_9))
-            }
+            (GroupGrantStatement2::Alt1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupGrantStatement2::Alt1 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
+            (GroupGrantStatement2::Alt1 { layout_9, .. }, 9) => Some(ParseTree::Layout(layout_9)),
             (
-                GroupGrantStatement2::Option2 {
+                GroupGrantStatement2::Alt1 {
                     grant_target_list, ..
                 },
                 10,
             ) => Some(ParseTree::GrantTargetList(grant_target_list)),
-            (GroupGrantStatement2::Option2 { layout_11, .. }, 11) => {
+            (GroupGrantStatement2::Alt1 { layout_11, .. }, 11) => {
                 Some(ParseTree::Layout(layout_11))
             }
-            (GroupGrantStatement2::Option2 { grant_options, .. }, 12) => {
+            (GroupGrantStatement2::Alt1 { grant_options, .. }, 12) => {
                 Some(ParseTree::Opt276(grant_options))
             }
-            (GroupGrantStatement2::Option2 { layout_13, .. }, 13) => {
+            (GroupGrantStatement2::Alt1 { layout_13, .. }, 13) => {
                 Some(ParseTree::Layout(layout_13))
             }
-            (GroupGrantStatement2::Option2 { grant_as, .. }, 14) => {
-                Some(ParseTree::Opt277(grant_as))
-            }
-            (GroupGrantStatement2::Option2 { .. }, _) => None,
-            (GroupGrantStatement2::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupGrantStatement2::Option3 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupGrantStatement2::Option3 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupGrantStatement2::Option3 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupGrantStatement2::Option3 { user, .. }, 4) => Some(ParseTree::User(user)),
-            (GroupGrantStatement2::Option3 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupGrantStatement2::Option3 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupGrantStatement2::Option3 { layout_7, .. }, 7) => {
-                Some(ParseTree::Layout(layout_7))
-            }
+            (GroupGrantStatement2::Alt1 { grant_as, .. }, 14) => Some(ParseTree::Opt277(grant_as)),
+            (GroupGrantStatement2::Alt1 { .. }, _) => None,
+            (GroupGrantStatement2::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupGrantStatement2::Alt2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupGrantStatement2::Alt2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupGrantStatement2::Alt2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupGrantStatement2::Alt2 { user, .. }, 4) => Some(ParseTree::User(user)),
+            (GroupGrantStatement2::Alt2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupGrantStatement2::Alt2 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupGrantStatement2::Alt2 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
             (
-                GroupGrantStatement2::Option3 {
+                GroupGrantStatement2::Alt2 {
                     grant_target_list, ..
                 },
                 8,
             ) => Some(ParseTree::GrantTargetList(grant_target_list)),
-            (GroupGrantStatement2::Option3 { layout_9, .. }, 9) => {
-                Some(ParseTree::Layout(layout_9))
-            }
-            (GroupGrantStatement2::Option3 { opt_278, .. }, 10) => Some(ParseTree::Opt278(opt_278)),
-            (GroupGrantStatement2::Option3 { .. }, _) => None,
+            (GroupGrantStatement2::Alt2 { layout_9, .. }, 9) => Some(ParseTree::Layout(layout_9)),
+            (GroupGrantStatement2::Alt2 { opt_278, .. }, 10) => Some(ParseTree::Opt278(opt_278)),
+            (GroupGrantStatement2::Alt2 { .. }, _) => None,
             (GroupGrantStatement2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupGrantStatement2::Option1 { .. } => 7usize,
-            GroupGrantStatement2::Option2 { .. } => 15usize,
-            GroupGrantStatement2::Option3 { .. } => 11usize,
+            GroupGrantStatement2::Alt0 { .. } => 7usize,
+            GroupGrantStatement2::Alt1 { .. } => 15usize,
+            GroupGrantStatement2::Alt2 { .. } => 11usize,
             GroupGrantStatement2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupGrantStatement2::Option1 { span, .. } => *span,
-            GroupGrantStatement2::Option2 { span, .. } => *span,
-            GroupGrantStatement2::Option3 { span, .. } => *span,
+            GroupGrantStatement2::Alt0 { span, .. } => *span,
+            GroupGrantStatement2::Alt1 { span, .. } => *span,
+            GroupGrantStatement2::Alt2 { span, .. } => *span,
             GroupGrantStatement2::Amb(alts) => alts[0].span(),
         }
     }
@@ -108892,39 +108727,39 @@ impl<'a> GroupWithRoles1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupWithRoles1::Option1 { role_list, .. }, 0) => Some(ParseTree::RoleList(role_list)),
-            (GroupWithRoles1::Option1 { .. }, _) => None,
-            (GroupWithRoles1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupWithRoles1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupWithRoles1::Alt0 { role_list, .. }, 0) => Some(ParseTree::RoleList(role_list)),
+            (GroupWithRoles1::Alt0 { .. }, _) => None,
+            (GroupWithRoles1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupWithRoles1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupWithRoles1::Option2 {
+                GroupWithRoles1::Alt1 {
                     except_role_list, ..
                 },
                 2,
             ) => Some(ParseTree::Opt279(except_role_list)),
-            (GroupWithRoles1::Option2 { .. }, _) => None,
-            (GroupWithRoles1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupWithRoles1::Option3 { .. }, _) => None,
-            (GroupWithRoles1::Option4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupWithRoles1::Option4 { .. }, _) => None,
+            (GroupWithRoles1::Alt1 { .. }, _) => None,
+            (GroupWithRoles1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupWithRoles1::Alt2 { .. }, _) => None,
+            (GroupWithRoles1::Alt3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupWithRoles1::Alt3 { .. }, _) => None,
             (GroupWithRoles1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupWithRoles1::Option1 { .. } => 1usize,
-            GroupWithRoles1::Option2 { .. } => 3usize,
-            GroupWithRoles1::Option3 { .. } => 1usize,
-            GroupWithRoles1::Option4 { .. } => 1usize,
+            GroupWithRoles1::Alt0 { .. } => 1usize,
+            GroupWithRoles1::Alt1 { .. } => 3usize,
+            GroupWithRoles1::Alt2 { .. } => 1usize,
+            GroupWithRoles1::Alt3 { .. } => 1usize,
             GroupWithRoles1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupWithRoles1::Option1 { span, .. } => *span,
-            GroupWithRoles1::Option2 { span, .. } => *span,
-            GroupWithRoles1::Option3 { span, .. } => *span,
-            GroupWithRoles1::Option4 { span, .. } => *span,
+            GroupWithRoles1::Alt0 { span, .. } => *span,
+            GroupWithRoles1::Alt1 { span, .. } => *span,
+            GroupWithRoles1::Alt2 { span, .. } => *span,
+            GroupWithRoles1::Alt3 { span, .. } => *span,
             GroupWithRoles1::Amb(alts) => alts[0].span(),
         }
     }
@@ -108944,47 +108779,37 @@ impl<'a> GroupRevokeStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupRevokeStatement1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRevokeStatement1::Option1 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupRevokeStatement1::Option1 { acl_type, .. }, 2) => {
-                Some(ParseTree::Opt275(acl_type))
-            }
-            (GroupRevokeStatement1::Option1 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
+            (GroupRevokeStatement1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRevokeStatement1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupRevokeStatement1::Alt0 { acl_type, .. }, 2) => Some(ParseTree::Opt275(acl_type)),
+            (GroupRevokeStatement1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupRevokeStatement1::Option1 {
+                GroupRevokeStatement1::Alt0 {
                     grant_identifier, ..
                 },
                 4,
             ) => Some(ParseTree::GrantIdentifier(grant_identifier)),
-            (GroupRevokeStatement1::Option1 { .. }, _) => None,
-            (GroupRevokeStatement1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRevokeStatement1::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupRevokeStatement1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupRevokeStatement1::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupRevokeStatement1::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupRevokeStatement1::Option2 { .. }, _) => None,
+            (GroupRevokeStatement1::Alt0 { .. }, _) => None,
+            (GroupRevokeStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRevokeStatement1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupRevokeStatement1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupRevokeStatement1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupRevokeStatement1::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupRevokeStatement1::Alt1 { .. }, _) => None,
             (GroupRevokeStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRevokeStatement1::Option1 { .. } => 5usize,
-            GroupRevokeStatement1::Option2 { .. } => 5usize,
+            GroupRevokeStatement1::Alt0 { .. } => 5usize,
+            GroupRevokeStatement1::Alt1 { .. } => 5usize,
             GroupRevokeStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRevokeStatement1::Option1 { span, .. } => *span,
-            GroupRevokeStatement1::Option2 { span, .. } => *span,
+            GroupRevokeStatement1::Alt0 { span, .. } => *span,
+            GroupRevokeStatement1::Alt1 { span, .. } => *span,
             GroupRevokeStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -109005,124 +108830,92 @@ impl<'a> GroupRevokeStatement2<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupRevokeStatement2::Option1 {
+                GroupRevokeStatement2::Alt0 {
                     role_or_privileges_list,
                     ..
                 },
                 0,
             ) => Some(ParseTree::RoleOrPrivilegesList(role_or_privileges_list)),
-            (GroupRevokeStatement2::Option1 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupRevokeStatement2::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupRevokeStatement2::Option1 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupRevokeStatement2::Option1 { user_list, .. }, 4) => {
+            (GroupRevokeStatement2::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupRevokeStatement2::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupRevokeStatement2::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupRevokeStatement2::Alt0 { user_list, .. }, 4) => {
                 Some(ParseTree::UserList(user_list))
             }
-            (GroupRevokeStatement2::Option1 { .. }, _) => None,
+            (GroupRevokeStatement2::Alt0 { .. }, _) => None,
             (
-                GroupRevokeStatement2::Option2 {
+                GroupRevokeStatement2::Alt1 {
                     role_or_privileges_list,
                     ..
                 },
                 0,
             ) => Some(ParseTree::RoleOrPrivilegesList(role_or_privileges_list)),
-            (GroupRevokeStatement2::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupRevokeStatement2::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupRevokeStatement2::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupRevokeStatement2::Option2 { acl_type, .. }, 4) => {
-                Some(ParseTree::Opt275(acl_type))
-            }
-            (GroupRevokeStatement2::Option2 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
+            (GroupRevokeStatement2::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupRevokeStatement2::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupRevokeStatement2::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupRevokeStatement2::Alt1 { acl_type, .. }, 4) => Some(ParseTree::Opt275(acl_type)),
+            (GroupRevokeStatement2::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupRevokeStatement2::Option2 {
+                GroupRevokeStatement2::Alt1 {
                     grant_identifier, ..
                 },
                 6,
             ) => Some(ParseTree::GrantIdentifier(grant_identifier)),
-            (GroupRevokeStatement2::Option2 { layout_7, .. }, 7) => {
-                Some(ParseTree::Layout(layout_7))
-            }
-            (GroupRevokeStatement2::Option2 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
-            (GroupRevokeStatement2::Option2 { layout_9, .. }, 9) => {
-                Some(ParseTree::Layout(layout_9))
-            }
-            (GroupRevokeStatement2::Option2 { user_list, .. }, 10) => {
+            (GroupRevokeStatement2::Alt1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupRevokeStatement2::Alt1 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
+            (GroupRevokeStatement2::Alt1 { layout_9, .. }, 9) => Some(ParseTree::Layout(layout_9)),
+            (GroupRevokeStatement2::Alt1 { user_list, .. }, 10) => {
                 Some(ParseTree::UserList(user_list))
             }
-            (GroupRevokeStatement2::Option2 { .. }, _) => None,
-            (GroupRevokeStatement2::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRevokeStatement2::Option3 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupRevokeStatement2::Option3 { opt_273, .. }, 2) => Some(ParseTree::Opt273(opt_273)),
-            (GroupRevokeStatement2::Option3 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
+            (GroupRevokeStatement2::Alt1 { .. }, _) => None,
+            (GroupRevokeStatement2::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRevokeStatement2::Alt2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupRevokeStatement2::Alt2 { opt_273, .. }, 2) => Some(ParseTree::Opt273(opt_273)),
+            (GroupRevokeStatement2::Alt2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupRevokeStatement2::Option3 {
+                GroupRevokeStatement2::Alt2 {
                     group_revoke_statement1,
                     ..
                 },
                 4,
             ) => Some(ParseTree::GroupRevokeStatement1(group_revoke_statement1)),
-            (GroupRevokeStatement2::Option3 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupRevokeStatement2::Option3 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupRevokeStatement2::Option3 { layout_7, .. }, 7) => {
-                Some(ParseTree::Layout(layout_7))
-            }
-            (GroupRevokeStatement2::Option3 { user_list, .. }, 8) => {
+            (GroupRevokeStatement2::Alt2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupRevokeStatement2::Alt2 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupRevokeStatement2::Alt2 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupRevokeStatement2::Alt2 { user_list, .. }, 8) => {
                 Some(ParseTree::UserList(user_list))
             }
-            (GroupRevokeStatement2::Option3 { .. }, _) => None,
-            (GroupRevokeStatement2::Option4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRevokeStatement2::Option4 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupRevokeStatement2::Option4 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupRevokeStatement2::Option4 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupRevokeStatement2::Option4 { user, .. }, 4) => Some(ParseTree::User(user)),
-            (GroupRevokeStatement2::Option4 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupRevokeStatement2::Option4 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupRevokeStatement2::Option4 { layout_7, .. }, 7) => {
-                Some(ParseTree::Layout(layout_7))
-            }
-            (GroupRevokeStatement2::Option4 { user_list, .. }, 8) => {
+            (GroupRevokeStatement2::Alt2 { .. }, _) => None,
+            (GroupRevokeStatement2::Alt3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRevokeStatement2::Alt3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupRevokeStatement2::Alt3 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupRevokeStatement2::Alt3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupRevokeStatement2::Alt3 { user, .. }, 4) => Some(ParseTree::User(user)),
+            (GroupRevokeStatement2::Alt3 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupRevokeStatement2::Alt3 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupRevokeStatement2::Alt3 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupRevokeStatement2::Alt3 { user_list, .. }, 8) => {
                 Some(ParseTree::UserList(user_list))
             }
-            (GroupRevokeStatement2::Option4 { .. }, _) => None,
+            (GroupRevokeStatement2::Alt3 { .. }, _) => None,
             (GroupRevokeStatement2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRevokeStatement2::Option1 { .. } => 5usize,
-            GroupRevokeStatement2::Option2 { .. } => 11usize,
-            GroupRevokeStatement2::Option3 { .. } => 9usize,
-            GroupRevokeStatement2::Option4 { .. } => 9usize,
+            GroupRevokeStatement2::Alt0 { .. } => 5usize,
+            GroupRevokeStatement2::Alt1 { .. } => 11usize,
+            GroupRevokeStatement2::Alt2 { .. } => 9usize,
+            GroupRevokeStatement2::Alt3 { .. } => 9usize,
             GroupRevokeStatement2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRevokeStatement2::Option1 { span, .. } => *span,
-            GroupRevokeStatement2::Option2 { span, .. } => *span,
-            GroupRevokeStatement2::Option3 { span, .. } => *span,
-            GroupRevokeStatement2::Option4 { span, .. } => *span,
+            GroupRevokeStatement2::Alt0 { span, .. } => *span,
+            GroupRevokeStatement2::Alt1 { span, .. } => *span,
+            GroupRevokeStatement2::Alt2 { span, .. } => *span,
+            GroupRevokeStatement2::Alt3 { span, .. } => *span,
             GroupRevokeStatement2::Amb(alts) => alts[0].span(),
         }
     }
@@ -109143,47 +108936,47 @@ impl<'a> GroupRoleOrPrivilege2<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupRoleOrPrivilege2::Option1 {
+                GroupRoleOrPrivilege2::Alt0 {
                     role_identifier_or_text,
                     ..
                 },
                 0,
             ) => Some(ParseTree::RoleIdentifierOrText(role_identifier_or_text)),
-            (GroupRoleOrPrivilege2::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupRoleOrPrivilege2::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupRoleOrPrivilege2::Option1 {
+                GroupRoleOrPrivilege2::Alt0 {
                     column_internal_ref_list,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt34(column_internal_ref_list)),
-            (GroupRoleOrPrivilege2::Option1 { .. }, _) => None,
+            (GroupRoleOrPrivilege2::Alt0 { .. }, _) => None,
             (
-                GroupRoleOrPrivilege2::Option2 {
+                GroupRoleOrPrivilege2::Alt1 {
                     role_identifier_or_text,
                     ..
                 },
                 0,
             ) => Some(ParseTree::RoleIdentifierOrText(role_identifier_or_text)),
-            (GroupRoleOrPrivilege2::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupRoleOrPrivilege2::Option2 { user_variable, .. }, 2) => {
+            (GroupRoleOrPrivilege2::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupRoleOrPrivilege2::Alt1 { user_variable, .. }, 2) => {
                 Some(ParseTree::UserVariable(user_variable))
             }
-            (GroupRoleOrPrivilege2::Option2 { .. }, _) => None,
+            (GroupRoleOrPrivilege2::Alt1 { .. }, _) => None,
             (GroupRoleOrPrivilege2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRoleOrPrivilege2::Option1 { .. } => 3usize,
-            GroupRoleOrPrivilege2::Option2 { .. } => 3usize,
+            GroupRoleOrPrivilege2::Alt0 { .. } => 3usize,
+            GroupRoleOrPrivilege2::Alt1 { .. } => 3usize,
             GroupRoleOrPrivilege2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRoleOrPrivilege2::Option1 { span, .. } => *span,
-            GroupRoleOrPrivilege2::Option2 { span, .. } => *span,
+            GroupRoleOrPrivilege2::Alt0 { span, .. } => *span,
+            GroupRoleOrPrivilege2::Alt1 { span, .. } => *span,
             GroupRoleOrPrivilege2::Amb(alts) => alts[0].span(),
         }
     }
@@ -109203,26 +108996,26 @@ impl<'a> GroupRoleOrPrivilege3<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupRoleOrPrivilege3::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRoleOrPrivilege3::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupRoleOrPrivilege3::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupRoleOrPrivilege3::Option1 { .. }, _) => None,
-            (GroupRoleOrPrivilege3::Option2 { alt_130, .. }, 0) => Some(ParseTree::Alt130(alt_130)),
-            (GroupRoleOrPrivilege3::Option2 { .. }, _) => None,
+            (GroupRoleOrPrivilege3::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRoleOrPrivilege3::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupRoleOrPrivilege3::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupRoleOrPrivilege3::Alt0 { .. }, _) => None,
+            (GroupRoleOrPrivilege3::Alt1 { alt_130, .. }, 0) => Some(ParseTree::Alt130(alt_130)),
+            (GroupRoleOrPrivilege3::Alt1 { .. }, _) => None,
             (GroupRoleOrPrivilege3::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRoleOrPrivilege3::Option1 { .. } => 3usize,
-            GroupRoleOrPrivilege3::Option2 { .. } => 1usize,
+            GroupRoleOrPrivilege3::Alt0 { .. } => 3usize,
+            GroupRoleOrPrivilege3::Alt1 { .. } => 1usize,
             GroupRoleOrPrivilege3::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRoleOrPrivilege3::Option1 { span, .. } => *span,
-            GroupRoleOrPrivilege3::Option2 { span, .. } => *span,
+            GroupRoleOrPrivilege3::Alt0 { span, .. } => *span,
+            GroupRoleOrPrivilege3::Alt1 { span, .. } => *span,
             GroupRoleOrPrivilege3::Amb(alts) => alts[0].span(),
         }
     }
@@ -109242,42 +109035,38 @@ impl<'a> GroupUninstallStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupUninstallStatement1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupUninstallStatement1::Option1 { layout, .. }, 1) => {
-                Some(ParseTree::Layout(layout))
-            }
-            (GroupUninstallStatement1::Option1 { plugin_ref, .. }, 2) => {
+            (GroupUninstallStatement1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupUninstallStatement1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupUninstallStatement1::Alt0 { plugin_ref, .. }, 2) => {
                 Some(ParseTree::PluginRef(plugin_ref))
             }
-            (GroupUninstallStatement1::Option1 { .. }, _) => None,
-            (GroupUninstallStatement1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupUninstallStatement1::Option2 { layout_1, .. }, 1) => {
+            (GroupUninstallStatement1::Alt0 { .. }, _) => None,
+            (GroupUninstallStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupUninstallStatement1::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupUninstallStatement1::Option2 { component_ref, .. }, 2) => {
+            (GroupUninstallStatement1::Alt1 { component_ref, .. }, 2) => {
                 Some(ParseTree::ComponentRef(component_ref))
             }
-            (GroupUninstallStatement1::Option2 { layout_3, .. }, 3) => {
+            (GroupUninstallStatement1::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupUninstallStatement1::Option2 { star_98, .. }, 4) => {
-                Some(ParseTree::Star98(star_98))
-            }
-            (GroupUninstallStatement1::Option2 { .. }, _) => None,
+            (GroupUninstallStatement1::Alt1 { star_98, .. }, 4) => Some(ParseTree::Star98(star_98)),
+            (GroupUninstallStatement1::Alt1 { .. }, _) => None,
             (GroupUninstallStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupUninstallStatement1::Option1 { .. } => 3usize,
-            GroupUninstallStatement1::Option2 { .. } => 5usize,
+            GroupUninstallStatement1::Alt0 { .. } => 3usize,
+            GroupUninstallStatement1::Alt1 { .. } => 5usize,
             GroupUninstallStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupUninstallStatement1::Option1 { span, .. } => *span,
-            GroupUninstallStatement1::Option2 { span, .. } => *span,
+            GroupUninstallStatement1::Alt0 { span, .. } => *span,
+            GroupUninstallStatement1::Alt1 { span, .. } => *span,
             GroupUninstallStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -109297,64 +109086,54 @@ impl<'a> GroupInstallStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupInstallStatement1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupInstallStatement1::Option1 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupInstallStatement1::Option1 { identifier, .. }, 2) => {
+            (GroupInstallStatement1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupInstallStatement1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupInstallStatement1::Alt0 { identifier, .. }, 2) => {
                 Some(ParseTree::Identifier(identifier))
             }
-            (GroupInstallStatement1::Option1 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupInstallStatement1::Option1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupInstallStatement1::Option1 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
+            (GroupInstallStatement1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupInstallStatement1::Alt0 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupInstallStatement1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupInstallStatement1::Option1 {
+                GroupInstallStatement1::Alt0 {
                     text_string_literal,
                     ..
                 },
                 6,
             ) => Some(ParseTree::TextStringLiteral(text_string_literal)),
-            (GroupInstallStatement1::Option1 { .. }, _) => None,
-            (GroupInstallStatement1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupInstallStatement1::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
+            (GroupInstallStatement1::Alt0 { .. }, _) => None,
+            (GroupInstallStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupInstallStatement1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupInstallStatement1::Option2 {
+                GroupInstallStatement1::Alt1 {
                     text_string_literal_list,
                     ..
                 },
                 2,
             ) => Some(ParseTree::TextStringLiteralList(text_string_literal_list)),
-            (GroupInstallStatement1::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
+            (GroupInstallStatement1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupInstallStatement1::Option2 {
+                GroupInstallStatement1::Alt1 {
                     install_set_value_list,
                     ..
                 },
                 4,
             ) => Some(ParseTree::Opt280(install_set_value_list)),
-            (GroupInstallStatement1::Option2 { .. }, _) => None,
+            (GroupInstallStatement1::Alt1 { .. }, _) => None,
             (GroupInstallStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupInstallStatement1::Option1 { .. } => 7usize,
-            GroupInstallStatement1::Option2 { .. } => 5usize,
+            GroupInstallStatement1::Alt0 { .. } => 7usize,
+            GroupInstallStatement1::Alt1 { .. } => 5usize,
             GroupInstallStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupInstallStatement1::Option1 { span, .. } => *span,
-            GroupInstallStatement1::Option2 { span, .. } => *span,
+            GroupInstallStatement1::Alt0 { span, .. } => *span,
+            GroupInstallStatement1::Alt1 { span, .. } => *span,
             GroupInstallStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -109374,32 +109153,32 @@ impl<'a> GroupIsolationLevel1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupIsolationLevel1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIsolationLevel1::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupIsolationLevel1::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupIsolationLevel1::Option1 { .. }, _) => None,
-            (GroupIsolationLevel1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIsolationLevel1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupIsolationLevel1::Option2 { alt_131, .. }, 2) => Some(ParseTree::Alt131(alt_131)),
-            (GroupIsolationLevel1::Option2 { .. }, _) => None,
-            (GroupIsolationLevel1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIsolationLevel1::Option3 { .. }, _) => None,
+            (GroupIsolationLevel1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIsolationLevel1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupIsolationLevel1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupIsolationLevel1::Alt0 { .. }, _) => None,
+            (GroupIsolationLevel1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIsolationLevel1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupIsolationLevel1::Alt1 { alt_131, .. }, 2) => Some(ParseTree::Alt131(alt_131)),
+            (GroupIsolationLevel1::Alt1 { .. }, _) => None,
+            (GroupIsolationLevel1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIsolationLevel1::Alt2 { .. }, _) => None,
             (GroupIsolationLevel1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupIsolationLevel1::Option1 { .. } => 3usize,
-            GroupIsolationLevel1::Option2 { .. } => 3usize,
-            GroupIsolationLevel1::Option3 { .. } => 1usize,
+            GroupIsolationLevel1::Alt0 { .. } => 3usize,
+            GroupIsolationLevel1::Alt1 { .. } => 3usize,
+            GroupIsolationLevel1::Alt2 { .. } => 1usize,
             GroupIsolationLevel1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupIsolationLevel1::Option1 { span, .. } => *span,
-            GroupIsolationLevel1::Option2 { span, .. } => *span,
-            GroupIsolationLevel1::Option3 { span, .. } => *span,
+            GroupIsolationLevel1::Alt0 { span, .. } => *span,
+            GroupIsolationLevel1::Alt1 { span, .. } => *span,
+            GroupIsolationLevel1::Alt2 { span, .. } => *span,
             GroupIsolationLevel1::Amb(alts) => alts[0].span(),
         }
     }
@@ -109419,46 +109198,44 @@ impl<'a> GroupOptionValueNoOptionType1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupOptionValueNoOptionType1::Option1 { equal, .. }, 0) => {
-                Some(ParseTree::Equal(equal))
-            }
-            (GroupOptionValueNoOptionType1::Option1 { layout, .. }, 1) => {
+            (GroupOptionValueNoOptionType1::Alt0 { equal, .. }, 0) => Some(ParseTree::Equal(equal)),
+            (GroupOptionValueNoOptionType1::Alt0 { layout, .. }, 1) => {
                 Some(ParseTree::Layout(layout))
             }
-            (GroupOptionValueNoOptionType1::Option1 { expression, .. }, 2) => {
+            (GroupOptionValueNoOptionType1::Alt0 { expression, .. }, 2) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupOptionValueNoOptionType1::Option1 { .. }, _) => None,
-            (GroupOptionValueNoOptionType1::Option2 { charset_name, .. }, 0) => {
+            (GroupOptionValueNoOptionType1::Alt0 { .. }, _) => None,
+            (GroupOptionValueNoOptionType1::Alt1 { charset_name, .. }, 0) => {
                 Some(ParseTree::CharsetName(charset_name))
             }
-            (GroupOptionValueNoOptionType1::Option2 { layout, .. }, 1) => {
+            (GroupOptionValueNoOptionType1::Alt1 { layout, .. }, 1) => {
                 Some(ParseTree::Layout(layout))
             }
-            (GroupOptionValueNoOptionType1::Option2 { collate, .. }, 2) => {
+            (GroupOptionValueNoOptionType1::Alt1 { collate, .. }, 2) => {
                 Some(ParseTree::Opt25(collate))
             }
-            (GroupOptionValueNoOptionType1::Option2 { .. }, _) => None,
-            (GroupOptionValueNoOptionType1::Option3 { lit_0, .. }, 0) => {
+            (GroupOptionValueNoOptionType1::Alt1 { .. }, _) => None,
+            (GroupOptionValueNoOptionType1::Alt2 { lit_0, .. }, 0) => {
                 Some(ParseTree::Token(*lit_0))
             }
-            (GroupOptionValueNoOptionType1::Option3 { .. }, _) => None,
+            (GroupOptionValueNoOptionType1::Alt2 { .. }, _) => None,
             (GroupOptionValueNoOptionType1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupOptionValueNoOptionType1::Option1 { .. } => 3usize,
-            GroupOptionValueNoOptionType1::Option2 { .. } => 3usize,
-            GroupOptionValueNoOptionType1::Option3 { .. } => 1usize,
+            GroupOptionValueNoOptionType1::Alt0 { .. } => 3usize,
+            GroupOptionValueNoOptionType1::Alt1 { .. } => 3usize,
+            GroupOptionValueNoOptionType1::Alt2 { .. } => 1usize,
             GroupOptionValueNoOptionType1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupOptionValueNoOptionType1::Option1 { span, .. } => *span,
-            GroupOptionValueNoOptionType1::Option2 { span, .. } => *span,
-            GroupOptionValueNoOptionType1::Option3 { span, .. } => *span,
+            GroupOptionValueNoOptionType1::Alt0 { span, .. } => *span,
+            GroupOptionValueNoOptionType1::Alt1 { span, .. } => *span,
+            GroupOptionValueNoOptionType1::Alt2 { span, .. } => *span,
             GroupOptionValueNoOptionType1::Amb(alts) => alts[0].span(),
         }
     }
@@ -109478,34 +109255,34 @@ impl<'a> GroupOtherAdministrativeStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupOtherAdministrativeStatement1::Option1 { flush_tables, .. }, 0) => {
+            (GroupOtherAdministrativeStatement1::Alt0 { flush_tables, .. }, 0) => {
                 Some(ParseTree::FlushTables(flush_tables))
             }
-            (GroupOtherAdministrativeStatement1::Option1 { .. }, _) => None,
-            (GroupOtherAdministrativeStatement1::Option2 { flush_option, .. }, 0) => {
+            (GroupOtherAdministrativeStatement1::Alt0 { .. }, _) => None,
+            (GroupOtherAdministrativeStatement1::Alt1 { flush_option, .. }, 0) => {
                 Some(ParseTree::FlushOption(flush_option))
             }
-            (GroupOtherAdministrativeStatement1::Option2 { layout, .. }, 1) => {
+            (GroupOtherAdministrativeStatement1::Alt1 { layout, .. }, 1) => {
                 Some(ParseTree::Layout(layout))
             }
-            (GroupOtherAdministrativeStatement1::Option2 { star_99, .. }, 2) => {
+            (GroupOtherAdministrativeStatement1::Alt1 { star_99, .. }, 2) => {
                 Some(ParseTree::Star99(star_99))
             }
-            (GroupOtherAdministrativeStatement1::Option2 { .. }, _) => None,
+            (GroupOtherAdministrativeStatement1::Alt1 { .. }, _) => None,
             (GroupOtherAdministrativeStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupOtherAdministrativeStatement1::Option1 { .. } => 1usize,
-            GroupOtherAdministrativeStatement1::Option2 { .. } => 3usize,
+            GroupOtherAdministrativeStatement1::Alt0 { .. } => 1usize,
+            GroupOtherAdministrativeStatement1::Alt1 { .. } => 3usize,
             GroupOtherAdministrativeStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupOtherAdministrativeStatement1::Option1 { span, .. } => *span,
-            GroupOtherAdministrativeStatement1::Option2 { span, .. } => *span,
+            GroupOtherAdministrativeStatement1::Alt0 { span, .. } => *span,
+            GroupOtherAdministrativeStatement1::Alt1 { span, .. } => *span,
             GroupOtherAdministrativeStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -109525,41 +109302,41 @@ impl<'a> GroupFlushTables1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupFlushTables1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupFlushTables1::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupFlushTables1::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupFlushTables1::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupFlushTables1::Option1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupFlushTables1::Option1 { .. }, _) => None,
+            (GroupFlushTables1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupFlushTables1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupFlushTables1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupFlushTables1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupFlushTables1::Alt0 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupFlushTables1::Alt0 { .. }, _) => None,
             (
-                GroupFlushTables1::Option2 {
+                GroupFlushTables1::Alt1 {
                     flush_table_list, ..
                 },
                 0,
             ) => Some(ParseTree::FlushTableList(flush_table_list)),
-            (GroupFlushTables1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupFlushTables1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupFlushTables1::Option2 {
+                GroupFlushTables1::Alt1 {
                     flush_tables_options,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt281(flush_tables_options)),
-            (GroupFlushTables1::Option2 { .. }, _) => None,
+            (GroupFlushTables1::Alt1 { .. }, _) => None,
             (GroupFlushTables1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupFlushTables1::Option1 { .. } => 5usize,
-            GroupFlushTables1::Option2 { .. } => 3usize,
+            GroupFlushTables1::Alt0 { .. } => 5usize,
+            GroupFlushTables1::Alt1 { .. } => 3usize,
             GroupFlushTables1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupFlushTables1::Option1 { span, .. } => *span,
-            GroupFlushTables1::Option2 { span, .. } => *span,
+            GroupFlushTables1::Alt0 { span, .. } => *span,
+            GroupFlushTables1::Alt1 { span, .. } => *span,
             GroupFlushTables1::Amb(alts) => alts[0].span(),
         }
     }
@@ -109579,67 +109356,61 @@ impl<'a> GroupSumExpr1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupSumExpr1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSumExpr1::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSumExpr1::Option1 { in_sum_expr, .. }, 2) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr1::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSumExpr1::Option1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupSumExpr1::Option1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSumExpr1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSumExpr1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSumExpr1::Alt0 { in_sum_expr, .. }, 2) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSumExpr1::Alt0 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupSumExpr1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupSumExpr1::Option1 {
+                GroupSumExpr1::Alt0 {
                     windowing_clause, ..
                 },
                 6,
             ) => Some(ParseTree::Opt179(windowing_clause)),
-            (GroupSumExpr1::Option1 { .. }, _) => None,
-            (GroupSumExpr1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSumExpr1::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSumExpr1::Option2 { in_sum_expr, .. }, 2) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr1::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSumExpr1::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupSumExpr1::Option2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSumExpr1::Alt0 { .. }, _) => None,
+            (GroupSumExpr1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSumExpr1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSumExpr1::Alt1 { in_sum_expr, .. }, 2) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSumExpr1::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupSumExpr1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupSumExpr1::Option2 {
+                GroupSumExpr1::Alt1 {
                     windowing_clause, ..
                 },
                 6,
             ) => Some(ParseTree::Opt179(windowing_clause)),
-            (GroupSumExpr1::Option2 { .. }, _) => None,
-            (GroupSumExpr1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSumExpr1::Option3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSumExpr1::Option3 { in_sum_expr, .. }, 2) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr1::Option3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSumExpr1::Option3 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupSumExpr1::Option3 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSumExpr1::Alt1 { .. }, _) => None,
+            (GroupSumExpr1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSumExpr1::Alt2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSumExpr1::Alt2 { in_sum_expr, .. }, 2) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr1::Alt2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSumExpr1::Alt2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupSumExpr1::Alt2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupSumExpr1::Option3 {
+                GroupSumExpr1::Alt2 {
                     windowing_clause, ..
                 },
                 6,
             ) => Some(ParseTree::Opt179(windowing_clause)),
-            (GroupSumExpr1::Option3 { .. }, _) => None,
+            (GroupSumExpr1::Alt2 { .. }, _) => None,
             (GroupSumExpr1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupSumExpr1::Option1 { .. } => 7usize,
-            GroupSumExpr1::Option2 { .. } => 7usize,
-            GroupSumExpr1::Option3 { .. } => 7usize,
+            GroupSumExpr1::Alt0 { .. } => 7usize,
+            GroupSumExpr1::Alt1 { .. } => 7usize,
+            GroupSumExpr1::Alt2 { .. } => 7usize,
             GroupSumExpr1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupSumExpr1::Option1 { span, .. } => *span,
-            GroupSumExpr1::Option2 { span, .. } => *span,
-            GroupSumExpr1::Option3 { span, .. } => *span,
+            GroupSumExpr1::Alt0 { span, .. } => *span,
+            GroupSumExpr1::Alt1 { span, .. } => *span,
+            GroupSumExpr1::Alt2 { span, .. } => *span,
             GroupSumExpr1::Amb(alts) => alts[0].span(),
         }
     }
@@ -109659,34 +109430,32 @@ impl<'a> GroupSumExpr2<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupSumExpr2::Option1 { opt_115, .. }, 0) => Some(ParseTree::Opt115(opt_115)),
-            (GroupSumExpr2::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupSumExpr2::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupSumExpr2::Option1 { .. }, _) => None,
-            (GroupSumExpr2::Option2 { in_sum_expr, .. }, 0) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr2::Option2 { .. }, _) => None,
-            (GroupSumExpr2::Option3 { distinct, .. }, 0) => Some(ParseTree::Token(*distinct)),
-            (GroupSumExpr2::Option3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupSumExpr2::Option3 { expr_list, .. }, 2) => Some(ParseTree::ExprList(expr_list)),
-            (GroupSumExpr2::Option3 { .. }, _) => None,
+            (GroupSumExpr2::Alt0 { opt_115, .. }, 0) => Some(ParseTree::Opt115(opt_115)),
+            (GroupSumExpr2::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupSumExpr2::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupSumExpr2::Alt0 { .. }, _) => None,
+            (GroupSumExpr2::Alt1 { in_sum_expr, .. }, 0) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr2::Alt1 { .. }, _) => None,
+            (GroupSumExpr2::Alt2 { distinct, .. }, 0) => Some(ParseTree::Token(*distinct)),
+            (GroupSumExpr2::Alt2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupSumExpr2::Alt2 { expr_list, .. }, 2) => Some(ParseTree::ExprList(expr_list)),
+            (GroupSumExpr2::Alt2 { .. }, _) => None,
             (GroupSumExpr2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupSumExpr2::Option1 { .. } => 3usize,
-            GroupSumExpr2::Option2 { .. } => 1usize,
-            GroupSumExpr2::Option3 { .. } => 3usize,
+            GroupSumExpr2::Alt0 { .. } => 3usize,
+            GroupSumExpr2::Alt1 { .. } => 1usize,
+            GroupSumExpr2::Alt2 { .. } => 3usize,
             GroupSumExpr2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupSumExpr2::Option1 { span, .. } => *span,
-            GroupSumExpr2::Option2 { span, .. } => *span,
-            GroupSumExpr2::Option3 { span, .. } => *span,
+            GroupSumExpr2::Alt0 { span, .. } => *span,
+            GroupSumExpr2::Alt1 { span, .. } => *span,
+            GroupSumExpr2::Alt2 { span, .. } => *span,
             GroupSumExpr2::Amb(alts) => alts[0].span(),
         }
     }
@@ -109706,54 +109475,50 @@ impl<'a> GroupSumExpr3<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupSumExpr3::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSumExpr3::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSumExpr3::Option1 { opt_178, .. }, 2) => Some(ParseTree::Opt178(opt_178)),
-            (GroupSumExpr3::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSumExpr3::Option1 { in_sum_expr, .. }, 4) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr3::Option1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupSumExpr3::Option1 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupSumExpr3::Option1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupSumExpr3::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSumExpr3::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSumExpr3::Alt0 { opt_178, .. }, 2) => Some(ParseTree::Opt178(opt_178)),
+            (GroupSumExpr3::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSumExpr3::Alt0 { in_sum_expr, .. }, 4) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr3::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSumExpr3::Alt0 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupSumExpr3::Alt0 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
             (
-                GroupSumExpr3::Option1 {
+                GroupSumExpr3::Alt0 {
                     windowing_clause, ..
                 },
                 8,
             ) => Some(ParseTree::Opt179(windowing_clause)),
-            (GroupSumExpr3::Option1 { .. }, _) => None,
-            (GroupSumExpr3::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSumExpr3::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSumExpr3::Option2 { opt_178, .. }, 2) => Some(ParseTree::Opt178(opt_178)),
-            (GroupSumExpr3::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSumExpr3::Option2 { in_sum_expr, .. }, 4) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr3::Option2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupSumExpr3::Option2 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupSumExpr3::Option2 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupSumExpr3::Alt0 { .. }, _) => None,
+            (GroupSumExpr3::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSumExpr3::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSumExpr3::Alt1 { opt_178, .. }, 2) => Some(ParseTree::Opt178(opt_178)),
+            (GroupSumExpr3::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSumExpr3::Alt1 { in_sum_expr, .. }, 4) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr3::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSumExpr3::Alt1 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupSumExpr3::Alt1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
             (
-                GroupSumExpr3::Option2 {
+                GroupSumExpr3::Alt1 {
                     windowing_clause, ..
                 },
                 8,
             ) => Some(ParseTree::Opt179(windowing_clause)),
-            (GroupSumExpr3::Option2 { .. }, _) => None,
+            (GroupSumExpr3::Alt1 { .. }, _) => None,
             (GroupSumExpr3::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupSumExpr3::Option1 { .. } => 9usize,
-            GroupSumExpr3::Option2 { .. } => 9usize,
+            GroupSumExpr3::Alt0 { .. } => 9usize,
+            GroupSumExpr3::Alt1 { .. } => 9usize,
             GroupSumExpr3::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupSumExpr3::Option1 { span, .. } => *span,
-            GroupSumExpr3::Option2 { span, .. } => *span,
+            GroupSumExpr3::Alt0 { span, .. } => *span,
+            GroupSumExpr3::Alt1 { span, .. } => *span,
             GroupSumExpr3::Amb(alts) => alts[0].span(),
         }
     }
@@ -109773,101 +109538,91 @@ impl<'a> GroupSumExpr4<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupSumExpr4::Option1 { alt_132, .. }, 0) => Some(ParseTree::Alt132(alt_132)),
-            (GroupSumExpr4::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSumExpr4::Option1 { in_sum_expr, .. }, 2) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr4::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSumExpr4::Option1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupSumExpr4::Option1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSumExpr4::Alt0 { alt_132, .. }, 0) => Some(ParseTree::Alt132(alt_132)),
+            (GroupSumExpr4::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSumExpr4::Alt0 { in_sum_expr, .. }, 2) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr4::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSumExpr4::Alt0 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupSumExpr4::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupSumExpr4::Option1 {
+                GroupSumExpr4::Alt0 {
                     windowing_clause, ..
                 },
                 6,
             ) => Some(ParseTree::Opt179(windowing_clause)),
-            (GroupSumExpr4::Option1 { .. }, _) => None,
-            (GroupSumExpr4::Option2 { alt_133, .. }, 0) => Some(ParseTree::Alt133(alt_133)),
-            (GroupSumExpr4::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSumExpr4::Option2 { in_sum_expr, .. }, 2) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr4::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSumExpr4::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupSumExpr4::Option2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSumExpr4::Alt0 { .. }, _) => None,
+            (GroupSumExpr4::Alt1 { alt_133, .. }, 0) => Some(ParseTree::Alt133(alt_133)),
+            (GroupSumExpr4::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSumExpr4::Alt1 { in_sum_expr, .. }, 2) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr4::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSumExpr4::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupSumExpr4::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupSumExpr4::Option2 {
+                GroupSumExpr4::Alt1 {
                     windowing_clause, ..
                 },
                 6,
             ) => Some(ParseTree::Opt179(windowing_clause)),
-            (GroupSumExpr4::Option2 { .. }, _) => None,
-            (GroupSumExpr4::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSumExpr4::Option3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSumExpr4::Option3 { in_sum_expr, .. }, 2) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr4::Option3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSumExpr4::Option3 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupSumExpr4::Option3 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSumExpr4::Alt1 { .. }, _) => None,
+            (GroupSumExpr4::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSumExpr4::Alt2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSumExpr4::Alt2 { in_sum_expr, .. }, 2) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr4::Alt2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSumExpr4::Alt2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupSumExpr4::Alt2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupSumExpr4::Option3 {
+                GroupSumExpr4::Alt2 {
                     windowing_clause, ..
                 },
                 6,
             ) => Some(ParseTree::Opt179(windowing_clause)),
-            (GroupSumExpr4::Option3 { .. }, _) => None,
-            (GroupSumExpr4::Option4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSumExpr4::Option4 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSumExpr4::Option4 { in_sum_expr, .. }, 2) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr4::Option4 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSumExpr4::Option4 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupSumExpr4::Option4 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSumExpr4::Alt2 { .. }, _) => None,
+            (GroupSumExpr4::Alt3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSumExpr4::Alt3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSumExpr4::Alt3 { in_sum_expr, .. }, 2) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr4::Alt3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSumExpr4::Alt3 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupSumExpr4::Alt3 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupSumExpr4::Option4 {
+                GroupSumExpr4::Alt3 {
                     windowing_clause, ..
                 },
                 6,
             ) => Some(ParseTree::Opt179(windowing_clause)),
-            (GroupSumExpr4::Option4 { .. }, _) => None,
-            (GroupSumExpr4::Option5 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSumExpr4::Option5 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSumExpr4::Option5 { in_sum_expr, .. }, 2) => {
-                Some(ParseTree::InSumExpr(in_sum_expr))
-            }
-            (GroupSumExpr4::Option5 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSumExpr4::Option5 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupSumExpr4::Option5 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSumExpr4::Alt3 { .. }, _) => None,
+            (GroupSumExpr4::Alt4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSumExpr4::Alt4 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSumExpr4::Alt4 { in_sum_expr, .. }, 2) => Some(ParseTree::InSumExpr(in_sum_expr)),
+            (GroupSumExpr4::Alt4 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSumExpr4::Alt4 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupSumExpr4::Alt4 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupSumExpr4::Option5 {
+                GroupSumExpr4::Alt4 {
                     windowing_clause, ..
                 },
                 6,
             ) => Some(ParseTree::Opt179(windowing_clause)),
-            (GroupSumExpr4::Option5 { .. }, _) => None,
+            (GroupSumExpr4::Alt4 { .. }, _) => None,
             (GroupSumExpr4::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupSumExpr4::Option1 { .. } => 7usize,
-            GroupSumExpr4::Option2 { .. } => 7usize,
-            GroupSumExpr4::Option3 { .. } => 7usize,
-            GroupSumExpr4::Option4 { .. } => 7usize,
-            GroupSumExpr4::Option5 { .. } => 7usize,
+            GroupSumExpr4::Alt0 { .. } => 7usize,
+            GroupSumExpr4::Alt1 { .. } => 7usize,
+            GroupSumExpr4::Alt2 { .. } => 7usize,
+            GroupSumExpr4::Alt3 { .. } => 7usize,
+            GroupSumExpr4::Alt4 { .. } => 7usize,
             GroupSumExpr4::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupSumExpr4::Option1 { span, .. } => *span,
-            GroupSumExpr4::Option2 { span, .. } => *span,
-            GroupSumExpr4::Option3 { span, .. } => *span,
-            GroupSumExpr4::Option4 { span, .. } => *span,
-            GroupSumExpr4::Option5 { span, .. } => *span,
+            GroupSumExpr4::Alt0 { span, .. } => *span,
+            GroupSumExpr4::Alt1 { span, .. } => *span,
+            GroupSumExpr4::Alt2 { span, .. } => *span,
+            GroupSumExpr4::Alt3 { span, .. } => *span,
+            GroupSumExpr4::Alt4 { span, .. } => *span,
             GroupSumExpr4::Amb(alts) => alts[0].span(),
         }
     }
@@ -109887,38 +109642,38 @@ impl<'a> GroupRuntimeFunctionCall1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupRuntimeFunctionCall1::Option1 { expression, .. }, 0) => {
+            (GroupRuntimeFunctionCall1::Alt0 { expression, .. }, 0) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupRuntimeFunctionCall1::Option1 { .. }, _) => None,
-            (GroupRuntimeFunctionCall1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRuntimeFunctionCall1::Option2 { layout_1, .. }, 1) => {
+            (GroupRuntimeFunctionCall1::Alt0 { .. }, _) => None,
+            (GroupRuntimeFunctionCall1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRuntimeFunctionCall1::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupRuntimeFunctionCall1::Option2 { expression, .. }, 2) => {
+            (GroupRuntimeFunctionCall1::Alt1 { expression, .. }, 2) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupRuntimeFunctionCall1::Option2 { layout_3, .. }, 3) => {
+            (GroupRuntimeFunctionCall1::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupRuntimeFunctionCall1::Option2 { interval, .. }, 4) => {
+            (GroupRuntimeFunctionCall1::Alt1 { interval, .. }, 4) => {
                 Some(ParseTree::Interval(interval))
             }
-            (GroupRuntimeFunctionCall1::Option2 { .. }, _) => None,
+            (GroupRuntimeFunctionCall1::Alt1 { .. }, _) => None,
             (GroupRuntimeFunctionCall1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRuntimeFunctionCall1::Option1 { .. } => 1usize,
-            GroupRuntimeFunctionCall1::Option2 { .. } => 5usize,
+            GroupRuntimeFunctionCall1::Alt0 { .. } => 1usize,
+            GroupRuntimeFunctionCall1::Alt1 { .. } => 5usize,
             GroupRuntimeFunctionCall1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRuntimeFunctionCall1::Option1 { span, .. } => *span,
-            GroupRuntimeFunctionCall1::Option2 { span, .. } => *span,
+            GroupRuntimeFunctionCall1::Alt0 { span, .. } => *span,
+            GroupRuntimeFunctionCall1::Alt1 { span, .. } => *span,
             GroupRuntimeFunctionCall1::Amb(alts) => alts[0].span(),
         }
     }
@@ -109938,38 +109693,38 @@ impl<'a> GroupRuntimeFunctionCall2<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupRuntimeFunctionCall2::Option1 { expression, .. }, 0) => {
+            (GroupRuntimeFunctionCall2::Alt0 { expression, .. }, 0) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupRuntimeFunctionCall2::Option1 { .. }, _) => None,
-            (GroupRuntimeFunctionCall2::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRuntimeFunctionCall2::Option2 { layout_1, .. }, 1) => {
+            (GroupRuntimeFunctionCall2::Alt0 { .. }, _) => None,
+            (GroupRuntimeFunctionCall2::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRuntimeFunctionCall2::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupRuntimeFunctionCall2::Option2 { expression, .. }, 2) => {
+            (GroupRuntimeFunctionCall2::Alt1 { expression, .. }, 2) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupRuntimeFunctionCall2::Option2 { layout_3, .. }, 3) => {
+            (GroupRuntimeFunctionCall2::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupRuntimeFunctionCall2::Option2 { interval, .. }, 4) => {
+            (GroupRuntimeFunctionCall2::Alt1 { interval, .. }, 4) => {
                 Some(ParseTree::Interval(interval))
             }
-            (GroupRuntimeFunctionCall2::Option2 { .. }, _) => None,
+            (GroupRuntimeFunctionCall2::Alt1 { .. }, _) => None,
             (GroupRuntimeFunctionCall2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRuntimeFunctionCall2::Option1 { .. } => 1usize,
-            GroupRuntimeFunctionCall2::Option2 { .. } => 5usize,
+            GroupRuntimeFunctionCall2::Alt0 { .. } => 1usize,
+            GroupRuntimeFunctionCall2::Alt1 { .. } => 5usize,
             GroupRuntimeFunctionCall2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRuntimeFunctionCall2::Option1 { span, .. } => *span,
-            GroupRuntimeFunctionCall2::Option2 { span, .. } => *span,
+            GroupRuntimeFunctionCall2::Alt0 { span, .. } => *span,
+            GroupRuntimeFunctionCall2::Alt1 { span, .. } => *span,
             GroupRuntimeFunctionCall2::Amb(alts) => alts[0].span(),
         }
     }
@@ -109989,22 +109744,22 @@ impl<'a> GroupRuntimeFunctionCall3<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupRuntimeFunctionCall3::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRuntimeFunctionCall3::Option1 { layout_1, .. }, 1) => {
+            (GroupRuntimeFunctionCall3::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRuntimeFunctionCall3::Alt0 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupRuntimeFunctionCall3::Option1 { expression, .. }, 2) => {
+            (GroupRuntimeFunctionCall3::Alt0 { expression, .. }, 2) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupRuntimeFunctionCall3::Option1 { layout_3, .. }, 3) => {
+            (GroupRuntimeFunctionCall3::Alt0 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupRuntimeFunctionCall3::Option1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupRuntimeFunctionCall3::Option1 { layout_5, .. }, 5) => {
+            (GroupRuntimeFunctionCall3::Alt0 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupRuntimeFunctionCall3::Alt0 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
             (
-                GroupRuntimeFunctionCall3::Option1 {
+                GroupRuntimeFunctionCall3::Alt0 {
                     group_runtime_function_call1,
                     ..
                 },
@@ -110012,27 +109767,27 @@ impl<'a> GroupRuntimeFunctionCall3<'a> {
             ) => Some(ParseTree::GroupRuntimeFunctionCall1(
                 group_runtime_function_call1,
             )),
-            (GroupRuntimeFunctionCall3::Option1 { layout_7, .. }, 7) => {
+            (GroupRuntimeFunctionCall3::Alt0 { layout_7, .. }, 7) => {
                 Some(ParseTree::Layout(layout_7))
             }
-            (GroupRuntimeFunctionCall3::Option1 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
-            (GroupRuntimeFunctionCall3::Option1 { .. }, _) => None,
-            (GroupRuntimeFunctionCall3::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRuntimeFunctionCall3::Option2 { layout_1, .. }, 1) => {
+            (GroupRuntimeFunctionCall3::Alt0 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
+            (GroupRuntimeFunctionCall3::Alt0 { .. }, _) => None,
+            (GroupRuntimeFunctionCall3::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRuntimeFunctionCall3::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupRuntimeFunctionCall3::Option2 { expression, .. }, 2) => {
+            (GroupRuntimeFunctionCall3::Alt1 { expression, .. }, 2) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupRuntimeFunctionCall3::Option2 { layout_3, .. }, 3) => {
+            (GroupRuntimeFunctionCall3::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupRuntimeFunctionCall3::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupRuntimeFunctionCall3::Option2 { layout_5, .. }, 5) => {
+            (GroupRuntimeFunctionCall3::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupRuntimeFunctionCall3::Alt1 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
             (
-                GroupRuntimeFunctionCall3::Option2 {
+                GroupRuntimeFunctionCall3::Alt1 {
                     group_runtime_function_call2,
                     ..
                 },
@@ -110040,25 +109795,25 @@ impl<'a> GroupRuntimeFunctionCall3<'a> {
             ) => Some(ParseTree::GroupRuntimeFunctionCall2(
                 group_runtime_function_call2,
             )),
-            (GroupRuntimeFunctionCall3::Option2 { layout_7, .. }, 7) => {
+            (GroupRuntimeFunctionCall3::Alt1 { layout_7, .. }, 7) => {
                 Some(ParseTree::Layout(layout_7))
             }
-            (GroupRuntimeFunctionCall3::Option2 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
-            (GroupRuntimeFunctionCall3::Option2 { .. }, _) => None,
+            (GroupRuntimeFunctionCall3::Alt1 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
+            (GroupRuntimeFunctionCall3::Alt1 { .. }, _) => None,
             (GroupRuntimeFunctionCall3::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRuntimeFunctionCall3::Option1 { .. } => 9usize,
-            GroupRuntimeFunctionCall3::Option2 { .. } => 9usize,
+            GroupRuntimeFunctionCall3::Alt0 { .. } => 9usize,
+            GroupRuntimeFunctionCall3::Alt1 { .. } => 9usize,
             GroupRuntimeFunctionCall3::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRuntimeFunctionCall3::Option1 { span, .. } => *span,
-            GroupRuntimeFunctionCall3::Option2 { span, .. } => *span,
+            GroupRuntimeFunctionCall3::Alt0 { span, .. } => *span,
+            GroupRuntimeFunctionCall3::Alt1 { span, .. } => *span,
             GroupRuntimeFunctionCall3::Amb(alts) => alts[0].span(),
         }
     }
@@ -110078,88 +109833,84 @@ impl<'a> GroupRuntimeFunctionCall4<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupRuntimeFunctionCall4::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRuntimeFunctionCall4::Option1 { layout_1, .. }, 1) => {
+            (GroupRuntimeFunctionCall4::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRuntimeFunctionCall4::Alt0 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupRuntimeFunctionCall4::Option1 { expression_2, .. }, 2) => {
+            (GroupRuntimeFunctionCall4::Alt0 { expression_2, .. }, 2) => {
                 Some(ParseTree::Expression(expression_2))
             }
-            (GroupRuntimeFunctionCall4::Option1 { layout_3, .. }, 3) => {
+            (GroupRuntimeFunctionCall4::Alt0 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupRuntimeFunctionCall4::Option1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupRuntimeFunctionCall4::Option1 { layout_5, .. }, 5) => {
+            (GroupRuntimeFunctionCall4::Alt0 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupRuntimeFunctionCall4::Alt0 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
-            (GroupRuntimeFunctionCall4::Option1 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupRuntimeFunctionCall4::Option1 { layout_7, .. }, 7) => {
+            (GroupRuntimeFunctionCall4::Alt0 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupRuntimeFunctionCall4::Alt0 { layout_7, .. }, 7) => {
                 Some(ParseTree::Layout(layout_7))
             }
-            (GroupRuntimeFunctionCall4::Option1 { expression_8, .. }, 8) => {
+            (GroupRuntimeFunctionCall4::Alt0 { expression_8, .. }, 8) => {
                 Some(ParseTree::Expression(expression_8))
             }
-            (GroupRuntimeFunctionCall4::Option1 { layout_9, .. }, 9) => {
+            (GroupRuntimeFunctionCall4::Alt0 { layout_9, .. }, 9) => {
                 Some(ParseTree::Layout(layout_9))
             }
-            (GroupRuntimeFunctionCall4::Option1 { interval, .. }, 10) => {
+            (GroupRuntimeFunctionCall4::Alt0 { interval, .. }, 10) => {
                 Some(ParseTree::Interval(interval))
             }
-            (GroupRuntimeFunctionCall4::Option1 { layout_11, .. }, 11) => {
+            (GroupRuntimeFunctionCall4::Alt0 { layout_11, .. }, 11) => {
                 Some(ParseTree::Layout(layout_11))
             }
-            (GroupRuntimeFunctionCall4::Option1 { lit_12, .. }, 12) => {
-                Some(ParseTree::Token(*lit_12))
-            }
-            (GroupRuntimeFunctionCall4::Option1 { .. }, _) => None,
-            (GroupRuntimeFunctionCall4::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRuntimeFunctionCall4::Option2 { layout_1, .. }, 1) => {
+            (GroupRuntimeFunctionCall4::Alt0 { lit_12, .. }, 12) => Some(ParseTree::Token(*lit_12)),
+            (GroupRuntimeFunctionCall4::Alt0 { .. }, _) => None,
+            (GroupRuntimeFunctionCall4::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRuntimeFunctionCall4::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupRuntimeFunctionCall4::Option2 { expression_2, .. }, 2) => {
+            (GroupRuntimeFunctionCall4::Alt1 { expression_2, .. }, 2) => {
                 Some(ParseTree::Expression(expression_2))
             }
-            (GroupRuntimeFunctionCall4::Option2 { layout_3, .. }, 3) => {
+            (GroupRuntimeFunctionCall4::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupRuntimeFunctionCall4::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupRuntimeFunctionCall4::Option2 { layout_5, .. }, 5) => {
+            (GroupRuntimeFunctionCall4::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupRuntimeFunctionCall4::Alt1 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
-            (GroupRuntimeFunctionCall4::Option2 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupRuntimeFunctionCall4::Option2 { layout_7, .. }, 7) => {
+            (GroupRuntimeFunctionCall4::Alt1 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupRuntimeFunctionCall4::Alt1 { layout_7, .. }, 7) => {
                 Some(ParseTree::Layout(layout_7))
             }
-            (GroupRuntimeFunctionCall4::Option2 { expression_8, .. }, 8) => {
+            (GroupRuntimeFunctionCall4::Alt1 { expression_8, .. }, 8) => {
                 Some(ParseTree::Expression(expression_8))
             }
-            (GroupRuntimeFunctionCall4::Option2 { layout_9, .. }, 9) => {
+            (GroupRuntimeFunctionCall4::Alt1 { layout_9, .. }, 9) => {
                 Some(ParseTree::Layout(layout_9))
             }
-            (GroupRuntimeFunctionCall4::Option2 { interval, .. }, 10) => {
+            (GroupRuntimeFunctionCall4::Alt1 { interval, .. }, 10) => {
                 Some(ParseTree::Interval(interval))
             }
-            (GroupRuntimeFunctionCall4::Option2 { layout_11, .. }, 11) => {
+            (GroupRuntimeFunctionCall4::Alt1 { layout_11, .. }, 11) => {
                 Some(ParseTree::Layout(layout_11))
             }
-            (GroupRuntimeFunctionCall4::Option2 { lit_12, .. }, 12) => {
-                Some(ParseTree::Token(*lit_12))
-            }
-            (GroupRuntimeFunctionCall4::Option2 { .. }, _) => None,
+            (GroupRuntimeFunctionCall4::Alt1 { lit_12, .. }, 12) => Some(ParseTree::Token(*lit_12)),
+            (GroupRuntimeFunctionCall4::Alt1 { .. }, _) => None,
             (GroupRuntimeFunctionCall4::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRuntimeFunctionCall4::Option1 { .. } => 13usize,
-            GroupRuntimeFunctionCall4::Option2 { .. } => 13usize,
+            GroupRuntimeFunctionCall4::Alt0 { .. } => 13usize,
+            GroupRuntimeFunctionCall4::Alt1 { .. } => 13usize,
             GroupRuntimeFunctionCall4::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRuntimeFunctionCall4::Option1 { span, .. } => *span,
-            GroupRuntimeFunctionCall4::Option2 { span, .. } => *span,
+            GroupRuntimeFunctionCall4::Alt0 { span, .. } => *span,
+            GroupRuntimeFunctionCall4::Alt1 { span, .. } => *span,
             GroupRuntimeFunctionCall4::Amb(alts) => alts[0].span(),
         }
     }
@@ -110179,48 +109930,46 @@ impl<'a> GroupRuntimeFunctionCall5<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupRuntimeFunctionCall5::Option1 { now, .. }, 0) => Some(ParseTree::Token(*now)),
-            (GroupRuntimeFunctionCall5::Option1 { layout, .. }, 1) => {
-                Some(ParseTree::Layout(layout))
-            }
+            (GroupRuntimeFunctionCall5::Alt0 { now, .. }, 0) => Some(ParseTree::Token(*now)),
+            (GroupRuntimeFunctionCall5::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupRuntimeFunctionCall5::Option1 {
+                GroupRuntimeFunctionCall5::Alt0 {
                     time_function_parameters,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt192(time_function_parameters)),
-            (GroupRuntimeFunctionCall5::Option1 { .. }, _) => None,
-            (GroupRuntimeFunctionCall5::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRuntimeFunctionCall5::Option2 { layout_1, .. }, 1) => {
+            (GroupRuntimeFunctionCall5::Alt0 { .. }, _) => None,
+            (GroupRuntimeFunctionCall5::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRuntimeFunctionCall5::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
             (
-                GroupRuntimeFunctionCall5::Option2 {
+                GroupRuntimeFunctionCall5::Alt1 {
                     fractional_precision,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt191(fractional_precision)),
-            (GroupRuntimeFunctionCall5::Option2 { layout_3, .. }, 3) => {
+            (GroupRuntimeFunctionCall5::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupRuntimeFunctionCall5::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupRuntimeFunctionCall5::Option2 { .. }, _) => None,
+            (GroupRuntimeFunctionCall5::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupRuntimeFunctionCall5::Alt1 { .. }, _) => None,
             (GroupRuntimeFunctionCall5::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRuntimeFunctionCall5::Option1 { .. } => 3usize,
-            GroupRuntimeFunctionCall5::Option2 { .. } => 5usize,
+            GroupRuntimeFunctionCall5::Alt0 { .. } => 3usize,
+            GroupRuntimeFunctionCall5::Alt1 { .. } => 5usize,
             GroupRuntimeFunctionCall5::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRuntimeFunctionCall5::Option1 { span, .. } => *span,
-            GroupRuntimeFunctionCall5::Option2 { span, .. } => *span,
+            GroupRuntimeFunctionCall5::Alt0 { span, .. } => *span,
+            GroupRuntimeFunctionCall5::Alt1 { span, .. } => *span,
             GroupRuntimeFunctionCall5::Amb(alts) => alts[0].span(),
         }
     }
@@ -110240,72 +109989,72 @@ impl<'a> GroupRuntimeFunctionCall6<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupRuntimeFunctionCall6::Option1 { opt_282, .. }, 0) => {
+            (GroupRuntimeFunctionCall6::Alt0 { opt_282, .. }, 0) => {
                 Some(ParseTree::Opt282(opt_282))
             }
-            (GroupRuntimeFunctionCall6::Option1 { .. }, _) => None,
-            (GroupRuntimeFunctionCall6::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRuntimeFunctionCall6::Option2 { layout_1, .. }, 1) => {
+            (GroupRuntimeFunctionCall6::Alt0 { .. }, _) => None,
+            (GroupRuntimeFunctionCall6::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRuntimeFunctionCall6::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupRuntimeFunctionCall6::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupRuntimeFunctionCall6::Option2 { layout_3, .. }, 3) => {
+            (GroupRuntimeFunctionCall6::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupRuntimeFunctionCall6::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
             (
-                GroupRuntimeFunctionCall6::Option2 {
+                GroupRuntimeFunctionCall6::Alt1 {
                     ws_num_codepoints, ..
                 },
                 4,
             ) => Some(ParseTree::WsNumCodepoints(ws_num_codepoints)),
-            (GroupRuntimeFunctionCall6::Option2 { .. }, _) => None,
-            (GroupRuntimeFunctionCall6::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupRuntimeFunctionCall6::Option3 { layout_1, .. }, 1) => {
+            (GroupRuntimeFunctionCall6::Alt1 { .. }, _) => None,
+            (GroupRuntimeFunctionCall6::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupRuntimeFunctionCall6::Alt2 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupRuntimeFunctionCall6::Option3 { ulong_number_2, .. }, 2) => {
+            (GroupRuntimeFunctionCall6::Alt2 { ulong_number_2, .. }, 2) => {
                 Some(ParseTree::UlongNumber(ulong_number_2))
             }
-            (GroupRuntimeFunctionCall6::Option3 { layout_3, .. }, 3) => {
+            (GroupRuntimeFunctionCall6::Alt2 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupRuntimeFunctionCall6::Option3 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupRuntimeFunctionCall6::Option3 { layout_5, .. }, 5) => {
+            (GroupRuntimeFunctionCall6::Alt2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupRuntimeFunctionCall6::Alt2 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
-            (GroupRuntimeFunctionCall6::Option3 { ulong_number_6, .. }, 6) => {
+            (GroupRuntimeFunctionCall6::Alt2 { ulong_number_6, .. }, 6) => {
                 Some(ParseTree::UlongNumber(ulong_number_6))
             }
-            (GroupRuntimeFunctionCall6::Option3 { layout_7, .. }, 7) => {
+            (GroupRuntimeFunctionCall6::Alt2 { layout_7, .. }, 7) => {
                 Some(ParseTree::Layout(layout_7))
             }
-            (GroupRuntimeFunctionCall6::Option3 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
-            (GroupRuntimeFunctionCall6::Option3 { layout_9, .. }, 9) => {
+            (GroupRuntimeFunctionCall6::Alt2 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
+            (GroupRuntimeFunctionCall6::Alt2 { layout_9, .. }, 9) => {
                 Some(ParseTree::Layout(layout_9))
             }
             (
-                GroupRuntimeFunctionCall6::Option3 {
+                GroupRuntimeFunctionCall6::Alt2 {
                     ulong_number_10, ..
                 },
                 10,
             ) => Some(ParseTree::UlongNumber(ulong_number_10)),
-            (GroupRuntimeFunctionCall6::Option3 { .. }, _) => None,
+            (GroupRuntimeFunctionCall6::Alt2 { .. }, _) => None,
             (GroupRuntimeFunctionCall6::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupRuntimeFunctionCall6::Option1 { .. } => 1usize,
-            GroupRuntimeFunctionCall6::Option2 { .. } => 5usize,
-            GroupRuntimeFunctionCall6::Option3 { .. } => 11usize,
+            GroupRuntimeFunctionCall6::Alt0 { .. } => 1usize,
+            GroupRuntimeFunctionCall6::Alt1 { .. } => 5usize,
+            GroupRuntimeFunctionCall6::Alt2 { .. } => 11usize,
             GroupRuntimeFunctionCall6::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupRuntimeFunctionCall6::Option1 { span, .. } => *span,
-            GroupRuntimeFunctionCall6::Option2 { span, .. } => *span,
-            GroupRuntimeFunctionCall6::Option3 { span, .. } => *span,
+            GroupRuntimeFunctionCall6::Alt0 { span, .. } => *span,
+            GroupRuntimeFunctionCall6::Alt1 { span, .. } => *span,
+            GroupRuntimeFunctionCall6::Alt2 { span, .. } => *span,
             GroupRuntimeFunctionCall6::Amb(alts) => alts[0].span(),
         }
     }
@@ -110325,66 +110074,66 @@ impl<'a> GroupTrimFunction1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupTrimFunction1::Option1 { expression, .. }, 0) => {
+            (GroupTrimFunction1::Alt0 { expression, .. }, 0) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupTrimFunction1::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupTrimFunction1::Option1 { opt_283, .. }, 2) => Some(ParseTree::Opt283(opt_283)),
-            (GroupTrimFunction1::Option1 { .. }, _) => None,
-            (GroupTrimFunction1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupTrimFunction1::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupTrimFunction1::Option2 { expression_2, .. }, 2) => {
+            (GroupTrimFunction1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupTrimFunction1::Alt0 { opt_283, .. }, 2) => Some(ParseTree::Opt283(opt_283)),
+            (GroupTrimFunction1::Alt0 { .. }, _) => None,
+            (GroupTrimFunction1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupTrimFunction1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupTrimFunction1::Alt1 { expression_2, .. }, 2) => {
                 Some(ParseTree::Opt201(expression_2))
             }
-            (GroupTrimFunction1::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupTrimFunction1::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupTrimFunction1::Option2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupTrimFunction1::Option2 { expression_6, .. }, 6) => {
+            (GroupTrimFunction1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupTrimFunction1::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupTrimFunction1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupTrimFunction1::Alt1 { expression_6, .. }, 6) => {
                 Some(ParseTree::Expression(expression_6))
             }
-            (GroupTrimFunction1::Option2 { .. }, _) => None,
-            (GroupTrimFunction1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupTrimFunction1::Option3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupTrimFunction1::Option3 { expression_2, .. }, 2) => {
+            (GroupTrimFunction1::Alt1 { .. }, _) => None,
+            (GroupTrimFunction1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupTrimFunction1::Alt2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupTrimFunction1::Alt2 { expression_2, .. }, 2) => {
                 Some(ParseTree::Opt201(expression_2))
             }
-            (GroupTrimFunction1::Option3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupTrimFunction1::Option3 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupTrimFunction1::Option3 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupTrimFunction1::Option3 { expression_6, .. }, 6) => {
+            (GroupTrimFunction1::Alt2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupTrimFunction1::Alt2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupTrimFunction1::Alt2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupTrimFunction1::Alt2 { expression_6, .. }, 6) => {
                 Some(ParseTree::Expression(expression_6))
             }
-            (GroupTrimFunction1::Option3 { .. }, _) => None,
-            (GroupTrimFunction1::Option4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupTrimFunction1::Option4 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupTrimFunction1::Option4 { expression_2, .. }, 2) => {
+            (GroupTrimFunction1::Alt2 { .. }, _) => None,
+            (GroupTrimFunction1::Alt3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupTrimFunction1::Alt3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupTrimFunction1::Alt3 { expression_2, .. }, 2) => {
                 Some(ParseTree::Opt201(expression_2))
             }
-            (GroupTrimFunction1::Option4 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupTrimFunction1::Option4 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupTrimFunction1::Option4 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupTrimFunction1::Option4 { expression_6, .. }, 6) => {
+            (GroupTrimFunction1::Alt3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupTrimFunction1::Alt3 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupTrimFunction1::Alt3 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupTrimFunction1::Alt3 { expression_6, .. }, 6) => {
                 Some(ParseTree::Expression(expression_6))
             }
-            (GroupTrimFunction1::Option4 { .. }, _) => None,
+            (GroupTrimFunction1::Alt3 { .. }, _) => None,
             (GroupTrimFunction1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupTrimFunction1::Option1 { .. } => 3usize,
-            GroupTrimFunction1::Option2 { .. } => 7usize,
-            GroupTrimFunction1::Option3 { .. } => 7usize,
-            GroupTrimFunction1::Option4 { .. } => 7usize,
+            GroupTrimFunction1::Alt0 { .. } => 3usize,
+            GroupTrimFunction1::Alt1 { .. } => 7usize,
+            GroupTrimFunction1::Alt2 { .. } => 7usize,
+            GroupTrimFunction1::Alt3 { .. } => 7usize,
             GroupTrimFunction1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupTrimFunction1::Option1 { span, .. } => *span,
-            GroupTrimFunction1::Option2 { span, .. } => *span,
-            GroupTrimFunction1::Option3 { span, .. } => *span,
-            GroupTrimFunction1::Option4 { span, .. } => *span,
+            GroupTrimFunction1::Alt0 { span, .. } => *span,
+            GroupTrimFunction1::Alt1 { span, .. } => *span,
+            GroupTrimFunction1::Alt2 { span, .. } => *span,
+            GroupTrimFunction1::Alt3 { span, .. } => *span,
             GroupTrimFunction1::Amb(alts) => alts[0].span(),
         }
     }
@@ -110404,48 +110153,44 @@ impl<'a> GroupSubstringFunction1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupSubstringFunction1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSubstringFunction1::Option1 { layout_1, .. }, 1) => {
+            (GroupSubstringFunction1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSubstringFunction1::Alt0 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupSubstringFunction1::Option1 { expression, .. }, 2) => {
+            (GroupSubstringFunction1::Alt0 { expression, .. }, 2) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupSubstringFunction1::Option1 { layout_3, .. }, 3) => {
+            (GroupSubstringFunction1::Alt0 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupSubstringFunction1::Option1 { opt_190, .. }, 4) => {
-                Some(ParseTree::Opt190(opt_190))
-            }
-            (GroupSubstringFunction1::Option1 { .. }, _) => None,
-            (GroupSubstringFunction1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSubstringFunction1::Option2 { layout_1, .. }, 1) => {
+            (GroupSubstringFunction1::Alt0 { opt_190, .. }, 4) => Some(ParseTree::Opt190(opt_190)),
+            (GroupSubstringFunction1::Alt0 { .. }, _) => None,
+            (GroupSubstringFunction1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSubstringFunction1::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupSubstringFunction1::Option2 { expression, .. }, 2) => {
+            (GroupSubstringFunction1::Alt1 { expression, .. }, 2) => {
                 Some(ParseTree::Expression(expression))
             }
-            (GroupSubstringFunction1::Option2 { layout_3, .. }, 3) => {
+            (GroupSubstringFunction1::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupSubstringFunction1::Option2 { opt_284, .. }, 4) => {
-                Some(ParseTree::Opt284(opt_284))
-            }
-            (GroupSubstringFunction1::Option2 { .. }, _) => None,
+            (GroupSubstringFunction1::Alt1 { opt_284, .. }, 4) => Some(ParseTree::Opt284(opt_284)),
+            (GroupSubstringFunction1::Alt1 { .. }, _) => None,
             (GroupSubstringFunction1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupSubstringFunction1::Option1 { .. } => 5usize,
-            GroupSubstringFunction1::Option2 { .. } => 5usize,
+            GroupSubstringFunction1::Alt0 { .. } => 5usize,
+            GroupSubstringFunction1::Alt1 { .. } => 5usize,
             GroupSubstringFunction1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupSubstringFunction1::Option1 { span, .. } => *span,
-            GroupSubstringFunction1::Option2 { span, .. } => *span,
+            GroupSubstringFunction1::Alt0 { span, .. } => *span,
+            GroupSubstringFunction1::Alt1 { span, .. } => *span,
             GroupSubstringFunction1::Amb(alts) => alts[0].span(),
         }
     }
@@ -110465,34 +110210,34 @@ impl<'a> GroupIfBody1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupIfBody1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIfBody1::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupIfBody1::Option1 { if_body, .. }, 2) => Some(ParseTree::IfBody(if_body)),
-            (GroupIfBody1::Option1 { .. }, _) => None,
-            (GroupIfBody1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupIfBody1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupIfBody1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIfBody1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupIfBody1::Alt0 { if_body, .. }, 2) => Some(ParseTree::IfBody(if_body)),
+            (GroupIfBody1::Alt0 { .. }, _) => None,
+            (GroupIfBody1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupIfBody1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupIfBody1::Option2 {
+                GroupIfBody1::Alt1 {
                     compound_statement_list,
                     ..
                 },
                 2,
             ) => Some(ParseTree::CompoundStatementList(compound_statement_list)),
-            (GroupIfBody1::Option2 { .. }, _) => None,
+            (GroupIfBody1::Alt1 { .. }, _) => None,
             (GroupIfBody1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupIfBody1::Option1 { .. } => 3usize,
-            GroupIfBody1::Option2 { .. } => 3usize,
+            GroupIfBody1::Alt0 { .. } => 3usize,
+            GroupIfBody1::Alt1 { .. } => 3usize,
             GroupIfBody1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupIfBody1::Option1 { span, .. } => *span,
-            GroupIfBody1::Option2 { span, .. } => *span,
+            GroupIfBody1::Alt0 { span, .. } => *span,
+            GroupIfBody1::Alt1 { span, .. } => *span,
             GroupIfBody1::Amb(alts) => alts[0].span(),
         }
     }
@@ -110513,7 +110258,7 @@ impl<'a> GroupGetDiagnosticsStatement1<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupGetDiagnosticsStatement1::Option1 {
+                GroupGetDiagnosticsStatement1::Alt0 {
                     statement_information_item,
                     ..
                 },
@@ -110521,31 +110266,31 @@ impl<'a> GroupGetDiagnosticsStatement1<'a> {
             ) => Some(ParseTree::StatementInformationItem(
                 statement_information_item,
             )),
-            (GroupGetDiagnosticsStatement1::Option1 { layout, .. }, 1) => {
+            (GroupGetDiagnosticsStatement1::Alt0 { layout, .. }, 1) => {
                 Some(ParseTree::Layout(layout))
             }
-            (GroupGetDiagnosticsStatement1::Option1 { star_100, .. }, 2) => {
+            (GroupGetDiagnosticsStatement1::Alt0 { star_100, .. }, 2) => {
                 Some(ParseTree::Star100(star_100))
             }
-            (GroupGetDiagnosticsStatement1::Option1 { .. }, _) => None,
-            (GroupGetDiagnosticsStatement1::Option2 { lit_0, .. }, 0) => {
+            (GroupGetDiagnosticsStatement1::Alt0 { .. }, _) => None,
+            (GroupGetDiagnosticsStatement1::Alt1 { lit_0, .. }, 0) => {
                 Some(ParseTree::Token(*lit_0))
             }
-            (GroupGetDiagnosticsStatement1::Option2 { layout_1, .. }, 1) => {
+            (GroupGetDiagnosticsStatement1::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
             (
-                GroupGetDiagnosticsStatement1::Option2 {
+                GroupGetDiagnosticsStatement1::Alt1 {
                     signal_allowed_expr,
                     ..
                 },
                 2,
             ) => Some(ParseTree::SignalAllowedExpr(signal_allowed_expr)),
-            (GroupGetDiagnosticsStatement1::Option2 { layout_3, .. }, 3) => {
+            (GroupGetDiagnosticsStatement1::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
             (
-                GroupGetDiagnosticsStatement1::Option2 {
+                GroupGetDiagnosticsStatement1::Alt1 {
                     condition_information_item,
                     ..
                 },
@@ -110553,27 +110298,27 @@ impl<'a> GroupGetDiagnosticsStatement1<'a> {
             ) => Some(ParseTree::ConditionInformationItem(
                 condition_information_item,
             )),
-            (GroupGetDiagnosticsStatement1::Option2 { layout_5, .. }, 5) => {
+            (GroupGetDiagnosticsStatement1::Alt1 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
-            (GroupGetDiagnosticsStatement1::Option2 { star_101, .. }, 6) => {
+            (GroupGetDiagnosticsStatement1::Alt1 { star_101, .. }, 6) => {
                 Some(ParseTree::Star101(star_101))
             }
-            (GroupGetDiagnosticsStatement1::Option2 { .. }, _) => None,
+            (GroupGetDiagnosticsStatement1::Alt1 { .. }, _) => None,
             (GroupGetDiagnosticsStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupGetDiagnosticsStatement1::Option1 { .. } => 3usize,
-            GroupGetDiagnosticsStatement1::Option2 { .. } => 7usize,
+            GroupGetDiagnosticsStatement1::Alt0 { .. } => 3usize,
+            GroupGetDiagnosticsStatement1::Alt1 { .. } => 7usize,
             GroupGetDiagnosticsStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupGetDiagnosticsStatement1::Option1 { span, .. } => *span,
-            GroupGetDiagnosticsStatement1::Option2 { span, .. } => *span,
+            GroupGetDiagnosticsStatement1::Alt0 { span, .. } => *span,
+            GroupGetDiagnosticsStatement1::Alt1 { span, .. } => *span,
             GroupGetDiagnosticsStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -110593,34 +110338,30 @@ impl<'a> GroupTableConstraintDef1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupTableConstraintDef1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupTableConstraintDef1::Option1 { layout, .. }, 1) => {
-                Some(ParseTree::Layout(layout))
-            }
-            (GroupTableConstraintDef1::Option1 { key, .. }, 2) => Some(ParseTree::Token(*key)),
-            (GroupTableConstraintDef1::Option1 { .. }, _) => None,
-            (GroupTableConstraintDef1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupTableConstraintDef1::Option2 { layout, .. }, 1) => {
-                Some(ParseTree::Layout(layout))
-            }
-            (GroupTableConstraintDef1::Option2 { key_or_index, .. }, 2) => {
+            (GroupTableConstraintDef1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupTableConstraintDef1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupTableConstraintDef1::Alt0 { key, .. }, 2) => Some(ParseTree::Token(*key)),
+            (GroupTableConstraintDef1::Alt0 { .. }, _) => None,
+            (GroupTableConstraintDef1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupTableConstraintDef1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupTableConstraintDef1::Alt1 { key_or_index, .. }, 2) => {
                 Some(ParseTree::Opt217(key_or_index))
             }
-            (GroupTableConstraintDef1::Option2 { .. }, _) => None,
+            (GroupTableConstraintDef1::Alt1 { .. }, _) => None,
             (GroupTableConstraintDef1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupTableConstraintDef1::Option1 { .. } => 3usize,
-            GroupTableConstraintDef1::Option2 { .. } => 3usize,
+            GroupTableConstraintDef1::Alt0 { .. } => 3usize,
+            GroupTableConstraintDef1::Alt1 { .. } => 3usize,
             GroupTableConstraintDef1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupTableConstraintDef1::Option1 { span, .. } => *span,
-            GroupTableConstraintDef1::Option2 { span, .. } => *span,
+            GroupTableConstraintDef1::Alt0 { span, .. } => *span,
+            GroupTableConstraintDef1::Alt1 { span, .. } => *span,
             GroupTableConstraintDef1::Amb(alts) => alts[0].span(),
         }
     }
@@ -110641,7 +110382,7 @@ impl<'a> GroupTableConstraintDef2<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupTableConstraintDef2::Option1 {
+                GroupTableConstraintDef2::Alt0 {
                     group_table_constraint_def1,
                     ..
                 },
@@ -110649,90 +110390,88 @@ impl<'a> GroupTableConstraintDef2<'a> {
             ) => Some(ParseTree::GroupTableConstraintDef1(
                 group_table_constraint_def1,
             )),
-            (GroupTableConstraintDef2::Option1 { layout_1, .. }, 1) => {
+            (GroupTableConstraintDef2::Alt0 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
             (
-                GroupTableConstraintDef2::Option1 {
+                GroupTableConstraintDef2::Alt0 {
                     index_name_and_type,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt216(index_name_and_type)),
-            (GroupTableConstraintDef2::Option1 { layout_3, .. }, 3) => {
+            (GroupTableConstraintDef2::Alt0 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
             (
-                GroupTableConstraintDef2::Option1 {
+                GroupTableConstraintDef2::Alt0 {
                     key_list_with_expression,
                     ..
                 },
                 4,
             ) => Some(ParseTree::KeyListWithExpression(key_list_with_expression)),
-            (GroupTableConstraintDef2::Option1 { layout_5, .. }, 5) => {
+            (GroupTableConstraintDef2::Alt0 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
-            (GroupTableConstraintDef2::Option1 { index_options, .. }, 6) => {
+            (GroupTableConstraintDef2::Alt0 { index_options, .. }, 6) => {
                 Some(ParseTree::Star72(index_options))
             }
-            (GroupTableConstraintDef2::Option1 { .. }, _) => None,
-            (GroupTableConstraintDef2::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupTableConstraintDef2::Option2 { layout_1, .. }, 1) => {
+            (GroupTableConstraintDef2::Alt0 { .. }, _) => None,
+            (GroupTableConstraintDef2::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupTableConstraintDef2::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupTableConstraintDef2::Option2 { key, .. }, 2) => Some(ParseTree::Token(*key)),
-            (GroupTableConstraintDef2::Option2 { layout_3, .. }, 3) => {
+            (GroupTableConstraintDef2::Alt1 { key, .. }, 2) => Some(ParseTree::Token(*key)),
+            (GroupTableConstraintDef2::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupTableConstraintDef2::Option2 { index_name, .. }, 4) => {
+            (GroupTableConstraintDef2::Alt1 { index_name, .. }, 4) => {
                 Some(ParseTree::Opt50(index_name))
             }
-            (GroupTableConstraintDef2::Option2 { layout_5, .. }, 5) => {
+            (GroupTableConstraintDef2::Alt1 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
-            (GroupTableConstraintDef2::Option2 { key_list, .. }, 6) => {
+            (GroupTableConstraintDef2::Alt1 { key_list, .. }, 6) => {
                 Some(ParseTree::KeyList(key_list))
             }
-            (GroupTableConstraintDef2::Option2 { layout_7, .. }, 7) => {
+            (GroupTableConstraintDef2::Alt1 { layout_7, .. }, 7) => {
                 Some(ParseTree::Layout(layout_7))
             }
-            (GroupTableConstraintDef2::Option2 { references, .. }, 8) => {
+            (GroupTableConstraintDef2::Alt1 { references, .. }, 8) => {
                 Some(ParseTree::References(references))
             }
-            (GroupTableConstraintDef2::Option2 { .. }, _) => None,
+            (GroupTableConstraintDef2::Alt1 { .. }, _) => None,
             (
-                GroupTableConstraintDef2::Option3 {
+                GroupTableConstraintDef2::Alt2 {
                     check_constraint, ..
                 },
                 0,
             ) => Some(ParseTree::CheckConstraint(check_constraint)),
-            (GroupTableConstraintDef2::Option3 { layout, .. }, 1) => {
-                Some(ParseTree::Layout(layout))
-            }
+            (GroupTableConstraintDef2::Alt2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupTableConstraintDef2::Option3 {
+                GroupTableConstraintDef2::Alt2 {
                     constraint_enforcement,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt285(constraint_enforcement)),
-            (GroupTableConstraintDef2::Option3 { .. }, _) => None,
+            (GroupTableConstraintDef2::Alt2 { .. }, _) => None,
             (GroupTableConstraintDef2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupTableConstraintDef2::Option1 { .. } => 7usize,
-            GroupTableConstraintDef2::Option2 { .. } => 9usize,
-            GroupTableConstraintDef2::Option3 { .. } => 3usize,
+            GroupTableConstraintDef2::Alt0 { .. } => 7usize,
+            GroupTableConstraintDef2::Alt1 { .. } => 9usize,
+            GroupTableConstraintDef2::Alt2 { .. } => 3usize,
             GroupTableConstraintDef2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupTableConstraintDef2::Option1 { span, .. } => *span,
-            GroupTableConstraintDef2::Option2 { span, .. } => *span,
-            GroupTableConstraintDef2::Option3 { span, .. } => *span,
+            GroupTableConstraintDef2::Alt0 { span, .. } => *span,
+            GroupTableConstraintDef2::Alt1 { span, .. } => *span,
+            GroupTableConstraintDef2::Alt2 { span, .. } => *span,
             GroupTableConstraintDef2::Amb(alts) => alts[0].span(),
         }
     }
@@ -110753,59 +110492,49 @@ impl<'a> GroupFieldDefinition1<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupFieldDefinition1::Option1 {
+                GroupFieldDefinition1::Alt0 {
                     column_attributes, ..
                 },
                 0,
             ) => Some(ParseTree::Star102(column_attributes)),
-            (GroupFieldDefinition1::Option1 { .. }, _) => None,
-            (GroupFieldDefinition1::Option2 { collate, .. }, 0) => Some(ParseTree::Opt25(collate)),
-            (GroupFieldDefinition1::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupFieldDefinition1::Option2 { opt_286, .. }, 2) => Some(ParseTree::Opt286(opt_286)),
-            (GroupFieldDefinition1::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupFieldDefinition1::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupFieldDefinition1::Option2 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
+            (GroupFieldDefinition1::Alt0 { .. }, _) => None,
+            (GroupFieldDefinition1::Alt1 { collate, .. }, 0) => Some(ParseTree::Opt25(collate)),
+            (GroupFieldDefinition1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupFieldDefinition1::Alt1 { opt_286, .. }, 2) => Some(ParseTree::Opt286(opt_286)),
+            (GroupFieldDefinition1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupFieldDefinition1::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupFieldDefinition1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupFieldDefinition1::Option2 {
+                GroupFieldDefinition1::Alt1 {
                     expr_with_parentheses,
                     ..
                 },
                 6,
             ) => Some(ParseTree::ExprWithParentheses(expr_with_parentheses)),
-            (GroupFieldDefinition1::Option2 { layout_7, .. }, 7) => {
-                Some(ParseTree::Layout(layout_7))
-            }
-            (GroupFieldDefinition1::Option2 { opt_287, .. }, 8) => Some(ParseTree::Opt287(opt_287)),
-            (GroupFieldDefinition1::Option2 { layout_9, .. }, 9) => {
-                Some(ParseTree::Layout(layout_9))
-            }
+            (GroupFieldDefinition1::Alt1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupFieldDefinition1::Alt1 { opt_287, .. }, 8) => Some(ParseTree::Opt287(opt_287)),
+            (GroupFieldDefinition1::Alt1 { layout_9, .. }, 9) => Some(ParseTree::Layout(layout_9)),
             (
-                GroupFieldDefinition1::Option2 {
+                GroupFieldDefinition1::Alt1 {
                     column_attributes, ..
                 },
                 10,
             ) => Some(ParseTree::Star102(column_attributes)),
-            (GroupFieldDefinition1::Option2 { .. }, _) => None,
+            (GroupFieldDefinition1::Alt1 { .. }, _) => None,
             (GroupFieldDefinition1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupFieldDefinition1::Option1 { .. } => 1usize,
-            GroupFieldDefinition1::Option2 { .. } => 11usize,
+            GroupFieldDefinition1::Alt0 { .. } => 1usize,
+            GroupFieldDefinition1::Alt1 { .. } => 11usize,
             GroupFieldDefinition1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupFieldDefinition1::Option1 { span, .. } => *span,
-            GroupFieldDefinition1::Option2 { span, .. } => *span,
+            GroupFieldDefinition1::Alt0 { span, .. } => *span,
+            GroupFieldDefinition1::Alt1 { span, .. } => *span,
             GroupFieldDefinition1::Amb(alts) => alts[0].span(),
         }
     }
@@ -110825,64 +110554,50 @@ impl<'a> GroupColumnAttribute1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupColumnAttribute1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupColumnAttribute1::Option1 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupColumnAttribute1::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupColumnAttribute1::Option1 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupColumnAttribute1::Option1 { now, .. }, 4) => Some(ParseTree::Token(*now)),
-            (GroupColumnAttribute1::Option1 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
+            (GroupColumnAttribute1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupColumnAttribute1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupColumnAttribute1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupColumnAttribute1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupColumnAttribute1::Alt0 { now, .. }, 4) => Some(ParseTree::Token(*now)),
+            (GroupColumnAttribute1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupColumnAttribute1::Option1 {
+                GroupColumnAttribute1::Alt0 {
                     time_function_parameters,
                     ..
                 },
                 6,
             ) => Some(ParseTree::Opt192(time_function_parameters)),
-            (GroupColumnAttribute1::Option1 { .. }, _) => None,
-            (GroupColumnAttribute1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupColumnAttribute1::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupColumnAttribute1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupColumnAttribute1::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupColumnAttribute1::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupColumnAttribute1::Option2 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
+            (GroupColumnAttribute1::Alt0 { .. }, _) => None,
+            (GroupColumnAttribute1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupColumnAttribute1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupColumnAttribute1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupColumnAttribute1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupColumnAttribute1::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupColumnAttribute1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
             (
-                GroupColumnAttribute1::Option2 {
+                GroupColumnAttribute1::Alt1 {
                     fractional_precision,
                     ..
                 },
                 6,
             ) => Some(ParseTree::Opt191(fractional_precision)),
-            (GroupColumnAttribute1::Option2 { layout_7, .. }, 7) => {
-                Some(ParseTree::Layout(layout_7))
-            }
-            (GroupColumnAttribute1::Option2 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
-            (GroupColumnAttribute1::Option2 { .. }, _) => None,
+            (GroupColumnAttribute1::Alt1 { layout_7, .. }, 7) => Some(ParseTree::Layout(layout_7)),
+            (GroupColumnAttribute1::Alt1 { lit_8, .. }, 8) => Some(ParseTree::Token(*lit_8)),
+            (GroupColumnAttribute1::Alt1 { .. }, _) => None,
             (GroupColumnAttribute1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupColumnAttribute1::Option1 { .. } => 7usize,
-            GroupColumnAttribute1::Option2 { .. } => 9usize,
+            GroupColumnAttribute1::Alt0 { .. } => 7usize,
+            GroupColumnAttribute1::Alt1 { .. } => 9usize,
             GroupColumnAttribute1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupColumnAttribute1::Option1 { span, .. } => *span,
-            GroupColumnAttribute1::Option2 { span, .. } => *span,
+            GroupColumnAttribute1::Alt0 { span, .. } => *span,
+            GroupColumnAttribute1::Alt1 { span, .. } => *span,
             GroupColumnAttribute1::Amb(alts) => alts[0].span(),
         }
     }
@@ -110902,10 +110617,10 @@ impl<'a> GroupNow1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupNow1::Option1 { now, .. }, 0) => Some(ParseTree::Token(*now)),
-            (GroupNow1::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupNow1::Alt0 { now, .. }, 0) => Some(ParseTree::Token(*now)),
+            (GroupNow1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupNow1::Option1 {
+                GroupNow1::Alt0 {
                     function_datetime_precision,
                     ..
                 },
@@ -110913,38 +110628,38 @@ impl<'a> GroupNow1<'a> {
             ) => Some(ParseTree::FunctionDatetimePrecision(
                 function_datetime_precision,
             )),
-            (GroupNow1::Option1 { .. }, _) => None,
-            (GroupNow1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupNow1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupNow1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupNow1::Option2 { .. }, _) => None,
-            (GroupNow1::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupNow1::Option3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupNow1::Alt0 { .. }, _) => None,
+            (GroupNow1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupNow1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupNow1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupNow1::Alt1 { .. }, _) => None,
+            (GroupNow1::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupNow1::Alt2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupNow1::Option3 {
+                GroupNow1::Alt2 {
                     integer_literal, ..
                 },
                 2,
             ) => Some(ParseTree::Token(*integer_literal)),
-            (GroupNow1::Option3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupNow1::Option3 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupNow1::Option3 { .. }, _) => None,
+            (GroupNow1::Alt2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupNow1::Alt2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupNow1::Alt2 { .. }, _) => None,
             (GroupNow1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupNow1::Option1 { .. } => 3usize,
-            GroupNow1::Option2 { .. } => 3usize,
-            GroupNow1::Option3 { .. } => 5usize,
+            GroupNow1::Alt0 { .. } => 3usize,
+            GroupNow1::Alt1 { .. } => 3usize,
+            GroupNow1::Alt2 { .. } => 5usize,
             GroupNow1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupNow1::Option1 { span, .. } => *span,
-            GroupNow1::Option2 { span, .. } => *span,
-            GroupNow1::Option3 { span, .. } => *span,
+            GroupNow1::Alt0 { span, .. } => *span,
+            GroupNow1::Alt1 { span, .. } => *span,
+            GroupNow1::Alt2 { span, .. } => *span,
             GroupNow1::Amb(alts) => alts[0].span(),
         }
     }
@@ -110964,40 +110679,40 @@ impl<'a> GroupReferences1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupReferences1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupReferences1::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupReferences1::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupReferences1::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupReferences1::Option1 { delete_option, .. }, 4) => {
+            (GroupReferences1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupReferences1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupReferences1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupReferences1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupReferences1::Alt0 { delete_option, .. }, 4) => {
                 Some(ParseTree::DeleteOption(delete_option))
             }
-            (GroupReferences1::Option1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupReferences1::Option1 { opt_288, .. }, 6) => Some(ParseTree::Opt288(opt_288)),
-            (GroupReferences1::Option1 { .. }, _) => None,
-            (GroupReferences1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupReferences1::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupReferences1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupReferences1::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupReferences1::Option2 { delete_option, .. }, 4) => {
+            (GroupReferences1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupReferences1::Alt0 { opt_288, .. }, 6) => Some(ParseTree::Opt288(opt_288)),
+            (GroupReferences1::Alt0 { .. }, _) => None,
+            (GroupReferences1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupReferences1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupReferences1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupReferences1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupReferences1::Alt1 { delete_option, .. }, 4) => {
                 Some(ParseTree::DeleteOption(delete_option))
             }
-            (GroupReferences1::Option2 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupReferences1::Option2 { opt_289, .. }, 6) => Some(ParseTree::Opt289(opt_289)),
-            (GroupReferences1::Option2 { .. }, _) => None,
+            (GroupReferences1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupReferences1::Alt1 { opt_289, .. }, 6) => Some(ParseTree::Opt289(opt_289)),
+            (GroupReferences1::Alt1 { .. }, _) => None,
             (GroupReferences1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupReferences1::Option1 { .. } => 7usize,
-            GroupReferences1::Option2 { .. } => 7usize,
+            GroupReferences1::Alt0 { .. } => 7usize,
+            GroupReferences1::Alt1 { .. } => 7usize,
             GroupReferences1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupReferences1::Option1 { span, .. } => *span,
-            GroupReferences1::Option2 { span, .. } => *span,
+            GroupReferences1::Alt0 { span, .. } => *span,
+            GroupReferences1::Alt1 { span, .. } => *span,
             GroupReferences1::Amb(alts) => alts[0].span(),
         }
     }
@@ -111017,26 +110732,26 @@ impl<'a> GroupDataType1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupDataType1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupDataType1::Option1 { .. }, _) => None,
-            (GroupDataType1::Option2 { double, .. }, 0) => Some(ParseTree::Token(*double)),
-            (GroupDataType1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupDataType1::Option2 { opt_229, .. }, 2) => Some(ParseTree::Opt229(opt_229)),
-            (GroupDataType1::Option2 { .. }, _) => None,
+            (GroupDataType1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupDataType1::Alt0 { .. }, _) => None,
+            (GroupDataType1::Alt1 { double, .. }, 0) => Some(ParseTree::Token(*double)),
+            (GroupDataType1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupDataType1::Alt1 { opt_229, .. }, 2) => Some(ParseTree::Opt229(opt_229)),
+            (GroupDataType1::Alt1 { .. }, _) => None,
             (GroupDataType1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupDataType1::Option1 { .. } => 1usize,
-            GroupDataType1::Option2 { .. } => 3usize,
+            GroupDataType1::Alt0 { .. } => 1usize,
+            GroupDataType1::Alt1 { .. } => 3usize,
             GroupDataType1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupDataType1::Option1 { span, .. } => *span,
-            GroupDataType1::Option2 { span, .. } => *span,
+            GroupDataType1::Alt0 { span, .. } => *span,
+            GroupDataType1::Alt1 { span, .. } => *span,
             GroupDataType1::Amb(alts) => alts[0].span(),
         }
     }
@@ -111056,26 +110771,26 @@ impl<'a> GroupDataType2<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupDataType2::Option1 { char, .. }, 0) => Some(ParseTree::Token(*char)),
-            (GroupDataType2::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupDataType2::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupDataType2::Option1 { .. }, _) => None,
-            (GroupDataType2::Option2 { varchar, .. }, 0) => Some(ParseTree::Token(*varchar)),
-            (GroupDataType2::Option2 { .. }, _) => None,
+            (GroupDataType2::Alt0 { char, .. }, 0) => Some(ParseTree::Token(*char)),
+            (GroupDataType2::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupDataType2::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupDataType2::Alt0 { .. }, _) => None,
+            (GroupDataType2::Alt1 { varchar, .. }, 0) => Some(ParseTree::Token(*varchar)),
+            (GroupDataType2::Alt1 { .. }, _) => None,
             (GroupDataType2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupDataType2::Option1 { .. } => 3usize,
-            GroupDataType2::Option2 { .. } => 1usize,
+            GroupDataType2::Alt0 { .. } => 3usize,
+            GroupDataType2::Alt1 { .. } => 1usize,
             GroupDataType2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupDataType2::Option1 { span, .. } => *span,
-            GroupDataType2::Option2 { span, .. } => *span,
+            GroupDataType2::Alt0 { span, .. } => *span,
+            GroupDataType2::Alt1 { span, .. } => *span,
             GroupDataType2::Amb(alts) => alts[0].span(),
         }
     }
@@ -111095,46 +110810,46 @@ impl<'a> GroupDataType3<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupDataType3::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupDataType3::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupDataType3::Option1 { varchar, .. }, 2) => Some(ParseTree::Token(*varchar)),
-            (GroupDataType3::Option1 { .. }, _) => None,
-            (GroupDataType3::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupDataType3::Option2 { .. }, _) => None,
-            (GroupDataType3::Option3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupDataType3::Option3 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupDataType3::Option3 { varchar, .. }, 2) => Some(ParseTree::Token(*varchar)),
-            (GroupDataType3::Option3 { .. }, _) => None,
-            (GroupDataType3::Option4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupDataType3::Option4 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupDataType3::Option4 { char, .. }, 2) => Some(ParseTree::Token(*char)),
-            (GroupDataType3::Option4 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupDataType3::Option4 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupDataType3::Option4 { .. }, _) => None,
-            (GroupDataType3::Option5 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupDataType3::Option5 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupDataType3::Option5 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupDataType3::Option5 { .. }, _) => None,
+            (GroupDataType3::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupDataType3::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupDataType3::Alt0 { varchar, .. }, 2) => Some(ParseTree::Token(*varchar)),
+            (GroupDataType3::Alt0 { .. }, _) => None,
+            (GroupDataType3::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupDataType3::Alt1 { .. }, _) => None,
+            (GroupDataType3::Alt2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupDataType3::Alt2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupDataType3::Alt2 { varchar, .. }, 2) => Some(ParseTree::Token(*varchar)),
+            (GroupDataType3::Alt2 { .. }, _) => None,
+            (GroupDataType3::Alt3 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupDataType3::Alt3 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupDataType3::Alt3 { char, .. }, 2) => Some(ParseTree::Token(*char)),
+            (GroupDataType3::Alt3 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupDataType3::Alt3 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupDataType3::Alt3 { .. }, _) => None,
+            (GroupDataType3::Alt4 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupDataType3::Alt4 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupDataType3::Alt4 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupDataType3::Alt4 { .. }, _) => None,
             (GroupDataType3::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupDataType3::Option1 { .. } => 3usize,
-            GroupDataType3::Option2 { .. } => 1usize,
-            GroupDataType3::Option3 { .. } => 3usize,
-            GroupDataType3::Option4 { .. } => 5usize,
-            GroupDataType3::Option5 { .. } => 3usize,
+            GroupDataType3::Alt0 { .. } => 3usize,
+            GroupDataType3::Alt1 { .. } => 1usize,
+            GroupDataType3::Alt2 { .. } => 3usize,
+            GroupDataType3::Alt3 { .. } => 5usize,
+            GroupDataType3::Alt4 { .. } => 3usize,
             GroupDataType3::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupDataType3::Option1 { span, .. } => *span,
-            GroupDataType3::Option2 { span, .. } => *span,
-            GroupDataType3::Option3 { span, .. } => *span,
-            GroupDataType3::Option4 { span, .. } => *span,
-            GroupDataType3::Option5 { span, .. } => *span,
+            GroupDataType3::Alt0 { span, .. } => *span,
+            GroupDataType3::Alt1 { span, .. } => *span,
+            GroupDataType3::Alt2 { span, .. } => *span,
+            GroupDataType3::Alt3 { span, .. } => *span,
+            GroupDataType3::Alt4 { span, .. } => *span,
             GroupDataType3::Amb(alts) => alts[0].span(),
         }
     }
@@ -111154,26 +110869,26 @@ impl<'a> GroupDataType4<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupDataType4::Option1 { char, .. }, 0) => Some(ParseTree::Token(*char)),
-            (GroupDataType4::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupDataType4::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupDataType4::Option1 { .. }, _) => None,
-            (GroupDataType4::Option2 { varchar, .. }, 0) => Some(ParseTree::Token(*varchar)),
-            (GroupDataType4::Option2 { .. }, _) => None,
+            (GroupDataType4::Alt0 { char, .. }, 0) => Some(ParseTree::Token(*char)),
+            (GroupDataType4::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupDataType4::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupDataType4::Alt0 { .. }, _) => None,
+            (GroupDataType4::Alt1 { varchar, .. }, 0) => Some(ParseTree::Token(*varchar)),
+            (GroupDataType4::Alt1 { .. }, _) => None,
             (GroupDataType4::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupDataType4::Option1 { .. } => 3usize,
-            GroupDataType4::Option2 { .. } => 1usize,
+            GroupDataType4::Alt0 { .. } => 3usize,
+            GroupDataType4::Alt1 { .. } => 1usize,
             GroupDataType4::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupDataType4::Option1 { span, .. } => *span,
-            GroupDataType4::Option2 { span, .. } => *span,
+            GroupDataType4::Alt0 { span, .. } => *span,
+            GroupDataType4::Alt1 { span, .. } => *span,
             GroupDataType4::Amb(alts) => alts[0].span(),
         }
     }
@@ -111193,53 +110908,41 @@ impl<'a> GroupPartitionTypeDef1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupPartitionTypeDef1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupPartitionTypeDef1::Option1 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupPartitionTypeDef1::Option1 { bit_expression, .. }, 2) => {
+            (GroupPartitionTypeDef1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupPartitionTypeDef1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupPartitionTypeDef1::Alt0 { bit_expression, .. }, 2) => {
                 Some(ParseTree::BitExpression(bit_expression))
             }
-            (GroupPartitionTypeDef1::Option1 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
-            (GroupPartitionTypeDef1::Option1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupPartitionTypeDef1::Option1 { .. }, _) => None,
-            (GroupPartitionTypeDef1::Option2 { columns, .. }, 0) => {
-                Some(ParseTree::Token(*columns))
-            }
-            (GroupPartitionTypeDef1::Option2 { layout_1, .. }, 1) => {
-                Some(ParseTree::Layout(layout_1))
-            }
-            (GroupPartitionTypeDef1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupPartitionTypeDef1::Option2 { layout_3, .. }, 3) => {
-                Some(ParseTree::Layout(layout_3))
-            }
+            (GroupPartitionTypeDef1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupPartitionTypeDef1::Alt0 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupPartitionTypeDef1::Alt0 { .. }, _) => None,
+            (GroupPartitionTypeDef1::Alt1 { columns, .. }, 0) => Some(ParseTree::Token(*columns)),
+            (GroupPartitionTypeDef1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupPartitionTypeDef1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupPartitionTypeDef1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupPartitionTypeDef1::Option2 {
+                GroupPartitionTypeDef1::Alt1 {
                     identifier_list, ..
                 },
                 4,
             ) => Some(ParseTree::Opt241(identifier_list)),
-            (GroupPartitionTypeDef1::Option2 { layout_5, .. }, 5) => {
-                Some(ParseTree::Layout(layout_5))
-            }
-            (GroupPartitionTypeDef1::Option2 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupPartitionTypeDef1::Option2 { .. }, _) => None,
+            (GroupPartitionTypeDef1::Alt1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupPartitionTypeDef1::Alt1 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupPartitionTypeDef1::Alt1 { .. }, _) => None,
             (GroupPartitionTypeDef1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupPartitionTypeDef1::Option1 { .. } => 5usize,
-            GroupPartitionTypeDef1::Option2 { .. } => 7usize,
+            GroupPartitionTypeDef1::Alt0 { .. } => 5usize,
+            GroupPartitionTypeDef1::Alt1 { .. } => 7usize,
             GroupPartitionTypeDef1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupPartitionTypeDef1::Option1 { span, .. } => *span,
-            GroupPartitionTypeDef1::Option2 { span, .. } => *span,
+            GroupPartitionTypeDef1::Alt0 { span, .. } => *span,
+            GroupPartitionTypeDef1::Alt1 { span, .. } => *span,
             GroupPartitionTypeDef1::Amb(alts) => alts[0].span(),
         }
     }
@@ -111259,28 +110962,28 @@ impl<'a> GroupSubPartitions1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupSubPartitions1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSubPartitions1::Option1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
-            (GroupSubPartitions1::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupSubPartitions1::Option1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
-            (GroupSubPartitions1::Option1 { bit_expression, .. }, 4) => {
+            (GroupSubPartitions1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSubPartitions1::Alt0 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSubPartitions1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupSubPartitions1::Alt0 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSubPartitions1::Alt0 { bit_expression, .. }, 4) => {
                 Some(ParseTree::BitExpression(bit_expression))
             }
-            (GroupSubPartitions1::Option1 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
-            (GroupSubPartitions1::Option1 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
-            (GroupSubPartitions1::Option1 { .. }, _) => None,
-            (GroupSubPartitions1::Option2 { key, .. }, 0) => Some(ParseTree::Token(*key)),
-            (GroupSubPartitions1::Option2 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
+            (GroupSubPartitions1::Alt0 { layout_5, .. }, 5) => Some(ParseTree::Layout(layout_5)),
+            (GroupSubPartitions1::Alt0 { lit_6, .. }, 6) => Some(ParseTree::Token(*lit_6)),
+            (GroupSubPartitions1::Alt0 { .. }, _) => None,
+            (GroupSubPartitions1::Alt1 { key, .. }, 0) => Some(ParseTree::Token(*key)),
+            (GroupSubPartitions1::Alt1 { layout_1, .. }, 1) => Some(ParseTree::Layout(layout_1)),
             (
-                GroupSubPartitions1::Option2 {
+                GroupSubPartitions1::Alt1 {
                     partition_key_algorithm,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt240(partition_key_algorithm)),
-            (GroupSubPartitions1::Option2 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
+            (GroupSubPartitions1::Alt1 { layout_3, .. }, 3) => Some(ParseTree::Layout(layout_3)),
             (
-                GroupSubPartitions1::Option2 {
+                GroupSubPartitions1::Alt1 {
                     identifier_list_with_parentheses,
                     ..
                 },
@@ -111288,21 +110991,21 @@ impl<'a> GroupSubPartitions1<'a> {
             ) => Some(ParseTree::IdentifierListWithParentheses(
                 identifier_list_with_parentheses,
             )),
-            (GroupSubPartitions1::Option2 { .. }, _) => None,
+            (GroupSubPartitions1::Alt1 { .. }, _) => None,
             (GroupSubPartitions1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupSubPartitions1::Option1 { .. } => 7usize,
-            GroupSubPartitions1::Option2 { .. } => 5usize,
+            GroupSubPartitions1::Alt0 { .. } => 7usize,
+            GroupSubPartitions1::Alt1 { .. } => 5usize,
             GroupSubPartitions1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupSubPartitions1::Option1 { span, .. } => *span,
-            GroupSubPartitions1::Option2 { span, .. } => *span,
+            GroupSubPartitions1::Alt0 { span, .. } => *span,
+            GroupSubPartitions1::Alt1 { span, .. } => *span,
             GroupSubPartitions1::Amb(alts) => alts[0].span(),
         }
     }
@@ -111322,52 +111025,52 @@ impl<'a> GroupPartitionDefinition1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupPartitionDefinition1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupPartitionDefinition1::Option1 { layout_1, .. }, 1) => {
+            (GroupPartitionDefinition1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupPartitionDefinition1::Alt0 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupPartitionDefinition1::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupPartitionDefinition1::Option1 { layout_3, .. }, 3) => {
+            (GroupPartitionDefinition1::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupPartitionDefinition1::Alt0 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupPartitionDefinition1::Option1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupPartitionDefinition1::Option1 { layout_5, .. }, 5) => {
+            (GroupPartitionDefinition1::Alt0 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupPartitionDefinition1::Alt0 { layout_5, .. }, 5) => {
                 Some(ParseTree::Layout(layout_5))
             }
-            (GroupPartitionDefinition1::Option1 { alt_135, .. }, 6) => {
+            (GroupPartitionDefinition1::Alt0 { alt_135, .. }, 6) => {
                 Some(ParseTree::Alt135(alt_135))
             }
-            (GroupPartitionDefinition1::Option1 { .. }, _) => None,
-            (GroupPartitionDefinition1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupPartitionDefinition1::Option2 { layout_1, .. }, 1) => {
+            (GroupPartitionDefinition1::Alt0 { .. }, _) => None,
+            (GroupPartitionDefinition1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupPartitionDefinition1::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupPartitionDefinition1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupPartitionDefinition1::Option2 { layout_3, .. }, 3) => {
+            (GroupPartitionDefinition1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupPartitionDefinition1::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
             (
-                GroupPartitionDefinition1::Option2 {
+                GroupPartitionDefinition1::Alt1 {
                     partition_values_in,
                     ..
                 },
                 4,
             ) => Some(ParseTree::PartitionValuesIn(partition_values_in)),
-            (GroupPartitionDefinition1::Option2 { .. }, _) => None,
+            (GroupPartitionDefinition1::Alt1 { .. }, _) => None,
             (GroupPartitionDefinition1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupPartitionDefinition1::Option1 { .. } => 7usize,
-            GroupPartitionDefinition1::Option2 { .. } => 5usize,
+            GroupPartitionDefinition1::Alt0 { .. } => 7usize,
+            GroupPartitionDefinition1::Alt1 { .. } => 5usize,
             GroupPartitionDefinition1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupPartitionDefinition1::Option1 { span, .. } => *span,
-            GroupPartitionDefinition1::Option2 { span, .. } => *span,
+            GroupPartitionDefinition1::Alt0 { span, .. } => *span,
+            GroupPartitionDefinition1::Alt1 { span, .. } => *span,
             GroupPartitionDefinition1::Amb(alts) => alts[0].span(),
         }
     }
@@ -114467,29 +114170,25 @@ impl<'a> GroupAlterUserStatement3<'a> {
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
             (
-                GroupAlterUserStatement3::Option1 {
+                GroupAlterUserStatement3::Alt0 {
                     alter_user_list, ..
                 },
                 0,
             ) => Some(ParseTree::AlterUserList(alter_user_list)),
-            (GroupAlterUserStatement3::Option1 { layout, .. }, 1) => {
-                Some(ParseTree::Layout(layout))
-            }
+            (GroupAlterUserStatement3::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupAlterUserStatement3::Option1 {
+                GroupAlterUserStatement3::Alt0 {
                     create_user_tail, ..
                 },
                 2,
             ) => Some(ParseTree::CreateUserTail(create_user_tail)),
-            (GroupAlterUserStatement3::Option1 { .. }, _) => None,
-            (GroupAlterUserStatement3::Option2 { user_function, .. }, 0) => {
+            (GroupAlterUserStatement3::Alt0 { .. }, _) => None,
+            (GroupAlterUserStatement3::Alt1 { user_function, .. }, 0) => {
                 Some(ParseTree::UserFunction(user_function))
             }
-            (GroupAlterUserStatement3::Option2 { layout, .. }, 1) => {
-                Some(ParseTree::Layout(layout))
-            }
+            (GroupAlterUserStatement3::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupAlterUserStatement3::Option2 {
+                GroupAlterUserStatement3::Alt1 {
                     group_alter_user_statement1,
                     ..
                 },
@@ -114497,13 +114196,11 @@ impl<'a> GroupAlterUserStatement3<'a> {
             ) => Some(ParseTree::GroupAlterUserStatement1(
                 group_alter_user_statement1,
             )),
-            (GroupAlterUserStatement3::Option2 { .. }, _) => None,
-            (GroupAlterUserStatement3::Option3 { user, .. }, 0) => Some(ParseTree::User(user)),
-            (GroupAlterUserStatement3::Option3 { layout, .. }, 1) => {
-                Some(ParseTree::Layout(layout))
-            }
+            (GroupAlterUserStatement3::Alt1 { .. }, _) => None,
+            (GroupAlterUserStatement3::Alt2 { user, .. }, 0) => Some(ParseTree::User(user)),
+            (GroupAlterUserStatement3::Alt2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupAlterUserStatement3::Option3 {
+                GroupAlterUserStatement3::Alt2 {
                     group_alter_user_statement2,
                     ..
                 },
@@ -114511,23 +114208,23 @@ impl<'a> GroupAlterUserStatement3<'a> {
             ) => Some(ParseTree::GroupAlterUserStatement2(
                 group_alter_user_statement2,
             )),
-            (GroupAlterUserStatement3::Option3 { .. }, _) => None,
+            (GroupAlterUserStatement3::Alt2 { .. }, _) => None,
             (GroupAlterUserStatement3::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterUserStatement3::Option1 { .. } => 3usize,
-            GroupAlterUserStatement3::Option2 { .. } => 3usize,
-            GroupAlterUserStatement3::Option3 { .. } => 3usize,
+            GroupAlterUserStatement3::Alt0 { .. } => 3usize,
+            GroupAlterUserStatement3::Alt1 { .. } => 3usize,
+            GroupAlterUserStatement3::Alt2 { .. } => 3usize,
             GroupAlterUserStatement3::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterUserStatement3::Option1 { span, .. } => *span,
-            GroupAlterUserStatement3::Option2 { span, .. } => *span,
-            GroupAlterUserStatement3::Option3 { span, .. } => *span,
+            GroupAlterUserStatement3::Alt0 { span, .. } => *span,
+            GroupAlterUserStatement3::Alt1 { span, .. } => *span,
+            GroupAlterUserStatement3::Alt2 { span, .. } => *span,
             GroupAlterUserStatement3::Amb(alts) => alts[0].span(),
         }
     }
@@ -114547,62 +114244,60 @@ impl<'a> GroupAlterUserStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterUserStatement1::Option1 { alt_148, .. }, 0) => {
-                Some(ParseTree::Alt148(alt_148))
-            }
-            (GroupAlterUserStatement1::Option1 { layout_1, .. }, 1) => {
+            (GroupAlterUserStatement1::Alt0 { alt_148, .. }, 0) => Some(ParseTree::Alt148(alt_148)),
+            (GroupAlterUserStatement1::Alt0 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
             (
-                GroupAlterUserStatement1::Option1 {
+                GroupAlterUserStatement1::Alt0 {
                     replace_password, ..
                 },
                 2,
             ) => Some(ParseTree::Opt149(replace_password)),
-            (GroupAlterUserStatement1::Option1 { layout_3, .. }, 3) => {
+            (GroupAlterUserStatement1::Alt0 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
             (
-                GroupAlterUserStatement1::Option1 {
+                GroupAlterUserStatement1::Alt0 {
                     retain_current_password,
                     ..
                 },
                 4,
             ) => Some(ParseTree::Opt150(retain_current_password)),
-            (GroupAlterUserStatement1::Option1 { .. }, _) => None,
-            (GroupAlterUserStatement1::Option2 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterUserStatement1::Option2 { layout_1, .. }, 1) => {
+            (GroupAlterUserStatement1::Alt0 { .. }, _) => None,
+            (GroupAlterUserStatement1::Alt1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterUserStatement1::Alt1 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupAlterUserStatement1::Option2 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupAlterUserStatement1::Option2 { layout_3, .. }, 3) => {
+            (GroupAlterUserStatement1::Alt1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupAlterUserStatement1::Alt1 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupAlterUserStatement1::Option2 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
-            (GroupAlterUserStatement1::Option2 { .. }, _) => None,
+            (GroupAlterUserStatement1::Alt1 { lit_4, .. }, 4) => Some(ParseTree::Token(*lit_4)),
+            (GroupAlterUserStatement1::Alt1 { .. }, _) => None,
             (
-                GroupAlterUserStatement1::Option3 {
+                GroupAlterUserStatement1::Alt2 {
                     user_registration, ..
                 },
                 0,
             ) => Some(ParseTree::UserRegistration(user_registration)),
-            (GroupAlterUserStatement1::Option3 { .. }, _) => None,
+            (GroupAlterUserStatement1::Alt2 { .. }, _) => None,
             (GroupAlterUserStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterUserStatement1::Option1 { .. } => 5usize,
-            GroupAlterUserStatement1::Option2 { .. } => 5usize,
-            GroupAlterUserStatement1::Option3 { .. } => 1usize,
+            GroupAlterUserStatement1::Alt0 { .. } => 5usize,
+            GroupAlterUserStatement1::Alt1 { .. } => 5usize,
+            GroupAlterUserStatement1::Alt2 { .. } => 1usize,
             GroupAlterUserStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterUserStatement1::Option1 { span, .. } => *span,
-            GroupAlterUserStatement1::Option2 { span, .. } => *span,
-            GroupAlterUserStatement1::Option3 { span, .. } => *span,
+            GroupAlterUserStatement1::Alt0 { span, .. } => *span,
+            GroupAlterUserStatement1::Alt1 { span, .. } => *span,
+            GroupAlterUserStatement1::Alt2 { span, .. } => *span,
             GroupAlterUserStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -114622,39 +114317,37 @@ impl<'a> GroupAlterUserStatement2<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupAlterUserStatement2::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupAlterUserStatement2::Option1 { layout_1, .. }, 1) => {
+            (GroupAlterUserStatement2::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupAlterUserStatement2::Alt0 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupAlterUserStatement2::Option1 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
-            (GroupAlterUserStatement2::Option1 { layout_3, .. }, 3) => {
+            (GroupAlterUserStatement2::Alt0 { lit_2, .. }, 2) => Some(ParseTree::Token(*lit_2)),
+            (GroupAlterUserStatement2::Alt0 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupAlterUserStatement2::Option1 { alt_149, .. }, 4) => {
-                Some(ParseTree::Alt149(alt_149))
-            }
-            (GroupAlterUserStatement2::Option1 { .. }, _) => None,
+            (GroupAlterUserStatement2::Alt0 { alt_149, .. }, 4) => Some(ParseTree::Alt149(alt_149)),
+            (GroupAlterUserStatement2::Alt0 { .. }, _) => None,
             (
-                GroupAlterUserStatement2::Option2 {
+                GroupAlterUserStatement2::Alt1 {
                     user_registration, ..
                 },
                 0,
             ) => Some(ParseTree::UserRegistration(user_registration)),
-            (GroupAlterUserStatement2::Option2 { .. }, _) => None,
+            (GroupAlterUserStatement2::Alt1 { .. }, _) => None,
             (GroupAlterUserStatement2::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupAlterUserStatement2::Option1 { .. } => 5usize,
-            GroupAlterUserStatement2::Option2 { .. } => 1usize,
+            GroupAlterUserStatement2::Alt0 { .. } => 5usize,
+            GroupAlterUserStatement2::Alt1 { .. } => 1usize,
             GroupAlterUserStatement2::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupAlterUserStatement2::Option1 { span, .. } => *span,
-            GroupAlterUserStatement2::Option2 { span, .. } => *span,
+            GroupAlterUserStatement2::Alt0 { span, .. } => *span,
+            GroupAlterUserStatement2::Alt1 { span, .. } => *span,
             GroupAlterUserStatement2::Amb(alts) => alts[0].span(),
         }
     }
@@ -114674,54 +114367,54 @@ impl<'a> GroupCreateUser1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupCreateUser1::Option1 { identification, .. }, 0) => {
+            (GroupCreateUser1::Alt0 { identification, .. }, 0) => {
                 Some(ParseTree::Identification(identification))
             }
-            (GroupCreateUser1::Option1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupCreateUser1::Alt0 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
             (
-                GroupCreateUser1::Option1 {
+                GroupCreateUser1::Alt0 {
                     create_user_with_mfa,
                     ..
                 },
                 2,
             ) => Some(ParseTree::Opt301(create_user_with_mfa)),
-            (GroupCreateUser1::Option1 { .. }, _) => None,
+            (GroupCreateUser1::Alt0 { .. }, _) => None,
             (
-                GroupCreateUser1::Option2 {
+                GroupCreateUser1::Alt1 {
                     identified_with_plugin,
                     ..
                 },
                 0,
             ) => Some(ParseTree::IdentifiedWithPlugin(identified_with_plugin)),
-            (GroupCreateUser1::Option2 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
-            (GroupCreateUser1::Option2 { initial_auth, .. }, 2) => {
+            (GroupCreateUser1::Alt1 { layout, .. }, 1) => Some(ParseTree::Layout(layout)),
+            (GroupCreateUser1::Alt1 { initial_auth, .. }, 2) => {
                 Some(ParseTree::InitialAuth(initial_auth))
             }
-            (GroupCreateUser1::Option2 { .. }, _) => None,
+            (GroupCreateUser1::Alt1 { .. }, _) => None,
             (
-                GroupCreateUser1::Option3 {
+                GroupCreateUser1::Alt2 {
                     create_user_with_mfa,
                     ..
                 },
                 0,
             ) => Some(ParseTree::CreateUserWithMfa(create_user_with_mfa)),
-            (GroupCreateUser1::Option3 { .. }, _) => None,
+            (GroupCreateUser1::Alt2 { .. }, _) => None,
             (GroupCreateUser1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupCreateUser1::Option1 { .. } => 3usize,
-            GroupCreateUser1::Option2 { .. } => 3usize,
-            GroupCreateUser1::Option3 { .. } => 1usize,
+            GroupCreateUser1::Alt0 { .. } => 3usize,
+            GroupCreateUser1::Alt1 { .. } => 3usize,
+            GroupCreateUser1::Alt2 { .. } => 1usize,
             GroupCreateUser1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupCreateUser1::Option1 { span, .. } => *span,
-            GroupCreateUser1::Option2 { span, .. } => *span,
-            GroupCreateUser1::Option3 { span, .. } => *span,
+            GroupCreateUser1::Alt0 { span, .. } => *span,
+            GroupCreateUser1::Alt1 { span, .. } => *span,
+            GroupCreateUser1::Alt2 { span, .. } => *span,
             GroupCreateUser1::Amb(alts) => alts[0].span(),
         }
     }
@@ -117483,42 +117176,40 @@ impl<'a> GroupSavepointStatement1<'a> {
     }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match (self, index) {
-            (GroupSavepointStatement1::Option1 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
-            (GroupSavepointStatement1::Option1 { layout_1, .. }, 1) => {
+            (GroupSavepointStatement1::Alt0 { lit_0, .. }, 0) => Some(ParseTree::Token(*lit_0)),
+            (GroupSavepointStatement1::Alt0 { layout_1, .. }, 1) => {
                 Some(ParseTree::Layout(layout_1))
             }
-            (GroupSavepointStatement1::Option1 { opt_327, .. }, 2) => {
-                Some(ParseTree::Opt327(opt_327))
-            }
-            (GroupSavepointStatement1::Option1 { layout_3, .. }, 3) => {
+            (GroupSavepointStatement1::Alt0 { opt_327, .. }, 2) => Some(ParseTree::Opt327(opt_327)),
+            (GroupSavepointStatement1::Alt0 { layout_3, .. }, 3) => {
                 Some(ParseTree::Layout(layout_3))
             }
-            (GroupSavepointStatement1::Option1 { identifier, .. }, 4) => {
+            (GroupSavepointStatement1::Alt0 { identifier, .. }, 4) => {
                 Some(ParseTree::Identifier(identifier))
             }
-            (GroupSavepointStatement1::Option1 { .. }, _) => None,
+            (GroupSavepointStatement1::Alt0 { .. }, _) => None,
             (
-                GroupSavepointStatement1::Option2 {
+                GroupSavepointStatement1::Alt1 {
                     transaction_completion,
                     ..
                 },
                 0,
             ) => Some(ParseTree::TransactionCompletion(transaction_completion)),
-            (GroupSavepointStatement1::Option2 { .. }, _) => None,
+            (GroupSavepointStatement1::Alt1 { .. }, _) => None,
             (GroupSavepointStatement1::Amb(alts), _) => alts.get(index).copied(),
         }
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            GroupSavepointStatement1::Option1 { .. } => 5usize,
-            GroupSavepointStatement1::Option2 { .. } => 1usize,
+            GroupSavepointStatement1::Alt0 { .. } => 5usize,
+            GroupSavepointStatement1::Alt1 { .. } => 1usize,
             GroupSavepointStatement1::Amb(alts) => alts.len(),
         }
     }
     pub fn span(&self) -> Span {
         match self {
-            GroupSavepointStatement1::Option1 { span, .. } => *span,
-            GroupSavepointStatement1::Option2 { span, .. } => *span,
+            GroupSavepointStatement1::Alt0 { span, .. } => *span,
+            GroupSavepointStatement1::Alt1 { span, .. } => *span,
             GroupSavepointStatement1::Amb(alts) => alts[0].span(),
         }
     }
@@ -159346,13 +159037,13 @@ impl<'a> FinalQuery<'a> {
 impl<'a> GroupRequireClause1<'a> {
     pub fn as_require_list(&self) -> Option<&RequireList<'a>> {
         match self {
-            GroupRequireClause1::Option1 { require_list, .. } => Some(require_list),
+            GroupRequireClause1::Alt0 { require_list, .. } => Some(require_list),
             _ => None,
         }
     }
     pub fn as_alt_127(&self) -> Option<&Alt127<'a>> {
         match self {
-            GroupRequireClause1::Option2 { alt_127, .. } => Some(alt_127),
+            GroupRequireClause1::Alt1 { alt_127, .. } => Some(alt_127),
             _ => None,
         }
     }
@@ -191707,28 +191398,27 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterStatement1 = AlterTable #Option1
+            // GroupAlterStatement1 = AlterTable
             SlotId(6614) => {
                 let &[alter_table] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option1 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt0 {
                     alter_table: alter_table.unwrap_alter_table(),
                     span,
                 }))
             }
-            // GroupAlterStatement1 = AlterDatabase #Option2
+            // GroupAlterStatement1 = AlterDatabase
             SlotId(6616) => {
                 let &[alter_database] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option2 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt1 {
                     alter_database: alter_database.unwrap_alter_database(),
                     span,
                 }))
             }
             // GroupAlterStatement1 = i"procedure" Layout ProcedureRef Layout RoutineAlterOptions?
-            // #Option3
             SlotId(6622) => {
                 let &[
                     routine_alter_options,
@@ -191740,7 +191430,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option3 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     procedure_ref: procedure_ref.unwrap_procedure_ref(),
@@ -191749,7 +191439,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterStatement1 = i"function" Layout FunctionRef Layout RoutineAlterOptions? #Option4
+            // GroupAlterStatement1 = i"function" Layout FunctionRef Layout RoutineAlterOptions?
             SlotId(6628) => {
                 let &[
                     routine_alter_options,
@@ -191761,7 +191451,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option4 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt3 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     function_ref: function_ref.unwrap_function_ref(),
@@ -191770,79 +191460,79 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterStatement1 = AlterView #Option5
+            // GroupAlterStatement1 = AlterView
             SlotId(6630) => {
                 let &[alter_view] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option5 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt4 {
                     alter_view: alter_view.unwrap_alter_view(),
                     span,
                 }))
             }
-            // GroupAlterStatement1 = AlterEvent #Option6
+            // GroupAlterStatement1 = AlterEvent
             SlotId(6632) => {
                 let &[alter_event] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option6 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt5 {
                     alter_event: alter_event.unwrap_alter_event(),
                     span,
                 }))
             }
-            // GroupAlterStatement1 = AlterTablespace #Option7
+            // GroupAlterStatement1 = AlterTablespace
             SlotId(6634) => {
                 let &[alter_tablespace] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option7 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt6 {
                     alter_tablespace: alter_tablespace.unwrap_alter_tablespace(),
                     span,
                 }))
             }
-            // GroupAlterStatement1 = AlterUndoTablespace #Option8
+            // GroupAlterStatement1 = AlterUndoTablespace
             SlotId(6636) => {
                 let &[alter_undo_tablespace] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option8 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt7 {
                     alter_undo_tablespace: alter_undo_tablespace.unwrap_alter_undo_tablespace(),
                     span,
                 }))
             }
-            // GroupAlterStatement1 = AlterLogfileGroup #Option9
+            // GroupAlterStatement1 = AlterLogfileGroup
             SlotId(6638) => {
                 let &[alter_logfile_group] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option9 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt8 {
                     alter_logfile_group: alter_logfile_group.unwrap_alter_logfile_group(),
                     span,
                 }))
             }
-            // GroupAlterStatement1 = AlterServer #Option10
+            // GroupAlterStatement1 = AlterServer
             SlotId(6640) => {
                 let &[alter_server] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option10 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt9 {
                     alter_server: alter_server.unwrap_alter_server(),
                     span,
                 }))
             }
-            // GroupAlterStatement1 = AlterInstanceStatement #Option11
+            // GroupAlterStatement1 = AlterInstanceStatement
             SlotId(6642) => {
                 let &[alter_instance_statement] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option11 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt10 {
                     alter_instance_statement:
                         alter_instance_statement.unwrap_alter_instance_statement(),
                     span,
                 }))
             }
             // GroupAlterStatement1 = i"library" Layout QualifiedIdentifier Layout i"comment" Layout
-            // TextStringLiteral #Option12
+            // TextStringLiteral
             SlotId(6650) => {
                 let &[
                     text_string_literal,
@@ -191856,7 +191546,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Option12 {
+                ParseTree::GroupAlterStatement1(self.arena.alloc(GroupAlterStatement1::Alt11 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     qualified_identifier: qualified_identifier.unwrap_qualified_identifier(),
@@ -191867,44 +191557,44 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterEvent1 = i"enable" #Option1
+            // GroupAlterEvent1 = i"enable"
             SlotId(6652) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterEvent1(self.arena.alloc(GroupAlterEvent1::Option1 {
+                ParseTree::GroupAlterEvent1(self.arena.alloc(GroupAlterEvent1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     span,
                 }))
             }
-            // GroupAlterEvent1 = i"disable" Layout (i"on" Replica)? #Option2
+            // GroupAlterEvent1 = i"disable" Layout (i"on" Replica)?
             SlotId(6656) => {
                 let &[opt_250, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterEvent1(self.arena.alloc(GroupAlterEvent1::Option2 {
+                ParseTree::GroupAlterEvent1(self.arena.alloc(GroupAlterEvent1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     opt_250: opt_250.unwrap_opt_250(),
                     span,
                 }))
             }
-            // GroupAlterPartition1 = PartitionDefinitions #Option1
+            // GroupAlterPartition1 = PartitionDefinitions
             SlotId(6658) => {
                 let &[partition_definitions] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterPartition1(self.arena.alloc(GroupAlterPartition1::Option1 {
+                ParseTree::GroupAlterPartition1(self.arena.alloc(GroupAlterPartition1::Alt0 {
                     partition_definitions: partition_definitions.unwrap_partition_definitions(),
                     span,
                 }))
             }
-            // GroupAlterPartition1 = i"partitions" Layout RealUlongNumber #Option2
+            // GroupAlterPartition1 = i"partitions" Layout RealUlongNumber
             SlotId(6662) => {
                 let &[real_ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterPartition1(self.arena.alloc(GroupAlterPartition1::Option2 {
+                ParseTree::GroupAlterPartition1(self.arena.alloc(GroupAlterPartition1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     real_ulong_number: real_ulong_number.unwrap_real_ulong_number(),
@@ -191912,7 +191602,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupAlterListItem1 = Identifier Layout FieldDefinition Layout CheckOrReferences? Layout
-            // Place? #Option1
+            // Place?
             SlotId(6670) => {
                 let &[
                     place,
@@ -191926,7 +191616,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem1(self.arena.alloc(GroupAlterListItem1::Option1 {
+                ParseTree::GroupAlterListItem1(self.arena.alloc(GroupAlterListItem1::Alt0 {
                     identifier: identifier.unwrap_identifier(),
                     layout_1: layout_1.unwrap_layout(),
                     field_definition: field_definition.unwrap_field_definition(),
@@ -191937,12 +191627,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterListItem1 = "(" Layout TableElementList Layout ")" #Option2
+            // GroupAlterListItem1 = "(" Layout TableElementList Layout ")"
             SlotId(6676) => {
                 let &[lit_4, layout_3, table_element_list, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem1(self.arena.alloc(GroupAlterListItem1::Option2 {
+                ParseTree::GroupAlterListItem1(self.arena.alloc(GroupAlterListItem1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     table_element_list: table_element_list.unwrap_table_element_list(),
@@ -191951,12 +191641,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterListItem2 = i"column"? Layout ColumnInternalRef Layout Restrict? #Option1
+            // GroupAlterListItem2 = i"column"? Layout ColumnInternalRef Layout Restrict?
             SlotId(6682) => {
                 let &[restrict, layout_3, column_internal_ref, layout_1, opt_22] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Option1 {
+                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Alt0 {
                     opt_22: opt_22.unwrap_opt_22(),
                     layout_1: layout_1.unwrap_layout(),
                     column_internal_ref: column_internal_ref.unwrap_column_internal_ref(),
@@ -191965,12 +191655,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterListItem2 = i"foreign" Layout KEY Layout ColumnInternalRef #Option2
+            // GroupAlterListItem2 = i"foreign" Layout KEY Layout ColumnInternalRef
             SlotId(6688) => {
                 let &[column_internal_ref, layout_3, key, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Option2 {
+                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     key: key.unwrap_token(),
@@ -191979,48 +191669,48 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterListItem2 = i"primary" Layout KEY #Option3
+            // GroupAlterListItem2 = i"primary" Layout KEY
             SlotId(6692) => {
                 let &[key, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Option3 {
+                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     key: key.unwrap_token(),
                     span,
                 }))
             }
-            // GroupAlterListItem2 = KeyOrIndex Layout IndexRef #Option4
+            // GroupAlterListItem2 = KeyOrIndex Layout IndexRef
             SlotId(6696) => {
                 let &[index_ref, layout, key_or_index] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Option4 {
+                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Alt3 {
                     key_or_index: key_or_index.unwrap_key_or_index(),
                     layout: layout.unwrap_layout(),
                     index_ref: index_ref.unwrap_index_ref(),
                     span,
                 }))
             }
-            // GroupAlterListItem2 = i"check" Layout Identifier #Option5
+            // GroupAlterListItem2 = i"check" Layout Identifier
             SlotId(6700) => {
                 let &[identifier, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Option5 {
+                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Alt4 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     identifier: identifier.unwrap_identifier(),
                     span,
                 }))
             }
-            // GroupAlterListItem2 = i"constraint" Layout Identifier #Option6
+            // GroupAlterListItem2 = i"constraint" Layout Identifier
             SlotId(6704) => {
                 let &[identifier, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Option6 {
+                ParseTree::GroupAlterListItem2(self.arena.alloc(GroupAlterListItem2::Alt5 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     identifier: identifier.unwrap_identifier(),
@@ -192028,12 +191718,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupAlterListItem3 = i"set" Layout i"default" Layout (ExprWithParentheses |
-            // SignedLiteralOrNull) #Option1
+            // SignedLiteralOrNull)
             SlotId(6710) => {
                 let &[alt_116, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem3(self.arena.alloc(GroupAlterListItem3::Option1 {
+                ParseTree::GroupAlterListItem3(self.arena.alloc(GroupAlterListItem3::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192042,31 +191732,31 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterListItem3 = i"drop" Layout i"default" #Option2
+            // GroupAlterListItem3 = i"drop" Layout i"default"
             SlotId(6714) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem3(self.arena.alloc(GroupAlterListItem3::Option2 {
+                ParseTree::GroupAlterListItem3(self.arena.alloc(GroupAlterListItem3::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
                     span,
                 }))
             }
-            // GroupAlterListItem3 = i"set" Layout Visibility #Option3
+            // GroupAlterListItem3 = i"set" Layout Visibility
             SlotId(6718) => {
                 let &[visibility, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem3(self.arena.alloc(GroupAlterListItem3::Option3 {
+                ParseTree::GroupAlterListItem3(self.arena.alloc(GroupAlterListItem3::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     visibility: visibility.unwrap_visibility(),
                     span,
                 }))
             }
-            // GroupAlterListItem3 = i"set" Layout i"masking" Layout i"policy" Layout Identifier #Option4
+            // GroupAlterListItem3 = i"set" Layout i"masking" Layout i"policy" Layout Identifier
             SlotId(6726) => {
                 let &[
                     identifier,
@@ -192080,7 +191770,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem3(self.arena.alloc(GroupAlterListItem3::Option4 {
+                ParseTree::GroupAlterListItem3(self.arena.alloc(GroupAlterListItem3::Alt3 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192091,12 +191781,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterListItem3 = i"drop" Layout i"masking" Layout i"policy" #Option5
+            // GroupAlterListItem3 = i"drop" Layout i"masking" Layout i"policy"
             SlotId(6732) => {
                 let &[lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterListItem3(self.arena.alloc(GroupAlterListItem3::Option5 {
+                ParseTree::GroupAlterListItem3(self.arena.alloc(GroupAlterListItem3::Alt4 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192106,7 +191796,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupAlterTablespace1 = (i"add" | i"drop") Layout i"datafile" Layout TextLiteral Layout
-            // AlterTablespaceOptions? #Option1
+            // AlterTablespaceOptions?
             SlotId(6740) => {
                 let &[
                     alter_tablespace_options,
@@ -192120,7 +191810,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterTablespace1(self.arena.alloc(GroupAlterTablespace1::Option1 {
+                ParseTree::GroupAlterTablespace1(self.arena.alloc(GroupAlterTablespace1::Alt0 {
                     alt_117: alt_117.unwrap_alt_117(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192131,12 +191821,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterTablespace1 = i"rename" Layout i"to" Layout Identifier #Option2
+            // GroupAlterTablespace1 = i"rename" Layout i"to" Layout Identifier
             SlotId(6746) => {
                 let &[identifier, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterTablespace1(self.arena.alloc(GroupAlterTablespace1::Option2 {
+                ParseTree::GroupAlterTablespace1(self.arena.alloc(GroupAlterTablespace1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192145,25 +191835,24 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterTablespace1 = AlterTablespaceOptions #Option3
+            // GroupAlterTablespace1 = AlterTablespaceOptions
             SlotId(6748) => {
                 let &[alter_tablespace_options] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterTablespace1(self.arena.alloc(GroupAlterTablespace1::Option3 {
+                ParseTree::GroupAlterTablespace1(self.arena.alloc(GroupAlterTablespace1::Alt2 {
                     alter_tablespace_options:
                         alter_tablespace_options.unwrap_alter_tablespace_options(),
                     span,
                 }))
             }
             // GroupAlterInstanceStatement1 = i"no" Layout i"rollback" Layout i"on" Layout i"error"
-            // #Option1
             SlotId(6756) => {
                 let &[lit_6, layout_5, lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterInstanceStatement1(self.arena.alloc(
-                    GroupAlterInstanceStatement1::Option1 {
+                    GroupAlterInstanceStatement1::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -192176,7 +191865,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupAlterInstanceStatement1 = i"for" Layout i"channel" Layout Identifier Layout (i"no"
-            // i"rollback" i"on" i"error")? #Option2
+            // i"rollback" i"on" i"error")?
             SlotId(6764) => {
                 let &[
                     opt_253,
@@ -192191,7 +191880,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterInstanceStatement1(self.arena.alloc(
-                    GroupAlterInstanceStatement1::Option2 {
+                    GroupAlterInstanceStatement1::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -192203,37 +191892,37 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupCreateTable1 = ("(" TableElementList ")")? Layout CreateTableOptionsEtc? #Option1
+            // GroupCreateTable1 = ("(" TableElementList ")")? Layout CreateTableOptionsEtc?
             SlotId(6768) => {
                 let &[create_table_options_etc, layout, opt_254] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateTable1(self.arena.alloc(GroupCreateTable1::Option1 {
+                ParseTree::GroupCreateTable1(self.arena.alloc(GroupCreateTable1::Alt0 {
                     opt_254: opt_254.unwrap_opt_254(),
                     layout: layout.unwrap_layout(),
                     create_table_options_etc: create_table_options_etc.unwrap_opt_255(),
                     span,
                 }))
             }
-            // GroupCreateTable1 = i"like" Layout TableRef #Option2
+            // GroupCreateTable1 = i"like" Layout TableRef
             SlotId(6772) => {
                 let &[table_ref, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateTable1(self.arena.alloc(GroupCreateTable1::Option2 {
+                ParseTree::GroupCreateTable1(self.arena.alloc(GroupCreateTable1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     table_ref: table_ref.unwrap_table_ref(),
                     span,
                 }))
             }
-            // GroupCreateTable1 = "(" Layout i"like" Layout TableRef Layout ")" #Option3
+            // GroupCreateTable1 = "(" Layout i"like" Layout TableRef Layout ")"
             SlotId(6780) => {
                 let &[lit_6, layout_5, table_ref, layout_3, lit_2, layout_1, lit_0] = children
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateTable1(self.arena.alloc(GroupCreateTable1::Option3 {
+                ParseTree::GroupCreateTable1(self.arena.alloc(GroupCreateTable1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192245,7 +191934,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupCreateIndex1 = i"unique"? Layout i"index" Layout IndexName Layout IndexTypeClause?
-            // Layout CreateIndexTarget Layout IndexOption* #Option1
+            // Layout CreateIndexTarget Layout IndexOption*
             SlotId(6792) => {
                 let &[
                     index_options,
@@ -192263,7 +191952,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateIndex1(self.arena.alloc(GroupCreateIndex1::Option1 {
+                ParseTree::GroupCreateIndex1(self.arena.alloc(GroupCreateIndex1::Alt0 {
                     opt_256: opt_256.unwrap_opt_256(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192279,7 +191968,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupCreateIndex1 = i"fulltext" Layout i"index" Layout IndexName Layout CreateIndexTarget
-            // Layout FulltextIndexOption* #Option2
+            // Layout FulltextIndexOption*
             SlotId(6802) => {
                 let &[
                     fulltext_index_options,
@@ -192295,7 +191984,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateIndex1(self.arena.alloc(GroupCreateIndex1::Option2 {
+                ParseTree::GroupCreateIndex1(self.arena.alloc(GroupCreateIndex1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192309,7 +191998,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupCreateIndex1 = i"spatial" Layout i"index" Layout IndexName Layout CreateIndexTarget
-            // Layout SpatialIndexOption* #Option3
+            // Layout SpatialIndexOption*
             SlotId(6812) => {
                 let &[
                     spatial_index_options,
@@ -192325,7 +192014,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateIndex1(self.arena.alloc(GroupCreateIndex1::Option3 {
+                ParseTree::GroupCreateIndex1(self.arena.alloc(GroupCreateIndex1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192338,22 +192027,22 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupCreateEvent1 = i"enable" #Option1
+            // GroupCreateEvent1 = i"enable"
             SlotId(6814) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateEvent1(self.arena.alloc(GroupCreateEvent1::Option1 {
+                ParseTree::GroupCreateEvent1(self.arena.alloc(GroupCreateEvent1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     span,
                 }))
             }
-            // GroupCreateEvent1 = i"disable" Layout (i"on" Replica)? #Option2
+            // GroupCreateEvent1 = i"disable" Layout (i"on" Replica)?
             SlotId(6818) => {
                 let &[opt_250, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateEvent1(self.arena.alloc(GroupCreateEvent1::Option2 {
+                ParseTree::GroupCreateEvent1(self.arena.alloc(GroupCreateEvent1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     opt_250: opt_250.unwrap_opt_250(),
@@ -192361,7 +192050,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupDeleteStatement1 = TableAliasRefList Layout i"using" Layout TableReferenceList Layout
-            // WhereClause? #Option1
+            // WhereClause?
             SlotId(6826) => {
                 let &[
                     where_clause,
@@ -192375,7 +192064,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDeleteStatement1(self.arena.alloc(GroupDeleteStatement1::Option1 {
+                ParseTree::GroupDeleteStatement1(self.arena.alloc(GroupDeleteStatement1::Alt0 {
                     table_alias_ref_list: table_alias_ref_list.unwrap_table_alias_ref_list(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192387,7 +192076,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupDeleteStatement1 = TableRef Layout (TableAlias)? Layout PartitionDelete? Layout
-            // WhereClause? Layout OrderClause? Layout SimpleLimitClause? #Option2
+            // WhereClause? Layout OrderClause? Layout SimpleLimitClause?
             SlotId(6838) => {
                 let &[
                     simple_limit_clause,
@@ -192405,7 +192094,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDeleteStatement1(self.arena.alloc(GroupDeleteStatement1::Option2 {
+                ParseTree::GroupDeleteStatement1(self.arena.alloc(GroupDeleteStatement1::Alt1 {
                     table_ref: table_ref.unwrap_table_ref(),
                     layout_1: layout_1.unwrap_layout(),
                     opt_258: opt_258.unwrap_opt_258(),
@@ -192420,12 +192109,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupDeleteStatement2 = i"from" Layout GroupDeleteStatement1 #Option1
+            // GroupDeleteStatement2 = i"from" Layout GroupDeleteStatement1
             SlotId(6842) => {
                 let &[group_delete_statement1, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDeleteStatement2(self.arena.alloc(GroupDeleteStatement2::Option1 {
+                ParseTree::GroupDeleteStatement2(self.arena.alloc(GroupDeleteStatement2::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     group_delete_statement1:
@@ -192434,7 +192123,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupDeleteStatement2 = TableAliasRefList Layout i"from" Layout TableReferenceList Layout
-            // WhereClause? #Option2
+            // WhereClause?
             SlotId(6850) => {
                 let &[
                     where_clause,
@@ -192448,7 +192137,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDeleteStatement2(self.arena.alloc(GroupDeleteStatement2::Option2 {
+                ParseTree::GroupDeleteStatement2(self.arena.alloc(GroupDeleteStatement2::Alt1 {
                     table_alias_ref_list: table_alias_ref_list.unwrap_table_alias_ref_list(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192459,20 +192148,18 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupHandlerStatement1 = i"close" #Option1
+            // GroupHandlerStatement1 = i"close"
             SlotId(6852) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupHandlerStatement1(self.arena.alloc(
-                    GroupHandlerStatement1::Option1 {
-                        lit_0: lit_0.unwrap_token(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupHandlerStatement1(self.arena.alloc(GroupHandlerStatement1::Alt0 {
+                    lit_0: lit_0.unwrap_token(),
+                    span,
+                }))
             }
             // GroupHandlerStatement1 = i"read" Layout HandlerReadOrScan Layout WhereClause? Layout
-            // LimitClause? #Option2
+            // LimitClause?
             SlotId(6860) => {
                 let &[
                     limit_clause,
@@ -192486,71 +192173,65 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupHandlerStatement1(self.arena.alloc(
-                    GroupHandlerStatement1::Option2 {
-                        lit_0: lit_0.unwrap_token(),
-                        layout_1: layout_1.unwrap_layout(),
-                        handler_read_or_scan: handler_read_or_scan.unwrap_handler_read_or_scan(),
-                        layout_3: layout_3.unwrap_layout(),
-                        where_clause: where_clause.unwrap_opt_107(),
-                        layout_5: layout_5.unwrap_layout(),
-                        limit_clause: limit_clause.unwrap_opt_81(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupHandlerStatement1(self.arena.alloc(GroupHandlerStatement1::Alt1 {
+                    lit_0: lit_0.unwrap_token(),
+                    layout_1: layout_1.unwrap_layout(),
+                    handler_read_or_scan: handler_read_or_scan.unwrap_handler_read_or_scan(),
+                    layout_3: layout_3.unwrap_layout(),
+                    where_clause: where_clause.unwrap_opt_107(),
+                    layout_5: layout_5.unwrap_layout(),
+                    limit_clause: limit_clause.unwrap_opt_81(),
+                    span,
+                }))
             }
-            // GroupHandlerStatement2 = TableRef Layout i"open" Layout TableAlias? #Option1
+            // GroupHandlerStatement2 = TableRef Layout i"open" Layout TableAlias?
             SlotId(6866) => {
                 let &[table_alias, layout_3, lit_2, layout_1, table_ref] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupHandlerStatement2(self.arena.alloc(
-                    GroupHandlerStatement2::Option1 {
-                        table_ref: table_ref.unwrap_table_ref(),
-                        layout_1: layout_1.unwrap_layout(),
-                        lit_2: lit_2.unwrap_token(),
-                        layout_3: layout_3.unwrap_layout(),
-                        table_alias: table_alias.unwrap_opt_96(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupHandlerStatement2(self.arena.alloc(GroupHandlerStatement2::Alt0 {
+                    table_ref: table_ref.unwrap_table_ref(),
+                    layout_1: layout_1.unwrap_layout(),
+                    lit_2: lit_2.unwrap_token(),
+                    layout_3: layout_3.unwrap_layout(),
+                    table_alias: table_alias.unwrap_opt_96(),
+                    span,
+                }))
             }
-            // GroupHandlerStatement2 = Identifier Layout GroupHandlerStatement1 #Option2
+            // GroupHandlerStatement2 = Identifier Layout GroupHandlerStatement1
             SlotId(6870) => {
                 let &[group_handler_statement1, layout, identifier] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupHandlerStatement2(self.arena.alloc(
-                    GroupHandlerStatement2::Option2 {
-                        identifier: identifier.unwrap_identifier(),
-                        layout: layout.unwrap_layout(),
-                        group_handler_statement1:
-                            group_handler_statement1.unwrap_group_handler_statement1(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupHandlerStatement2(self.arena.alloc(GroupHandlerStatement2::Alt1 {
+                    identifier: identifier.unwrap_identifier(),
+                    layout: layout.unwrap_layout(),
+                    group_handler_statement1:
+                        group_handler_statement1.unwrap_group_handler_statement1(),
+                    span,
+                }))
             }
-            // GroupHandlerReadOrScan1 = (i"first" | i"next" | i"prev" | i"last") #Option1
+            // GroupHandlerReadOrScan1 = (i"first" | i"next" | i"prev" | i"last")
             SlotId(6872) => {
                 let &[alt_118] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupHandlerReadOrScan1(self.arena.alloc(
-                    GroupHandlerReadOrScan1::Option1 {
+                    GroupHandlerReadOrScan1::Alt0 {
                         alt_118: alt_118.unwrap_alt_118(),
                         span,
                     },
                 ))
             }
             // GroupHandlerReadOrScan1 = ("=" | "<" | ">" | "<=" | ">=") Layout "(" Layout Values Layout
-            // ")" #Option2
+            // ")"
             SlotId(6880) => {
                 let &[lit_6, layout_5, values, layout_3, lit_2, layout_1, alt_119] = children
                 else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupHandlerReadOrScan1(self.arena.alloc(
-                    GroupHandlerReadOrScan1::Option2 {
+                    GroupHandlerReadOrScan1::Alt1 {
                         alt_119: alt_119.unwrap_alt_119(),
                         layout_1: layout_1.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -192562,12 +192243,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupInsertStatement1 = InsertFromConstructor Layout ValuesReference? #Option1
+            // GroupInsertStatement1 = InsertFromConstructor Layout ValuesReference?
             SlotId(6884) => {
                 let &[values_reference, layout, insert_from_constructor] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupInsertStatement1(self.arena.alloc(GroupInsertStatement1::Option1 {
+                ParseTree::GroupInsertStatement1(self.arena.alloc(GroupInsertStatement1::Alt0 {
                     insert_from_constructor:
                         insert_from_constructor.unwrap_insert_from_constructor(),
                     layout: layout.unwrap_layout(),
@@ -192575,12 +192256,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupInsertStatement1 = i"set" Layout UpdateList Layout ValuesReference? #Option2
+            // GroupInsertStatement1 = i"set" Layout UpdateList Layout ValuesReference?
             SlotId(6890) => {
                 let &[values_reference, layout_3, update_list, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupInsertStatement1(self.arena.alloc(GroupInsertStatement1::Option2 {
+                ParseTree::GroupInsertStatement1(self.arena.alloc(GroupInsertStatement1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     update_list: update_list.unwrap_update_list(),
@@ -192589,59 +192270,53 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupInsertStatement1 = InsertQueryExpression #Option3
+            // GroupInsertStatement1 = InsertQueryExpression
             SlotId(6892) => {
                 let &[insert_query_expression] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupInsertStatement1(self.arena.alloc(GroupInsertStatement1::Option3 {
+                ParseTree::GroupInsertStatement1(self.arena.alloc(GroupInsertStatement1::Alt2 {
                     insert_query_expression:
                         insert_query_expression.unwrap_insert_query_expression(),
                     span,
                 }))
             }
-            // GroupReplaceStatement1 = InsertFromConstructor #Option1
+            // GroupReplaceStatement1 = InsertFromConstructor
             SlotId(6894) => {
                 let &[insert_from_constructor] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupReplaceStatement1(self.arena.alloc(
-                    GroupReplaceStatement1::Option1 {
-                        insert_from_constructor:
-                            insert_from_constructor.unwrap_insert_from_constructor(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupReplaceStatement1(self.arena.alloc(GroupReplaceStatement1::Alt0 {
+                    insert_from_constructor:
+                        insert_from_constructor.unwrap_insert_from_constructor(),
+                    span,
+                }))
             }
-            // GroupReplaceStatement1 = i"set" Layout UpdateList #Option2
+            // GroupReplaceStatement1 = i"set" Layout UpdateList
             SlotId(6898) => {
                 let &[update_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupReplaceStatement1(self.arena.alloc(
-                    GroupReplaceStatement1::Option2 {
-                        lit_0: lit_0.unwrap_token(),
-                        layout: layout.unwrap_layout(),
-                        update_list: update_list.unwrap_update_list(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupReplaceStatement1(self.arena.alloc(GroupReplaceStatement1::Alt1 {
+                    lit_0: lit_0.unwrap_token(),
+                    layout: layout.unwrap_layout(),
+                    update_list: update_list.unwrap_update_list(),
+                    span,
+                }))
             }
-            // GroupReplaceStatement1 = InsertQueryExpression #Option3
+            // GroupReplaceStatement1 = InsertQueryExpression
             SlotId(6900) => {
                 let &[insert_query_expression] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupReplaceStatement1(self.arena.alloc(
-                    GroupReplaceStatement1::Option3 {
-                        insert_query_expression:
-                            insert_query_expression.unwrap_insert_query_expression(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupReplaceStatement1(self.arena.alloc(GroupReplaceStatement1::Alt2 {
+                    insert_query_expression:
+                        insert_query_expression.unwrap_insert_query_expression(),
+                    span,
+                }))
             }
             // GroupIntoClause1 = i"outfile" Layout (TextStringLiteral | (i"uri" | i"url") TextString)
-            // Layout OutfileFileInfo* Layout FieldsClause? Layout LinesClause? #Option1
+            // Layout OutfileFileInfo* Layout FieldsClause? Layout LinesClause?
             SlotId(6910) => {
                 let &[
                     lines_clause,
@@ -192657,7 +192332,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIntoClause1(self.arena.alloc(GroupIntoClause1::Option1 {
+                ParseTree::GroupIntoClause1(self.arena.alloc(GroupIntoClause1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     alt_120: alt_120.unwrap_alt_120(),
@@ -192671,7 +192346,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupIntoClause1 = i"outfile" Layout i"with" Layout i"parameters" Layout JsonAttribute
-            // #Option4
             SlotId(6918) => {
                 let &[
                     json_attribute,
@@ -192685,7 +192359,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIntoClause1(self.arena.alloc(GroupIntoClause1::Option4 {
+                ParseTree::GroupIntoClause1(self.arena.alloc(GroupIntoClause1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192696,12 +192370,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupIntoClause1 = i"dumpfile" Layout TextStringLiteral #Option2
+            // GroupIntoClause1 = i"dumpfile" Layout TextStringLiteral
             SlotId(6922) => {
                 let &[text_string_literal, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIntoClause1(self.arena.alloc(GroupIntoClause1::Option2 {
+                ParseTree::GroupIntoClause1(self.arena.alloc(GroupIntoClause1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     text_string_literal: text_string_literal.unwrap_text_string_literal(),
@@ -192709,25 +192383,25 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupIntoClause1 = (TextOrIdentifier | UserVariable) Layout ("," (TextOrIdentifier |
-            // UserVariable))* #Option3
+            // UserVariable))*
             SlotId(6926) => {
                 let &[star_97, layout, alt_122] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIntoClause1(self.arena.alloc(GroupIntoClause1::Option3 {
+                ParseTree::GroupIntoClause1(self.arena.alloc(GroupIntoClause1::Alt3 {
                     alt_122: alt_122.unwrap_alt_122(),
                     layout: layout.unwrap_layout(),
                     star_97: star_97.unwrap_star_97(),
                     span,
                 }))
             }
-            // GroupWindowFrameExclusion1 = i"current" Layout i"row" #Option1
+            // GroupWindowFrameExclusion1 = i"current" Layout i"row"
             SlotId(6930) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupWindowFrameExclusion1(self.arena.alloc(
-                    GroupWindowFrameExclusion1::Option1 {
+                    GroupWindowFrameExclusion1::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout: layout.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -192735,37 +192409,37 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupWindowFrameExclusion1 = i"group" #Option2
+            // GroupWindowFrameExclusion1 = i"group"
             SlotId(6932) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupWindowFrameExclusion1(self.arena.alloc(
-                    GroupWindowFrameExclusion1::Option2 {
+                    GroupWindowFrameExclusion1::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         span,
                     },
                 ))
             }
-            // GroupWindowFrameExclusion1 = i"ties" #Option3
+            // GroupWindowFrameExclusion1 = i"ties"
             SlotId(6934) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupWindowFrameExclusion1(self.arena.alloc(
-                    GroupWindowFrameExclusion1::Option3 {
+                    GroupWindowFrameExclusion1::Alt2 {
                         lit_0: lit_0.unwrap_token(),
                         span,
                     },
                 ))
             }
-            // GroupWindowFrameExclusion1 = i"no" Layout i"others" #Option4
+            // GroupWindowFrameExclusion1 = i"no" Layout i"others"
             SlotId(6938) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupWindowFrameExclusion1(self.arena.alloc(
-                    GroupWindowFrameExclusion1::Option4 {
+                    GroupWindowFrameExclusion1::Alt3 {
                         lit_0: lit_0.unwrap_token(),
                         layout: layout.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -192773,34 +192447,34 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupIndexHintClause1 = i"join" #Option1
+            // GroupIndexHintClause1 = i"join"
             SlotId(6940) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIndexHintClause1(self.arena.alloc(GroupIndexHintClause1::Option1 {
+                ParseTree::GroupIndexHintClause1(self.arena.alloc(GroupIndexHintClause1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     span,
                 }))
             }
-            // GroupIndexHintClause1 = i"order" Layout i"by" #Option2
+            // GroupIndexHintClause1 = i"order" Layout i"by"
             SlotId(6944) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIndexHintClause1(self.arena.alloc(GroupIndexHintClause1::Option2 {
+                ParseTree::GroupIndexHintClause1(self.arena.alloc(GroupIndexHintClause1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
                     span,
                 }))
             }
-            // GroupIndexHintClause1 = i"group" Layout i"by" #Option3
+            // GroupIndexHintClause1 = i"group" Layout i"by"
             SlotId(6948) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIndexHintClause1(self.arena.alloc(GroupIndexHintClause1::Option3 {
+                ParseTree::GroupIndexHintClause1(self.arena.alloc(GroupIndexHintClause1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192808,12 +192482,11 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupXaStatement1 = (i"start" | i"begin") Layout Xid Layout ((i"join" | i"resume"))?
-            // #Option1
             SlotId(6954) => {
                 let &[opt_261, layout_3, xid, layout_1, alt_123] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Option1 {
+                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Alt0 {
                     alt_123: alt_123.unwrap_alt_123(),
                     layout_1: layout_1.unwrap_layout(),
                     xid: xid.unwrap_xid(),
@@ -192822,12 +192495,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupXaStatement1 = i"end" Layout Xid Layout (i"suspend" (i"for" i"migrate")?)? #Option2
+            // GroupXaStatement1 = i"end" Layout Xid Layout (i"suspend" (i"for" i"migrate")?)?
             SlotId(6960) => {
                 let &[opt_262, layout_3, xid, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Option2 {
+                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     xid: xid.unwrap_xid(),
@@ -192836,24 +192509,24 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupXaStatement1 = i"prepare" Layout Xid #Option3
+            // GroupXaStatement1 = i"prepare" Layout Xid
             SlotId(6964) => {
                 let &[xid, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Option3 {
+                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     xid: xid.unwrap_xid(),
                     span,
                 }))
             }
-            // GroupXaStatement1 = i"commit" Layout Xid Layout (i"one" i"phase")? #Option4
+            // GroupXaStatement1 = i"commit" Layout Xid Layout (i"one" i"phase")?
             SlotId(6970) => {
                 let &[opt_264, layout_3, xid, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Option4 {
+                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Alt3 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     xid: xid.unwrap_xid(),
@@ -192862,71 +192535,71 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupXaStatement1 = i"rollback" Layout Xid #Option5
+            // GroupXaStatement1 = i"rollback" Layout Xid
             SlotId(6974) => {
                 let &[xid, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Option5 {
+                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Alt4 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     xid: xid.unwrap_xid(),
                     span,
                 }))
             }
-            // GroupXaStatement1 = i"recover" Layout XaConvert? #Option6
+            // GroupXaStatement1 = i"recover" Layout XaConvert?
             SlotId(6978) => {
                 let &[xa_convert, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Option6 {
+                ParseTree::GroupXaStatement1(self.arena.alloc(GroupXaStatement1::Alt5 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     xa_convert: xa_convert.unwrap_opt_265(),
                     span,
                 }))
             }
-            // GroupPurgeOptions1 = i"to" Layout TextLiteral #Option1
+            // GroupPurgeOptions1 = i"to" Layout TextLiteral
             SlotId(6982) => {
                 let &[text_literal, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupPurgeOptions1(self.arena.alloc(GroupPurgeOptions1::Option1 {
+                ParseTree::GroupPurgeOptions1(self.arena.alloc(GroupPurgeOptions1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     text_literal: text_literal.unwrap_text_literal(),
                     span,
                 }))
             }
-            // GroupPurgeOptions1 = i"before" Layout Expression #Option2
+            // GroupPurgeOptions1 = i"before" Layout Expression
             SlotId(6986) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupPurgeOptions1(self.arena.alloc(GroupPurgeOptions1::Option2 {
+                ParseTree::GroupPurgeOptions1(self.arena.alloc(GroupPurgeOptions1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     expression: expression.unwrap_expression(),
                     span,
                 }))
             }
-            // GroupReplicaUntil1 = SourceFileDef #Option1
+            // GroupReplicaUntil1 = SourceFileDef
             SlotId(6988) => {
                 let &[source_file_def] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupReplicaUntil1(self.arena.alloc(GroupReplicaUntil1::Option1 {
+                ParseTree::GroupReplicaUntil1(self.arena.alloc(GroupReplicaUntil1::Alt0 {
                     source_file_def: source_file_def.unwrap_source_file_def(),
                     span,
                 }))
             }
             // GroupReplicaUntil1 = (i"sql_before_gtids" | i"sql_after_gtids") Layout "=" Layout
-            // TextString #Option2
+            // TextString
             SlotId(6994) => {
                 let &[text_string, layout_3, lit_2, layout_1, alt_125] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupReplicaUntil1(self.arena.alloc(GroupReplicaUntil1::Option2 {
+                ParseTree::GroupReplicaUntil1(self.arena.alloc(GroupReplicaUntil1::Alt1 {
                     alt_125: alt_125.unwrap_alt_125(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192935,18 +192608,18 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupReplicaUntil1 = i"sql_after_mts_gaps" #Option3
+            // GroupReplicaUntil1 = i"sql_after_mts_gaps"
             SlotId(6996) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupReplicaUntil1(self.arena.alloc(GroupReplicaUntil1::Option3 {
+                ParseTree::GroupReplicaUntil1(self.arena.alloc(GroupReplicaUntil1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     span,
                 }))
             }
             // GroupCloneStatement1 = i"local" Layout i"data" Layout i"directory" Layout Equal? Layout
-            // TextStringLiteral #Option1
+            // TextStringLiteral
             SlotId(7006) => {
                 let &[
                     text_string_literal,
@@ -192962,7 +192635,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCloneStatement1(self.arena.alloc(GroupCloneStatement1::Option1 {
+                ParseTree::GroupCloneStatement1(self.arena.alloc(GroupCloneStatement1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -192977,7 +192650,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // GroupCloneStatement1 = i"instance" Layout i"from" Layout User Layout ":" Layout
             // UlongNumber Layout i"identified" Layout i"by" Layout TextStringLiteral Layout DataDirSSL?
-            // #Option2
             SlotId(7024) => {
                 let &[
                     data_dir_ssl,
@@ -193001,7 +192673,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCloneStatement1(self.arena.alloc(GroupCloneStatement1::Option2 {
+                ParseTree::GroupCloneStatement1(self.arena.alloc(GroupCloneStatement1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -193023,7 +192695,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupAlterUser1 = i"replace" Layout TextStringLiteral Layout RetainCurrentPassword?
-            // #Option1
             SlotId(7030) => {
                 let &[
                     retain_current_password,
@@ -193035,7 +192706,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser1(self.arena.alloc(GroupAlterUser1::Option1 {
+                ParseTree::GroupAlterUser1(self.arena.alloc(GroupAlterUser1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     text_string_literal: text_string_literal.unwrap_text_string_literal(),
@@ -193044,28 +192715,27 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterUser1 = RetainCurrentPassword? #Option2
+            // GroupAlterUser1 = RetainCurrentPassword?
             SlotId(7032) => {
                 let &[retain_current_password] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser1(self.arena.alloc(GroupAlterUser1::Option2 {
+                ParseTree::GroupAlterUser1(self.arena.alloc(GroupAlterUser1::Alt1 {
                     retain_current_password: retain_current_password.unwrap_opt_150(),
                     span,
                 }))
             }
-            // GroupAlterUser2 = RetainCurrentPassword? #Option1
+            // GroupAlterUser2 = RetainCurrentPassword?
             SlotId(7034) => {
                 let &[retain_current_password] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser2(self.arena.alloc(GroupAlterUser2::Option1 {
+                ParseTree::GroupAlterUser2(self.arena.alloc(GroupAlterUser2::Alt0 {
                     retain_current_password: retain_current_password.unwrap_opt_150(),
                     span,
                 }))
             }
             // GroupAlterUser2 = i"replace" Layout TextStringLiteral Layout RetainCurrentPassword?
-            // #Option2
             SlotId(7040) => {
                 let &[
                     retain_current_password,
@@ -193077,7 +192747,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser2(self.arena.alloc(GroupAlterUser2::Option2 {
+                ParseTree::GroupAlterUser2(self.arena.alloc(GroupAlterUser2::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     text_string_literal: text_string_literal.unwrap_text_string_literal(),
@@ -193087,7 +192757,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupAlterUser3 = i"replace" Layout TextStringLiteral Layout RetainCurrentPassword?
-            // #Option1
             SlotId(7046) => {
                 let &[
                     retain_current_password,
@@ -193099,7 +192768,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser3(self.arena.alloc(GroupAlterUser3::Option1 {
+                ParseTree::GroupAlterUser3(self.arena.alloc(GroupAlterUser3::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     text_string_literal: text_string_literal.unwrap_text_string_literal(),
@@ -193108,34 +192777,34 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterUser3 = RetainCurrentPassword? #Option2
+            // GroupAlterUser3 = RetainCurrentPassword?
             SlotId(7048) => {
                 let &[retain_current_password] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser3(self.arena.alloc(GroupAlterUser3::Option2 {
+                ParseTree::GroupAlterUser3(self.arena.alloc(GroupAlterUser3::Alt1 {
                     retain_current_password: retain_current_password.unwrap_opt_150(),
                     span,
                 }))
             }
-            // GroupAlterUser4 = IdentifiedByPassword Layout GroupAlterUser1 #Option1
+            // GroupAlterUser4 = IdentifiedByPassword Layout GroupAlterUser1
             SlotId(7052) => {
                 let &[group_alter_user1, layout, identified_by_password] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Option1 {
+                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Alt0 {
                     identified_by_password: identified_by_password.unwrap_identified_by_password(),
                     layout: layout.unwrap_layout(),
                     group_alter_user1: group_alter_user1.unwrap_group_alter_user1(),
                     span,
                 }))
             }
-            // GroupAlterUser4 = IdentifiedByRandomPassword Layout GroupAlterUser2 #Option2
+            // GroupAlterUser4 = IdentifiedByRandomPassword Layout GroupAlterUser2
             SlotId(7056) => {
                 let &[group_alter_user2, layout, identified_by_random_password] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Option2 {
+                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Alt1 {
                     identified_by_random_password:
                         identified_by_random_password.unwrap_identified_by_random_password(),
                     layout: layout.unwrap_layout(),
@@ -193143,17 +192812,17 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterUser4 = IdentifiedWithPlugin #Option3
+            // GroupAlterUser4 = IdentifiedWithPlugin
             SlotId(7058) => {
                 let &[identified_with_plugin] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Option3 {
+                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Alt2 {
                     identified_with_plugin: identified_with_plugin.unwrap_identified_with_plugin(),
                     span,
                 }))
             }
-            // GroupAlterUser4 = IdentifiedWithPluginAsAuth Layout RetainCurrentPassword? #Option4
+            // GroupAlterUser4 = IdentifiedWithPluginAsAuth Layout RetainCurrentPassword?
             SlotId(7062) => {
                 let &[
                     retain_current_password,
@@ -193163,7 +192832,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Option4 {
+                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Alt3 {
                     identified_with_plugin_as_auth:
                         identified_with_plugin_as_auth.unwrap_identified_with_plugin_as_auth(),
                     layout: layout.unwrap_layout(),
@@ -193171,7 +192840,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterUser4 = IdentifiedWithPluginByPassword Layout GroupAlterUser3 #Option5
+            // GroupAlterUser4 = IdentifiedWithPluginByPassword Layout GroupAlterUser3
             SlotId(7066) => {
                 let &[
                     group_alter_user3,
@@ -193182,7 +192851,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterUser4(
-                    self.arena.alloc(GroupAlterUser4::Option5 {
+                    self.arena.alloc(GroupAlterUser4::Alt4 {
                         identified_with_plugin_by_password: identified_with_plugin_by_password
                             .unwrap_identified_with_plugin_by_password(),
                         layout: layout.unwrap_layout(),
@@ -193192,7 +192861,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 )
             }
             // GroupAlterUser4 = IdentifiedWithPluginByRandomPassword Layout RetainCurrentPassword?
-            // #Option6
             SlotId(7070) => {
                 let &[
                     retain_current_password,
@@ -193203,7 +192871,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterUser4(
-                    self.arena.alloc(GroupAlterUser4::Option6 {
+                    self.arena.alloc(GroupAlterUser4::Alt5 {
                         identified_with_plugin_by_random_password:
                             identified_with_plugin_by_random_password
                                 .unwrap_identified_with_plugin_by_random_password(),
@@ -193213,18 +192881,18 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     }),
                 )
             }
-            // GroupAlterUser4 = DiscardOldPassword? #Option7
+            // GroupAlterUser4 = DiscardOldPassword?
             SlotId(7072) => {
                 let &[discard_old_password] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Option7 {
+                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Alt6 {
                     discard_old_password: discard_old_password.unwrap_opt_267(),
                     span,
                 }))
             }
             // GroupAlterUser4 = i"add" Layout Factor Layout Identification Layout (i"add" Factor
-            // Identification)? #Option8
+            // Identification)?
             SlotId(7080) => {
                 let &[
                     opt_268,
@@ -193238,7 +192906,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Option8 {
+                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Alt7 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     factor: factor.unwrap_factor(),
@@ -193250,7 +192918,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupAlterUser4 = i"modify" Layout Factor Layout Identification Layout (i"modify" Factor
-            // Identification)? #Option9
+            // Identification)?
             SlotId(7088) => {
                 let &[
                     opt_269,
@@ -193264,7 +192932,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Option9 {
+                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Alt8 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     factor: factor.unwrap_factor(),
@@ -193275,12 +192943,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterUser4 = i"drop" Layout Factor Layout (i"drop" Factor)? #Option10
+            // GroupAlterUser4 = i"drop" Layout Factor Layout (i"drop" Factor)?
             SlotId(7094) => {
                 let &[opt_270, layout_3, factor, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Option10 {
+                ParseTree::GroupAlterUser4(self.arena.alloc(GroupAlterUser4::Alt9 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     factor: factor.unwrap_factor(),
@@ -193289,92 +192957,92 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupUserFunction1 = i"user" Layout Parentheses #Option1
+            // GroupUserFunction1 = i"user" Layout Parentheses
             SlotId(7098) => {
                 let &[parentheses, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupUserFunction1(self.arena.alloc(GroupUserFunction1::Option1 {
+                ParseTree::GroupUserFunction1(self.arena.alloc(GroupUserFunction1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     parentheses: parentheses.unwrap_parentheses(),
                     span,
                 }))
             }
-            // GroupUserFunction1 = (i"session_user(" | i"system_user(") Layout ")" #Option2
+            // GroupUserFunction1 = (i"session_user(" | i"system_user(") Layout ")"
             SlotId(7102) => {
                 let &[lit_2, layout, alt_126] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupUserFunction1(self.arena.alloc(GroupUserFunction1::Option2 {
+                ParseTree::GroupUserFunction1(self.arena.alloc(GroupUserFunction1::Alt1 {
                     alt_126: alt_126.unwrap_alt_126(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
                     span,
                 }))
             }
-            // GroupRequireClause1 = RequireList #Option1
+            // GroupRequireClause1 = RequireList
             SlotId(7104) => {
                 let &[require_list] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRequireClause1(self.arena.alloc(GroupRequireClause1::Option1 {
+                ParseTree::GroupRequireClause1(self.arena.alloc(GroupRequireClause1::Alt0 {
                     require_list: require_list.unwrap_require_list(),
                     span,
                 }))
             }
-            // GroupRequireClause1 = (i"ssl" | i"x509" | i"none") #Option2
+            // GroupRequireClause1 = (i"ssl" | i"x509" | i"none")
             SlotId(7106) => {
                 let &[alt_127] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRequireClause1(self.arena.alloc(GroupRequireClause1::Option2 {
+                ParseTree::GroupRequireClause1(self.arena.alloc(GroupRequireClause1::Alt1 {
                     alt_127: alt_127.unwrap_alt_127(),
                     span,
                 }))
             }
-            // GroupConnectOptions1 = i"max_queries_per_hour" Layout UlongNumber #Option1
+            // GroupConnectOptions1 = i"max_queries_per_hour" Layout UlongNumber
             SlotId(7110) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupConnectOptions1(self.arena.alloc(GroupConnectOptions1::Option1 {
+                ParseTree::GroupConnectOptions1(self.arena.alloc(GroupConnectOptions1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     ulong_number: ulong_number.unwrap_ulong_number(),
                     span,
                 }))
             }
-            // GroupConnectOptions1 = i"max_updates_per_hour" Layout UlongNumber #Option2
+            // GroupConnectOptions1 = i"max_updates_per_hour" Layout UlongNumber
             SlotId(7114) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupConnectOptions1(self.arena.alloc(GroupConnectOptions1::Option2 {
+                ParseTree::GroupConnectOptions1(self.arena.alloc(GroupConnectOptions1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     ulong_number: ulong_number.unwrap_ulong_number(),
                     span,
                 }))
             }
-            // GroupConnectOptions1 = i"max_connections_per_hour" Layout UlongNumber #Option3
+            // GroupConnectOptions1 = i"max_connections_per_hour" Layout UlongNumber
             SlotId(7118) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupConnectOptions1(self.arena.alloc(GroupConnectOptions1::Option3 {
+                ParseTree::GroupConnectOptions1(self.arena.alloc(GroupConnectOptions1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     ulong_number: ulong_number.unwrap_ulong_number(),
                     span,
                 }))
             }
-            // GroupConnectOptions1 = i"max_user_connections" Layout UlongNumber #Option4
+            // GroupConnectOptions1 = i"max_user_connections" Layout UlongNumber
             SlotId(7122) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupConnectOptions1(self.arena.alloc(GroupConnectOptions1::Option4 {
+                ParseTree::GroupConnectOptions1(self.arena.alloc(GroupConnectOptions1::Alt3 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     ulong_number: ulong_number.unwrap_ulong_number(),
@@ -193382,13 +193050,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupAccountLockPasswordExpireOptions1 = i"interval" Layout RealUlongNumber Layout DAY
-            // #Option1
             SlotId(7128) => {
                 let &[day, layout_3, real_ulong_number, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAccountLockPasswordExpireOptions1(self.arena.alloc(
-                    GroupAccountLockPasswordExpireOptions1::Option1 {
+                    GroupAccountLockPasswordExpireOptions1::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         real_ulong_number: real_ulong_number.unwrap_real_ulong_number(),
@@ -193398,37 +193065,37 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupAccountLockPasswordExpireOptions1 = i"never" #Option2
+            // GroupAccountLockPasswordExpireOptions1 = i"never"
             SlotId(7130) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAccountLockPasswordExpireOptions1(self.arena.alloc(
-                    GroupAccountLockPasswordExpireOptions1::Option2 {
+                    GroupAccountLockPasswordExpireOptions1::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         span,
                     },
                 ))
             }
-            // GroupAccountLockPasswordExpireOptions1 = i"default" #Option3
+            // GroupAccountLockPasswordExpireOptions1 = i"default"
             SlotId(7132) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAccountLockPasswordExpireOptions1(self.arena.alloc(
-                    GroupAccountLockPasswordExpireOptions1::Option3 {
+                    GroupAccountLockPasswordExpireOptions1::Alt2 {
                         lit_0: lit_0.unwrap_token(),
                         span,
                     },
                 ))
             }
-            // GroupAccountLockPasswordExpireOptions2 = RealUlongNumber Layout DAY #Option1
+            // GroupAccountLockPasswordExpireOptions2 = RealUlongNumber Layout DAY
             SlotId(7136) => {
                 let &[day, layout, real_ulong_number] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAccountLockPasswordExpireOptions2(self.arena.alloc(
-                    GroupAccountLockPasswordExpireOptions2::Option1 {
+                    GroupAccountLockPasswordExpireOptions2::Alt0 {
                         real_ulong_number: real_ulong_number.unwrap_real_ulong_number(),
                         layout: layout.unwrap_layout(),
                         day: day.unwrap_token(),
@@ -193436,26 +193103,26 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupAccountLockPasswordExpireOptions2 = i"default" #Option2
+            // GroupAccountLockPasswordExpireOptions2 = i"default"
             SlotId(7138) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAccountLockPasswordExpireOptions2(self.arena.alloc(
-                    GroupAccountLockPasswordExpireOptions2::Option2 {
+                    GroupAccountLockPasswordExpireOptions2::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         span,
                     },
                 ))
             }
             // GroupAccountLockPasswordExpireOptions3 = i"expire" Layout
-            // GroupAccountLockPasswordExpireOptions1? #Option1
+            // GroupAccountLockPasswordExpireOptions1?
             SlotId(7142) => {
                 let &[group_account_lock_password_expire_options1, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAccountLockPasswordExpireOptions3(self.arena.alloc(
-                    GroupAccountLockPasswordExpireOptions3::Option1 {
+                    GroupAccountLockPasswordExpireOptions3::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout: layout.unwrap_layout(),
                         group_account_lock_password_expire_options1:
@@ -193465,13 +193132,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupAccountLockPasswordExpireOptions3 = i"history" Layout (RealUlongNumber | i"default")
-            // #Option2
             SlotId(7146) => {
                 let &[alt_128, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAccountLockPasswordExpireOptions3(self.arena.alloc(
-                    GroupAccountLockPasswordExpireOptions3::Option2 {
+                    GroupAccountLockPasswordExpireOptions3::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout: layout.unwrap_layout(),
                         alt_128: alt_128.unwrap_alt_128(),
@@ -193480,7 +193146,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupAccountLockPasswordExpireOptions3 = i"reuse" Layout i"interval" Layout
-            // GroupAccountLockPasswordExpireOptions2 #Option3
+            // GroupAccountLockPasswordExpireOptions2
             SlotId(7152) => {
                 let &[
                     group_account_lock_password_expire_options2,
@@ -193494,7 +193160,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 };
                 ParseTree::GroupAccountLockPasswordExpireOptions3(
                     self.arena
-                        .alloc(GroupAccountLockPasswordExpireOptions3::Option3 {
+                        .alloc(GroupAccountLockPasswordExpireOptions3::Alt2 {
                             lit_0: lit_0.unwrap_token(),
                             layout_1: layout_1.unwrap_layout(),
                             lit_2: lit_2.unwrap_token(),
@@ -193507,13 +193173,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 )
             }
             // GroupAccountLockPasswordExpireOptions3 = i"require" Layout i"current" Layout ((i"default"
-            // | i"optional"))? #Option4
+            // | i"optional"))?
             SlotId(7158) => {
                 let &[opt_272, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAccountLockPasswordExpireOptions3(self.arena.alloc(
-                    GroupAccountLockPasswordExpireOptions3::Option4 {
+                    GroupAccountLockPasswordExpireOptions3::Alt3 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -193523,23 +193189,23 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupGrantStatement1 = RoleOrPrivilegesList #Option1
+            // GroupGrantStatement1 = RoleOrPrivilegesList
             SlotId(7160) => {
                 let &[role_or_privileges_list] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupGrantStatement1(self.arena.alloc(GroupGrantStatement1::Option1 {
+                ParseTree::GroupGrantStatement1(self.arena.alloc(GroupGrantStatement1::Alt0 {
                     role_or_privileges_list:
                         role_or_privileges_list.unwrap_role_or_privileges_list(),
                     span,
                 }))
             }
-            // GroupGrantStatement1 = i"all" Layout i"privileges"? #Option2
+            // GroupGrantStatement1 = i"all" Layout i"privileges"?
             SlotId(7164) => {
                 let &[opt_273, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupGrantStatement1(self.arena.alloc(GroupGrantStatement1::Option2 {
+                ParseTree::GroupGrantStatement1(self.arena.alloc(GroupGrantStatement1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     opt_273: opt_273.unwrap_opt_273(),
@@ -193547,7 +193213,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupGrantStatement2 = RoleOrPrivilegesList Layout i"to" Layout UserList Layout (i"with"
-            // i"admin" i"option")? #Option1
+            // i"admin" i"option")?
             SlotId(7172) => {
                 let &[
                     opt_274,
@@ -193561,7 +193227,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupGrantStatement2(self.arena.alloc(GroupGrantStatement2::Option1 {
+                ParseTree::GroupGrantStatement2(self.arena.alloc(GroupGrantStatement2::Alt0 {
                     role_or_privileges_list:
                         role_or_privileges_list.unwrap_role_or_privileges_list(),
                     layout_1: layout_1.unwrap_layout(),
@@ -193575,7 +193241,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // GroupGrantStatement2 = GroupGrantStatement1 Layout i"on" Layout AclType? Layout
             // GrantIdentifier Layout i"to" Layout GrantTargetList Layout GrantOptions? Layout GrantAs?
-            // #Option2
             SlotId(7188) => {
                 let &[
                     grant_as,
@@ -193597,7 +193262,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupGrantStatement2(self.arena.alloc(GroupGrantStatement2::Option2 {
+                ParseTree::GroupGrantStatement2(self.arena.alloc(GroupGrantStatement2::Alt1 {
                     group_grant_statement1: group_grant_statement1.unwrap_group_grant_statement1(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -193617,7 +193282,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupGrantStatement2 = i"proxy" Layout i"on" Layout User Layout i"to" Layout
-            // GrantTargetList Layout (i"with" i"grant" i"option")? #Option3
+            // GrantTargetList Layout (i"with" i"grant" i"option")?
             SlotId(7200) => {
                 let &[
                     opt_278,
@@ -193635,7 +193300,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupGrantStatement2(self.arena.alloc(GroupGrantStatement2::Option3 {
+                ParseTree::GroupGrantStatement2(self.arena.alloc(GroupGrantStatement2::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -193650,54 +193315,54 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupWithRoles1 = RoleList #Option1
+            // GroupWithRoles1 = RoleList
             SlotId(7202) => {
                 let &[role_list] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupWithRoles1(self.arena.alloc(GroupWithRoles1::Option1 {
+                ParseTree::GroupWithRoles1(self.arena.alloc(GroupWithRoles1::Alt0 {
                     role_list: role_list.unwrap_role_list(),
                     span,
                 }))
             }
-            // GroupWithRoles1 = i"all" Layout ExceptRoleList? #Option2
+            // GroupWithRoles1 = i"all" Layout ExceptRoleList?
             SlotId(7206) => {
                 let &[except_role_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupWithRoles1(self.arena.alloc(GroupWithRoles1::Option2 {
+                ParseTree::GroupWithRoles1(self.arena.alloc(GroupWithRoles1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     except_role_list: except_role_list.unwrap_opt_279(),
                     span,
                 }))
             }
-            // GroupWithRoles1 = i"none" #Option3
+            // GroupWithRoles1 = i"none"
             SlotId(7208) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupWithRoles1(self.arena.alloc(GroupWithRoles1::Option3 {
+                ParseTree::GroupWithRoles1(self.arena.alloc(GroupWithRoles1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     span,
                 }))
             }
-            // GroupWithRoles1 = i"default" #Option4
+            // GroupWithRoles1 = i"default"
             SlotId(7210) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupWithRoles1(self.arena.alloc(GroupWithRoles1::Option4 {
+                ParseTree::GroupWithRoles1(self.arena.alloc(GroupWithRoles1::Alt3 {
                     lit_0: lit_0.unwrap_token(),
                     span,
                 }))
             }
-            // GroupRevokeStatement1 = i"on" Layout AclType? Layout GrantIdentifier #Option1
+            // GroupRevokeStatement1 = i"on" Layout AclType? Layout GrantIdentifier
             SlotId(7216) => {
                 let &[grant_identifier, layout_3, acl_type, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRevokeStatement1(self.arena.alloc(GroupRevokeStatement1::Option1 {
+                ParseTree::GroupRevokeStatement1(self.arena.alloc(GroupRevokeStatement1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     acl_type: acl_type.unwrap_opt_275(),
@@ -193706,12 +193371,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupRevokeStatement1 = "," Layout i"grant" Layout i"option" #Option2
+            // GroupRevokeStatement1 = "," Layout i"grant" Layout i"option"
             SlotId(7222) => {
                 let &[lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRevokeStatement1(self.arena.alloc(GroupRevokeStatement1::Option2 {
+                ParseTree::GroupRevokeStatement1(self.arena.alloc(GroupRevokeStatement1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -193720,7 +193385,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupRevokeStatement2 = RoleOrPrivilegesList Layout i"from" Layout UserList #Option1
+            // GroupRevokeStatement2 = RoleOrPrivilegesList Layout i"from" Layout UserList
             SlotId(7228) => {
                 let &[
                     user_list,
@@ -193732,7 +193397,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRevokeStatement2(self.arena.alloc(GroupRevokeStatement2::Option1 {
+                ParseTree::GroupRevokeStatement2(self.arena.alloc(GroupRevokeStatement2::Alt0 {
                     role_or_privileges_list:
                         role_or_privileges_list.unwrap_role_or_privileges_list(),
                     layout_1: layout_1.unwrap_layout(),
@@ -193743,7 +193408,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupRevokeStatement2 = RoleOrPrivilegesList Layout i"on" Layout AclType? Layout
-            // GrantIdentifier Layout i"from" Layout UserList #Option2
+            // GrantIdentifier Layout i"from" Layout UserList
             SlotId(7240) => {
                 let &[
                     user_list,
@@ -193761,7 +193426,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRevokeStatement2(self.arena.alloc(GroupRevokeStatement2::Option2 {
+                ParseTree::GroupRevokeStatement2(self.arena.alloc(GroupRevokeStatement2::Alt1 {
                     role_or_privileges_list:
                         role_or_privileges_list.unwrap_role_or_privileges_list(),
                     layout_1: layout_1.unwrap_layout(),
@@ -193778,7 +193443,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupRevokeStatement2 = i"all" Layout i"privileges"? Layout GroupRevokeStatement1 Layout
-            // i"from" Layout UserList #Option3
+            // i"from" Layout UserList
             SlotId(7250) => {
                 let &[
                     user_list,
@@ -193794,7 +193459,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRevokeStatement2(self.arena.alloc(GroupRevokeStatement2::Option3 {
+                ParseTree::GroupRevokeStatement2(self.arena.alloc(GroupRevokeStatement2::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     opt_273: opt_273.unwrap_opt_273(),
@@ -193809,7 +193474,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupRevokeStatement2 = i"proxy" Layout i"on" Layout User Layout i"from" Layout UserList
-            // #Option4
             SlotId(7260) => {
                 let &[
                     user_list,
@@ -193825,7 +193489,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRevokeStatement2(self.arena.alloc(GroupRevokeStatement2::Option4 {
+                ParseTree::GroupRevokeStatement2(self.arena.alloc(GroupRevokeStatement2::Alt3 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -193838,12 +193502,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupRoleOrPrivilege2 = RoleIdentifierOrText Layout ColumnInternalRefList? #Option1
+            // GroupRoleOrPrivilege2 = RoleIdentifierOrText Layout ColumnInternalRefList?
             SlotId(7264) => {
                 let &[column_internal_ref_list, layout, role_identifier_or_text] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRoleOrPrivilege2(self.arena.alloc(GroupRoleOrPrivilege2::Option1 {
+                ParseTree::GroupRoleOrPrivilege2(self.arena.alloc(GroupRoleOrPrivilege2::Alt0 {
                     role_identifier_or_text:
                         role_identifier_or_text.unwrap_role_identifier_or_text(),
                     layout: layout.unwrap_layout(),
@@ -193851,12 +193515,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupRoleOrPrivilege2 = RoleIdentifierOrText Layout UserVariable #Option2
+            // GroupRoleOrPrivilege2 = RoleIdentifierOrText Layout UserVariable
             SlotId(7268) => {
                 let &[user_variable, layout, role_identifier_or_text] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRoleOrPrivilege2(self.arena.alloc(GroupRoleOrPrivilege2::Option2 {
+                ParseTree::GroupRoleOrPrivilege2(self.arena.alloc(GroupRoleOrPrivilege2::Alt1 {
                     role_identifier_or_text:
                         role_identifier_or_text.unwrap_role_identifier_or_text(),
                     layout: layout.unwrap_layout(),
@@ -193864,35 +193528,35 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupRoleOrPrivilege3 = i"temporary" Layout i"tables" #Option1
+            // GroupRoleOrPrivilege3 = i"temporary" Layout i"tables"
             SlotId(7272) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRoleOrPrivilege3(self.arena.alloc(GroupRoleOrPrivilege3::Option1 {
+                ParseTree::GroupRoleOrPrivilege3(self.arena.alloc(GroupRoleOrPrivilege3::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
                     span,
                 }))
             }
-            // GroupRoleOrPrivilege3 = (i"routine" | i"tablespace" | i"user" | i"view") #Option2
+            // GroupRoleOrPrivilege3 = (i"routine" | i"tablespace" | i"user" | i"view")
             SlotId(7274) => {
                 let &[alt_130] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupRoleOrPrivilege3(self.arena.alloc(GroupRoleOrPrivilege3::Option2 {
+                ParseTree::GroupRoleOrPrivilege3(self.arena.alloc(GroupRoleOrPrivilege3::Alt1 {
                     alt_130: alt_130.unwrap_alt_130(),
                     span,
                 }))
             }
-            // GroupUninstallStatement1 = i"plugin" Layout PluginRef #Option1
+            // GroupUninstallStatement1 = i"plugin" Layout PluginRef
             SlotId(7278) => {
                 let &[plugin_ref, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupUninstallStatement1(self.arena.alloc(
-                    GroupUninstallStatement1::Option1 {
+                    GroupUninstallStatement1::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout: layout.unwrap_layout(),
                         plugin_ref: plugin_ref.unwrap_plugin_ref(),
@@ -193901,13 +193565,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupUninstallStatement1 = i"component" Layout ComponentRef Layout ("," ComponentRef)*
-            // #Option2
             SlotId(7284) => {
                 let &[star_98, layout_3, component_ref, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupUninstallStatement1(self.arena.alloc(
-                    GroupUninstallStatement1::Option2 {
+                    GroupUninstallStatement1::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         component_ref: component_ref.unwrap_component_ref(),
@@ -193918,7 +193581,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupInstallStatement1 = i"plugin" Layout Identifier Layout i"soname" Layout
-            // TextStringLiteral #Option1
+            // TextStringLiteral
             SlotId(7292) => {
                 let &[
                     text_string_literal,
@@ -193932,21 +193595,19 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupInstallStatement1(self.arena.alloc(
-                    GroupInstallStatement1::Option1 {
-                        lit_0: lit_0.unwrap_token(),
-                        layout_1: layout_1.unwrap_layout(),
-                        identifier: identifier.unwrap_identifier(),
-                        layout_3: layout_3.unwrap_layout(),
-                        lit_4: lit_4.unwrap_token(),
-                        layout_5: layout_5.unwrap_layout(),
-                        text_string_literal: text_string_literal.unwrap_text_string_literal(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupInstallStatement1(self.arena.alloc(GroupInstallStatement1::Alt0 {
+                    lit_0: lit_0.unwrap_token(),
+                    layout_1: layout_1.unwrap_layout(),
+                    identifier: identifier.unwrap_identifier(),
+                    layout_3: layout_3.unwrap_layout(),
+                    lit_4: lit_4.unwrap_token(),
+                    layout_5: layout_5.unwrap_layout(),
+                    text_string_literal: text_string_literal.unwrap_text_string_literal(),
+                    span,
+                }))
             }
             // GroupInstallStatement1 = i"component" Layout TextStringLiteralList Layout
-            // InstallSetValueList? #Option2
+            // InstallSetValueList?
             SlotId(7298) => {
                 let &[
                     install_set_value_list,
@@ -193958,59 +193619,57 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupInstallStatement1(self.arena.alloc(
-                    GroupInstallStatement1::Option2 {
-                        lit_0: lit_0.unwrap_token(),
-                        layout_1: layout_1.unwrap_layout(),
-                        text_string_literal_list:
-                            text_string_literal_list.unwrap_text_string_literal_list(),
-                        layout_3: layout_3.unwrap_layout(),
-                        install_set_value_list: install_set_value_list.unwrap_opt_280(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupInstallStatement1(self.arena.alloc(GroupInstallStatement1::Alt1 {
+                    lit_0: lit_0.unwrap_token(),
+                    layout_1: layout_1.unwrap_layout(),
+                    text_string_literal_list:
+                        text_string_literal_list.unwrap_text_string_literal_list(),
+                    layout_3: layout_3.unwrap_layout(),
+                    install_set_value_list: install_set_value_list.unwrap_opt_280(),
+                    span,
+                }))
             }
-            // GroupIsolationLevel1 = i"repeatable" Layout i"read" #Option1
+            // GroupIsolationLevel1 = i"repeatable" Layout i"read"
             SlotId(7302) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIsolationLevel1(self.arena.alloc(GroupIsolationLevel1::Option1 {
+                ParseTree::GroupIsolationLevel1(self.arena.alloc(GroupIsolationLevel1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
                     span,
                 }))
             }
-            // GroupIsolationLevel1 = i"read" Layout (i"committed" | i"uncommitted") #Option2
+            // GroupIsolationLevel1 = i"read" Layout (i"committed" | i"uncommitted")
             SlotId(7306) => {
                 let &[alt_131, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIsolationLevel1(self.arena.alloc(GroupIsolationLevel1::Option2 {
+                ParseTree::GroupIsolationLevel1(self.arena.alloc(GroupIsolationLevel1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     alt_131: alt_131.unwrap_alt_131(),
                     span,
                 }))
             }
-            // GroupIsolationLevel1 = i"serializable" #Option3
+            // GroupIsolationLevel1 = i"serializable"
             SlotId(7308) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIsolationLevel1(self.arena.alloc(GroupIsolationLevel1::Option3 {
+                ParseTree::GroupIsolationLevel1(self.arena.alloc(GroupIsolationLevel1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     span,
                 }))
             }
-            // GroupOptionValueNoOptionType1 = Equal Layout Expression #Option1
+            // GroupOptionValueNoOptionType1 = Equal Layout Expression
             SlotId(7312) => {
                 let &[expression, layout, equal] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupOptionValueNoOptionType1(self.arena.alloc(
-                    GroupOptionValueNoOptionType1::Option1 {
+                    GroupOptionValueNoOptionType1::Alt0 {
                         equal: equal.unwrap_equal(),
                         layout: layout.unwrap_layout(),
                         expression: expression.unwrap_expression(),
@@ -194018,13 +193677,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupOptionValueNoOptionType1 = CharsetName Layout Collate? #Option2
+            // GroupOptionValueNoOptionType1 = CharsetName Layout Collate?
             SlotId(7316) => {
                 let &[collate, layout, charset_name] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupOptionValueNoOptionType1(self.arena.alloc(
-                    GroupOptionValueNoOptionType1::Option2 {
+                    GroupOptionValueNoOptionType1::Alt1 {
                         charset_name: charset_name.unwrap_charset_name(),
                         layout: layout.unwrap_layout(),
                         collate: collate.unwrap_opt_25(),
@@ -194032,37 +193691,37 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupOptionValueNoOptionType1 = i"default" #Option3
+            // GroupOptionValueNoOptionType1 = i"default"
             SlotId(7318) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupOptionValueNoOptionType1(self.arena.alloc(
-                    GroupOptionValueNoOptionType1::Option3 {
+                    GroupOptionValueNoOptionType1::Alt2 {
                         lit_0: lit_0.unwrap_token(),
                         span,
                     },
                 ))
             }
-            // GroupOtherAdministrativeStatement1 = FlushTables #Option1
+            // GroupOtherAdministrativeStatement1 = FlushTables
             SlotId(7320) => {
                 let &[flush_tables] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupOtherAdministrativeStatement1(self.arena.alloc(
-                    GroupOtherAdministrativeStatement1::Option1 {
+                    GroupOtherAdministrativeStatement1::Alt0 {
                         flush_tables: flush_tables.unwrap_flush_tables(),
                         span,
                     },
                 ))
             }
-            // GroupOtherAdministrativeStatement1 = FlushOption Layout ("," FlushOption)* #Option2
+            // GroupOtherAdministrativeStatement1 = FlushOption Layout ("," FlushOption)*
             SlotId(7324) => {
                 let &[star_99, layout, flush_option] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupOtherAdministrativeStatement1(self.arena.alloc(
-                    GroupOtherAdministrativeStatement1::Option2 {
+                    GroupOtherAdministrativeStatement1::Alt1 {
                         flush_option: flush_option.unwrap_flush_option(),
                         layout: layout.unwrap_layout(),
                         star_99: star_99.unwrap_star_99(),
@@ -194070,12 +193729,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupFlushTables1 = i"with" Layout i"read" Layout i"lock" #Option1
+            // GroupFlushTables1 = i"with" Layout i"read" Layout i"lock"
             SlotId(7330) => {
                 let &[lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupFlushTables1(self.arena.alloc(GroupFlushTables1::Option1 {
+                ParseTree::GroupFlushTables1(self.arena.alloc(GroupFlushTables1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -194084,19 +193743,19 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupFlushTables1 = FlushTableList Layout FlushTablesOptions? #Option2
+            // GroupFlushTables1 = FlushTableList Layout FlushTablesOptions?
             SlotId(7334) => {
                 let &[flush_tables_options, layout, flush_table_list] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupFlushTables1(self.arena.alloc(GroupFlushTables1::Option2 {
+                ParseTree::GroupFlushTables1(self.arena.alloc(GroupFlushTables1::Alt1 {
                     flush_table_list: flush_table_list.unwrap_flush_table_list(),
                     layout: layout.unwrap_layout(),
                     flush_tables_options: flush_tables_options.unwrap_opt_281(),
                     span,
                 }))
             }
-            // GroupSumExpr1 = i"bit_and(" Layout InSumExpr Layout ")" Layout WindowingClause? #Option1
+            // GroupSumExpr1 = i"bit_and(" Layout InSumExpr Layout ")" Layout WindowingClause?
             SlotId(7342) => {
                 let &[
                     windowing_clause,
@@ -194110,7 +193769,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr1(self.arena.alloc(GroupSumExpr1::Option1 {
+                ParseTree::GroupSumExpr1(self.arena.alloc(GroupSumExpr1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     in_sum_expr: in_sum_expr.unwrap_in_sum_expr(),
@@ -194121,7 +193780,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupSumExpr1 = i"bit_or(" Layout InSumExpr Layout ")" Layout WindowingClause? #Option2
+            // GroupSumExpr1 = i"bit_or(" Layout InSumExpr Layout ")" Layout WindowingClause?
             SlotId(7350) => {
                 let &[
                     windowing_clause,
@@ -194135,7 +193794,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr1(self.arena.alloc(GroupSumExpr1::Option2 {
+                ParseTree::GroupSumExpr1(self.arena.alloc(GroupSumExpr1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     in_sum_expr: in_sum_expr.unwrap_in_sum_expr(),
@@ -194146,7 +193805,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupSumExpr1 = i"bit_xor(" Layout InSumExpr Layout ")" Layout WindowingClause? #Option3
+            // GroupSumExpr1 = i"bit_xor(" Layout InSumExpr Layout ")" Layout WindowingClause?
             SlotId(7358) => {
                 let &[
                     windowing_clause,
@@ -194160,7 +193819,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr1(self.arena.alloc(GroupSumExpr1::Option3 {
+                ParseTree::GroupSumExpr1(self.arena.alloc(GroupSumExpr1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     in_sum_expr: in_sum_expr.unwrap_in_sum_expr(),
@@ -194171,34 +193830,34 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupSumExpr2 = i"all"? Layout "*" #Option1
+            // GroupSumExpr2 = i"all"? Layout "*"
             SlotId(7362) => {
                 let &[lit_2, layout, opt_115] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr2(self.arena.alloc(GroupSumExpr2::Option1 {
+                ParseTree::GroupSumExpr2(self.arena.alloc(GroupSumExpr2::Alt0 {
                     opt_115: opt_115.unwrap_opt_115(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
                     span,
                 }))
             }
-            // GroupSumExpr2 = InSumExpr #Option2
+            // GroupSumExpr2 = InSumExpr
             SlotId(7364) => {
                 let &[in_sum_expr] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr2(self.arena.alloc(GroupSumExpr2::Option2 {
+                ParseTree::GroupSumExpr2(self.arena.alloc(GroupSumExpr2::Alt1 {
                     in_sum_expr: in_sum_expr.unwrap_in_sum_expr(),
                     span,
                 }))
             }
-            // GroupSumExpr2 = DISTINCT Layout ExprList #Option3
+            // GroupSumExpr2 = DISTINCT Layout ExprList
             SlotId(7368) => {
                 let &[expr_list, layout, distinct] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr2(self.arena.alloc(GroupSumExpr2::Option3 {
+                ParseTree::GroupSumExpr2(self.arena.alloc(GroupSumExpr2::Alt2 {
                     distinct: distinct.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     expr_list: expr_list.unwrap_expr_list(),
@@ -194206,7 +193865,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupSumExpr3 = i"min(" Layout DISTINCT? Layout InSumExpr Layout ")" Layout
-            // WindowingClause? #Option1
+            // WindowingClause?
             SlotId(7378) => {
                 let &[
                     windowing_clause,
@@ -194222,7 +193881,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr3(self.arena.alloc(GroupSumExpr3::Option1 {
+                ParseTree::GroupSumExpr3(self.arena.alloc(GroupSumExpr3::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     opt_178: opt_178.unwrap_opt_178(),
@@ -194236,7 +193895,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupSumExpr3 = i"max(" Layout DISTINCT? Layout InSumExpr Layout ")" Layout
-            // WindowingClause? #Option2
+            // WindowingClause?
             SlotId(7388) => {
                 let &[
                     windowing_clause,
@@ -194252,7 +193911,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr3(self.arena.alloc(GroupSumExpr3::Option2 {
+                ParseTree::GroupSumExpr3(self.arena.alloc(GroupSumExpr3::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     opt_178: opt_178.unwrap_opt_178(),
@@ -194266,7 +193925,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupSumExpr4 = (i"stddev(" | i"stddev_pop(" | i"std(") Layout InSumExpr Layout ")" Layout
-            // WindowingClause? #Option1
+            // WindowingClause?
             SlotId(7396) => {
                 let &[
                     windowing_clause,
@@ -194280,7 +193939,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr4(self.arena.alloc(GroupSumExpr4::Option1 {
+                ParseTree::GroupSumExpr4(self.arena.alloc(GroupSumExpr4::Alt0 {
                     alt_132: alt_132.unwrap_alt_132(),
                     layout_1: layout_1.unwrap_layout(),
                     in_sum_expr: in_sum_expr.unwrap_in_sum_expr(),
@@ -194292,7 +193951,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupSumExpr4 = (i"variance(" | i"var_pop(") Layout InSumExpr Layout ")" Layout
-            // WindowingClause? #Option2
+            // WindowingClause?
             SlotId(7404) => {
                 let &[
                     windowing_clause,
@@ -194306,7 +193965,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr4(self.arena.alloc(GroupSumExpr4::Option2 {
+                ParseTree::GroupSumExpr4(self.arena.alloc(GroupSumExpr4::Alt1 {
                     alt_133: alt_133.unwrap_alt_133(),
                     layout_1: layout_1.unwrap_layout(),
                     in_sum_expr: in_sum_expr.unwrap_in_sum_expr(),
@@ -194318,7 +193977,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupSumExpr4 = i"stddev_samp(" Layout InSumExpr Layout ")" Layout WindowingClause?
-            // #Option3
             SlotId(7412) => {
                 let &[
                     windowing_clause,
@@ -194332,7 +193990,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr4(self.arena.alloc(GroupSumExpr4::Option3 {
+                ParseTree::GroupSumExpr4(self.arena.alloc(GroupSumExpr4::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     in_sum_expr: in_sum_expr.unwrap_in_sum_expr(),
@@ -194343,7 +194001,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupSumExpr4 = i"var_samp(" Layout InSumExpr Layout ")" Layout WindowingClause? #Option4
+            // GroupSumExpr4 = i"var_samp(" Layout InSumExpr Layout ")" Layout WindowingClause?
             SlotId(7420) => {
                 let &[
                     windowing_clause,
@@ -194357,7 +194015,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr4(self.arena.alloc(GroupSumExpr4::Option4 {
+                ParseTree::GroupSumExpr4(self.arena.alloc(GroupSumExpr4::Alt3 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     in_sum_expr: in_sum_expr.unwrap_in_sum_expr(),
@@ -194368,7 +194026,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupSumExpr4 = i"sum(" Layout InSumExpr Layout ")" Layout WindowingClause? #Option5
+            // GroupSumExpr4 = i"sum(" Layout InSumExpr Layout ")" Layout WindowingClause?
             SlotId(7428) => {
                 let &[
                     windowing_clause,
@@ -194382,7 +194040,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSumExpr4(self.arena.alloc(GroupSumExpr4::Option5 {
+                ParseTree::GroupSumExpr4(self.arena.alloc(GroupSumExpr4::Alt4 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     in_sum_expr: in_sum_expr.unwrap_in_sum_expr(),
@@ -194393,25 +194051,25 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupRuntimeFunctionCall1 = Expression #Option1
+            // GroupRuntimeFunctionCall1 = Expression
             SlotId(7430) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall1(self.arena.alloc(
-                    GroupRuntimeFunctionCall1::Option1 {
+                    GroupRuntimeFunctionCall1::Alt0 {
                         expression: expression.unwrap_expression(),
                         span,
                     },
                 ))
             }
-            // GroupRuntimeFunctionCall1 = i"interval" Layout Expression Layout Interval #Option2
+            // GroupRuntimeFunctionCall1 = i"interval" Layout Expression Layout Interval
             SlotId(7436) => {
                 let &[interval, layout_3, expression, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall1(self.arena.alloc(
-                    GroupRuntimeFunctionCall1::Option2 {
+                    GroupRuntimeFunctionCall1::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         expression: expression.unwrap_expression(),
@@ -194421,25 +194079,25 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupRuntimeFunctionCall2 = Expression #Option1
+            // GroupRuntimeFunctionCall2 = Expression
             SlotId(7438) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall2(self.arena.alloc(
-                    GroupRuntimeFunctionCall2::Option1 {
+                    GroupRuntimeFunctionCall2::Alt0 {
                         expression: expression.unwrap_expression(),
                         span,
                     },
                 ))
             }
-            // GroupRuntimeFunctionCall2 = i"interval" Layout Expression Layout Interval #Option2
+            // GroupRuntimeFunctionCall2 = i"interval" Layout Expression Layout Interval
             SlotId(7444) => {
                 let &[interval, layout_3, expression, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall2(self.arena.alloc(
-                    GroupRuntimeFunctionCall2::Option2 {
+                    GroupRuntimeFunctionCall2::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         expression: expression.unwrap_expression(),
@@ -194450,7 +194108,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupRuntimeFunctionCall3 = i"adddate(" Layout Expression Layout "," Layout
-            // GroupRuntimeFunctionCall1 Layout ")" #Option1
+            // GroupRuntimeFunctionCall1 Layout ")"
             SlotId(7454) => {
                 let &[
                     lit_8,
@@ -194467,7 +194125,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall3(self.arena.alloc(
-                    GroupRuntimeFunctionCall3::Option1 {
+                    GroupRuntimeFunctionCall3::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         expression: expression.unwrap_expression(),
@@ -194483,7 +194141,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupRuntimeFunctionCall3 = i"subdate(" Layout Expression Layout "," Layout
-            // GroupRuntimeFunctionCall2 Layout ")" #Option2
+            // GroupRuntimeFunctionCall2 Layout ")"
             SlotId(7464) => {
                 let &[
                     lit_8,
@@ -194500,7 +194158,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall3(self.arena.alloc(
-                    GroupRuntimeFunctionCall3::Option2 {
+                    GroupRuntimeFunctionCall3::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         expression: expression.unwrap_expression(),
@@ -194516,7 +194174,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupRuntimeFunctionCall4 = i"date_add(" Layout Expression Layout "," Layout i"interval"
-            // Layout Expression Layout Interval Layout ")" #Option1
+            // Layout Expression Layout Interval Layout ")"
             SlotId(7478) => {
                 let &[
                     lit_12,
@@ -194537,7 +194195,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall4(self.arena.alloc(
-                    GroupRuntimeFunctionCall4::Option1 {
+                    GroupRuntimeFunctionCall4::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         expression_2: expression_2.unwrap_expression(),
@@ -194556,7 +194214,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupRuntimeFunctionCall4 = i"date_sub(" Layout Expression Layout "," Layout i"interval"
-            // Layout Expression Layout Interval Layout ")" #Option2
+            // Layout Expression Layout Interval Layout ")"
             SlotId(7492) => {
                 let &[
                     lit_12,
@@ -194577,7 +194235,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall4(self.arena.alloc(
-                    GroupRuntimeFunctionCall4::Option2 {
+                    GroupRuntimeFunctionCall4::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         expression_2: expression_2.unwrap_expression(),
@@ -194595,13 +194253,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupRuntimeFunctionCall5 = NOW Layout TimeFunctionParameters? #Option1
+            // GroupRuntimeFunctionCall5 = NOW Layout TimeFunctionParameters?
             SlotId(7496) => {
                 let &[time_function_parameters, layout, now] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall5(self.arena.alloc(
-                    GroupRuntimeFunctionCall5::Option1 {
+                    GroupRuntimeFunctionCall5::Alt0 {
                         now: now.unwrap_token(),
                         layout: layout.unwrap_layout(),
                         time_function_parameters: time_function_parameters.unwrap_opt_192(),
@@ -194609,13 +194267,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupRuntimeFunctionCall5 = i"now(" Layout FractionalPrecision? Layout ")" #Option2
+            // GroupRuntimeFunctionCall5 = i"now(" Layout FractionalPrecision? Layout ")"
             SlotId(7502) => {
                 let &[lit_4, layout_3, fractional_precision, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall5(self.arena.alloc(
-                    GroupRuntimeFunctionCall5::Option2 {
+                    GroupRuntimeFunctionCall5::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         fractional_precision: fractional_precision.unwrap_opt_191(),
@@ -194625,25 +194283,25 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupRuntimeFunctionCall6 = (i"as" CHAR WsNumCodepoints)? #Option1
+            // GroupRuntimeFunctionCall6 = (i"as" CHAR WsNumCodepoints)?
             SlotId(7504) => {
                 let &[opt_282] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall6(self.arena.alloc(
-                    GroupRuntimeFunctionCall6::Option1 {
+                    GroupRuntimeFunctionCall6::Alt0 {
                         opt_282: opt_282.unwrap_opt_282(),
                         span,
                     },
                 ))
             }
-            // GroupRuntimeFunctionCall6 = i"as" Layout i"binary" Layout WsNumCodepoints #Option2
+            // GroupRuntimeFunctionCall6 = i"as" Layout i"binary" Layout WsNumCodepoints
             SlotId(7510) => {
                 let &[ws_num_codepoints, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall6(self.arena.alloc(
-                    GroupRuntimeFunctionCall6::Option2 {
+                    GroupRuntimeFunctionCall6::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -194654,7 +194312,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupRuntimeFunctionCall6 = "," Layout UlongNumber Layout "," Layout UlongNumber Layout
-            // "," Layout UlongNumber #Option3
+            // "," Layout UlongNumber
             SlotId(7522) => {
                 let &[
                     ulong_number_10,
@@ -194673,7 +194331,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupRuntimeFunctionCall6(self.arena.alloc(
-                    GroupRuntimeFunctionCall6::Option3 {
+                    GroupRuntimeFunctionCall6::Alt2 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         ulong_number_2: ulong_number_2.unwrap_ulong_number(),
@@ -194689,12 +194347,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupTrimFunction1 = Expression Layout (i"from" Expression)? #Option1
+            // GroupTrimFunction1 = Expression Layout (i"from" Expression)?
             SlotId(7526) => {
                 let &[opt_283, layout, expression] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupTrimFunction1(self.arena.alloc(GroupTrimFunction1::Option1 {
+                ParseTree::GroupTrimFunction1(self.arena.alloc(GroupTrimFunction1::Alt0 {
                     expression: expression.unwrap_expression(),
                     layout: layout.unwrap_layout(),
                     opt_283: opt_283.unwrap_opt_283(),
@@ -194702,7 +194360,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupTrimFunction1 = i"leading" Layout Expression? Layout i"from" Layout Expression
-            // #Option2
             SlotId(7534) => {
                 let &[
                     expression_6,
@@ -194716,7 +194373,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupTrimFunction1(self.arena.alloc(GroupTrimFunction1::Option2 {
+                ParseTree::GroupTrimFunction1(self.arena.alloc(GroupTrimFunction1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     expression_2: expression_2.unwrap_opt_201(),
@@ -194728,7 +194385,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupTrimFunction1 = i"trailing" Layout Expression? Layout i"from" Layout Expression
-            // #Option3
             SlotId(7542) => {
                 let &[
                     expression_6,
@@ -194742,7 +194398,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupTrimFunction1(self.arena.alloc(GroupTrimFunction1::Option3 {
+                ParseTree::GroupTrimFunction1(self.arena.alloc(GroupTrimFunction1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     expression_2: expression_2.unwrap_opt_201(),
@@ -194753,7 +194409,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupTrimFunction1 = i"both" Layout Expression? Layout i"from" Layout Expression #Option4
+            // GroupTrimFunction1 = i"both" Layout Expression? Layout i"from" Layout Expression
             SlotId(7550) => {
                 let &[
                     expression_6,
@@ -194767,7 +194423,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupTrimFunction1(self.arena.alloc(GroupTrimFunction1::Option4 {
+                ParseTree::GroupTrimFunction1(self.arena.alloc(GroupTrimFunction1::Alt3 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     expression_2: expression_2.unwrap_opt_201(),
@@ -194778,13 +194434,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupSubstringFunction1 = "," Layout Expression Layout ("," Expression)? #Option1
+            // GroupSubstringFunction1 = "," Layout Expression Layout ("," Expression)?
             SlotId(7556) => {
                 let &[opt_190, layout_3, expression, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupSubstringFunction1(self.arena.alloc(
-                    GroupSubstringFunction1::Option1 {
+                    GroupSubstringFunction1::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         expression: expression.unwrap_expression(),
@@ -194794,13 +194450,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupSubstringFunction1 = i"from" Layout Expression Layout (i"for" Expression)? #Option2
+            // GroupSubstringFunction1 = i"from" Layout Expression Layout (i"for" Expression)?
             SlotId(7562) => {
                 let &[opt_284, layout_3, expression, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupSubstringFunction1(self.arena.alloc(
-                    GroupSubstringFunction1::Option2 {
+                    GroupSubstringFunction1::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         expression: expression.unwrap_expression(),
@@ -194810,24 +194466,24 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupIfBody1 = i"elseif" Layout IfBody #Option1
+            // GroupIfBody1 = i"elseif" Layout IfBody
             SlotId(7566) => {
                 let &[if_body, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIfBody1(self.arena.alloc(GroupIfBody1::Option1 {
+                ParseTree::GroupIfBody1(self.arena.alloc(GroupIfBody1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     if_body: if_body.unwrap_if_body(),
                     span,
                 }))
             }
-            // GroupIfBody1 = i"else" Layout CompoundStatementList #Option2
+            // GroupIfBody1 = i"else" Layout CompoundStatementList
             SlotId(7570) => {
                 let &[compound_statement_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupIfBody1(self.arena.alloc(GroupIfBody1::Option2 {
+                ParseTree::GroupIfBody1(self.arena.alloc(GroupIfBody1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     compound_statement_list:
@@ -194836,13 +194492,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupGetDiagnosticsStatement1 = StatementInformationItem Layout (","
-            // StatementInformationItem)* #Option1
+            // StatementInformationItem)*
             SlotId(7574) => {
                 let &[star_100, layout, statement_information_item] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupGetDiagnosticsStatement1(self.arena.alloc(
-                    GroupGetDiagnosticsStatement1::Option1 {
+                    GroupGetDiagnosticsStatement1::Alt0 {
                         statement_information_item:
                             statement_information_item.unwrap_statement_information_item(),
                         layout: layout.unwrap_layout(),
@@ -194852,7 +194508,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupGetDiagnosticsStatement1 = i"condition" Layout SignalAllowedExpr Layout
-            // ConditionInformationItem Layout ("," ConditionInformationItem)* #Option2
+            // ConditionInformationItem Layout ("," ConditionInformationItem)*
             SlotId(7582) => {
                 let &[
                     star_101,
@@ -194867,7 +194523,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupGetDiagnosticsStatement1(self.arena.alloc(
-                    GroupGetDiagnosticsStatement1::Option2 {
+                    GroupGetDiagnosticsStatement1::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         signal_allowed_expr: signal_allowed_expr.unwrap_signal_allowed_expr(),
@@ -194880,13 +194536,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupTableConstraintDef1 = i"primary" Layout KEY #Option1
+            // GroupTableConstraintDef1 = i"primary" Layout KEY
             SlotId(7586) => {
                 let &[key, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupTableConstraintDef1(self.arena.alloc(
-                    GroupTableConstraintDef1::Option1 {
+                    GroupTableConstraintDef1::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout: layout.unwrap_layout(),
                         key: key.unwrap_token(),
@@ -194894,13 +194550,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupTableConstraintDef1 = i"unique" Layout KeyOrIndex? #Option2
+            // GroupTableConstraintDef1 = i"unique" Layout KeyOrIndex?
             SlotId(7590) => {
                 let &[key_or_index, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupTableConstraintDef1(self.arena.alloc(
-                    GroupTableConstraintDef1::Option2 {
+                    GroupTableConstraintDef1::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout: layout.unwrap_layout(),
                         key_or_index: key_or_index.unwrap_opt_217(),
@@ -194909,7 +194565,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupTableConstraintDef2 = GroupTableConstraintDef1 Layout IndexNameAndType? Layout
-            // KeyListWithExpression Layout IndexOption* #Option1
+            // KeyListWithExpression Layout IndexOption*
             SlotId(7598) => {
                 let &[
                     index_options,
@@ -194924,7 +194580,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupTableConstraintDef2(self.arena.alloc(
-                    GroupTableConstraintDef2::Option1 {
+                    GroupTableConstraintDef2::Alt0 {
                         group_table_constraint_def1:
                             group_table_constraint_def1.unwrap_group_table_constraint_def1(),
                         layout_1: layout_1.unwrap_layout(),
@@ -194939,7 +194595,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupTableConstraintDef2 = i"foreign" Layout KEY Layout IndexName? Layout KeyList Layout
-            // References #Option2
+            // References
             SlotId(7608) => {
                 let &[
                     references,
@@ -194956,7 +194612,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupTableConstraintDef2(self.arena.alloc(
-                    GroupTableConstraintDef2::Option2 {
+                    GroupTableConstraintDef2::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         key: key.unwrap_token(),
@@ -194970,13 +194626,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupTableConstraintDef2 = CheckConstraint Layout ConstraintEnforcement? #Option3
+            // GroupTableConstraintDef2 = CheckConstraint Layout ConstraintEnforcement?
             SlotId(7612) => {
                 let &[constraint_enforcement, layout, check_constraint] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupTableConstraintDef2(self.arena.alloc(
-                    GroupTableConstraintDef2::Option3 {
+                    GroupTableConstraintDef2::Alt2 {
                         check_constraint: check_constraint.unwrap_check_constraint(),
                         layout: layout.unwrap_layout(),
                         constraint_enforcement: constraint_enforcement.unwrap_opt_285(),
@@ -194984,18 +194640,18 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupFieldDefinition1 = ColumnAttribute* #Option1
+            // GroupFieldDefinition1 = ColumnAttribute*
             SlotId(7614) => {
                 let &[column_attributes] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupFieldDefinition1(self.arena.alloc(GroupFieldDefinition1::Option1 {
+                ParseTree::GroupFieldDefinition1(self.arena.alloc(GroupFieldDefinition1::Alt0 {
                     column_attributes: column_attributes.unwrap_star_102(),
                     span,
                 }))
             }
             // GroupFieldDefinition1 = Collate? Layout (i"generated" i"always")? Layout i"as" Layout
-            // ExprWithParentheses Layout ((i"virtual" | i"stored"))? Layout ColumnAttribute* #Option2
+            // ExprWithParentheses Layout ((i"virtual" | i"stored"))? Layout ColumnAttribute*
             SlotId(7626) => {
                 let &[
                     column_attributes,
@@ -195013,7 +194669,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupFieldDefinition1(self.arena.alloc(GroupFieldDefinition1::Option2 {
+                ParseTree::GroupFieldDefinition1(self.arena.alloc(GroupFieldDefinition1::Alt1 {
                     collate: collate.unwrap_opt_25(),
                     layout_1: layout_1.unwrap_layout(),
                     opt_286: opt_286.unwrap_opt_286(),
@@ -195029,7 +194685,6 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupColumnAttribute1 = i"on" Layout i"update" Layout NOW Layout TimeFunctionParameters?
-            // #Option1
             SlotId(7634) => {
                 let &[
                     time_function_parameters,
@@ -195043,7 +194698,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupColumnAttribute1(self.arena.alloc(GroupColumnAttribute1::Option1 {
+                ParseTree::GroupColumnAttribute1(self.arena.alloc(GroupColumnAttribute1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -195055,7 +194710,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupColumnAttribute1 = i"on" Layout i"update" Layout i"now(" Layout FractionalPrecision?
-            // Layout ")" #Option2
+            // Layout ")"
             SlotId(7644) => {
                 let &[
                     lit_8,
@@ -195071,7 +194726,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupColumnAttribute1(self.arena.alloc(GroupColumnAttribute1::Option2 {
+                ParseTree::GroupColumnAttribute1(self.arena.alloc(GroupColumnAttribute1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -195084,12 +194739,12 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupNow1 = NOW Layout FunctionDatetimePrecision #Option1
+            // GroupNow1 = NOW Layout FunctionDatetimePrecision
             SlotId(7648) => {
                 let &[function_datetime_precision, layout, now] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupNow1(self.arena.alloc(GroupNow1::Option1 {
+                ParseTree::GroupNow1(self.arena.alloc(GroupNow1::Alt0 {
                     now: now.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     function_datetime_precision:
@@ -195097,24 +194752,24 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupNow1 = i"now(" Layout ")" #Option2
+            // GroupNow1 = i"now(" Layout ")"
             SlotId(7652) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupNow1(self.arena.alloc(GroupNow1::Option2 {
+                ParseTree::GroupNow1(self.arena.alloc(GroupNow1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
                     span,
                 }))
             }
-            // GroupNow1 = i"now(" Layout IntegerLiteral Layout ")" #Option3
+            // GroupNow1 = i"now(" Layout IntegerLiteral Layout ")"
             SlotId(7658) => {
                 let &[lit_4, layout_3, integer_literal, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupNow1(self.arena.alloc(GroupNow1::Option3 {
+                ParseTree::GroupNow1(self.arena.alloc(GroupNow1::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     integer_literal: integer_literal.unwrap_token(),
@@ -195124,7 +194779,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupReferences1 = i"on" Layout i"update" Layout DeleteOption Layout (i"on" i"delete"
-            // DeleteOption)? #Option1
+            // DeleteOption)?
             SlotId(7666) => {
                 let &[
                     opt_288,
@@ -195138,7 +194793,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupReferences1(self.arena.alloc(GroupReferences1::Option1 {
+                ParseTree::GroupReferences1(self.arena.alloc(GroupReferences1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -195150,7 +194805,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupReferences1 = i"on" Layout i"delete" Layout DeleteOption Layout (i"on" i"update"
-            // DeleteOption)? #Option2
+            // DeleteOption)?
             SlotId(7674) => {
                 let &[
                     opt_289,
@@ -195164,7 +194819,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupReferences1(self.arena.alloc(GroupReferences1::Option2 {
+                ParseTree::GroupReferences1(self.arena.alloc(GroupReferences1::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -195175,90 +194830,90 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupDataType1 = i"real" #Option1
+            // GroupDataType1 = i"real"
             SlotId(7676) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType1(self.arena.alloc(GroupDataType1::Option1 {
+                ParseTree::GroupDataType1(self.arena.alloc(GroupDataType1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     span,
                 }))
             }
-            // GroupDataType1 = DOUBLE Layout i"precision"? #Option2
+            // GroupDataType1 = DOUBLE Layout i"precision"?
             SlotId(7680) => {
                 let &[opt_229, layout, double] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType1(self.arena.alloc(GroupDataType1::Option2 {
+                ParseTree::GroupDataType1(self.arena.alloc(GroupDataType1::Alt1 {
                     double: double.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     opt_229: opt_229.unwrap_opt_229(),
                     span,
                 }))
             }
-            // GroupDataType2 = CHAR Layout i"varying" #Option1
+            // GroupDataType2 = CHAR Layout i"varying"
             SlotId(7684) => {
                 let &[lit_2, layout, char] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType2(self.arena.alloc(GroupDataType2::Option1 {
+                ParseTree::GroupDataType2(self.arena.alloc(GroupDataType2::Alt0 {
                     char: char.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
                     span,
                 }))
             }
-            // GroupDataType2 = VARCHAR #Option2
+            // GroupDataType2 = VARCHAR
             SlotId(7686) => {
                 let &[varchar] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType2(self.arena.alloc(GroupDataType2::Option2 {
+                ParseTree::GroupDataType2(self.arena.alloc(GroupDataType2::Alt1 {
                     varchar: varchar.unwrap_token(),
                     span,
                 }))
             }
-            // GroupDataType3 = i"national" Layout VARCHAR #Option1
+            // GroupDataType3 = i"national" Layout VARCHAR
             SlotId(7690) => {
                 let &[varchar, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType3(self.arena.alloc(GroupDataType3::Option1 {
+                ParseTree::GroupDataType3(self.arena.alloc(GroupDataType3::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     varchar: varchar.unwrap_token(),
                     span,
                 }))
             }
-            // GroupDataType3 = i"nvarchar" #Option2
+            // GroupDataType3 = i"nvarchar"
             SlotId(7692) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType3(self.arena.alloc(GroupDataType3::Option2 {
+                ParseTree::GroupDataType3(self.arena.alloc(GroupDataType3::Alt1 {
                     lit_0: lit_0.unwrap_token(),
                     span,
                 }))
             }
-            // GroupDataType3 = i"nchar" Layout VARCHAR #Option3
+            // GroupDataType3 = i"nchar" Layout VARCHAR
             SlotId(7696) => {
                 let &[varchar, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType3(self.arena.alloc(GroupDataType3::Option3 {
+                ParseTree::GroupDataType3(self.arena.alloc(GroupDataType3::Alt2 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     varchar: varchar.unwrap_token(),
                     span,
                 }))
             }
-            // GroupDataType3 = i"national" Layout CHAR Layout i"varying" #Option4
+            // GroupDataType3 = i"national" Layout CHAR Layout i"varying"
             SlotId(7702) => {
                 let &[lit_4, layout_3, char, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType3(self.arena.alloc(GroupDataType3::Option4 {
+                ParseTree::GroupDataType3(self.arena.alloc(GroupDataType3::Alt3 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     char: char.unwrap_token(),
@@ -195267,57 +194922,55 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupDataType3 = i"nchar" Layout i"varying" #Option5
+            // GroupDataType3 = i"nchar" Layout i"varying"
             SlotId(7706) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType3(self.arena.alloc(GroupDataType3::Option5 {
+                ParseTree::GroupDataType3(self.arena.alloc(GroupDataType3::Alt4 {
                     lit_0: lit_0.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
                     span,
                 }))
             }
-            // GroupDataType4 = CHAR Layout i"varying" #Option1
+            // GroupDataType4 = CHAR Layout i"varying"
             SlotId(7710) => {
                 let &[lit_2, layout, char] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType4(self.arena.alloc(GroupDataType4::Option1 {
+                ParseTree::GroupDataType4(self.arena.alloc(GroupDataType4::Alt0 {
                     char: char.unwrap_token(),
                     layout: layout.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
                     span,
                 }))
             }
-            // GroupDataType4 = VARCHAR #Option2
+            // GroupDataType4 = VARCHAR
             SlotId(7712) => {
                 let &[varchar] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupDataType4(self.arena.alloc(GroupDataType4::Option2 {
+                ParseTree::GroupDataType4(self.arena.alloc(GroupDataType4::Alt1 {
                     varchar: varchar.unwrap_token(),
                     span,
                 }))
             }
-            // GroupPartitionTypeDef1 = "(" Layout BitExpression Layout ")" #Option1
+            // GroupPartitionTypeDef1 = "(" Layout BitExpression Layout ")"
             SlotId(7718) => {
                 let &[lit_4, layout_3, bit_expression, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupPartitionTypeDef1(self.arena.alloc(
-                    GroupPartitionTypeDef1::Option1 {
-                        lit_0: lit_0.unwrap_token(),
-                        layout_1: layout_1.unwrap_layout(),
-                        bit_expression: bit_expression.unwrap_bit_expression(),
-                        layout_3: layout_3.unwrap_layout(),
-                        lit_4: lit_4.unwrap_token(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupPartitionTypeDef1(self.arena.alloc(GroupPartitionTypeDef1::Alt0 {
+                    lit_0: lit_0.unwrap_token(),
+                    layout_1: layout_1.unwrap_layout(),
+                    bit_expression: bit_expression.unwrap_bit_expression(),
+                    layout_3: layout_3.unwrap_layout(),
+                    lit_4: lit_4.unwrap_token(),
+                    span,
+                }))
             }
-            // GroupPartitionTypeDef1 = COLUMNS Layout "(" Layout IdentifierList? Layout ")" #Option2
+            // GroupPartitionTypeDef1 = COLUMNS Layout "(" Layout IdentifierList? Layout ")"
             SlotId(7726) => {
                 let &[
                     lit_6,
@@ -195331,20 +194984,18 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupPartitionTypeDef1(self.arena.alloc(
-                    GroupPartitionTypeDef1::Option2 {
-                        columns: columns.unwrap_token(),
-                        layout_1: layout_1.unwrap_layout(),
-                        lit_2: lit_2.unwrap_token(),
-                        layout_3: layout_3.unwrap_layout(),
-                        identifier_list: identifier_list.unwrap_opt_241(),
-                        layout_5: layout_5.unwrap_layout(),
-                        lit_6: lit_6.unwrap_token(),
-                        span,
-                    },
-                ))
+                ParseTree::GroupPartitionTypeDef1(self.arena.alloc(GroupPartitionTypeDef1::Alt1 {
+                    columns: columns.unwrap_token(),
+                    layout_1: layout_1.unwrap_layout(),
+                    lit_2: lit_2.unwrap_token(),
+                    layout_3: layout_3.unwrap_layout(),
+                    identifier_list: identifier_list.unwrap_opt_241(),
+                    layout_5: layout_5.unwrap_layout(),
+                    lit_6: lit_6.unwrap_token(),
+                    span,
+                }))
             }
-            // GroupSubPartitions1 = i"hash" Layout "(" Layout BitExpression Layout ")" #Option1
+            // GroupSubPartitions1 = i"hash" Layout "(" Layout BitExpression Layout ")"
             SlotId(7734) => {
                 let &[
                     lit_6,
@@ -195358,7 +195009,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSubPartitions1(self.arena.alloc(GroupSubPartitions1::Option1 {
+                ParseTree::GroupSubPartitions1(self.arena.alloc(GroupSubPartitions1::Alt0 {
                     lit_0: lit_0.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     lit_2: lit_2.unwrap_token(),
@@ -195370,7 +195021,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupSubPartitions1 = KEY Layout PartitionKeyAlgorithm? Layout
-            // IdentifierListWithParentheses #Option2
+            // IdentifierListWithParentheses
             SlotId(7740) => {
                 let &[
                     identifier_list_with_parentheses,
@@ -195382,7 +195033,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupSubPartitions1(self.arena.alloc(GroupSubPartitions1::Option2 {
+                ParseTree::GroupSubPartitions1(self.arena.alloc(GroupSubPartitions1::Alt1 {
                     key: key.unwrap_token(),
                     layout_1: layout_1.unwrap_layout(),
                     partition_key_algorithm: partition_key_algorithm.unwrap_opt_240(),
@@ -195393,13 +195044,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // GroupPartitionDefinition1 = i"values" Layout i"less" Layout i"than" Layout
-            // (PartitionValueItemListParen | i"maxvalue") #Option1
+            // (PartitionValueItemListParen | i"maxvalue")
             SlotId(7748) => {
                 let &[alt_135, layout_5, lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupPartitionDefinition1(self.arena.alloc(
-                    GroupPartitionDefinition1::Option1 {
+                    GroupPartitionDefinition1::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -195411,13 +195062,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupPartitionDefinition1 = i"values" Layout i"in" Layout PartitionValuesIn #Option2
+            // GroupPartitionDefinition1 = i"values" Layout i"in" Layout PartitionValuesIn
             SlotId(7754) => {
                 let &[partition_values_in, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupPartitionDefinition1(self.arena.alloc(
-                    GroupPartitionDefinition1::Option2 {
+                    GroupPartitionDefinition1::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -196538,13 +196189,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupAlterUserStatement3 = AlterUserList Layout CreateUserTail #Option1
+            // GroupAlterUserStatement3 = AlterUserList Layout CreateUserTail
             SlotId(8050) => {
                 let &[create_user_tail, layout, alter_user_list] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterUserStatement3(self.arena.alloc(
-                    GroupAlterUserStatement3::Option1 {
+                    GroupAlterUserStatement3::Alt0 {
                         alter_user_list: alter_user_list.unwrap_alter_user_list(),
                         layout: layout.unwrap_layout(),
                         create_user_tail: create_user_tail.unwrap_create_user_tail(),
@@ -196552,13 +196203,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupAlterUserStatement3 = UserFunction Layout GroupAlterUserStatement1 #Option2
+            // GroupAlterUserStatement3 = UserFunction Layout GroupAlterUserStatement1
             SlotId(8054) => {
                 let &[group_alter_user_statement1, layout, user_function] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterUserStatement3(self.arena.alloc(
-                    GroupAlterUserStatement3::Option2 {
+                    GroupAlterUserStatement3::Alt1 {
                         user_function: user_function.unwrap_user_function(),
                         layout: layout.unwrap_layout(),
                         group_alter_user_statement1:
@@ -196567,13 +196218,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupAlterUserStatement3 = User Layout GroupAlterUserStatement2 #Option3
+            // GroupAlterUserStatement3 = User Layout GroupAlterUserStatement2
             SlotId(8058) => {
                 let &[group_alter_user_statement2, layout, user] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterUserStatement3(self.arena.alloc(
-                    GroupAlterUserStatement3::Option3 {
+                    GroupAlterUserStatement3::Alt2 {
                         user: user.unwrap_user(),
                         layout: layout.unwrap_layout(),
                         group_alter_user_statement2:
@@ -196583,7 +196234,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // GroupAlterUserStatement1 = (IdentifiedByRandomPassword | IdentifiedByPassword) Layout
-            // ReplacePassword? Layout RetainCurrentPassword? #Option1
+            // ReplacePassword? Layout RetainCurrentPassword?
             SlotId(8064) => {
                 let &[
                     retain_current_password,
@@ -196596,7 +196247,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterUserStatement1(self.arena.alloc(
-                    GroupAlterUserStatement1::Option1 {
+                    GroupAlterUserStatement1::Alt0 {
                         alt_148: alt_148.unwrap_alt_148(),
                         layout_1: layout_1.unwrap_layout(),
                         replace_password: replace_password.unwrap_opt_149(),
@@ -196606,13 +196257,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupAlterUserStatement1 = i"discard" Layout i"old" Layout i"password" #Option2
+            // GroupAlterUserStatement1 = i"discard" Layout i"old" Layout i"password"
             SlotId(8070) => {
                 let &[lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterUserStatement1(self.arena.alloc(
-                    GroupAlterUserStatement1::Option2 {
+                    GroupAlterUserStatement1::Alt1 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -196622,26 +196273,25 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupAlterUserStatement1 = UserRegistration #Option3
+            // GroupAlterUserStatement1 = UserRegistration
             SlotId(8072) => {
                 let &[user_registration] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterUserStatement1(self.arena.alloc(
-                    GroupAlterUserStatement1::Option3 {
+                    GroupAlterUserStatement1::Alt2 {
                         user_registration: user_registration.unwrap_user_registration(),
                         span,
                     },
                 ))
             }
             // GroupAlterUserStatement2 = i"default" Layout i"role" Layout (i"all" | i"none" | RoleList)
-            // #Option1
             SlotId(8078) => {
                 let &[alt_149, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterUserStatement2(self.arena.alloc(
-                    GroupAlterUserStatement2::Option1 {
+                    GroupAlterUserStatement2::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         lit_2: lit_2.unwrap_token(),
@@ -196651,48 +196301,48 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupAlterUserStatement2 = UserRegistration #Option2
+            // GroupAlterUserStatement2 = UserRegistration
             SlotId(8080) => {
                 let &[user_registration] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupAlterUserStatement2(self.arena.alloc(
-                    GroupAlterUserStatement2::Option2 {
+                    GroupAlterUserStatement2::Alt1 {
                         user_registration: user_registration.unwrap_user_registration(),
                         span,
                     },
                 ))
             }
-            // GroupCreateUser1 = Identification Layout CreateUserWithMfa? #Option1
+            // GroupCreateUser1 = Identification Layout CreateUserWithMfa?
             SlotId(8084) => {
                 let &[create_user_with_mfa, layout, identification] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateUser1(self.arena.alloc(GroupCreateUser1::Option1 {
+                ParseTree::GroupCreateUser1(self.arena.alloc(GroupCreateUser1::Alt0 {
                     identification: identification.unwrap_identification(),
                     layout: layout.unwrap_layout(),
                     create_user_with_mfa: create_user_with_mfa.unwrap_opt_301(),
                     span,
                 }))
             }
-            // GroupCreateUser1 = IdentifiedWithPlugin Layout InitialAuth #Option2
+            // GroupCreateUser1 = IdentifiedWithPlugin Layout InitialAuth
             SlotId(8088) => {
                 let &[initial_auth, layout, identified_with_plugin] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateUser1(self.arena.alloc(GroupCreateUser1::Option2 {
+                ParseTree::GroupCreateUser1(self.arena.alloc(GroupCreateUser1::Alt1 {
                     identified_with_plugin: identified_with_plugin.unwrap_identified_with_plugin(),
                     layout: layout.unwrap_layout(),
                     initial_auth: initial_auth.unwrap_initial_auth(),
                     span,
                 }))
             }
-            // GroupCreateUser1 = CreateUserWithMfa #Option3
+            // GroupCreateUser1 = CreateUserWithMfa
             SlotId(8090) => {
                 let &[create_user_with_mfa] = children else {
                     ParseTree::unexpected_node()
                 };
-                ParseTree::GroupCreateUser1(self.arena.alloc(GroupCreateUser1::Option3 {
+                ParseTree::GroupCreateUser1(self.arena.alloc(GroupCreateUser1::Alt2 {
                     create_user_with_mfa: create_user_with_mfa.unwrap_create_user_with_mfa(),
                     span,
                 }))
@@ -197887,13 +197537,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // GroupSavepointStatement1 = i"to" Layout i"savepoint"? Layout Identifier #Option1
+            // GroupSavepointStatement1 = i"to" Layout i"savepoint"? Layout Identifier
             SlotId(8466) => {
                 let &[identifier, layout_3, opt_327, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupSavepointStatement1(self.arena.alloc(
-                    GroupSavepointStatement1::Option1 {
+                    GroupSavepointStatement1::Alt0 {
                         lit_0: lit_0.unwrap_token(),
                         layout_1: layout_1.unwrap_layout(),
                         opt_327: opt_327.unwrap_opt_327(),
@@ -197903,13 +197553,13 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     },
                 ))
             }
-            // GroupSavepointStatement1 = TransactionCompletion #Option2
+            // GroupSavepointStatement1 = TransactionCompletion
             SlotId(8468) => {
                 let &[transaction_completion] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::GroupSavepointStatement1(self.arena.alloc(
-                    GroupSavepointStatement1::Option2 {
+                    GroupSavepointStatement1::Alt1 {
                         transaction_completion:
                             transaction_completion.unwrap_transaction_completion(),
                         span,

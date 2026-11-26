@@ -2768,369 +2768,369 @@ FlushTableList
   = QualifiedIdentifier ("," QualifiedIdentifier)*
 
 GroupAlterStatement1
-  = AlterTable #Option1
-  | AlterDatabase #Option2
-  | i"procedure" ProcedureRef RoutineAlterOptions? #Option3
-  | i"function" FunctionRef RoutineAlterOptions? #Option4
-  | AlterView #Option5
-  | AlterEvent #Option6
-  | AlterTablespace #Option7
-  | AlterUndoTablespace #Option8
-  | AlterLogfileGroup #Option9
-  | AlterServer #Option10
-  | AlterInstanceStatement #Option11
-  | i"library" QualifiedIdentifier i"comment" TextStringLiteral #Option12
+  = AlterTable
+  | AlterDatabase
+  | i"procedure" ProcedureRef RoutineAlterOptions?
+  | i"function" FunctionRef RoutineAlterOptions?
+  | AlterView
+  | AlterEvent
+  | AlterTablespace
+  | AlterUndoTablespace
+  | AlterLogfileGroup
+  | AlterServer
+  | AlterInstanceStatement
+  | i"library" QualifiedIdentifier i"comment" TextStringLiteral
 
 GroupAlterEvent1
-  = i"enable" #Option1
-  | i"disable" (i"on" Replica)? #Option2
+  = i"enable"
+  | i"disable" (i"on" Replica)?
 
 GroupAlterPartition1
-  = PartitionDefinitions #Option1
-  | i"partitions" RealUlongNumber #Option2
+  = PartitionDefinitions
+  | i"partitions" RealUlongNumber
 
 GroupAlterListItem1
-  = Identifier FieldDefinition CheckOrReferences? Place? #Option1
-  | "(" TableElementList ")" #Option2
+  = Identifier FieldDefinition CheckOrReferences? Place?
+  | "(" TableElementList ")"
 
 GroupAlterListItem2
-  = i"column"? ColumnInternalRef Restrict? #Option1
-  | i"foreign" KEY ColumnInternalRef #Option2
-  | i"primary" KEY #Option3
-  | KeyOrIndex IndexRef #Option4
-  | i"check" Identifier #Option5
-  | i"constraint" Identifier #Option6
+  = i"column"? ColumnInternalRef Restrict?
+  | i"foreign" KEY ColumnInternalRef
+  | i"primary" KEY
+  | KeyOrIndex IndexRef
+  | i"check" Identifier
+  | i"constraint" Identifier
 
 GroupAlterListItem3
-  = i"set" i"default" (ExprWithParentheses | SignedLiteralOrNull) #Option1
-  | i"drop" i"default" #Option2
-  | i"set" Visibility #Option3
-  | i"set" i"masking" i"policy" Identifier #Option4
-  | i"drop" i"masking" i"policy" #Option5
+  = i"set" i"default" (ExprWithParentheses | SignedLiteralOrNull)
+  | i"drop" i"default"
+  | i"set" Visibility
+  | i"set" i"masking" i"policy" Identifier
+  | i"drop" i"masking" i"policy"
 
 GroupAlterTablespace1
-  = (i"add" | i"drop") i"datafile" TextLiteral AlterTablespaceOptions? #Option1
-  | i"rename" i"to" Identifier #Option2
-  | AlterTablespaceOptions #Option3
+  = (i"add" | i"drop") i"datafile" TextLiteral AlterTablespaceOptions?
+  | i"rename" i"to" Identifier
+  | AlterTablespaceOptions
 
 GroupAlterInstanceStatement1
-  = i"no" i"rollback" i"on" i"error" #Option1
-  | i"for" i"channel" Identifier (i"no" i"rollback" i"on" i"error")? #Option2
+  = i"no" i"rollback" i"on" i"error"
+  | i"for" i"channel" Identifier (i"no" i"rollback" i"on" i"error")?
 
 GroupCreateTable1
-  = ("(" TableElementList ")")? CreateTableOptionsEtc? #Option1
-  | i"like" TableRef #Option2
-  | "(" i"like" TableRef ")" #Option3
+  = ("(" TableElementList ")")? CreateTableOptionsEtc?
+  | i"like" TableRef
+  | "(" i"like" TableRef ")"
 
 GroupCreateIndex1
-  = i"unique"? i"index" IndexName IndexTypeClause? CreateIndexTarget IndexOption* #Option1
-  | i"fulltext" i"index" IndexName CreateIndexTarget FulltextIndexOption* #Option2
-  | i"spatial" i"index" IndexName CreateIndexTarget SpatialIndexOption* #Option3
+  = i"unique"? i"index" IndexName IndexTypeClause? CreateIndexTarget IndexOption*
+  | i"fulltext" i"index" IndexName CreateIndexTarget FulltextIndexOption*
+  | i"spatial" i"index" IndexName CreateIndexTarget SpatialIndexOption*
 
 GroupCreateEvent1
-  = i"enable" #Option1
-  | i"disable" (i"on" Replica)? #Option2
+  = i"enable"
+  | i"disable" (i"on" Replica)?
 
 GroupDeleteStatement1
-  = TableAliasRefList i"using" TableReferenceList WhereClause? #Option1
-  | TableRef (TableAlias)? PartitionDelete? WhereClause? OrderClause? SimpleLimitClause? #Option2
+  = TableAliasRefList i"using" TableReferenceList WhereClause?
+  | TableRef (TableAlias)? PartitionDelete? WhereClause? OrderClause? SimpleLimitClause?
 
 GroupDeleteStatement2
-  = i"from" GroupDeleteStatement1 #Option1
-  | TableAliasRefList i"from" TableReferenceList WhereClause? #Option2
+  = i"from" GroupDeleteStatement1
+  | TableAliasRefList i"from" TableReferenceList WhereClause?
 
 GroupHandlerStatement1
-  = i"close" #Option1
-  | i"read" HandlerReadOrScan WhereClause? LimitClause? #Option2
+  = i"close"
+  | i"read" HandlerReadOrScan WhereClause? LimitClause?
 
 GroupHandlerStatement2
-  = TableRef i"open" TableAlias? #Option1
-  | Identifier GroupHandlerStatement1 #Option2
+  = TableRef i"open" TableAlias?
+  | Identifier GroupHandlerStatement1
 
 GroupHandlerReadOrScan1
-  = (i"first" | i"next" | i"prev" | i"last") #Option1
-  | ("=" | "<" | ">" | "<=" | ">=") "(" Values ")" #Option2
+  = (i"first" | i"next" | i"prev" | i"last")
+  | ("=" | "<" | ">" | "<=" | ">=") "(" Values ")"
 
 GroupInsertStatement1
-  = InsertFromConstructor ValuesReference? #Option1
-  | i"set" UpdateList ValuesReference? #Option2
-  | InsertQueryExpression #Option3
+  = InsertFromConstructor ValuesReference?
+  | i"set" UpdateList ValuesReference?
+  | InsertQueryExpression
 
 GroupReplaceStatement1
-  = InsertFromConstructor #Option1
-  | i"set" UpdateList #Option2
-  | InsertQueryExpression #Option3
+  = InsertFromConstructor
+  | i"set" UpdateList
+  | InsertQueryExpression
 
 GroupIntoClause1
-  = i"outfile" (TextStringLiteral | (i"uri" | i"url") TextString) OutfileFileInfo* FieldsClause? LinesClause? #Option1
-  | i"outfile" i"with" i"parameters" JsonAttribute #Option4
-  | i"dumpfile" TextStringLiteral #Option2
-  | (TextOrIdentifier | UserVariable) ("," (TextOrIdentifier | UserVariable))* #Option3
+  = i"outfile" (TextStringLiteral | (i"uri" | i"url") TextString) OutfileFileInfo* FieldsClause? LinesClause?
+  | i"outfile" i"with" i"parameters" JsonAttribute
+  | i"dumpfile" TextStringLiteral
+  | (TextOrIdentifier | UserVariable) ("," (TextOrIdentifier | UserVariable))*
 
 GroupWindowFrameExclusion1
-  = i"current" i"row" #Option1
-  | i"group" #Option2
-  | i"ties" #Option3
-  | i"no" i"others" #Option4
+  = i"current" i"row"
+  | i"group"
+  | i"ties"
+  | i"no" i"others"
 
 GroupIndexHintClause1
-  = i"join" #Option1
-  | i"order" i"by" #Option2
-  | i"group" i"by" #Option3
+  = i"join"
+  | i"order" i"by"
+  | i"group" i"by"
 
 GroupXaStatement1
-  = (i"start" | i"begin") Xid ((i"join" | i"resume"))? #Option1
-  | i"end" Xid (i"suspend" (i"for" i"migrate")?)? #Option2
-  | i"prepare" Xid #Option3
-  | i"commit" Xid (i"one" i"phase")? #Option4
-  | i"rollback" Xid #Option5
-  | i"recover" XaConvert? #Option6
+  = (i"start" | i"begin") Xid ((i"join" | i"resume"))?
+  | i"end" Xid (i"suspend" (i"for" i"migrate")?)?
+  | i"prepare" Xid
+  | i"commit" Xid (i"one" i"phase")?
+  | i"rollback" Xid
+  | i"recover" XaConvert?
 
 GroupPurgeOptions1
-  = i"to" TextLiteral #Option1
-  | i"before" Expression #Option2
+  = i"to" TextLiteral
+  | i"before" Expression
 
 GroupReplicaUntil1
-  = SourceFileDef #Option1
-  | (i"sql_before_gtids" | i"sql_after_gtids") "=" TextString #Option2
-  | i"sql_after_mts_gaps" #Option3
+  = SourceFileDef
+  | (i"sql_before_gtids" | i"sql_after_gtids") "=" TextString
+  | i"sql_after_mts_gaps"
 
 GroupCloneStatement1
-  = i"local" i"data" i"directory" Equal? TextStringLiteral #Option1
-  | i"instance" i"from" User ":" UlongNumber i"identified" i"by" TextStringLiteral DataDirSSL? #Option2
+  = i"local" i"data" i"directory" Equal? TextStringLiteral
+  | i"instance" i"from" User ":" UlongNumber i"identified" i"by" TextStringLiteral DataDirSSL?
 
 GroupAlterUser1
-  = i"replace" TextStringLiteral RetainCurrentPassword? #Option1
-  | RetainCurrentPassword? #Option2
+  = i"replace" TextStringLiteral RetainCurrentPassword?
+  | RetainCurrentPassword?
 
 GroupAlterUser2
-  = RetainCurrentPassword? #Option1
-  | i"replace" TextStringLiteral RetainCurrentPassword? #Option2
+  = RetainCurrentPassword?
+  | i"replace" TextStringLiteral RetainCurrentPassword?
 
 GroupAlterUser3
-  = i"replace" TextStringLiteral RetainCurrentPassword? #Option1
-  | RetainCurrentPassword? #Option2
+  = i"replace" TextStringLiteral RetainCurrentPassword?
+  | RetainCurrentPassword?
 
 GroupAlterUser4
-  = IdentifiedByPassword GroupAlterUser1 #Option1
-  | IdentifiedByRandomPassword GroupAlterUser2 #Option2
-  | IdentifiedWithPlugin #Option3
-  | IdentifiedWithPluginAsAuth RetainCurrentPassword? #Option4
-  | IdentifiedWithPluginByPassword GroupAlterUser3 #Option5
-  | IdentifiedWithPluginByRandomPassword RetainCurrentPassword? #Option6
-  | DiscardOldPassword? #Option7
-  | i"add" Factor Identification (i"add" Factor Identification)? #Option8
-  | i"modify" Factor Identification (i"modify" Factor Identification)? #Option9
-  | i"drop" Factor (i"drop" Factor)? #Option10
+  = IdentifiedByPassword GroupAlterUser1
+  | IdentifiedByRandomPassword GroupAlterUser2
+  | IdentifiedWithPlugin
+  | IdentifiedWithPluginAsAuth RetainCurrentPassword?
+  | IdentifiedWithPluginByPassword GroupAlterUser3
+  | IdentifiedWithPluginByRandomPassword RetainCurrentPassword?
+  | DiscardOldPassword?
+  | i"add" Factor Identification (i"add" Factor Identification)?
+  | i"modify" Factor Identification (i"modify" Factor Identification)?
+  | i"drop" Factor (i"drop" Factor)?
 
 GroupUserFunction1
-  = i"user" Parentheses #Option1
-  | (i"session_user(" | i"system_user(") ")" #Option2
+  = i"user" Parentheses
+  | (i"session_user(" | i"system_user(") ")"
 
 GroupRequireClause1
-  = RequireList #Option1
-  | (i"ssl" | i"x509" | i"none") #Option2
+  = RequireList
+  | (i"ssl" | i"x509" | i"none")
 
 GroupConnectOptions1
-  = i"max_queries_per_hour" UlongNumber #Option1
-  | i"max_updates_per_hour" UlongNumber #Option2
-  | i"max_connections_per_hour" UlongNumber #Option3
-  | i"max_user_connections" UlongNumber #Option4
+  = i"max_queries_per_hour" UlongNumber
+  | i"max_updates_per_hour" UlongNumber
+  | i"max_connections_per_hour" UlongNumber
+  | i"max_user_connections" UlongNumber
 
 GroupAccountLockPasswordExpireOptions1
-  = i"interval" RealUlongNumber DAY #Option1
-  | i"never" #Option2
-  | i"default" #Option3
+  = i"interval" RealUlongNumber DAY
+  | i"never"
+  | i"default"
 
 GroupAccountLockPasswordExpireOptions2
-  = RealUlongNumber DAY #Option1
-  | i"default" #Option2
+  = RealUlongNumber DAY
+  | i"default"
 
 GroupAccountLockPasswordExpireOptions3
-  = i"expire" GroupAccountLockPasswordExpireOptions1? #Option1
-  | i"history" (RealUlongNumber | i"default") #Option2
-  | i"reuse" i"interval" GroupAccountLockPasswordExpireOptions2 #Option3
-  | i"require" i"current" ((i"default" | i"optional"))? #Option4
+  = i"expire" GroupAccountLockPasswordExpireOptions1?
+  | i"history" (RealUlongNumber | i"default")
+  | i"reuse" i"interval" GroupAccountLockPasswordExpireOptions2
+  | i"require" i"current" ((i"default" | i"optional"))?
 
 GroupGrantStatement1
-  = RoleOrPrivilegesList #Option1
-  | i"all" i"privileges"? #Option2
+  = RoleOrPrivilegesList
+  | i"all" i"privileges"?
 
 GroupGrantStatement2
-  = RoleOrPrivilegesList i"to" UserList (i"with" i"admin" i"option")? #Option1
-  | GroupGrantStatement1 i"on" AclType? GrantIdentifier i"to" GrantTargetList GrantOptions? GrantAs? #Option2
-  | i"proxy" i"on" User i"to" GrantTargetList (i"with" i"grant" i"option")? #Option3
+  = RoleOrPrivilegesList i"to" UserList (i"with" i"admin" i"option")?
+  | GroupGrantStatement1 i"on" AclType? GrantIdentifier i"to" GrantTargetList GrantOptions? GrantAs?
+  | i"proxy" i"on" User i"to" GrantTargetList (i"with" i"grant" i"option")?
 
 GroupWithRoles1
-  = RoleList #Option1
-  | i"all" ExceptRoleList? #Option2
-  | i"none" #Option3
-  | i"default" #Option4
+  = RoleList
+  | i"all" ExceptRoleList?
+  | i"none"
+  | i"default"
 
 GroupRevokeStatement1
-  = i"on" AclType? GrantIdentifier #Option1
-  | "," i"grant" i"option" #Option2
+  = i"on" AclType? GrantIdentifier
+  | "," i"grant" i"option"
 
 GroupRevokeStatement2
-  = RoleOrPrivilegesList i"from" UserList #Option1
-  | RoleOrPrivilegesList i"on" AclType? GrantIdentifier i"from" UserList #Option2
-  | i"all" i"privileges"? GroupRevokeStatement1 i"from" UserList #Option3
-  | i"proxy" i"on" User i"from" UserList #Option4
+  = RoleOrPrivilegesList i"from" UserList
+  | RoleOrPrivilegesList i"on" AclType? GrantIdentifier i"from" UserList
+  | i"all" i"privileges"? GroupRevokeStatement1 i"from" UserList
+  | i"proxy" i"on" User i"from" UserList
 
 GroupRoleOrPrivilege2
-  = RoleIdentifierOrText ColumnInternalRefList? #Option1
-  | RoleIdentifierOrText UserVariable #Option2
+  = RoleIdentifierOrText ColumnInternalRefList?
+  | RoleIdentifierOrText UserVariable
 
 GroupRoleOrPrivilege3
-  = i"temporary" i"tables" #Option1
-  | (i"routine" | i"tablespace" | i"user" | i"view") #Option2
+  = i"temporary" i"tables"
+  | (i"routine" | i"tablespace" | i"user" | i"view")
 
 GroupUninstallStatement1
-  = i"plugin" PluginRef #Option1
-  | i"component" ComponentRef ("," ComponentRef)* #Option2
+  = i"plugin" PluginRef
+  | i"component" ComponentRef ("," ComponentRef)*
 
 GroupInstallStatement1
-  = i"plugin" Identifier i"soname" TextStringLiteral #Option1
-  | i"component" TextStringLiteralList InstallSetValueList? #Option2
+  = i"plugin" Identifier i"soname" TextStringLiteral
+  | i"component" TextStringLiteralList InstallSetValueList?
 
 GroupIsolationLevel1
-  = i"repeatable" i"read" #Option1
-  | i"read" (i"committed" | i"uncommitted") #Option2
-  | i"serializable" #Option3
+  = i"repeatable" i"read"
+  | i"read" (i"committed" | i"uncommitted")
+  | i"serializable"
 
 GroupOptionValueNoOptionType1
-  = Equal Expression #Option1
-  | CharsetName Collate? #Option2
-  | i"default" #Option3
+  = Equal Expression
+  | CharsetName Collate?
+  | i"default"
 
 GroupOtherAdministrativeStatement1
-  = FlushTables #Option1
-  | FlushOption ("," FlushOption)* #Option2
+  = FlushTables
+  | FlushOption ("," FlushOption)*
 
 GroupFlushTables1
-  = i"with" i"read" i"lock" #Option1
-  | FlushTableList FlushTablesOptions? #Option2
+  = i"with" i"read" i"lock"
+  | FlushTableList FlushTablesOptions?
 
 GroupSumExpr1
-  = i"bit_and(" InSumExpr ")" WindowingClause? #Option1
-  | i"bit_or(" InSumExpr ")" WindowingClause? #Option2
-  | i"bit_xor(" InSumExpr ")" WindowingClause? #Option3
+  = i"bit_and(" InSumExpr ")" WindowingClause?
+  | i"bit_or(" InSumExpr ")" WindowingClause?
+  | i"bit_xor(" InSumExpr ")" WindowingClause?
 
 GroupSumExpr2
-  = i"all"? "*" #Option1
-  | InSumExpr #Option2
-  | DISTINCT ExprList #Option3
+  = i"all"? "*"
+  | InSumExpr
+  | DISTINCT ExprList
 
 GroupSumExpr3
-  = i"min(" DISTINCT? InSumExpr ")" WindowingClause? #Option1
-  | i"max(" DISTINCT? InSumExpr ")" WindowingClause? #Option2
+  = i"min(" DISTINCT? InSumExpr ")" WindowingClause?
+  | i"max(" DISTINCT? InSumExpr ")" WindowingClause?
 
 GroupSumExpr4
-  = (i"stddev(" | i"stddev_pop(" | i"std(") InSumExpr ")" WindowingClause? #Option1
-  | (i"variance(" | i"var_pop(") InSumExpr ")" WindowingClause? #Option2
-  | i"stddev_samp(" InSumExpr ")" WindowingClause? #Option3
-  | i"var_samp(" InSumExpr ")" WindowingClause? #Option4
-  | i"sum(" InSumExpr ")" WindowingClause? #Option5
+  = (i"stddev(" | i"stddev_pop(" | i"std(") InSumExpr ")" WindowingClause?
+  | (i"variance(" | i"var_pop(") InSumExpr ")" WindowingClause?
+  | i"stddev_samp(" InSumExpr ")" WindowingClause?
+  | i"var_samp(" InSumExpr ")" WindowingClause?
+  | i"sum(" InSumExpr ")" WindowingClause?
 
 GroupRuntimeFunctionCall1
-  = Expression #Option1
-  | i"interval" Expression Interval #Option2
+  = Expression
+  | i"interval" Expression Interval
 
 GroupRuntimeFunctionCall2
-  = Expression #Option1
-  | i"interval" Expression Interval #Option2
+  = Expression
+  | i"interval" Expression Interval
 
 GroupRuntimeFunctionCall3
-  = i"adddate(" Expression "," GroupRuntimeFunctionCall1 ")" #Option1
-  | i"subdate(" Expression "," GroupRuntimeFunctionCall2 ")" #Option2
+  = i"adddate(" Expression "," GroupRuntimeFunctionCall1 ")"
+  | i"subdate(" Expression "," GroupRuntimeFunctionCall2 ")"
 
 GroupRuntimeFunctionCall4
-  = i"date_add(" Expression "," i"interval" Expression Interval ")" #Option1
-  | i"date_sub(" Expression "," i"interval" Expression Interval ")" #Option2
+  = i"date_add(" Expression "," i"interval" Expression Interval ")"
+  | i"date_sub(" Expression "," i"interval" Expression Interval ")"
 
 GroupRuntimeFunctionCall5
-  = NOW TimeFunctionParameters? #Option1
-  | i"now(" FractionalPrecision? ")" #Option2
+  = NOW TimeFunctionParameters?
+  | i"now(" FractionalPrecision? ")"
 
 GroupRuntimeFunctionCall6
-  = (i"as" CHAR WsNumCodepoints)? #Option1
-  | i"as" i"binary" WsNumCodepoints #Option2
-  | "," UlongNumber "," UlongNumber "," UlongNumber #Option3
+  = (i"as" CHAR WsNumCodepoints)?
+  | i"as" i"binary" WsNumCodepoints
+  | "," UlongNumber "," UlongNumber "," UlongNumber
 
 GroupTrimFunction1
-  = Expression (i"from" Expression)? #Option1
-  | i"leading" Expression? i"from" Expression #Option2
-  | i"trailing" Expression? i"from" Expression #Option3
-  | i"both" Expression? i"from" Expression #Option4
+  = Expression (i"from" Expression)?
+  | i"leading" Expression? i"from" Expression
+  | i"trailing" Expression? i"from" Expression
+  | i"both" Expression? i"from" Expression
 
 GroupSubstringFunction1
-  = "," Expression ("," Expression)? #Option1
-  | i"from" Expression (i"for" Expression)? #Option2
+  = "," Expression ("," Expression)?
+  | i"from" Expression (i"for" Expression)?
 
 GroupIfBody1
-  = i"elseif" IfBody #Option1
-  | i"else" CompoundStatementList #Option2
+  = i"elseif" IfBody
+  | i"else" CompoundStatementList
 
 GroupGetDiagnosticsStatement1
-  = StatementInformationItem ("," StatementInformationItem)* #Option1
-  | i"condition" SignalAllowedExpr ConditionInformationItem ("," ConditionInformationItem)* #Option2
+  = StatementInformationItem ("," StatementInformationItem)*
+  | i"condition" SignalAllowedExpr ConditionInformationItem ("," ConditionInformationItem)*
 
 GroupTableConstraintDef1
-  = i"primary" KEY #Option1
-  | i"unique" KeyOrIndex? #Option2
+  = i"primary" KEY
+  | i"unique" KeyOrIndex?
 
 GroupTableConstraintDef2
-  = GroupTableConstraintDef1 IndexNameAndType? KeyListWithExpression IndexOption* #Option1
-  | i"foreign" KEY IndexName? KeyList References #Option2
-  | CheckConstraint ConstraintEnforcement? #Option3
+  = GroupTableConstraintDef1 IndexNameAndType? KeyListWithExpression IndexOption*
+  | i"foreign" KEY IndexName? KeyList References
+  | CheckConstraint ConstraintEnforcement?
 
 GroupFieldDefinition1
-  = ColumnAttribute* #Option1
-  | Collate? (i"generated" i"always")? i"as" ExprWithParentheses ((i"virtual" | i"stored"))? ColumnAttribute* #Option2
+  = ColumnAttribute*
+  | Collate? (i"generated" i"always")? i"as" ExprWithParentheses ((i"virtual" | i"stored"))? ColumnAttribute*
 
 GroupColumnAttribute1
-  = i"on" i"update" NOW TimeFunctionParameters? #Option1
-  | i"on" i"update" i"now(" FractionalPrecision? ")" #Option2
+  = i"on" i"update" NOW TimeFunctionParameters?
+  | i"on" i"update" i"now(" FractionalPrecision? ")"
 
 GroupNow1
-  = NOW FunctionDatetimePrecision #Option1
-  | i"now(" ")" #Option2
-  | i"now(" IntegerLiteral ")" #Option3
+  = NOW FunctionDatetimePrecision
+  | i"now(" ")"
+  | i"now(" IntegerLiteral ")"
 
 GroupReferences1
-  = i"on" i"update" DeleteOption (i"on" i"delete" DeleteOption)? #Option1
-  | i"on" i"delete" DeleteOption (i"on" i"update" DeleteOption)? #Option2
+  = i"on" i"update" DeleteOption (i"on" i"delete" DeleteOption)?
+  | i"on" i"delete" DeleteOption (i"on" i"update" DeleteOption)?
 
 GroupDataType1
-  = i"real" #Option1
-  | DOUBLE i"precision"? #Option2
+  = i"real"
+  | DOUBLE i"precision"?
 
 GroupDataType2
-  = CHAR i"varying" #Option1
-  | VARCHAR #Option2
+  = CHAR i"varying"
+  | VARCHAR
 
 GroupDataType3
-  = i"national" VARCHAR #Option1
-  | i"nvarchar" #Option2
-  | i"nchar" VARCHAR #Option3
-  | i"national" CHAR i"varying" #Option4
-  | i"nchar" i"varying" #Option5
+  = i"national" VARCHAR
+  | i"nvarchar"
+  | i"nchar" VARCHAR
+  | i"national" CHAR i"varying"
+  | i"nchar" i"varying"
 
 GroupDataType4
-  = CHAR i"varying" #Option1
-  | VARCHAR #Option2
+  = CHAR i"varying"
+  | VARCHAR
 
 GroupPartitionTypeDef1
-  = "(" BitExpression ")" #Option1
-  | COLUMNS "(" IdentifierList? ")" #Option2
+  = "(" BitExpression ")"
+  | COLUMNS "(" IdentifierList? ")"
 
 GroupSubPartitions1
-  = i"hash" "(" BitExpression ")" #Option1
-  | KEY PartitionKeyAlgorithm? IdentifierListWithParentheses #Option2
+  = i"hash" "(" BitExpression ")"
+  | KEY PartitionKeyAlgorithm? IdentifierListWithParentheses
 
 GroupPartitionDefinition1
-  = i"values" i"less" i"than" (PartitionValueItemListParen | i"maxvalue") #Option1
-  | i"values" i"in" PartitionValuesIn #Option2
+  = i"values" i"less" i"than" (PartitionValueItemListParen | i"maxvalue")
+  | i"values" i"in" PartitionValuesIn
 
 // Expressions are deliberately recursive, as in the Java Iggy grammar.
 // > orders recursive alternatives; left/right select associativity.
@@ -3439,28 +3439,28 @@ ScopedRvalueName
 // forms and incorrectly accepts CREATE-only MFA/INITIAL AUTHENTICATION syntax.
 // This is a conformance correction: those invalid ALTER forms are removed.
 GroupAlterUserStatement3
-  = AlterUserList CreateUserTail #Option1
-  | UserFunction GroupAlterUserStatement1 #Option2
-  | User GroupAlterUserStatement2 #Option3
+  = AlterUserList CreateUserTail
+  | UserFunction GroupAlterUserStatement1
+  | User GroupAlterUserStatement2
 
 // MySQL 9.7.4 sql_yacc.yy:8583-8595,17472: opt_user_registration is nonempty.
 // Require the operation on both registration branches. Bare named users keep
 // the ordinary AlterUserList path; bare USER() has no valid MySQL alternative.
 GroupAlterUserStatement1
-  = (IdentifiedByRandomPassword | IdentifiedByPassword) ReplacePassword? RetainCurrentPassword? #Option1
-  | i"discard" i"old" i"password" #Option2
-  | UserRegistration #Option3
+  = (IdentifiedByRandomPassword | IdentifiedByPassword) ReplacePassword? RetainCurrentPassword?
+  | i"discard" i"old" i"password"
+  | UserRegistration
 
 GroupAlterUserStatement2
-  = i"default" i"role" (i"all" | i"none" | RoleList) #Option1
-  | UserRegistration #Option2
+  = i"default" i"role" (i"all" | i"none" | RoleList)
+  | UserRegistration
 
 // MySQL 9.7.4 sql_yacc.yy:17644: opt_initial_auth is nonempty despite its name.
 // Plugin-only authentication remains covered by Identification in Option1.
 GroupCreateUser1
-  = Identification CreateUserWithMfa? #Option1
-  | IdentifiedWithPlugin InitialAuth #Option2
-  | CreateUserWithMfa #Option3
+  = Identification CreateUserWithMfa?
+  | IdentifiedWithPlugin InitialAuth
+  | CreateUserWithMfa
 
 // MySQL 9.7.4 sql_yacc.yy:5870: empty or ADD ts_datafile, once each.
 // The imported mandatory alternative was already covered by this optional.
@@ -3756,8 +3756,8 @@ TransactionStatement
   | i"commit" i"work"? TransactionCompletion
 
 GroupSavepointStatement1
-  = i"to" i"savepoint"? Identifier #Option1
-  | TransactionCompletion #Option2
+  = i"to" i"savepoint"? Identifier
+  | TransactionCompletion
 
 TransactionCompletion
   = TransactionChain? (i"no" i"release")?
