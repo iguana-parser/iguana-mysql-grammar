@@ -4,8 +4,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (AlterUserList
                 (AlterUser
@@ -15,10 +15,10 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
                   (GroupAlterUser4
                     (IdentifiedByPassword
-                      IDENTIFIED
-                      BY
+                      i"identified"
+                      i"by"
                       (TextStringLiteral SingleQuotedText))
                     (GroupAlterUser1
-                      (RetainCurrentPassword RETAIN CURRENT PASSWORD)))))
+                      (RetainCurrentPassword i"retain" i"current" i"password")))))
               CreateUserTail))))
       ";")))

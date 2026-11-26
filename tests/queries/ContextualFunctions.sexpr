@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -20,7 +20,7 @@
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -28,7 +28,7 @@
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -44,7 +44,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -84,9 +84,9 @@
                       ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall CURRENT_USER)))))
+                          (RuntimeFunctionCall i"current_user")))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -102,7 +102,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -163,7 +163,7 @@
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
                               ","
-                              INTERVAL
+                              i"interval"
                               (Expression
                                 (Literal
                                   (NumLiteral
@@ -172,7 +172,7 @@
                                 (IntervalTimeStamp DAY))
                               ")"))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

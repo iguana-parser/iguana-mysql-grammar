@@ -4,14 +4,14 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (GroupGrantStatement1
                 (RoleOrPrivilegesList
-                  (RoleOrPrivilege SELECT)))
-              ON
+                  (RoleOrPrivilege i"select")))
+              i"on"
               (GrantIdentifier "*" "." "*")
-              TO
+              i"to"
               (GrantTargetList
                 (UserList
                   (User
@@ -19,18 +19,18 @@
                       (TextOrIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
               (GrantAs
-                AS
+                i"as"
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
                 (WithRoles
-                  WITH
-                  ROLE
+                  i"with"
+                  i"role"
                   (GroupWithRoles1
-                    ALL
+                    i"all"
                     (ExceptRoleList
-                      EXCEPT
+                      i"except"
                       (RoleList
                         (Role
                           (RoleIdentifierOrText

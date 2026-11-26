@@ -1,3 +1,3 @@
-Parse error at line 1, column 32: Expected one of COMMENT, LANGUAGE
+Parse error at line 1, column 32: Expected one of i"comment", i"language"
 CREATE LIBRARY lib COMMENT 'c' AS 'x';
                                ^^

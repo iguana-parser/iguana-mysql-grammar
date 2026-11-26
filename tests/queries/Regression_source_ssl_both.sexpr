@@ -4,20 +4,20 @@
       (SimpleStatement
         (ReplicationStatement
           (ChangeSource
-            CHANGE
-            REPLICATION
-            SOURCE
-            TO
+            i"change"
+            i"replication"
+            i"source"
+            i"to"
             (SourceDefinitions
               (SourceDefinition
-                SOURCE_SSL_KEY
+                i"source_ssl_key"
                 "="
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
               (("," SourceDefinition)*
                 ","
                 (SourceDefinition
-                  SOURCE_SSL_CRLPATH
+                  i"source_ssl_crlpath"
                   "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText))))))))

@@ -1,3 +1,3 @@
-Parse error at line 1, column 29: Expected one of IntegerLiteral, LongLiteral, UnsignedLongLiteral, DecimalLiteral, FloatLiteral, DISCARD, IDENTIFIED
+Parse error at line 1, column 29: Expected one of i"discard", i"identified", IntegerLiteral, LongLiteral, UnsignedLongLiteral, DecimalLiteral, FloatLiteral
 ALTER USER IF EXISTS USER ();
                             ^

@@ -3,27 +3,27 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateLogfileGroup
-            LOGFILE
-            GROUP
+            i"logfile"
+            i"group"
             (LogfileGroupName
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            ADD
-            UNDOFILE
+            i"add"
+            i"undofile"
             (TextLiteral
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText)))
             (LogfileGroupOptions
               (LogfileGroupOption
                 (TsOptionUndoRedoBufferSize
-                  UNDO_BUFFER_SIZE
+                  i"undo_buffer_size"
                   "="
                   (SizeNumber StorageSizeWord)))
               ((","? LogfileGroupOption)*
                 (LogfileGroupOption
                   (TsOptionEngine
-                    ENGINE
+                    i"engine"
                     "="
                     (EngineRef
                       (TextOrIdentifier
@@ -32,22 +32,22 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterLogfileGroup
-              LOGFILE
-              GROUP
+              i"logfile"
+              i"group"
               (LogfileGroupRef
                 (Identifier IdentifierContextGuard IdentifierWordToken))
-              ADD
-              UNDOFILE
+              i"add"
+              i"undofile"
               (TextLiteral
                 (TextLiteralHead
                   (TextStringLiteral SingleQuotedText)))
               (AlterLogfileGroupOptions
                 (AlterLogfileGroupOption
                   (TsOptionEngine
-                    ENGINE
+                    i"engine"
                     "="
                     (EngineRef
                       (TextOrIdentifier
@@ -56,15 +56,15 @@
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropLogfileGroup
-            LOGFILE
-            GROUP
+            i"logfile"
+            i"group"
             (LogfileGroupRef
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (DropLogfileGroupOption
               (TsOptionEngine
-                ENGINE
+                i"engine"
                 "="
                 (EngineRef
                   (TextOrIdentifier

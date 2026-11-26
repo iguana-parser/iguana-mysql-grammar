@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -17,6 +17,6 @@
                   (IntoClause
                     INTO
                     (GroupIntoClause1
-                      DUMPFILE
+                      i"dumpfile"
                       (TextStringLiteral SingleQuotedText)))))))))
       ";")))

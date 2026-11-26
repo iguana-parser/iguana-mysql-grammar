@@ -3,35 +3,35 @@
     (Query
       (SimpleStatement
         (HandlerStatement
-          HANDLER
+          i"handler"
           (GroupHandlerStatement2
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            OPEN
+            i"open"
             (TableAlias
-              AS
+              i"as"
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
         (HandlerStatement
-          HANDLER
+          i"handler"
           (GroupHandlerStatement2
             (Identifier IdentifierContextGuard IdentifierWordToken)
             (GroupHandlerStatement1
-              READ
-              (HandlerReadOrScan FIRST)
+              i"read"
+              (HandlerReadOrScan i"first")
               (LimitClause
-                LIMIT
+                i"limit"
                 (LimitOptions
                   (LimitOption IntegerLiteral)))))))
       ";")
     (Query
       (SimpleStatement
         (HandlerStatement
-          HANDLER
+          i"handler"
           (GroupHandlerStatement2
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            (GroupHandlerStatement1 CLOSE))))
+            (GroupHandlerStatement1 i"close"))))
       ";")))

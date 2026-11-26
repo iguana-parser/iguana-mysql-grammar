@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTablespace
-            TABLESPACE
+            i"tablespace"
             (TablespaceName
               (Identifier IdentifierContextGuard IdentifierWordToken))
             TsDataFileName)))

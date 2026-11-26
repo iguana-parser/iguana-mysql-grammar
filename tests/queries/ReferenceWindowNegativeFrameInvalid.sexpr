@@ -1,3 +1,3 @@
-Parse error at line 1, column 47: Expected one of "?", IntegerLiteral, LongLiteral, UnsignedLongLiteral, DecimalLiteral, FloatLiteral, BETWEEN, CURRENT, INTERVAL, UNBOUNDED
+Parse error at line 1, column 47: Expected one of "?", i"unbounded", i"interval", i"current", i"between", IntegerLiteral, LongLiteral, UnsignedLongLiteral, DecimalLiteral, FloatLiteral
 SELECT sex, COUNT(id) OVER (ORDER BY id RANGE -1 PRECEDING) FROM t1;
                                               ^^

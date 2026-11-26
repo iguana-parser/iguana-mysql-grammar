@@ -3,14 +3,14 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateLibrary
-            LIBRARY
+            i"library"
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            LANGUAGE
+            i"language"
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            AS
+            i"as"
             (LibraryString
               (RoutineString
                 (TextStringLiteral SingleQuotedText))))))
@@ -18,51 +18,51 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateLibrary
-            LIBRARY
+            i"library"
             (IfNotExists
-              IF
-              (NotRule NOT)
-              EXISTS)
+              i"if"
+              (NotRule i"not")
+              i"exists")
             (QualifiedIdentifier
               (QualifiedPair
                 (Identifier IdentifierContextGuard IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier)))
-            ((COMMENT TextStringLiteral)*
-              COMMENT
+            ((i"comment" TextStringLiteral)*
+              i"comment"
               (TextStringLiteral SingleQuotedText))
-            LANGUAGE
+            i"language"
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            AS
+            i"as"
             (LibraryString
               (RoutineString DollarQuotedText)))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateLibrary
-            LIBRARY
+            i"library"
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            LANGUAGE
+            i"language"
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            AS
+            i"as"
             (LibraryString
               (HexLiteral UnquotedHexLiteral)))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateLibrary
-            LIBRARY
+            i"library"
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            LANGUAGE
+            i"language"
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            AS
+            i"as"
             (LibraryString
               CharsetIntroducer
               (HexLiteral QuotedHexLiteral)))))
@@ -70,24 +70,24 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateLibrary
-            LIBRARY
+            i"library"
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            ((COMMENT TextStringLiteral)*
-              COMMENT
+            ((i"comment" TextStringLiteral)*
+              i"comment"
               (TextStringLiteral SingleQuotedText))
-            LANGUAGE
+            i"language"
             (Identifier IdentifierContextGuard IdentifierWordToken)
             (LibraryOption*
               (LibraryOption
-                COMMENT
+                i"comment"
                 (TextStringLiteral SingleQuotedText))
               (LibraryOption
-                LANGUAGE
+                i"language"
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            AS
+            i"as"
             (LibraryString
               (RoutineString
                 (TextStringLiteral SingleQuotedText))))))
@@ -95,21 +95,21 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
-            LIBRARY
+            i"library"
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            COMMENT
+            i"comment"
             (TextStringLiteral SingleQuotedText))))
       ";")
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropLibrary
-            LIBRARY
-            (IfExists IF EXISTS)
+            i"library"
+            (IfExists i"if" i"exists")
             (QualifiedIdentifier
               (QualifiedPair
                 (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -118,39 +118,39 @@
     (Query
       (SimpleStatement
         (ShowCreateLibraryStatement
-          SHOW
-          CREATE
-          LIBRARY
+          i"show"
+          i"create"
+          i"library"
           (QualifiedIdentifier
             (Identifier IdentifierContextGuard IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
         (ShowLibraryStatusStatement
-          SHOW
-          LIBRARY
-          STATUS
+          i"show"
+          i"library"
+          i"status"
           (LikeOrWhere
             (LikeClause
-              LIKE
+              i"like"
               (TextStringLiteral SingleQuotedText)))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (GroupGrantStatement1
                 (RoleOrPrivilegesList
-                  (RoleOrPrivilege EXECUTE)))
-              ON
-              (AclType LIBRARY)
+                  (RoleOrPrivilege i"execute")))
+              i"on"
+              (AclType i"library")
               (GrantIdentifier
                 (QualifiedPair
                   (Identifier IdentifierContextGuard IdentifierWordToken)
                   (DotIdentifier DotWordIdentifier)))
-              TO
+              i"to"
               (GrantTargetList
                 (UserList
                   (User

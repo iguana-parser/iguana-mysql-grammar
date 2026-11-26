@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectOption*
                     (SelectOption
                       (QuerySpecOption DISTINCT)))
@@ -17,7 +17,7 @@
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

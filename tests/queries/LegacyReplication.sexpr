@@ -3,14 +3,14 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              ROTATE
+              i"instance"
+              i"rotate"
               (RotationEngine
                 (InnodbName InnodbNameWord))
-              MASTER
+              i"master"
               KEY))))
       ";")
     (Query
@@ -20,7 +20,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -38,7 +38,7 @@
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

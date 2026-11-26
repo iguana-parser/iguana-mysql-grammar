@@ -4,50 +4,50 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            START
-            TRANSACTION
-            (StartTransactionOptions READ ONLY))))
+            i"start"
+            i"transaction"
+            (StartTransactionOptions i"read" i"only"))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            SAVEPOINT
+            i"savepoint"
             (Identifier IdentifierContextGuard IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            ROLLBACK
+            i"rollback"
             (GroupSavepointStatement1
-              TO
-              SAVEPOINT
+              i"to"
+              i"savepoint"
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            RELEASE
-            SAVEPOINT
+            i"release"
+            i"savepoint"
             (Identifier IdentifierContextGuard IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            COMMIT
+            i"commit"
             (TransactionCompletion
-              (TransactionChain AND NO CHAIN)))))
+              (TransactionChain i"and" i"no" i"chain")))))
       ";")
     (Query
-      (BeginWork BEGIN WORK)
+      (BeginWork i"begin" i"work")
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            ROLLBACK
+            i"rollback"
             (GroupSavepointStatement1 TransactionCompletion))))
       ";")))

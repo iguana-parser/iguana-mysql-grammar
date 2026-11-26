@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -29,7 +29,7 @@
                       (SelectItem
                         (Expression
                           (GroupingOperation
-                            GROUPING
+                            i"grouping"
                             "("
                             (ExprList
                               (Expression
@@ -37,7 +37,7 @@
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
                             ")")))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -46,12 +46,12 @@
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (GroupByClause
-                    GROUP
-                    BY
+                    i"group"
+                    i"by"
                     (GroupList
                       (GroupingExpression
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                    (OlapOption WITH ROLLUP))))))))
+                    (OlapOption i"with" i"rollup"))))))))
       ";")))

@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -15,7 +15,7 @@
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))
                       (SelectAlias
-                        AS
+                        i"as"
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                     (("," SelectItem)*
                       ","
@@ -25,7 +25,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -34,7 +34,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -43,7 +43,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -52,7 +52,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -61,7 +61,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -70,7 +70,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -79,7 +79,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -88,7 +88,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -97,7 +97,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -106,7 +106,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -115,7 +115,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ","
                       (SelectItem
@@ -124,6 +124,6 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (SelectAlias
-                          AS
+                          i"as"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
       ";")))

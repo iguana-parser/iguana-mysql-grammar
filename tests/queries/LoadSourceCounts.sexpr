@@ -3,16 +3,16 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadFrom FROM)
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"data")
+          (LoadFrom i"from")
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           (SourceCount
             (SourceCountName SourceCountWord)
             IntegerLiteral)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -21,15 +21,15 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml XML)
-          (LoadSourceType S3)
+          i"load"
+          (DataOrXml i"xml")
+          (LoadSourceType i"s3")
           (TextStringLiteral SingleQuotedText)
           (SourceCount
             (SourceCountName QuotedSourceCountWord)
             IntegerLiteral)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))

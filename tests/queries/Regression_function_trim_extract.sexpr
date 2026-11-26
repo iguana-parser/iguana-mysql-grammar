@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -29,7 +29,7 @@
                             i"extract("
                             (Interval
                               (IntervalTimeStamp DAY))
-                            FROM
+                            i"from"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -45,7 +45,7 @@
                                   (TextLiteral
                                     (TextLiteralHead
                                       (TextStringLiteral SingleQuotedText))))))
-                            IN
+                            i"in"
                             (Expression
                               (Literal
                                 (TextLiteral

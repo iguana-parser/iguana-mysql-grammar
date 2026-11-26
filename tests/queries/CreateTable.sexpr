@@ -3,14 +3,14 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TEMPORARY
-            TABLE
+            i"temporary"
+            i"table"
             (IfNotExists
-              IF
-              (NotRule NOT)
-              EXISTS)
+              i"if"
+              (NotRule i"not")
+              i"exists")
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -25,8 +25,8 @@
                       (DataType INT)
                       (GroupFieldDefinition1
                         (ColumnAttribute*
-                          (ColumnAttribute AUTO_INCREMENT)
-                          (ColumnAttribute PRIMARY KEY))))))
+                          (ColumnAttribute i"auto_increment")
+                          (ColumnAttribute i"primary" KEY))))))
                 (("," TableElement)*
                   ","
                   (TableElement
@@ -43,10 +43,10 @@
                         (GroupFieldDefinition1
                           (ColumnAttribute*
                             (ColumnAttribute
-                              NOT
-                              (NullLiteral NULL))
+                              i"not"
+                              (NullLiteral i"null"))
                             (ColumnAttribute
-                              DEFAULT
+                              i"default"
                               (NowOrSignedLiteral
                                 (SignedLiteralOrNull
                                   (SignedLiteral
@@ -62,9 +62,9 @@
                       (FieldDefinition
                         (DataType INT)
                         (GroupFieldDefinition1
-                          GENERATED
-                          ALWAYS
-                          AS
+                          i"generated"
+                          i"always"
+                          i"as"
                           (ExprWithParentheses
                             "("
                             (Expression
@@ -77,12 +77,12 @@
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral)))))
                             ")")
-                          VIRTUAL))))))
+                          i"virtual"))))))
               ")"
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    ENGINE
+                    i"engine"
                     "="
                     (EngineRef
                       (TextOrIdentifier
@@ -90,8 +90,8 @@
                   ((","? CreateTableOption)*
                     (CreateTableOption
                       (DefaultCharset
-                        DEFAULT
-                        (Charset CHARSET)
+                        i"default"
+                        (Charset i"charset")
                         "="
                         (CharsetName
                           (TextOrIdentifier
@@ -100,14 +100,14 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              LIKE
+              i"like"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
@@ -115,9 +115,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -126,16 +126,16 @@
                 (CreatePartitioningEtc
                   (DuplicateAsQe
                     (AsCreateQueryExpression
-                      AS
+                      i"as"
                       (QueryExpressionWithOptLockingClauses
                         (QueryExpression
                           (QueryExpressionBody
                             (QueryPrimary
                               (QuerySpecification
-                                SELECT
+                                i"select"
                                 (SelectItemList "*")
                                 (FromClause
-                                  FROM
+                                  i"from"
                                   (TableReferenceList
                                     (TableReference
                                       (TableFactor

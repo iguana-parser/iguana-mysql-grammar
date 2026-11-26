@@ -3,11 +3,11 @@
     (Query
       (SimpleStatement
         (CloneStatement
-          CLONE
+          i"clone"
           (GroupCloneStatement1
-            LOCAL
-            DATA
-            DIRECTORY
+            i"local"
+            i"data"
+            i"directory"
             (Equal "=")
             (TextStringLiteral SingleQuotedText))))
       ";")))

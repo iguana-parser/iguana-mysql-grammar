@@ -4,19 +4,19 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (LockStatement
-            LOCK
-            TABLE
+            i"lock"
+            i"table"
             (LockItem
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (TableAlias
-                AS
+                i"as"
                 (Identifier IdentifierContextGuard IdentifierWordToken))
-              (LockOption READ)))))
+              (LockOption i"read")))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
-          (LockStatement UNLOCK TABLE)))
+          (LockStatement i"unlock" i"table")))
       ";")))

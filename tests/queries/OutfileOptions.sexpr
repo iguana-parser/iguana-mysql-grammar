@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -16,12 +16,12 @@
                   (IntoClause
                     INTO
                     (GroupIntoClause1
-                      OUTFILE
-                      URI
+                      i"outfile"
+                      i"uri"
                       (TextString
                         (TextStringLiteral SingleQuotedText))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -37,7 +37,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -46,18 +46,18 @@
                   (IntoClause
                     INTO
                     (GroupIntoClause1
-                      OUTFILE
-                      URL
+                      i"outfile"
+                      i"url"
                       (TextString
                         (TextStringLiteral SingleQuotedText))
                       (OutfileFileInfo*
                         (OutfileFileInfo
-                          FORMAT
+                          i"format"
                           (TextOrIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        (OutfileFileInfo HEADER ON))))
+                        (OutfileFileInfo i"header" i"on"))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -73,7 +73,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -82,29 +82,29 @@
                   (IntoClause
                     INTO
                     (GroupIntoClause1
-                      OUTFILE
+                      i"outfile"
                       (TextStringLiteral SingleQuotedText)
                       (OutfileFileInfo*
                         (OutfileFileInfo
                           (CharsetClause
-                            (Charset CHAR SET)
+                            (Charset CHAR i"set")
                             (CharsetName
                               (TextOrIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))
                         (OutfileFileInfo
-                          COMPRESSION
+                          i"compression"
                           (TextOrIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken))))
                       (FieldsClause
                         COLUMNS
                         (FieldTerm+
                           (FieldTerm
-                            TERMINATED
-                            BY
+                            i"terminated"
+                            i"by"
                             (TextString
                               (TextStringLiteral SingleQuotedText)))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -120,7 +120,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -129,13 +129,13 @@
                   (IntoClause
                     INTO
                     (GroupIntoClause1
-                      OUTFILE
-                      WITH
-                      PARAMETERS
+                      i"outfile"
+                      i"with"
+                      i"parameters"
                       (JsonAttribute
                         (TextStringLiteral SingleQuotedText))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -152,14 +152,14 @@
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
                     (FromClause
-                      FROM
+                      i"from"
                       (TableReferenceList
                         (TableReference
                           (TableFactor
@@ -170,9 +170,9 @@
             (IntoClause
               INTO
               (GroupIntoClause1
-                OUTFILE
+                i"outfile"
                 (TextStringLiteral SingleQuotedText)
                 (OutfileFileInfo*
-                  (OutfileFileInfo HEADER OFF)
-                  (OutfileFileInfo HEADER ON)))))))
+                  (OutfileFileInfo i"header" i"off")
+                  (OutfileFileInfo i"header" i"on")))))))
       ";")))

@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          BINLOG
+          i"binlog"
           (TextLiteral
             (TextLiteralHead
               (TextStringLiteral SingleQuotedText)))))
@@ -11,24 +11,24 @@
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          CACHE
-          KW_INDEX
+          i"cache"
+          i"index"
           (KeyCacheListOrParts
             (KeyCacheList
               (AssignToKeycache
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
-          IN
-          DEFAULT))
+          i"in"
+          i"default"))
       ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          LOAD
-          KW_INDEX
+          i"load"
+          i"index"
           INTO
-          CACHE
+          i"cache"
           (PreloadTail
             (PreloadList
               (PreloadKeys
@@ -39,28 +39,28 @@
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          FLUSH
+          i"flush"
           (GroupOtherAdministrativeStatement1
             (FlushTables
-              TABLES
+              i"tables"
               (GroupFlushTables1
                 (FlushTableList
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (FlushTablesOptions WITH READ LOCK))))))
+                (FlushTablesOptions i"with" i"read" i"lock"))))))
       ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          FLUSH
+          i"flush"
           (GroupOtherAdministrativeStatement1
-            (FlushOption PRIVILEGES))))
+            (FlushOption i"privileges"))))
       ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          KILL
-          QUERY
+          i"kill"
+          i"query"
           (Expression
             (Literal
               (NumLiteral
@@ -68,5 +68,5 @@
       ";")
     (Query
       (SimpleStatement
-        (OtherAdministrativeStatement SHUTDOWN))
+        (OtherAdministrativeStatement i"shutdown"))
       ";")))

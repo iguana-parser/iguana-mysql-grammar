@@ -3,37 +3,37 @@
     (Query
       (SimpleStatement
         (InstallStatement
-          INSTALL
+          i"install"
           (GroupInstallStatement1
-            PLUGIN
+            i"plugin"
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            SONAME
+            i"soname"
             (TextStringLiteral SingleQuotedText))))
       ";")
     (Query
       (SimpleStatement
         (UninstallStatement
-          UNINSTALL
+          i"uninstall"
           (GroupUninstallStatement1
-            PLUGIN
+            i"plugin"
             (PluginRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
         (InstallStatement
-          INSTALL
+          i"install"
           (GroupInstallStatement1
-            COMPONENT
+            i"component"
             (TextStringLiteralList
               (TextStringLiteral SingleQuotedText)))))
       ";")
     (Query
       (SimpleStatement
         (UninstallStatement
-          UNINSTALL
+          i"uninstall"
           (GroupUninstallStatement1
-            COMPONENT
+            i"component"
             (ComponentRef
               (TextStringLiteral SingleQuotedText)))))
       ";")))

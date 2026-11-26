@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -20,7 +20,7 @@
                       (DataType INT)
                       (GroupFieldDefinition1
                         (ColumnAttribute*
-                          (ColumnAttribute UNIQUE KEY))))))
+                          (ColumnAttribute i"unique" KEY))))))
                 (("," TableElement)*
                   ","
                   (TableElement
@@ -31,7 +31,7 @@
                         (DataType INT)
                         (GroupFieldDefinition1
                           (ColumnAttribute*
-                            (ColumnAttribute UNIQUE KEY))))))
+                            (ColumnAttribute i"unique" KEY))))))
                   ","
                   (TableElement
                     (ColumnDefinition
@@ -40,7 +40,7 @@
                       (FieldDefinition
                         (DataType INT)
                         (GroupFieldDefinition1
-                          AS
+                          i"as"
                           (ExprWithParentheses
                             "("
                             (Expression
@@ -48,18 +48,18 @@
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral))))
                             ")")
-                          STORED
+                          i"stored"
                           (ColumnAttribute*
-                            (ColumnAttribute UNIQUE KEY))))))))
+                            (ColumnAttribute i"unique" KEY))))))))
               ")"))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -67,13 +67,13 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      ADD
+                      i"add"
                       (GroupAlterListItem1
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (FieldDefinition
                           (DataType INT)
                           (GroupFieldDefinition1
                             (ColumnAttribute*
-                              (ColumnAttribute UNIQUE KEY)
+                              (ColumnAttribute i"unique" KEY)
                               (ColumnAttribute KEY)))))))))))))
       ";")))

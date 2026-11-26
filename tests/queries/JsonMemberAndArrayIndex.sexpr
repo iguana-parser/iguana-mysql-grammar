@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -15,8 +15,8 @@
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        MEMBER
-                        OF
+                        i"member"
+                        i"of"
                         (SimpleExprWithParentheses
                           "("
                           (SimpleExpression
@@ -25,7 +25,7 @@
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
                           ")"))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -37,14 +37,14 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateIndex
             (GroupCreateIndex1
-              KW_INDEX
+              i"index"
               (IndexName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (CreateIndexTarget
-                ON
+                i"on"
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -61,9 +61,9 @@
                           (JsonOperator
                             "->"
                             (TextStringLiteral SingleQuotedText)))
-                        AS
-                        (CastType UNSIGNED)
-                        (ArrayCast ARRAY)
+                        i"as"
+                        (CastType i"unsigned")
+                        (ArrayCast i"array")
                         ")")
                       ")"))
                   ")"))))))

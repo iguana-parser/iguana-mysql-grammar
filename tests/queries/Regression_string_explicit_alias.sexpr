@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -16,6 +16,6 @@
                             (TextLiteralHead
                               (TextStringLiteral SingleQuotedText)))))
                       (SelectAlias
-                        AS
+                        i"as"
                         (TextStringLiteral SingleQuotedText))))))))))
       ";")))

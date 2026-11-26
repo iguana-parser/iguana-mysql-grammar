@@ -2,9 +2,9 @@
   (FinalQuery
     (SimpleStatement
       (CreateStatement
-        CREATE
+        i"create"
         (CreateProcedure
-          PROCEDURE
+          i"procedure"
           (ProcedureName
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -15,7 +15,7 @@
             (CompoundStatement
               (UnlabeledBlock
                 (BeginEndBlock
-                  BEGIN
+                  i"begin"
                   (CompoundStatementList
                     ((CompoundStatement ";")+
                       (CompoundStatement
@@ -25,7 +25,7 @@
                               (QueryExpressionBody
                                 (QueryPrimary
                                   (QuerySpecification
-                                    SELECT
+                                    i"select"
                                     (SelectItemList
                                       (SelectItem
                                         (Expression
@@ -40,7 +40,7 @@
                               (QueryExpressionBody
                                 (QueryPrimary
                                   (QuerySpecification
-                                    SELECT
+                                    i"select"
                                     (SelectItemList
                                       (SelectItem
                                         (Expression
@@ -48,4 +48,4 @@
                                             (NumLiteral
                                               (Int64Literal IntegerLiteral)))))))))))))
                       ";"))
-                  END)))))))))
+                  i"end")))))))))

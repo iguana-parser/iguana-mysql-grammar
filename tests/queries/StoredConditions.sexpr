@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateProcedure
-            PROCEDURE
+            i"procedure"
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -19,44 +19,44 @@
                     (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken)
                     ":")
                   (BeginEndBlock
-                    BEGIN
+                    i"begin"
                     (SpDeclarations
                       ((SpDeclaration ";")+
                         (SpDeclaration
                           (ConditionDeclaration
-                            DECLARE
+                            i"declare"
                             (Identifier IdentifierContextGuard IdentifierWordToken)
-                            CONDITION
-                            FOR
+                            i"condition"
+                            i"for"
                             (SpCondition
                               (Sqlstate
-                                SQLSTATE
+                                i"sqlstate"
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))))
                         ";"
                         (SpDeclaration
                           (HandlerDeclaration
-                            DECLARE
-                            EXIT
-                            HANDLER
-                            FOR
+                            i"declare"
+                            i"exit"
+                            i"handler"
+                            i"for"
                             (HandlerCondition
                               (Identifier IdentifierContextGuard IdentifierWordToken))
                             (CompoundStatement
                               (UnlabeledBlock
                                 (BeginEndBlock
-                                  BEGIN
+                                  i"begin"
                                   (CompoundStatementList
                                     ((CompoundStatement ";")+
                                       (CompoundStatement
                                         (SimpleStatement
                                           (GetDiagnosticsStatement
-                                            GET
-                                            STACKED
-                                            DIAGNOSTICS
+                                            i"get"
+                                            i"stacked"
+                                            i"diagnostics"
                                             (GroupGetDiagnosticsStatement1
-                                              CONDITION
+                                              i"condition"
                                               (SignalAllowedExpr
                                                 (Literal
                                                   (NumLiteral
@@ -64,23 +64,23 @@
                                               (ConditionInformationItem
                                                 (UserVariable AtTextSuffix)
                                                 "="
-                                                (SignalInformationItemName MESSAGE_TEXT))))))
+                                                (SignalInformationItemName i"message_text"))))))
                                       ";"
                                       (CompoundStatement
                                         (SimpleStatement
-                                          (ResignalStatement RESIGNAL)))
+                                          (ResignalStatement i"resignal")))
                                       ";"))
-                                  END)))))
+                                  i"end")))))
                         ";"))
                     (CompoundStatementList
                       ((CompoundStatement ";")+
                         (CompoundStatement
                           (SimpleStatement
                             (SignalStatement
-                              SIGNAL
+                              i"signal"
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
                         ";"))
-                    END)
+                    i"end")
                   (LabelRef
                     (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken))))))))
       ";")))

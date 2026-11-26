@@ -4,12 +4,12 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            START
-            TRANSACTION
+            i"start"
+            i"transaction"
             (StartTransactionOptions
               ((StartTransactionSnapshot ",")*
-                (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT)
+                (StartTransactionSnapshot i"with" i"consistent" i"snapshot")
                 ",")
-              READ
-              ONLY))))
+              i"read"
+              i"only"))))
       ";")))

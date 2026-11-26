@@ -4,8 +4,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (SetRoleStatement
-            SET
-            ROLE
+            i"set"
+            i"role"
             (RoleList
               (Role
                 (RoleIdentifierOrText
@@ -15,8 +15,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (SetRoleStatement
-            SET
-            ROLE
+            i"set"
+            i"role"
             (RoleList
               (Role
                 (RoleIdentifierOrText
@@ -26,8 +26,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (SetRoleStatement
-            SET
-            ROLE
+            i"set"
+            i"role"
             (RoleList
               (Role
                 (RoleIdentifierOrText
@@ -37,8 +37,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (SetRoleStatement
-            SET
-            ROLE
+            i"set"
+            i"role"
             (RoleList
               (Role
                 (RoleIdentifierOrText
@@ -48,8 +48,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (SetRoleStatement
-            SET
-            ROLE
+            i"set"
+            i"role"
             (RoleList
               (Role
                 (RoleIdentifierOrText

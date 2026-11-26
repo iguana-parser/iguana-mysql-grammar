@@ -7,10 +7,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -21,15 +21,15 @@
                             (IndexHintList
                               (IndexHint+
                                 (IndexHint
-                                  USE
-                                  (KeyOrIndex KW_INDEX)
+                                  i"use"
+                                  (KeyOrIndex i"index")
                                   "("
                                   (IndexList
                                     (IndexListElement
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))
                                   ")"))))))))
                   (WhereClause
-                    WHERE
+                    i"where"
                     (Expression
                       (BooleanPrimary
                         (Expression
@@ -49,10 +49,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableReference
@@ -64,16 +64,16 @@
                               (IndexHintList
                                 (IndexHint+
                                   (IndexHint
-                                    (IndexHintType FORCE)
-                                    (KeyOrIndex KW_INDEX)
+                                    (IndexHintType i"force")
+                                    (KeyOrIndex i"index")
                                     (IndexHintClause
-                                      FOR
-                                      (GroupIndexHintClause1 JOIN))
+                                      i"for"
+                                      (GroupIndexHintClause1 i"join"))
                                     "("
                                     (IndexList
-                                      (IndexListElement PRIMARY))
+                                      (IndexListElement i"primary"))
                                     ")"))))))
-                        (InnerJoinType JOIN)
+                        (InnerJoinType i"join")
                         (TableReference
                           (TableFactor
                             (SingleTable
@@ -83,15 +83,15 @@
                               (IndexHintList
                                 (IndexHint+
                                   (IndexHint
-                                    (IndexHintType IGNORE)
-                                    (KeyOrIndex KW_INDEX)
+                                    (IndexHintType i"ignore")
+                                    (KeyOrIndex i"index")
                                     "("
                                     (IndexList
                                       (IndexListElement
                                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                                     ")"))))))
                         (JoinSpecification
-                          ON
+                          i"on"
                           (Expression
                             (BooleanPrimary
                               (Expression

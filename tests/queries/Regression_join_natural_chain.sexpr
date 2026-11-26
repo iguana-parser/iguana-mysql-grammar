@@ -7,10 +7,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableReference
@@ -20,13 +20,13 @@
                                 (TableRef
                                   (QualifiedIdentifier
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                          (NaturalJoinType NATURAL JOIN)
+                          (NaturalJoinType i"natural" i"join")
                           (TableFactor
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                        (NaturalJoinType NATURAL LEFT JOIN)
+                        (NaturalJoinType i"natural" i"left" i"join")
                         (TableFactor
                           (SingleTable
                             (TableRef

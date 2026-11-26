@@ -7,14 +7,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        CASE
+                        i"case"
                         ((WhenExpression ThenExpression)+
                           (WhenExpression
-                            WHEN
+                            i"when"
                             (Expression
                               (BooleanPrimary
                                 (Expression
@@ -27,19 +27,19 @@
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral)))))))
                           (ThenExpression
-                            THEN
+                            i"then"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))
                         (ElseExpression
-                          ELSE
+                          i"else"
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral)))))
-                        END)))
+                        i"end")))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

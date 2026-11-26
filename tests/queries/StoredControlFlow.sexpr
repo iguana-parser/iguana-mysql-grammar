@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateProcedure
-            PROCEDURE
+            i"procedure"
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -16,16 +16,16 @@
               (CompoundStatement
                 (UnlabeledBlock
                   (BeginEndBlock
-                    BEGIN
+                    i"begin"
                     (SpDeclarations
                       ((SpDeclaration ";")+
                         (SpDeclaration
                           (VariableDeclaration
-                            DECLARE
+                            i"declare"
                             (IdentifierList
                               (Identifier IdentifierContextGuard IdentifierWordToken))
                             (DataType INT)
-                            DEFAULT
+                            i"default"
                             (Expression
                               (Literal
                                 (NumLiteral
@@ -35,7 +35,7 @@
                       ((CompoundStatement ";")+
                         (CompoundStatement
                           (IfStatement
-                            IF
+                            i"if"
                             (IfBody
                               (Expression
                                 (BooleanPrimary
@@ -49,13 +49,13 @@
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral))))))
                               (ThenStatement
-                                THEN
+                                i"then"
                                 (CompoundStatementList
                                   ((CompoundStatement ";")+
                                     (CompoundStatement
                                       (SimpleStatement
                                         (SetStatement
-                                          SET
+                                          i"set"
                                           (StartOptionValueList
                                             (OptionValueNoOptionType
                                               (LvalueVariable
@@ -69,7 +69,7 @@
                                             OptionValueListContinued))))
                                     ";")))
                               (GroupIfBody1
-                                ELSEIF
+                                i"elseif"
                                 (IfBody
                                   (Expression
                                     (BooleanPrimary
@@ -83,13 +83,13 @@
                                           (NumLiteral
                                             (Int64Literal IntegerLiteral))))))
                                   (ThenStatement
-                                    THEN
+                                    i"then"
                                     (CompoundStatementList
                                       ((CompoundStatement ";")+
                                         (CompoundStatement
                                           (SimpleStatement
                                             (SetStatement
-                                              SET
+                                              i"set"
                                               (StartOptionValueList
                                                 (OptionValueNoOptionType
                                                   (LvalueVariable
@@ -103,13 +103,13 @@
                                                 OptionValueListContinued))))
                                         ";")))
                                   (GroupIfBody1
-                                    ELSE
+                                    i"else"
                                     (CompoundStatementList
                                       ((CompoundStatement ";")+
                                         (CompoundStatement
                                           (SimpleStatement
                                             (SetStatement
-                                              SET
+                                              i"set"
                                               (StartOptionValueList
                                                 (OptionValueNoOptionType
                                                   (LvalueVariable
@@ -122,30 +122,30 @@
                                                           (Int64Literal IntegerLiteral))))))
                                                 OptionValueListContinued))))
                                         ";"))))))
-                            END
-                            IF))
+                            i"end"
+                            i"if"))
                         ";"
                         (CompoundStatement
                           (CaseStatement
-                            CASE
+                            i"case"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
                             ((WhenExpression ThenStatement)+
                               (WhenExpression
-                                WHEN
+                                i"when"
                                 (Expression
                                   (Literal
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral)))))
                               (ThenStatement
-                                THEN
+                                i"then"
                                 (CompoundStatementList
                                   ((CompoundStatement ";")+
                                     (CompoundStatement
                                       (SimpleStatement
                                         (SetStatement
-                                          SET
+                                          i"set"
                                           (StartOptionValueList
                                             (OptionValueNoOptionType
                                               (LvalueVariable
@@ -159,13 +159,13 @@
                                             OptionValueListContinued))))
                                     ";"))))
                             (ElseStatement
-                              ELSE
+                              i"else"
                               (CompoundStatementList
                                 ((CompoundStatement ";")+
                                   (CompoundStatement
                                     (SimpleStatement
                                       (SetStatement
-                                        SET
+                                        i"set"
                                         (StartOptionValueList
                                           (OptionValueNoOptionType
                                             (LvalueVariable
@@ -178,13 +178,13 @@
                                                     (Int64Literal IntegerLiteral))))))
                                           OptionValueListContinued))))
                                   ";")))
-                            END
-                            CASE))
+                            i"end"
+                            i"case"))
                         ";"
                         (CompoundStatement
                           (UnlabeledControl
                             (WhileDoBlock
-                              WHILE
+                              i"while"
                               (Expression
                                 (BooleanPrimary
                                   (Expression
@@ -196,13 +196,13 @@
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral))))))
-                              DO
+                              i"do"
                               (CompoundStatementList
                                 ((CompoundStatement ";")+
                                   (CompoundStatement
                                     (SimpleStatement
                                       (SetStatement
-                                        SET
+                                        i"set"
                                         (StartOptionValueList
                                           (OptionValueNoOptionType
                                             (LvalueVariable
@@ -220,19 +220,19 @@
                                                       (Int64Literal IntegerLiteral)))))))
                                           OptionValueListContinued))))
                                   ";"))
-                              END
-                              WHILE)))
+                              i"end"
+                              i"while")))
                         ";"
                         (CompoundStatement
                           (UnlabeledControl
                             (RepeatUntilBlock
-                              REPEAT
+                              i"repeat"
                               (CompoundStatementList
                                 ((CompoundStatement ";")+
                                   (CompoundStatement
                                     (SimpleStatement
                                       (SetStatement
-                                        SET
+                                        i"set"
                                         (StartOptionValueList
                                           (OptionValueNoOptionType
                                             (LvalueVariable
@@ -250,7 +250,7 @@
                                                       (Int64Literal IntegerLiteral)))))))
                                           OptionValueListContinued))))
                                   ";"))
-                              UNTIL
+                              i"until"
                               (Expression
                                 (BooleanPrimary
                                   (Expression
@@ -262,8 +262,8 @@
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral))))))
-                              END
-                              REPEAT)))
+                              i"end"
+                              i"repeat")))
                         ";"
                         (CompoundStatement
                           (LabeledControl
@@ -272,13 +272,13 @@
                               ":")
                             (UnlabeledControl
                               (LoopBlock
-                                LOOP
+                                i"loop"
                                 (CompoundStatementList
                                   ((CompoundStatement ";")+
                                     (CompoundStatement
                                       (SimpleStatement
                                         (SetStatement
-                                          SET
+                                          i"set"
                                           (StartOptionValueList
                                             (OptionValueNoOptionType
                                               (LvalueVariable
@@ -298,7 +298,7 @@
                                     ";"
                                     (CompoundStatement
                                       (IfStatement
-                                        IF
+                                        i"if"
                                         (IfBody
                                           (Expression
                                             (BooleanPrimary
@@ -312,28 +312,28 @@
                                                   (NumLiteral
                                                     (Int64Literal IntegerLiteral))))))
                                           (ThenStatement
-                                            THEN
+                                            i"then"
                                             (CompoundStatementList
                                               ((CompoundStatement ";")+
                                                 (CompoundStatement
                                                   (IterateStatement
-                                                    ITERATE
+                                                    i"iterate"
                                                     (LabelRef
                                                       (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken))))
                                                 ";"))))
-                                        END
-                                        IF))
+                                        i"end"
+                                        i"if"))
                                     ";"
                                     (CompoundStatement
                                       (LeaveStatement
-                                        LEAVE
+                                        i"leave"
                                         (LabelRef
                                           (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken))))
                                     ";"))
-                                END
-                                LOOP))
+                                i"end"
+                                i"loop"))
                             (LabelRef
                               (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken))))
                         ";"))
-                    END)))))))
+                    i"end")))))))
       ";")))

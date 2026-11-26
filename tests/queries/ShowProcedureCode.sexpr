@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (ShowProcedureCodeStatement
-          SHOW
-          PROCEDURE
-          CODE
+          i"show"
+          i"procedure"
+          i"code"
           (ProcedureRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))

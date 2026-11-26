@@ -3,29 +3,29 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTrigger
-            TRIGGER
+            i"trigger"
             (TriggerName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            BEFORE
-            INSERT
-            ON
+            i"before"
+            i"insert"
+            i"on"
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            FOR
-            EACH
-            ROW
+            i"for"
+            i"each"
+            i"row"
             (TriggerFollowsPrecedesClause
-              FOLLOWS
+              i"follows"
               (TextOrIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (CompoundStatement
               (SimpleStatement
                 (SetStatement
-                  SET
+                  i"set"
                   (StartOptionValueList
                     (OptionValueNoOptionType
                       (LvalueVariable
@@ -42,29 +42,29 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTrigger
-            TRIGGER
+            i"trigger"
             (TriggerName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            BEFORE
-            INSERT
-            ON
+            i"before"
+            i"insert"
+            i"on"
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            FOR
-            EACH
-            ROW
+            i"for"
+            i"each"
+            i"row"
             (TriggerFollowsPrecedesClause
-              PRECEDES
+              i"precedes"
               (TextOrIdentifier
                 (TextStringLiteral SingleQuotedText)))
             (CompoundStatement
               (SimpleStatement
                 (SetStatement
-                  SET
+                  i"set"
                   (StartOptionValueList
                     (OptionValueNoOptionType
                       (LvalueVariable
@@ -81,29 +81,29 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTrigger
-            TRIGGER
+            i"trigger"
             (TriggerName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            BEFORE
-            INSERT
-            ON
+            i"before"
+            i"insert"
+            i"on"
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            FOR
-            EACH
-            ROW
+            i"for"
+            i"each"
+            i"row"
             (TriggerFollowsPrecedesClause
-              FOLLOWS
+              i"follows"
               (TextOrIdentifier
                 (TextStringLiteral DoubleQuotedText)))
             (CompoundStatement
               (SimpleStatement
                 (SetStatement
-                  SET
+                  i"set"
                   (StartOptionValueList
                     (OptionValueNoOptionType
                       (LvalueVariable

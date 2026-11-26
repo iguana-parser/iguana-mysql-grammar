@@ -4,10 +4,10 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainOptions
               (ExplainFormatOptions
-                FORMAT
+                i"format"
                 "="
                 (JsonExplainFormat JsonFormatWord)
                 (ExplainInto
@@ -19,7 +19,7 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression
@@ -31,10 +31,10 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainOptions
               (ExplainFormatOptions
-                FORMAT
+                i"format"
                 "="
                 (JsonExplainFormat QuotedJsonFormat)
                 (ExplainInto
@@ -48,7 +48,7 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression
@@ -60,7 +60,7 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainOptions
               (ExplainFormatOptions
                 (EmptyExplainInto
@@ -72,7 +72,7 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression
@@ -84,7 +84,7 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainOptions
               (ExplainFormatOptions
                 (EmptyExplainInto
@@ -96,7 +96,7 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression
@@ -108,10 +108,10 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainOptions
               (ExplainFormatOptions
-                FORMAT
+                i"format"
                 "="
                 (OtherExplainFormat OtherFormatWord)
                 (EmptyExplainInto
@@ -123,7 +123,7 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression

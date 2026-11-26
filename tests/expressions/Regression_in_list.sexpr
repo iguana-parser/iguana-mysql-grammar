@@ -3,8 +3,8 @@
     (Expression
       (ExpressionColumnRef
         (Identifier IdentifierContextGuard IdentifierWordToken))))
-  (NotRule NOT)
-  IN
+  (NotRule i"not")
+  i"in"
   "("
   (InListExpressions
     (Expression

@@ -7,17 +7,17 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectOption*
                     (SelectOption
-                      (QuerySpecOption SQL_BUFFER_RESULT)))
+                      (QuerySpecOption i"sql_buffer_result")))
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

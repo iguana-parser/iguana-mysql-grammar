@@ -3,14 +3,14 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateIndex
             (GroupCreateIndex1
-              KW_INDEX
+              i"index"
               (IndexName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (CreateIndexTarget
-                ON
+                i"on"
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -22,26 +22,26 @@
                   ")")))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
-                ALGORITHM
+                i"algorithm"
                 "="
                 (AlterAlgorithmName AlgorithmNameWord))
               (AlterLockOption
-                LOCK
+                i"lock"
                 "="
                 (AlterLockName LockNameWord))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateIndex
             (GroupCreateIndex1
-              FULLTEXT
-              KW_INDEX
+              i"fulltext"
+              i"index"
               (IndexName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (CreateIndexTarget
-                ON
+                i"on"
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -53,26 +53,26 @@
                   ")")))
             (IndexLockAndAlgorithm
               (AlterLockOption
-                LOCK
+                i"lock"
                 "="
                 (AlterLockName QuotedLockName))
               (AlterAlgorithmOption
-                ALGORITHM
+                i"algorithm"
                 "="
                 (AlterAlgorithmName QuotedAlgorithmName))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateIndex
             (GroupCreateIndex1
-              SPATIAL
-              KW_INDEX
+              i"spatial"
+              i"index"
               (IndexName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (CreateIndexTarget
-                ON
+                i"on"
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -84,45 +84,45 @@
                   ")")))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
-                ALGORITHM
+                i"algorithm"
                 "="
                 (AlterAlgorithmName QuotedAlgorithmName))
-              (AlterLockOption LOCK "=" DEFAULT)))))
+              (AlterLockOption i"lock" "=" i"default")))))
       ";")
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropIndex
-            KW_INDEX
+            i"index"
             (IndexRef
               (FieldIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            ON
+            i"on"
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
-                ALGORITHM
+                i"algorithm"
                 "="
                 (AlterAlgorithmName AlgorithmNameWord))
               (AlterLockOption
-                LOCK
+                i"lock"
                 "="
                 (AlterLockName QuotedLockName))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateIndex
             (GroupCreateIndex1
-              KW_INDEX
+              i"index"
               (IndexName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (CreateIndexTarget
-                ON
+                i"on"
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -134,11 +134,11 @@
                   ")")))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
-                ALGORITHM
+                i"algorithm"
                 "="
                 (AlterAlgorithmName QuotedAlgorithmName))
               (AlterLockOption
-                LOCK
+                i"lock"
                 "="
                 (AlterLockName QuotedLockName))))))
       ";")))

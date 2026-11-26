@@ -7,10 +7,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -36,7 +36,7 @@
                                             (QualifiedIdentifier
                                               (Identifier IdentifierContextGuard IdentifierWordToken))))))
                                     ")")))
-                              (InnerJoinType JOIN)
+                              (InnerJoinType i"join")
                               (TableReference
                                 (TableFactor
                                   (TableReferenceListParens
@@ -60,7 +60,7 @@
                                       ")")
                                     ")")))
                               (JoinSpecification
-                                ON
+                                i"on"
                                 (Expression
                                   (BooleanPrimary
                                     (Expression

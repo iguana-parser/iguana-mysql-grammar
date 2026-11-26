@@ -1,3 +1,3 @@
-Parse error at line 1, column 17: Expected one of ";", ",", ACCOUNT, AND, COMMENT, DEFAULT, IDENTIFIED, PASSWORD, REQUIRE, WITH, PASSWORD_LOCK_TIME, FAILED_LOGIN_ATTEMPTS, ATTRIBUTE, EOF
+Parse error at line 1, column 17: Expected one of ";", i"comment", ",", i"with", i"default", i"password", i"identified", i"and", i"require", i"attribute", i"account", i"failed_login_attempts", i"password_lock_time", EOF
 CREATE USER u @ h;
                 ^

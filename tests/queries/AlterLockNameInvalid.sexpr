@@ -1,3 +1,3 @@
-Parse error at line 1, column 20: Expected one of LockNameWord, QuotedLockName, DEFAULT
+Parse error at line 1, column 20: Expected one of i"default", LockNameWord, QuotedLockName
 ALTER TABLE t LOCK=arbitrary_name;
                    ^^^^^^^^^^^^^^

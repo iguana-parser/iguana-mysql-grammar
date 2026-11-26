@@ -7,12 +7,12 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (WindowFunctionCall
-                          LAG
+                          i"lag"
                           "("
                           (Expression
                             (ExpressionColumnRef
@@ -24,10 +24,10 @@
                                 (UserVariable AtTextSuffix))))
                           ")"
                           (WindowingClause
-                            OVER
+                            i"over"
                             (WindowSpec "(" WindowSpecDetails ")"))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

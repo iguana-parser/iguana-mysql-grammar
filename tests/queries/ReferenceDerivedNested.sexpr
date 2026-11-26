@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -24,7 +24,7 @@
                               (Identifier IdentifierContextGuard IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier)))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -44,7 +44,7 @@
                                     (QueryExpressionBody
                                       (QueryPrimary
                                         (QuerySpecification
-                                          SELECT
+                                          i"select"
                                           (SelectItemList
                                             (SelectItem
                                               (Expression
@@ -53,10 +53,10 @@
                                                     (Identifier IdentifierContextGuard IdentifierWordToken)
                                                     (DotIdentifier DotWordIdentifier))))
                                               (SelectAlias
-                                                AS
+                                                i"as"
                                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
                                           (FromClause
-                                            FROM
+                                            i"from"
                                             (TableReferenceList
                                               (TableReference
                                                 (TableFactor
@@ -76,7 +76,7 @@
                                                             (QueryExpressionBody
                                                               (QueryPrimary
                                                                 (QuerySpecification
-                                                                  SELECT
+                                                                  i"select"
                                                                   (SelectItemList
                                                                     (SelectItem
                                                                       (Expression
@@ -85,7 +85,7 @@
                                                                             (Identifier IdentifierContextGuard IdentifierWordToken)
                                                                             (DotIdentifier DotWordIdentifier))))))
                                                                   (FromClause
-                                                                    FROM
+                                                                    i"from"
                                                                     (TableReferenceList
                                                                       (TableReference
                                                                         (TableFactor
@@ -94,7 +94,7 @@
                                                                               (QualifiedIdentifier
                                                                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                                                                   (WhereClause
-                                                                    WHERE
+                                                                    i"where"
                                                                     (Expression
                                                                       (BooleanPrimary
                                                                         (Expression
@@ -110,10 +110,10 @@
                                                                               (Int64Literal IntegerLiteral))))))))))))
                                                         ")")
                                                       (TableAlias
-                                                        AS
+                                                        i"as"
                                                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                                           (WhereClause
-                                            WHERE
+                                            i"where"
                                             (Expression
                                               (BooleanPrimary
                                                 (Expression
@@ -130,10 +130,10 @@
                                                       (DotIdentifier DotWordIdentifier))))))))))))
                                 ")")
                               (TableAlias
-                                AS
+                                i"as"
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (WhereClause
-                    WHERE
+                    i"where"
                     (Expression
                       (BooleanPrimary
                         (Expression

@@ -3,40 +3,40 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateSpatialReference
-            SPATIAL
-            REFERENCE
-            SYSTEM
+            i"spatial"
+            i"reference"
+            i"system"
             (RealUlonglongNumber IntegerLiteral)
             (SrsAttribute*
               (SrsAttribute
-                NAME
+                i"name"
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
               (SrsAttribute
-                DEFINITION
+                i"definition"
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
               (SrsAttribute
-                ORGANIZATION
+                i"organization"
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText))
-                IDENTIFIED
-                BY
+                i"identified"
+                i"by"
                 (RealUlonglongNumber IntegerLiteral))
               (SrsAttribute
-                DESCRIPTION
+                i"description"
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))))))
       ";")
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropSpatialReference
-            SPATIAL
-            REFERENCE
-            SYSTEM
+            i"spatial"
+            i"reference"
+            i"system"
             (RealUlonglongNumber IntegerLiteral))))
       ";")))

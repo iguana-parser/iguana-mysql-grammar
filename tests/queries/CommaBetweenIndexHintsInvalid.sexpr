@@ -1,3 +1,3 @@
-Parse error at line 1, column 31: Expected one of "(", "{", KeywordQualifiedPair, BacktickIdentifier, JSON_TABLE, LATERAL, IdentifierWordToken
+Parse error at line 1, column 31: Expected one of "(", i"lateral", i"json_table", "{", KeywordQualifiedPair, BacktickIdentifier, IdentifierWordToken
 SELECT * FROM t USE INDEX(i), IGNORE INDEX(j);
                               ^^^^^^

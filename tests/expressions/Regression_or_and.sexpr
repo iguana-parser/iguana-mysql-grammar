@@ -2,12 +2,12 @@
   (Expression
     (ExpressionColumnRef
       (Identifier IdentifierContextGuard IdentifierWordToken)))
-  OR
+  i"or"
   (Expression
     (Expression
       (ExpressionColumnRef
         (Identifier IdentifierContextGuard IdentifierWordToken)))
-    AND
+    i"and"
     (Expression
       (ExpressionColumnRef
         (Identifier IdentifierContextGuard IdentifierWordToken)))))

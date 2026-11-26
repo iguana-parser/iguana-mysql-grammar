@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateDatabase
             DATABASE
             (SchemaName
@@ -11,15 +11,15 @@
             (CreateDatabaseOption*
               (CreateDatabaseOption
                 (DefaultEncryption
-                  DEFAULT
-                  ENCRYPTION
+                  i"default"
+                  i"encryption"
                   "="
                   (TextStringLiteral SingleQuotedText)))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterDatabase
               DATABASE
@@ -29,8 +29,8 @@
                 (AlterDatabaseOption
                   (CreateDatabaseOption
                     (DefaultEncryption
-                      DEFAULT
-                      ENCRYPTION
+                      i"default"
+                      i"encryption"
                       "="
                       (TextStringLiteral SingleQuotedText)))))))))
       ";")))

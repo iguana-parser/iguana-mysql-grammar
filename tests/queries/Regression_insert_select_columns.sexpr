@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (InsertStatement
-          INSERT
+          i"insert"
           INTO
           (TableRef
             (QualifiedIdentifier
@@ -22,7 +22,7 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression

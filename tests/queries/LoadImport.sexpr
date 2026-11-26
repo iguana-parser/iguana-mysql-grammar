@@ -3,13 +3,13 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          LOCAL
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"data")
+          i"local"
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -17,25 +17,25 @@
             COLUMNS
             (FieldTerm+
               (FieldTerm
-                TERMINATED
-                BY
+                i"terminated"
+                i"by"
                 (TextString
                   (TextStringLiteral SingleQuotedText)))
               (FieldTerm
-                ENCLOSED
-                BY
+                i"enclosed"
+                i"by"
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))
           (LinesClause
-            LINES
+            i"lines"
             (LineTerm+
               (LineTerm
-                TERMINATED
-                BY
+                i"terminated"
+                i"by"
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))
           (LoadDataFileTail
-            (IgnoreLines IGNORE IntegerLiteral LINES)
+            (IgnoreLines i"ignore" IntegerLiteral i"lines")
             (LoadDataFileTargetList
               "("
               (FieldOrVariableList
@@ -50,7 +50,7 @@
                       (FieldIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
               ")")
-            SET
+            i"set"
             (UpdateList
               (UpdateElement
                 (ColumnRef
@@ -64,19 +64,19 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml XML)
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"xml")
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (XmlRowsIdentifiedBy
-            ROWS
-            IDENTIFIED
-            BY
+            i"rows"
+            i"identified"
+            i"by"
             (TextString
               (TextStringLiteral SingleQuotedText)))
           LoadDataFileTail))
@@ -84,9 +84,9 @@
     (Query
       (SimpleStatement
         (ImportStatement
-          IMPORT
-          TABLE
-          FROM
+          i"import"
+          i"table"
+          i"from"
           (TextStringLiteralList
             (TextStringLiteral SingleQuotedText))))
       ";")))

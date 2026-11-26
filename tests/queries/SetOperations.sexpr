@@ -9,30 +9,30 @@
                 (QueryExpressionBody
                   (QueryPrimary
                     (QuerySpecification
-                      SELECT
+                      i"select"
                       (SelectItemList
                         (SelectItem
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral)))))))))
-                UNION
+                i"union"
                 (QueryExpressionBody
                   (QueryPrimary
                     (QuerySpecification
-                      SELECT
+                      i"select"
                       (SelectItemList
                         (SelectItem
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral))))))))))
-              UNION
-              (UnionOption ALL)
+              i"union"
+              (UnionOption i"all")
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
@@ -49,41 +49,41 @@
                 (QueryExpressionBody
                   (QueryPrimary
                     (QuerySpecification
-                      SELECT
+                      i"select"
                       (SelectItemList
                         (SelectItem
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral)))))))))
-                UNION
+                i"union"
                 (QueryExpressionBody
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))
-                  INTERSECT
+                  i"intersect"
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))
-              EXCEPT
+              i"except"
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
@@ -105,18 +105,18 @@
                         (QueryExpressionBody
                           (QueryPrimary
                             (QuerySpecification
-                              SELECT
+                              i"select"
                               (SelectItemList
                                 (SelectItem
                                   (Expression
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral)))))))))
-                        UNION
+                        i"union"
                         (QueryExpressionBody
                           (QueryPrimary
                             (QuerySpecification
-                              SELECT
+                              i"select"
                               (SelectItemList
                                 (SelectItem
                                   (Expression
@@ -124,11 +124,11 @@
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral))))))))))))
                   ")"))
-              INTERSECT
+              i"intersect"
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
@@ -144,14 +144,14 @@
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))
-              UNION
+              i"union"
               (QueryExpressionBody
                 (QueryExpressionParens
                   "("
@@ -160,7 +160,7 @@
                       (QueryExpressionBody
                         (QueryPrimary
                           (QuerySpecification
-                            SELECT
+                            i"select"
                             (SelectItemList
                               (SelectItem
                                 (Expression
@@ -168,8 +168,8 @@
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral)))))))))
                       (OrderClause
-                        ORDER
-                        BY
+                        i"order"
+                        i"by"
                         (OrderList
                           (OrderExpression
                             (Expression
@@ -177,7 +177,7 @@
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))
                       (LimitClause
-                        LIMIT
+                        i"limit"
                         (LimitOptions
                           (LimitOption IntegerLiteral)))))
                   ")"))))))

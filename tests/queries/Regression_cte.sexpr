@@ -5,10 +5,10 @@
         (SelectStatement
           (QueryExpression
             (WithClause
-              WITH
+              i"with"
               (CommonTableExpression
                 (Identifier IdentifierContextGuard IdentifierWordToken)
-                AS
+                i"as"
                 (Subquery
                   "("
                   (QueryExpressionWithOptLockingClauses
@@ -16,14 +16,14 @@
                       (QueryExpressionBody
                         (QueryPrimary
                           (QuerySpecification
-                            SELECT
+                            i"select"
                             (SelectItemList
                               (SelectItem
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
                             (FromClause
-                              FROM
+                              i"from"
                               (TableReferenceList
                                 (TableReference
                                   (TableFactor
@@ -35,14 +35,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

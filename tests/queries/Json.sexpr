@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -29,7 +29,7 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            JSON_VALUE
+                            i"json_value"
                             "("
                             (SimpleExpression
                               (Expression
@@ -41,7 +41,7 @@
                                 (TextStringLiteral SingleQuotedText)))
                             ")")))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -57,12 +57,12 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
-                          JSON_VALUE
+                          i"json_value"
                           "("
                           (SimpleExpression
                             (Expression
@@ -73,20 +73,20 @@
                             (TextLiteralHead
                               (TextStringLiteral SingleQuotedText)))
                           (ReturningType
-                            RETURNING
-                            (CastType SIGNED))
+                            i"returning"
+                            (CastType i"signed"))
                           (OnEmptyOrError
                             (OnEmpty
-                              (JsonOnResponse NULL)
-                              ON
-                              EMPTY)
+                              (JsonOnResponse i"null")
+                              i"on"
+                              i"empty")
                             (OnError
-                              (JsonOnResponse ERROR)
-                              ON
-                              ERROR))
+                              (JsonOnResponse i"error")
+                              i"on"
+                              i"error"))
                           ")"))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -102,15 +102,15 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
                           (TableFunction
-                            JSON_TABLE
+                            i"json_table"
                             "("
                             (Expression
                               (Literal
@@ -124,33 +124,33 @@
                               "("
                               (JtColumn
                                 (Identifier IdentifierContextGuard IdentifierWordToken)
-                                FOR
-                                ORDINALITY)
+                                i"for"
+                                i"ordinality")
                               (("," JtColumn)*
                                 ","
                                 (JtColumn
                                   (Identifier IdentifierContextGuard IdentifierWordToken)
                                   (DataType INT)
-                                  PATH
+                                  i"path"
                                   (TextStringLiteral SingleQuotedText)
                                   (OnEmptyOrErrorJsonTable
                                     (OnEmptyOrError
                                       (OnEmpty
-                                        (JsonOnResponse NULL)
-                                        ON
-                                        EMPTY)))))
+                                        (JsonOnResponse i"null")
+                                        i"on"
+                                        i"empty")))))
                               ")")
                             ")"
                             (TableAlias
-                              AS
+                              i"as"
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -162,7 +162,7 @@
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
-                      (DataType JSON)
+                      (DataType i"json")
                       GroupFieldDefinition1)))
                 (("," TableElement)*
                   ","
@@ -173,14 +173,14 @@
                       (FieldDefinition
                         (DataType INT)
                         (GroupFieldDefinition1
-                          GENERATED
-                          ALWAYS
-                          AS
+                          i"generated"
+                          i"always"
+                          i"as"
                           (ExprWithParentheses
                             "("
                             (Expression
                               (RuntimeFunctionCall
-                                JSON_VALUE
+                                i"json_value"
                                 "("
                                 (SimpleExpression
                                   (Expression
@@ -191,10 +191,10 @@
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))
                                 (ReturningType
-                                  RETURNING
-                                  (CastType SIGNED))
+                                  i"returning"
+                                  (CastType i"signed"))
                                 ")"))
                             ")")
-                          STORED))))))
+                          i"stored"))))))
               ")"))))
       ";")))

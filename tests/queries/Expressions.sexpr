@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -98,7 +98,7 @@
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -114,13 +114,13 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (Expression
                           (Expression
-                            NOT
+                            i"not"
                             (Expression
                               (BooleanPrimary
                                 (Expression
@@ -131,11 +131,11 @@
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                          AND
+                          i"and"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        OR
+                        i"or"
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
@@ -147,13 +147,13 @@
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          BETWEEN
+                          i"between"
                           (BitExpression
                             (Expression
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))
-                          AND
+                          i"and"
                           (Predicate
                             (Expression
                               (Literal
@@ -166,8 +166,8 @@
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          (NotRule NOT)
-                          IN
+                          (NotRule i"not")
+                          i"in"
                           "("
                           (InListExpressions
                             (Expression
@@ -182,7 +182,7 @@
                                     (Int64Literal IntegerLiteral))))))
                           ")"))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -198,7 +198,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -206,7 +206,7 @@
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        LIKE
+                        i"like"
                         (SimpleExpression
                           (Expression
                             "("
@@ -219,7 +219,7 @@
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
                             ")"))
-                        ESCAPE
+                        i"escape"
                         (SimpleExpression
                           (Expression
                             (Literal
@@ -248,9 +248,9 @@
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          IS
-                          (NotRule NOT)
-                          NULL))
+                          i"is"
+                          (NotRule i"not")
+                          i"null"))
                       ","
                       (SelectItem
                         (Expression
@@ -264,7 +264,7 @@
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -280,51 +280,51 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        CASE
+                        i"case"
                         ((WhenExpression ThenExpression)+
                           (WhenExpression
-                            WHEN
+                            i"when"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
                           (ThenExpression
-                            THEN
+                            i"then"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))
                         (ElseExpression
-                          ELSE
+                          i"else"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        END))
+                        i"end"))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
-                          CASE
+                          i"case"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
                           ((WhenExpression ThenExpression)+
                             (WhenExpression
-                              WHEN
+                              i"when"
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral)))))
                             (ThenExpression
-                              THEN
+                              i"then"
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                          END))))
+                          i"end"))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -340,11 +340,11 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        ROW
+                        i"row"
                         "("
                         (ExprList
                           (Expression
@@ -360,7 +360,7 @@
                       ","
                       (SelectItem
                         (Expression
-                          EXISTS
+                          i"exists"
                           (Subquery
                             "("
                             (QueryExpressionWithOptLockingClauses
@@ -368,7 +368,7 @@
                                 (QueryExpressionBody
                                   (QueryPrimary
                                     (QuerySpecification
-                                      SELECT
+                                      i"select"
                                       (SelectItemList
                                         (SelectItem
                                           (Expression
@@ -379,7 +379,7 @@
                       ","
                       (SelectItem
                         (Expression
-                          INTERVAL
+                          i"interval"
                           (Expression
                             (Literal
                               (NumLiteral
@@ -391,7 +391,7 @@
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

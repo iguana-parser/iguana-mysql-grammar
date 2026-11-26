@@ -4,19 +4,19 @@
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken))))
-    LIKE
+    i"like"
     (SimpleExpression
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken))))
-    ESCAPE
+    i"escape"
     (SimpleExpression
       (Expression
         (Literal
           (TextLiteral
             (TextLiteralHead
               (TextStringLiteral SingleQuotedText)))))))
-  AND
+  i"and"
   (Expression
     (ExpressionColumnRef
       (Identifier IdentifierContextGuard IdentifierWordToken))))

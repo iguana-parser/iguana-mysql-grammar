@@ -4,8 +4,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (CreateUserStatement
-            CREATE
-            USER
+            i"create"
+            i"user"
             (CreateUserList
               (CreateUser
                 (User
@@ -18,8 +18,8 @@
                 (GroupCreateUser1
                   (Identification
                     (IdentifiedByPassword
-                      IDENTIFIED
-                      BY
+                      i"identified"
+                      i"by"
                       (TextStringLiteral SingleQuotedText))))))
             CreateUserTail)))
       ";")
@@ -27,8 +27,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (AlterUserList
                 (AlterUser
@@ -40,17 +40,17 @@
                         "@"
                         (TextStringLiteral SingleQuotedText))))
                   (GroupAlterUser4
-                    (IdentifiedByRandomPassword IDENTIFIED BY RANDOM PASSWORD)
+                    (IdentifiedByRandomPassword i"identified" i"by" i"random" i"password")
                     (GroupAlterUser2
-                      (RetainCurrentPassword RETAIN CURRENT PASSWORD)))))
+                      (RetainCurrentPassword i"retain" i"current" i"password")))))
               CreateUserTail))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (AlterUserList
                 (AlterUser
@@ -64,14 +64,14 @@
                   GroupAlterUser4))
               (CreateUserTail
                 (AccountLockPasswordExpireOptions*
-                  (AccountLockPasswordExpireOptions ACCOUNT LOCK)))))))
+                  (AccountLockPasswordExpireOptions i"account" i"lock")))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (RenameUserStatement
-            RENAME
-            USER
+            i"rename"
+            i"user"
             (User
               (UserIdentifierOrText
                 (TextOrIdentifier
@@ -79,7 +79,7 @@
                 (UserVariable
                   "@"
                   (TextStringLiteral SingleQuotedText))))
-            TO
+            i"to"
             (User
               (UserIdentifierOrText
                 (TextOrIdentifier
@@ -91,10 +91,10 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
-            PASSWORD
-            FOR
+            i"password"
+            i"for"
             (User
               (UserIdentifierOrText
                 (TextOrIdentifier
@@ -110,9 +110,9 @@
       (SimpleStatement
         (AccountManagementStatement
           (DropUserStatement
-            DROP
-            USER
-            (IfExists IF EXISTS)
+            i"drop"
+            i"user"
+            (IfExists i"if" i"exists")
             (UserList
               (User
                 (UserIdentifierOrText

@@ -7,10 +7,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableReference
@@ -19,7 +19,7 @@
                               (TableRef
                                 (QualifiedIdentifier
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                        (OuterJoinType LEFT JOIN)
+                        (OuterJoinType i"left" i"join")
                         (TableReference
                           (TableReference
                             (TableFactor
@@ -27,7 +27,7 @@
                                 (TableRef
                                   (QualifiedIdentifier
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                          (InnerJoinType JOIN)
+                          (InnerJoinType i"join")
                           (TableReference
                             (TableFactor
                               (SingleTable
@@ -35,14 +35,14 @@
                                   (QualifiedIdentifier
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
                           (JoinSpecification
-                            USING
+                            i"using"
                             (IdentifierListWithParentheses
                               "("
                               (IdentifierList
                                 (Identifier IdentifierContextGuard IdentifierWordToken))
                               ")")))
                         (JoinSpecification
-                          ON
+                          i"on"
                           (Expression
                             (BooleanPrimary
                               (Expression

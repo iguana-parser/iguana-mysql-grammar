@@ -3,17 +3,17 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateIndex
             (GroupCreateIndex1
-              KW_INDEX
+              i"index"
               (IndexName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (IndexTypeClause
-                USING
-                (IndexType BTREE))
+                i"using"
+                (IndexType i"btree"))
               (CreateIndexTarget
-                ON
+                i"on"
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -26,52 +26,52 @@
               (IndexOption*
                 (IndexOption
                   (CommonIndexOption
-                    KEY_BLOCK_SIZE
+                    i"key_block_size"
                     "="
                     (UlongNumber IntegerLiteral)))
                 (IndexOption
                   (CommonIndexOption
-                    COMMENT
+                    i"comment"
                     (TextLiteral
                       (TextLiteralHead
                         (TextStringLiteral SingleQuotedText)))))
                 (IndexOption
                   (CommonIndexOption
-                    (Visibility INVISIBLE)))
+                    (Visibility i"invisible")))
                 (IndexOption
                   (CommonIndexOption
-                    ENGINE_ATTRIBUTE
+                    i"engine_attribute"
                     "="
                     (JsonAttribute
                       (TextStringLiteral SingleQuotedText))))
                 (IndexOption
                   (CommonIndexOption
-                    SECONDARY_ENGINE_ATTRIBUTE
+                    i"secondary_engine_attribute"
                     "="
                     (JsonAttribute
                       (TextStringLiteral SingleQuotedText))))))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
-                ALGORITHM
+                i"algorithm"
                 "="
                 (AlterAlgorithmName AlgorithmNameWord))
               (AlterLockOption
-                LOCK
+                i"lock"
                 "="
                 (AlterLockName LockNameWord))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateIndex
             (GroupCreateIndex1
-              FULLTEXT
-              KW_INDEX
+              i"fulltext"
+              i"index"
               (IndexName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (CreateIndexTarget
-                ON
+                i"on"
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -83,22 +83,22 @@
                   ")"))
               (FulltextIndexOption*
                 (FulltextIndexOption
-                  WITH
-                  PARSER
+                  i"with"
+                  i"parser"
                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateIndex
             (GroupCreateIndex1
-              SPATIAL
-              KW_INDEX
+              i"spatial"
+              i"index"
               (IndexName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (CreateIndexTarget
-                ON
+                i"on"
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -111,7 +111,7 @@
               (SpatialIndexOption*
                 (SpatialIndexOption
                   (CommonIndexOption
-                    COMMENT
+                    i"comment"
                     (TextLiteral
                       (TextLiteralHead
                         (TextStringLiteral SingleQuotedText))))))))))
@@ -119,10 +119,10 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -130,10 +130,10 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      ALTER
-                      KW_INDEX
+                      i"alter"
+                      i"index"
                       (IndexRef
                         (FieldIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      (Visibility VISIBLE)))))))))
+                      (Visibility i"visible")))))))))
       ";")))

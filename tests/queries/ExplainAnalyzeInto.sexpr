@@ -4,11 +4,11 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainOptions
-              ANALYZE
+              i"analyze"
               (ExplainFormatOptions
-                FORMAT
+                i"format"
                 "="
                 (JsonExplainFormat JsonFormatWord)
                 (ExplainInto
@@ -22,7 +22,7 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression

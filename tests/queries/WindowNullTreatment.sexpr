@@ -7,27 +7,27 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (WindowFunctionCall
-                          FIRST_VALUE
+                          i"first_value"
                           (ExprWithParentheses
                             "("
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
                             ")")
-                          (NullTreatment RESPECT NULLS)
+                          (NullTreatment i"respect" i"nulls")
                           (WindowingClause
-                            OVER
+                            i"over"
                             (WindowSpec
                               "("
                               (WindowSpecDetails
                                 (OrderClause
-                                  ORDER
-                                  BY
+                                  i"order"
+                                  i"by"
                                   (OrderList
                                     (OrderExpression
                                       (Expression
@@ -39,22 +39,22 @@
                       (SelectItem
                         (Expression
                           (WindowFunctionCall
-                            LAST_VALUE
+                            i"last_value"
                             (ExprWithParentheses
                               "("
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
                               ")")
-                            (NullTreatment RESPECT NULLS)
+                            (NullTreatment i"respect" i"nulls")
                             (WindowingClause
-                              OVER
+                              i"over"
                               (WindowSpec
                                 "("
                                 (WindowSpecDetails
                                   (OrderClause
-                                    ORDER
-                                    BY
+                                    i"order"
+                                    i"by"
                                     (OrderList
                                       (OrderExpression
                                         (Expression
@@ -62,7 +62,7 @@
                                             (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                                 ")")))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -78,12 +78,12 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (WindowFunctionCall
-                          NTH_VALUE
+                          i"nth_value"
                           "("
                           (Expression
                             (ExpressionColumnRef
@@ -95,17 +95,17 @@
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))
                           ")"
-                          FROM
-                          FIRST
-                          (NullTreatment RESPECT NULLS)
+                          i"from"
+                          i"first"
+                          (NullTreatment i"respect" i"nulls")
                           (WindowingClause
-                            OVER
+                            i"over"
                             (WindowSpec
                               "("
                               (WindowSpecDetails
                                 (OrderClause
-                                  ORDER
-                                  BY
+                                  i"order"
+                                  i"by"
                                   (OrderList
                                     (OrderExpression
                                       (Expression
@@ -113,7 +113,7 @@
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                               ")"))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

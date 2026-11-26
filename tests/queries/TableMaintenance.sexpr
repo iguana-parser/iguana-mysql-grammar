@@ -3,8 +3,8 @@
     (Query
       (SimpleStatement
         (TableAdministrationStatement
-          ANALYZE
-          TABLE
+          i"analyze"
+          i"table"
           (TableRefList
             (TableRef
               (QualifiedIdentifier
@@ -13,49 +13,49 @@
     (Query
       (SimpleStatement
         (TableAdministrationStatement
-          ANALYZE
-          TABLE
+          i"analyze"
+          i"table"
           (TableRefList
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
           (Histogram
-            UPDATE
-            HISTOGRAM
-            ON
+            i"update"
+            i"histogram"
+            i"on"
             (IdentifierList
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (HistogramUpdateParam
-              (HistogramNumBuckets WITH IntegerLiteral BUCKETS)))))
+              (HistogramNumBuckets i"with" IntegerLiteral i"buckets")))))
       ";")
     (Query
       (SimpleStatement
         (TableAdministrationStatement
-          CHECK
-          TABLE
+          i"check"
+          i"table"
           (TableRefList
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
           (CheckOption*
-            (CheckOption QUICK))))
+            (CheckOption i"quick"))))
       ";")
     (Query
       (SimpleStatement
         (TableAdministrationStatement
-          CHECKSUM
-          TABLE
+          i"checksum"
+          i"table"
           (TableRefList
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-          EXTENDED))
+          i"extended"))
       ";")
     (Query
       (SimpleStatement
         (TableAdministrationStatement
-          OPTIMIZE
-          TABLE
+          i"optimize"
+          i"table"
           (TableRefList
             (TableRef
               (QualifiedIdentifier
@@ -64,12 +64,12 @@
     (Query
       (SimpleStatement
         (TableAdministrationStatement
-          REPAIR
-          TABLE
+          i"repair"
+          i"table"
           (TableRefList
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
           (RepairType*
-            (RepairType QUICK))))
+            (RepairType i"quick"))))
       ";")))

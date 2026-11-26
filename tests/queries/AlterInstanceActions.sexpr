@@ -3,55 +3,55 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              ROTATE
+              i"instance"
+              i"rotate"
               (RotationEngine
                 (InnodbName InnodbNameWord))
-              MASTER
+              i"master"
               KEY))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              ROTATE
+              i"instance"
+              i"rotate"
               (RotationEngine
                 (BinlogName BinlogNameWord))
-              MASTER
+              i"master"
               KEY))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
-            (AlterInstanceStatement INSTANCE RELOAD KEYRING))))
+            (AlterInstanceStatement i"instance" i"reload" i"keyring"))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              ENABLE
+              i"instance"
+              i"enable"
               (InnodbName InnodbNameWord)
               (RedoLogName RedoLogNameWord)))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              DISABLE
+              i"instance"
+              i"disable"
               (InnodbName InnodbNameWord)
               (RedoLogName RedoLogNameWord)))))
       ";")))

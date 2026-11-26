@@ -3,25 +3,25 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateView
-            VIEW
+            i"view"
             (IfNotExists
-              IF
-              (NotRule NOT)
-              EXISTS)
+              i"if"
+              (NotRule i"not")
+              i"exists")
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (ViewTail
-              AS
+              i"as"
               (ViewQueryBlock
                 (QueryExpressionWithOptLockingClauses
                   (QueryExpression
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList
                             (SelectItem
                               (Expression
@@ -32,27 +32,27 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateView
             (ViewAlgorithmOrMaterialization
-              (ViewAlgorithm ALGORITHM "=" MERGE))
-            VIEW
+              (ViewAlgorithm i"algorithm" "=" i"merge"))
+            i"view"
             (IfNotExists
-              IF
-              (NotRule NOT)
-              EXISTS)
+              i"if"
+              (NotRule i"not")
+              i"exists")
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (ViewTail
-              AS
+              i"as"
               (ViewQueryBlock
                 (QueryExpressionWithOptLockingClauses
                   (QueryExpression
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList
                             (SelectItem
                               (Expression
@@ -63,26 +63,26 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateView
-            (ViewAlgorithmOrMaterialization MATERIALIZED)
-            VIEW
+            (ViewAlgorithmOrMaterialization i"materialized")
+            i"view"
             (IfNotExists
-              IF
-              (NotRule NOT)
-              EXISTS)
+              i"if"
+              (NotRule i"not")
+              i"exists")
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (ViewTail
-              AS
+              i"as"
               (ViewQueryBlock
                 (QueryExpressionWithOptLockingClauses
                   (QueryExpression
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList
                             (SelectItem
                               (Expression
@@ -93,22 +93,22 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateView
-            (ViewPrefix MATERIALIZED)
-            VIEW
+            (ViewPrefix i"materialized")
+            i"view"
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (ViewTail
-              AS
+              i"as"
               (ViewQueryBlock
                 (QueryExpressionWithOptLockingClauses
                   (QueryExpression
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList
                             (SelectItem
                               (Expression
@@ -119,27 +119,27 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateView
             (ViewPrefix
               (ViewReplaceOrAlgorithm
-                OR
-                REPLACE
-                (ViewAlgorithm ALGORITHM "=" MERGE))
-              MATERIALIZED)
-            VIEW
+                i"or"
+                i"replace"
+                (ViewAlgorithm i"algorithm" "=" i"merge"))
+              i"materialized")
+            i"view"
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (ViewTail
-              AS
+              i"as"
               (ViewQueryBlock
                 (QueryExpressionWithOptLockingClauses
                   (QueryExpression
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList
                             (SelectItem
                               (Expression
@@ -150,30 +150,30 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateView
-            (ViewPrefix MATERIALIZED)
+            (ViewPrefix i"materialized")
             (DefinerClause
-              DEFINER
+              i"definer"
               "="
               (User
                 (UserIdentifierOrText
                   (TextOrIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
-            (ViewSuid SQL SECURITY INVOKER)
-            VIEW
+            (ViewSuid i"sql" i"security" i"invoker")
+            i"view"
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (ViewTail
-              AS
+              i"as"
               (ViewQueryBlock
                 (QueryExpressionWithOptLockingClauses
                   (QueryExpression
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList
                             (SelectItem
                               (Expression
@@ -184,23 +184,23 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterView
-              (ViewAlgorithmOrMaterialization MATERIALIZED)
-              VIEW
+              (ViewAlgorithmOrMaterialization i"materialized")
+              i"view"
               (ViewRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (ViewTail
-                AS
+                i"as"
                 (ViewQueryBlock
                   (QueryExpressionWithOptLockingClauses
                     (QueryExpression
                       (QueryExpressionBody
                         (QueryPrimary
                           (QuerySpecification
-                            SELECT
+                            i"select"
                             (SelectItemList
                               (SelectItem
                                 (Expression
@@ -211,25 +211,25 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterView
               (ViewAlgorithmOrMaterialization
-                (ViewAlgorithm ALGORITHM "=" MERGE)
-                MATERIALIZED)
-              VIEW
+                (ViewAlgorithm i"algorithm" "=" i"merge")
+                i"materialized")
+              i"view"
               (ViewRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (ViewTail
-                AS
+                i"as"
                 (ViewQueryBlock
                   (QueryExpressionWithOptLockingClauses
                     (QueryExpression
                       (QueryExpressionBody
                         (QueryPrimary
                           (QuerySpecification
-                            SELECT
+                            i"select"
                             (SelectItemList
                               (SelectItem
                                 (Expression

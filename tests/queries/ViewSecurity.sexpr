@@ -3,13 +3,13 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateView
             (ViewPrefix
               (ViewReplaceOrAlgorithm
-                (ViewAlgorithm ALGORITHM "=" MERGE)))
+                (ViewAlgorithm i"algorithm" "=" i"merge")))
             (DefinerClause
-              DEFINER
+              i"definer"
               "="
               (User
                 (UserIdentifierOrText
@@ -18,8 +18,8 @@
                   (UserVariable
                     "@"
                     (TextStringLiteral SingleQuotedText)))))
-            (ViewSuid SQL SECURITY INVOKER)
-            VIEW
+            (ViewSuid i"sql" i"security" i"invoker")
+            i"view"
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -29,21 +29,21 @@
                 (ColumnInternalRef
                   (Identifier IdentifierContextGuard IdentifierWordToken))
                 ")")
-              AS
+              i"as"
               (ViewQueryBlock
                 (QueryExpressionWithOptLockingClauses
                   (QueryExpression
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList
                             (SelectItem
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))
                           (FromClause
-                            FROM
+                            i"from"
                             (TableReferenceList
                               (TableReference
                                 (TableFactor
@@ -51,41 +51,41 @@
                                     (TableRef
                                       (QualifiedIdentifier
                                         (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                (ViewCheckOption WITH CASCADED CHECK OPTION))))))
+                (ViewCheckOption i"with" i"cascaded" i"check" i"option"))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterView
               (ViewAlgorithmOrMaterialization
-                (ViewAlgorithm ALGORITHM "=" UNDEFINED))
+                (ViewAlgorithm i"algorithm" "=" i"undefined"))
               (DefinerClause
-                DEFINER
+                i"definer"
                 "="
-                (User CURRENT_USER))
-              (ViewSuid SQL SECURITY DEFINER)
-              VIEW
+                (User i"current_user"))
+              (ViewSuid i"sql" i"security" i"definer")
+              i"view"
               (ViewRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (ViewTail
-                AS
+                i"as"
                 (ViewQueryBlock
                   (QueryExpressionWithOptLockingClauses
                     (QueryExpression
                       (QueryExpressionBody
                         (QueryPrimary
                           (QuerySpecification
-                            SELECT
+                            i"select"
                             (SelectItemList
                               (SelectItem
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
                             (FromClause
-                              FROM
+                              i"from"
                               (TableReferenceList
                                 (TableReference
                                   (TableFactor

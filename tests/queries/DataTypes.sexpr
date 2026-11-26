@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -20,7 +20,7 @@
                       (DataType
                         TINYINT
                         (FieldOptions
-                          (((SIGNED | UNSIGNED | ZEROFILL))+ UNSIGNED)))
+                          (((i"signed" | i"unsigned" | i"zerofill"))+ i"unsigned")))
                       GroupFieldDefinition1)))
                 (("," TableElement)*
                   ","
@@ -84,7 +84,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
                         (DataType
-                          VARBINARY
+                          i"varbinary"
                           (FieldLength
                             "("
                             (RealUlonglongNumber IntegerLiteral)
@@ -96,7 +96,7 @@
                       (ColumnName
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
-                        (DataType BLOB)
+                        (DataType i"blob")
                         GroupFieldDefinition1)))
                   ","
                   (TableElement
@@ -104,7 +104,7 @@
                       (ColumnName
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
-                        (DataType TEXT)
+                        (DataType i"text")
                         GroupFieldDefinition1)))
                   ","
                   (TableElement
@@ -112,7 +112,7 @@
                       (ColumnName
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
-                        (DataType DATE)
+                        (DataType i"date")
                         GroupFieldDefinition1)))
                   ","
                   (TableElement
@@ -121,7 +121,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
                         (DataType
-                          TIME
+                          i"time"
                           (TypeDatetimePrecision "(" IntegerLiteral ")"))
                         GroupFieldDefinition1)))
                   ","
@@ -131,7 +131,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
                         (DataType
-                          TIMESTAMP
+                          i"timestamp"
                           (TypeDatetimePrecision "(" IntegerLiteral ")"))
                         GroupFieldDefinition1)))
                   ","
@@ -140,7 +140,7 @@
                       (ColumnName
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
-                        (DataType JSON)
+                        (DataType i"json")
                         GroupFieldDefinition1)))
                   ","
                   (TableElement
@@ -149,7 +149,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
                         (DataType
-                          ENUM
+                          i"enum"
                           (StringList
                             "("
                             (TextString
@@ -167,7 +167,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
                         (DataType
-                          SET
+                          i"set"
                           (StringList
                             "("
                             (TextString
@@ -184,11 +184,11 @@
                       (ColumnName
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
-                        (DataType POINT)
+                        (DataType i"point")
                         (GroupFieldDefinition1
                           (ColumnAttribute*
                             (ColumnAttribute
-                              SRID
+                              i"srid"
                               (RealUlonglongNumber IntegerLiteral)))))))))
               ")"))))
       ";")))

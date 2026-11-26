@@ -2,50 +2,50 @@
   (Query*
     (Query
       (SimpleStatement
-        (ShowDatabasesStatement SHOW DATABASES))
+        (ShowDatabasesStatement i"show" DATABASES))
       ";")
     (Query
       (SimpleStatement
         (ShowTablesStatement
-          SHOW
-          (ShowCommandType FULL)
-          TABLES
+          i"show"
+          (ShowCommandType i"full")
+          i"tables"
           (InDb
-            (FromOrIn FROM)
+            (FromOrIn i"from")
             (Identifier IdentifierContextGuard IdentifierWordToken))
           (LikeOrWhere
             (LikeClause
-              LIKE
+              i"like"
               (TextStringLiteral SingleQuotedText)))))
       ";")
     (Query
       (SimpleStatement
-        (ShowTriggersStatement SHOW TRIGGERS))
+        (ShowTriggersStatement i"show" i"triggers"))
       ";")
     (Query
       (SimpleStatement
-        (ShowEventsStatement SHOW EVENTS))
+        (ShowEventsStatement i"show" i"events"))
       ";")
     (Query
       (SimpleStatement
-        (ShowTableStatusStatement SHOW TABLE STATUS))
+        (ShowTableStatusStatement i"show" i"table" i"status"))
       ";")
     (Query
       (SimpleStatement
-        (ShowOpenTablesStatement SHOW OPEN TABLES))
+        (ShowOpenTablesStatement i"show" i"open" i"tables"))
       ";")
     (Query
       (SimpleStatement
         (ShowParseTreeStatement
-          SHOW
-          KW_PARSE_TREE
+          i"show"
+          i"parse_tree"
           (SimpleStatement
             (SelectStatement
               (QueryExpression
                 (QueryExpressionBody
                   (QueryPrimary
                     (QuerySpecification
-                      SELECT
+                      i"select"
                       (SelectItemList
                         (SelectItem
                           (Expression
@@ -55,173 +55,173 @@
       ";")
     (Query
       (SimpleStatement
-        (ShowPluginsStatement SHOW PLUGINS))
+        (ShowPluginsStatement i"show" i"plugins"))
       ";")
     (Query
       (SimpleStatement
         (ShowEngineLogsStatement
-          SHOW
-          ENGINE
+          i"show"
+          i"engine"
           (EngineOrAll
             (EngineRef
               (TextOrIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-          LOGS))
+          i"logs"))
       ";")
     (Query
       (SimpleStatement
         (ShowEngineMutexStatement
-          SHOW
-          ENGINE
+          i"show"
+          i"engine"
           (EngineOrAll
             (EngineRef
               (TextOrIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-          MUTEX))
+          i"mutex"))
       ";")
     (Query
       (SimpleStatement
         (ShowEngineStatusStatement
-          SHOW
-          ENGINE
+          i"show"
+          i"engine"
           (EngineOrAll
             (EngineRef
               (TextOrIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-          STATUS))
+          i"status"))
       ";")
     (Query
       (SimpleStatement
         (ShowColumnsStatement
-          SHOW
-          (ShowCommandType FULL)
+          i"show"
+          (ShowCommandType i"full")
           COLUMNS
-          FROM
+          i"from"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
-        (ShowBinaryLogsStatement SHOW BINARY LOGS))
+        (ShowBinaryLogsStatement i"show" i"binary" i"logs"))
       ";")
     (Query
       (SimpleStatement
-        (ShowBinaryLogStatusStatement SHOW BINARY LOG STATUS))
+        (ShowBinaryLogStatusStatement i"show" i"binary" i"log" i"status"))
       ";")
     (Query
       (SimpleStatement
-        (ShowReplicasStatement SHOW REPLICAS))
+        (ShowReplicasStatement i"show" i"replicas"))
       ";")
     (Query
       (SimpleStatement
         (ShowBinlogEventsStatement
-          SHOW
-          BINLOG
-          EVENTS
-          IN
+          i"show"
+          i"binlog"
+          i"events"
+          i"in"
           (TextString
             (TextStringLiteral SingleQuotedText))
-          FROM
+          i"from"
           (UlonglongNumber IntegerLiteral)
           (LimitClause
-            LIMIT
+            i"limit"
             (LimitOptions
               (LimitOption IntegerLiteral)))))
       ";")
     (Query
       (SimpleStatement
-        (ShowRelaylogEventsStatement SHOW RELAYLOG EVENTS))
+        (ShowRelaylogEventsStatement i"show" i"relaylog" i"events"))
       ";")
     (Query
       (SimpleStatement
         (ShowKeysStatement
-          SHOW
-          KW_INDEX
-          (FromOrIn FROM)
+          i"show"
+          i"index"
+          (FromOrIn i"from")
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
-        (ShowEnginesStatement SHOW ENGINES))
+        (ShowEnginesStatement i"show" i"engines"))
       ";")
     (Query
       (SimpleStatement
-        (ShowCountWarningsStatement SHOW i"count(" "*" ")" WARNINGS))
+        (ShowCountWarningsStatement i"show" i"count(" "*" ")" i"warnings"))
       ";")
     (Query
       (SimpleStatement
-        (ShowCountErrorsStatement SHOW i"count(" "*" ")" ERRORS))
+        (ShowCountErrorsStatement i"show" i"count(" "*" ")" i"errors"))
       ";")
     (Query
       (SimpleStatement
         (ShowWarningsStatement
-          SHOW
-          WARNINGS
+          i"show"
+          i"warnings"
           (LimitClause
-            LIMIT
+            i"limit"
             (LimitOptions
               (LimitOption IntegerLiteral)))))
       ";")
     (Query
       (SimpleStatement
-        (ShowErrorsStatement SHOW ERRORS))
+        (ShowErrorsStatement i"show" i"errors"))
       ";")
     (Query
       (SimpleStatement
-        (ShowProfilesStatement SHOW PROFILES))
+        (ShowProfilesStatement i"show" i"profiles"))
       ";")
     (Query
       (SimpleStatement
         (ShowProfileStatement
-          SHOW
-          PROFILE
+          i"show"
+          i"profile"
           (ProfileDefinitions
-            (ProfileDefinition CPU))
-          FOR
-          QUERY
+            (ProfileDefinition i"cpu"))
+          i"for"
+          i"query"
           IntegerLiteral))
       ";")
     (Query
       (SimpleStatement
         (ShowStatusStatement
-          SHOW
-          (OptionType GLOBAL)
-          STATUS))
+          i"show"
+          (OptionType i"global")
+          i"status"))
       ";")
     (Query
       (SimpleStatement
-        (ShowProcessListStatement SHOW FULL PROCESSLIST))
+        (ShowProcessListStatement i"show" i"full" i"processlist"))
       ";")
     (Query
       (SimpleStatement
         (ShowVariablesStatement
-          SHOW
-          (OptionType SESSION)
-          VARIABLES))
+          i"show"
+          (OptionType i"session")
+          i"variables"))
       ";")
     (Query
       (SimpleStatement
         (ShowCharacterSetStatement
-          SHOW
-          (Charset CHAR SET)))
+          i"show"
+          (Charset CHAR i"set")))
       ";")
     (Query
       (SimpleStatement
-        (ShowCollationStatement SHOW COLLATION))
+        (ShowCollationStatement i"show" i"collation"))
       ";")
     (Query
       (SimpleStatement
-        (ShowPrivilegesStatement SHOW PRIVILEGES))
+        (ShowPrivilegesStatement i"show" i"privileges"))
       ";")
     (Query
       (SimpleStatement
         (ShowGrantsStatement
-          SHOW
-          GRANTS
-          FOR
+          i"show"
+          i"grants"
+          i"for"
           (User
             (UserIdentifierOrText
               (TextOrIdentifier
@@ -230,8 +230,8 @@
     (Query
       (SimpleStatement
         (ShowCreateDatabaseStatement
-          SHOW
-          CREATE
+          i"show"
+          i"create"
           DATABASE
           (SchemaRef
             (Identifier IdentifierContextGuard IdentifierWordToken))))
@@ -239,9 +239,9 @@
     (Query
       (SimpleStatement
         (ShowCreateTableStatement
-          SHOW
-          CREATE
-          TABLE
+          i"show"
+          i"create"
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
@@ -249,23 +249,23 @@
     (Query
       (SimpleStatement
         (ShowCreateViewStatement
-          SHOW
-          CREATE
-          VIEW
+          i"show"
+          i"create"
+          i"view"
           (ViewRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
-        (ShowReplicaStatusStatement SHOW REPLICA STATUS))
+        (ShowReplicaStatusStatement i"show" i"replica" i"status"))
       ";")
     (Query
       (SimpleStatement
         (ShowCreateProcedureStatement
-          SHOW
-          CREATE
-          PROCEDURE
+          i"show"
+          i"create"
+          i"procedure"
           (ProcedureRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
@@ -273,9 +273,9 @@
     (Query
       (SimpleStatement
         (ShowCreateFunctionStatement
-          SHOW
-          CREATE
-          FUNCTION
+          i"show"
+          i"create"
+          i"function"
           (FunctionRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
@@ -283,9 +283,9 @@
     (Query
       (SimpleStatement
         (ShowCreateTriggerStatement
-          SHOW
-          CREATE
-          TRIGGER
+          i"show"
+          i"create"
+          i"trigger"
           (TriggerRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
@@ -293,9 +293,9 @@
     (Query
       (SimpleStatement
         (ShowCreateEventStatement
-          SHOW
-          CREATE
-          EVENT
+          i"show"
+          i"create"
+          i"event"
           (EventRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
@@ -303,9 +303,9 @@
     (Query
       (SimpleStatement
         (ShowCreateUserStatement
-          SHOW
-          CREATE
-          USER
+          i"show"
+          i"create"
+          i"user"
           (User
             (UserIdentifierOrText
               (TextOrIdentifier

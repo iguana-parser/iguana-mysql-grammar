@@ -7,27 +7,27 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        (RuntimeFunctionCall CURRENT_DATE)))
+                        (RuntimeFunctionCall i"current_date")))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            CURRENT_DATE
+                            i"current_date"
                             (Parentheses "(" ")"))))
                       ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall CURRENT_TIME)))
+                          (RuntimeFunctionCall i"current_time")))
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            CURRENT_TIME
+                            i"current_time"
                             (TimeFunctionParameters
                               "("
                               (FractionalPrecision IntegerLiteral)
@@ -93,7 +93,7 @@
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
                             ")")))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

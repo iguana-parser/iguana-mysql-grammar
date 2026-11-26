@@ -7,12 +7,12 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
-                          JSON_VALUE
+                          i"json_value"
                           "("
                           (SimpleExpression
                             (Expression
@@ -25,7 +25,7 @@
                             (TextLiteralHead
                               (TextStringLiteral SingleQuotedText)))
                           (ReturningType
-                            RETURNING
+                            i"returning"
                             (CastType
                               CHAR
                               (FieldLength
@@ -33,7 +33,7 @@
                                 (RealUlonglongNumber IntegerLiteral)
                                 ")")
                               (CharsetWithOptBinary
-                                (Charset CHAR SET)
+                                (Charset CHAR i"set")
                                 (CharsetName
                                   (TextOrIdentifier
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))))

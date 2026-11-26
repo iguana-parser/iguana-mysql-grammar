@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -21,7 +21,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -53,7 +53,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -84,7 +84,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -92,7 +92,7 @@
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -101,7 +101,7 @@
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (WhereClause
-                    WHERE
+                    i"where"
                     (Expression
                       (BooleanPrimary
                         (Expression
@@ -116,7 +116,7 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
             (OptionValueNoOptionType
               (UserVariable EmptyAtName)
@@ -144,7 +144,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -160,8 +160,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (CreateUserStatement
-            CREATE
-            USER
+            i"create"
+            i"user"
             (CreateUserList
               (CreateUser
                 (User
@@ -175,7 +175,7 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (RoleOrPrivilegesList
                 (RoleOrPrivilege
@@ -183,7 +183,7 @@
                     (RoleIdentifierOrText
                       (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
                     (UserVariable EmptyAtName))))
-              TO
+              i"to"
               (UserList
                 (User
                   (UserIdentifierOrText

@@ -3,22 +3,22 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTablespace
-            TABLESPACE
+            i"tablespace"
             (TablespaceName
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (TsDataFileName
-              ADD
+              i"add"
               (TsDataFile
-                DATAFILE
+                i"datafile"
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText)))))
             (TablespaceOptions
               (TablespaceOption
                 (TsOptionEngine
-                  ENGINE
+                  i"engine"
                   "="
                   (EngineRef
                     (TextOrIdentifier
@@ -26,7 +26,7 @@
               ((","? TablespaceOption)*
                 (TablespaceOption
                   (TsOptionEngineAttribute
-                    ENGINE_ATTRIBUTE
+                    i"engine_attribute"
                     "="
                     (JsonAttribute
                       (TextStringLiteral SingleQuotedText)))))))))
@@ -34,17 +34,17 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTablespace
-              TABLESPACE
+              i"tablespace"
               (TablespaceRef
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (GroupAlterTablespace1
                 (AlterTablespaceOptions
                   (AlterTablespaceOption
                     (TsOptionEngine
-                      ENGINE
+                      i"engine"
                       "="
                       (EngineRef
                         (TextOrIdentifier
@@ -53,17 +53,17 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTablespace
-              TABLESPACE
+              i"tablespace"
               (TablespaceRef
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (GroupAlterTablespace1
                 (AlterTablespaceOptions
                   (AlterTablespaceOption
                     (TsOptionEngineAttribute
-                      ENGINE_ATTRIBUTE
+                      i"engine_attribute"
                       "="
                       (JsonAttribute
                         (TextStringLiteral SingleQuotedText))))))))))
@@ -71,17 +71,17 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTablespace
-              TABLESPACE
+              i"tablespace"
               (TablespaceRef
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (GroupAlterTablespace1
                 (AlterTablespaceOptions
                   (AlterTablespaceOption
                     (TsOptionEngineAttribute
-                      ENGINE_ATTRIBUTE
+                      i"engine_attribute"
                       "="
                       (JsonAttribute
                         (TextStringLiteral SingleQuotedText))))
@@ -89,7 +89,7 @@
                     ","
                     (AlterTablespaceOption
                       (TsOptionEngineAttribute
-                        ENGINE_ATTRIBUTE
+                        i"engine_attribute"
                         "="
                         (JsonAttribute
                           (TextStringLiteral SingleQuotedText)))))))))))

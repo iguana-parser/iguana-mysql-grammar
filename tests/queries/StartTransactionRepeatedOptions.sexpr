@@ -4,75 +4,75 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            START
-            TRANSACTION
+            i"start"
+            i"transaction"
             (StartTransactionOptions
-              (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT)
+              (StartTransactionSnapshot i"with" i"consistent" i"snapshot")
               (("," StartTransactionSnapshot)*
                 ","
-                (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT))))))
+                (StartTransactionSnapshot i"with" i"consistent" i"snapshot"))))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            START
-            TRANSACTION
+            i"start"
+            i"transaction"
             (StartTransactionOptions
-              READ
-              ONLY
+              i"read"
+              i"only"
               (("," StartTransactionOptionList !ReadWrite)*
                 ","
-                (StartTransactionOptionList READ ONLY))))))
+                (StartTransactionOptionList i"read" i"only"))))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            START
-            TRANSACTION
+            i"start"
+            i"transaction"
             (StartTransactionOptions
-              READ
-              WRITE
+              i"read"
+              i"write"
               (("," StartTransactionOptionList !ReadOnly)*
                 ","
-                (StartTransactionOptionList READ WRITE))))))
+                (StartTransactionOptionList i"read" i"write"))))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            START
-            TRANSACTION
+            i"start"
+            i"transaction"
             (StartTransactionOptions
               ((StartTransactionSnapshot ",")*
-                (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT)
+                (StartTransactionSnapshot i"with" i"consistent" i"snapshot")
                 ",")
-              READ
-              ONLY
+              i"read"
+              i"only"
               (("," StartTransactionOptionList !ReadWrite)*
                 ","
                 (StartTransactionOptionList
-                  (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT))
+                  (StartTransactionSnapshot i"with" i"consistent" i"snapshot"))
                 ","
-                (StartTransactionOptionList READ ONLY))))))
+                (StartTransactionOptionList i"read" i"only"))))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            START
-            TRANSACTION
+            i"start"
+            i"transaction"
             (StartTransactionOptions
               ((StartTransactionSnapshot ",")*
-                (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT)
+                (StartTransactionSnapshot i"with" i"consistent" i"snapshot")
                 ",")
-              READ
-              WRITE
+              i"read"
+              i"write"
               (("," StartTransactionOptionList !ReadOnly)*
                 ","
                 (StartTransactionOptionList
-                  (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT))
+                  (StartTransactionSnapshot i"with" i"consistent" i"snapshot"))
                 ","
-                (StartTransactionOptionList READ WRITE))))))
+                (StartTransactionOptionList i"read" i"write"))))))
       ";")))

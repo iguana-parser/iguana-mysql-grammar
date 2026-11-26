@@ -3,15 +3,15 @@
     (Query
       (SimpleStatement
         (InsertStatement
-          INSERT
-          (InsertLockOption LOW_PRIORITY)
-          IGNORE
+          i"insert"
+          (InsertLockOption i"low_priority")
+          i"ignore"
           INTO
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (UsePartition
-            PARTITION
+            i"partition"
             (IdentifierListWithParentheses
               "("
               (IdentifierList
@@ -36,7 +36,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
               ")"
               (InsertValues
-                VALUES
+                i"values"
                 (ValueList
                   "("
                   (Values
@@ -44,7 +44,7 @@
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    (("," (Expression | DEFAULT))*
+                    (("," (Expression | i"default"))*
                       ","
                       (Expression
                         (Literal
@@ -52,7 +52,7 @@
                             (Int64Literal IntegerLiteral))))))
                   ")")))
             (ValuesReference
-              AS
+              i"as"
               (Identifier IdentifierContextGuard IdentifierWordToken)
               (ColumnInternalRefList
                 "("
@@ -64,10 +64,10 @@
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 ")")))
           (InsertUpdateList
-            ON
-            DUPLICATE
+            i"on"
+            i"duplicate"
             KEY
-            UPDATE
+            i"update"
             (UpdateList
               (UpdateElement
                 (ColumnRef
@@ -86,14 +86,14 @@
     (Query
       (SimpleStatement
         (InsertStatement
-          INSERT
-          (InsertLockOption HIGH_PRIORITY)
+          i"insert"
+          (InsertLockOption i"high_priority")
           INTO
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (GroupInsertStatement1
-            SET
+            i"set"
             (UpdateList
               (UpdateElement
                 (ColumnRef
@@ -116,13 +116,13 @@
                       (NumLiteral
                         (Int64Literal IntegerLiteral)))))))
             (ValuesReference
-              AS
+              i"as"
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (InsertUpdateList
-            ON
-            DUPLICATE
+            i"on"
+            i"duplicate"
             KEY
-            UPDATE
+            i"update"
             (UpdateList
               (UpdateElement
                 (ColumnRef

@@ -4,8 +4,8 @@
       (Literal
         (NumLiteral
           (Int64Literal IntegerLiteral)))))
-  (NotRule NOT)
-  IN
+  (NotRule i"not")
+  i"in"
   "("
   (InListExpressions
     (Expression

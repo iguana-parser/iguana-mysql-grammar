@@ -4,11 +4,11 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (RoleOrPrivilegesList
-                (RoleOrPrivilege SELECT))
-              TO
+                (RoleOrPrivilege i"select"))
+              i"to"
               (UserList
                 (User
                   (UserIdentifierOrText
@@ -19,14 +19,14 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (RoleOrPrivilegesList
                 (RoleOrPrivilege
                   (GroupRoleOrPrivilege2
                     (RoleIdentifierOrText
                       (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
-              TO
+              i"to"
               (UserList
                 (User
                   (UserIdentifierOrText
@@ -37,11 +37,11 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (RoleOrPrivilegesList
-                (RoleOrPrivilege EXECUTE))
-              TO
+                (RoleOrPrivilege i"execute"))
+              i"to"
               (UserList
                 (User
                   (UserIdentifierOrText
@@ -52,47 +52,14 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege
-                  (GroupRoleOrPrivilege2
-                    (RoleIdentifierOrText
-                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
-              TO
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AccountManagementStatement
-          (GrantStatement
-            GRANT
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege EVENT))
-              TO
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AccountManagementStatement
-          (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (RoleOrPrivilegesList
                 (RoleOrPrivilege
                   (GroupRoleOrPrivilege2
                     (RoleIdentifierOrText
                       (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
-              TO
+              i"to"
               (UserList
                 (User
                   (UserIdentifierOrText
@@ -103,14 +70,11 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (RoleOrPrivilegesList
-                (RoleOrPrivilege
-                  (GroupRoleOrPrivilege2
-                    (RoleIdentifierOrText
-                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
-              TO
+                (RoleOrPrivilege i"event"))
+              i"to"
               (UserList
                 (User
                   (UserIdentifierOrText
@@ -121,14 +85,50 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (RoleOrPrivilegesList
                 (RoleOrPrivilege
                   (GroupRoleOrPrivilege2
                     (RoleIdentifierOrText
                       (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
-              TO
+              i"to"
+              (UserList
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (GrantStatement
+            i"grant"
+            (GroupGrantStatement2
+              (RoleOrPrivilegesList
+                (RoleOrPrivilege
+                  (GroupRoleOrPrivilege2
+                    (RoleIdentifierOrText
+                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
+              i"to"
+              (UserList
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (GrantStatement
+            i"grant"
+            (GroupGrantStatement2
+              (RoleOrPrivilegesList
+                (RoleOrPrivilege
+                  (GroupRoleOrPrivilege2
+                    (RoleIdentifierOrText
+                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
+              i"to"
               (UserList
                 (User
                   (UserIdentifierOrText

@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (ReplaceStatement
-          REPLACE
+          i"replace"
           INTO
           (TableRef
             (QualifiedIdentifier
@@ -17,7 +17,7 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression

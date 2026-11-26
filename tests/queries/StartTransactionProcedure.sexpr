@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateProcedure
-            PROCEDURE
+            i"procedure"
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -16,29 +16,29 @@
               (CompoundStatement
                 (UnlabeledBlock
                   (BeginEndBlock
-                    BEGIN
+                    i"begin"
                     (CompoundStatementList
                       ((CompoundStatement ";")+
                         (CompoundStatement
                           (SimpleStatement
                             (TransactionOrLockingStatement
                               (TransactionStatement
-                                START
-                                TRANSACTION
+                                i"start"
+                                i"transaction"
                                 (StartTransactionOptions
                                   ((StartTransactionSnapshot ",")*
-                                    (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT)
+                                    (StartTransactionSnapshot i"with" i"consistent" i"snapshot")
                                     ",")
-                                  READ
-                                  ONLY
+                                  i"read"
+                                  i"only"
                                   (("," StartTransactionOptionList !ReadWrite)*
                                     ","
-                                    (StartTransactionOptionList READ ONLY)))))))
+                                    (StartTransactionOptionList i"read" i"only")))))))
                         ";"
                         (CompoundStatement
                           (SimpleStatement
                             (TransactionOrLockingStatement
-                              (TransactionStatement COMMIT TransactionCompletion))))
+                              (TransactionStatement i"commit" TransactionCompletion))))
                         ";"))
-                    END)))))))
+                    i"end")))))))
       ";")))

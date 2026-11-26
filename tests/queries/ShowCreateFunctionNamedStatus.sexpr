@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (ShowCreateFunctionStatement
-          SHOW
-          CREATE
-          FUNCTION
+          i"show"
+          i"create"
+          i"function"
           (FunctionRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))

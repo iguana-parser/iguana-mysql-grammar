@@ -4,8 +4,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (AlterUserList
                 (AlterUser
@@ -15,8 +15,8 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
                   (GroupAlterUser4
                     (IdentifiedWithPlugin
-                      IDENTIFIED
-                      WITH
+                      i"identified"
+                      i"with"
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))))))
               CreateUserTail))))
@@ -25,8 +25,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (AlterUserList
                 (AlterUser
@@ -35,18 +35,18 @@
                       (TextOrIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
                   (GroupAlterUser4
-                    ADD
+                    i"add"
                     (Factor
                       (NumLiteral
                         (Int64Literal IntegerLiteral))
-                      FACTOR)
+                      i"factor")
                     (Identification
                       (IdentifiedWithPluginByPassword
-                        IDENTIFIED
-                        WITH
+                        i"identified"
+                        i"with"
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken))
-                        BY
+                        i"by"
                         (TextStringLiteral SingleQuotedText))))))
               CreateUserTail))))
       ";")
@@ -54,8 +54,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (User
                 (UserIdentifierOrText
@@ -66,32 +66,32 @@
                   (Factor
                     (NumLiteral
                       (Int64Literal IntegerLiteral))
-                    FACTOR)
-                  INITIATE
-                  REGISTRATION))))))
+                    i"factor")
+                  i"initiate"
+                  i"registration"))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (UserFunction
                 (GroupUserFunction1
-                  USER
+                  i"user"
                   (Parentheses "(" ")")))
               (GroupAlterUserStatement1
                 (UserRegistration
                   (Factor
                     (NumLiteral
                       (Int64Literal IntegerLiteral))
-                    FACTOR)
-                  FINISH
-                  REGISTRATION
-                  SET
-                  CHALLENGE_RESPONSE
-                  AS
+                    i"factor")
+                  i"finish"
+                  i"registration"
+                  i"set"
+                  i"challenge_response"
+                  i"as"
                   (TextStringHash
                     (TextStringLiteral SingleQuotedText))))))))
       ";")
@@ -99,8 +99,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (CreateUserStatement
-            CREATE
-            USER
+            i"create"
+            i"user"
             (CreateUserList
               (CreateUser
                 (User
@@ -110,15 +110,15 @@
                 (GroupCreateUser1
                   (Identification
                     (IdentifiedByPassword
-                      IDENTIFIED
-                      BY
+                      i"identified"
+                      i"by"
                       (TextStringLiteral SingleQuotedText)))
                   (CreateUserWithMfa
-                    AND
+                    i"and"
                     (Identification
                       (IdentifiedWithPlugin
-                        IDENTIFIED
-                        WITH
+                        i"identified"
+                        i"with"
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken))))))))
             CreateUserTail)))
@@ -127,8 +127,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (CreateUserStatement
-            CREATE
-            USER
+            i"create"
+            i"user"
             (CreateUserList
               (CreateUser
                 (User
@@ -137,16 +137,16 @@
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
                 (GroupCreateUser1
                   (IdentifiedWithPlugin
-                    IDENTIFIED
-                    WITH
+                    i"identified"
+                    i"with"
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
                   (InitialAuth
-                    INITIAL
-                    AUTHENTICATION
+                    i"initial"
+                    i"authentication"
                     (IdentifiedByPassword
-                      IDENTIFIED
-                      BY
+                      i"identified"
+                      i"by"
                       (TextStringLiteral SingleQuotedText))))))
             CreateUserTail)))
       ";")
@@ -154,8 +154,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (CreateUserStatement
-            CREATE
-            USER
+            i"create"
+            i"user"
             (CreateUserList
               (CreateUser
                 (User
@@ -164,13 +164,13 @@
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
                 (GroupCreateUser1
                   (IdentifiedWithPlugin
-                    IDENTIFIED
-                    WITH
+                    i"identified"
+                    i"with"
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
                   (InitialAuth
-                    INITIAL
-                    AUTHENTICATION
-                    (IdentifiedByRandomPassword IDENTIFIED BY RANDOM PASSWORD)))))
+                    i"initial"
+                    i"authentication"
+                    (IdentifiedByRandomPassword i"identified" i"by" i"random" i"password")))))
             CreateUserTail)))
       ";")))

@@ -7,28 +7,28 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (WindowFunctionCall
-                          ROW_NUMBER
+                          i"row_number"
                           (Parentheses "(" ")")
                           (WindowingClause
-                            OVER
+                            i"over"
                             (WindowSpec
                               "("
                               (WindowSpecDetails
-                                PARTITION
-                                BY
+                                i"partition"
+                                i"by"
                                 (OrderList
                                   (OrderExpression
                                     (Expression
                                       (ExpressionColumnRef
                                         (Identifier IdentifierContextGuard IdentifierWordToken)))))
                                 (OrderClause
-                                  ORDER
-                                  BY
+                                  i"order"
+                                  i"by"
                                   (OrderList
                                     (OrderExpression
                                       (Expression
@@ -36,7 +36,7 @@
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                               ")"))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

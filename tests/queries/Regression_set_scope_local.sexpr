@@ -3,13 +3,13 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
                 AT_AT_SIGN
                 (SetVarIdentType
-                  LOCAL
+                  i"local"
                   (SystemScopeDot "."))
                 (ScopedSetVariable
                   (ScopedLvalueIdentifier AdjacentScopedWord)))

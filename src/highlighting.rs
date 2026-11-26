@@ -26,10 +26,10 @@ pub enum Group {
 /// Pushes the highlights of `token` from its terminal alone, for
 /// `lexical_highlight` and for each token in `rules`.
 ///
-/// The keywords are lexical rules that match their word in any case, such as
-/// `SELECT = i"select"`, and their names are in upper case. A token of a
-/// terminal with an upper-case name is therefore a keyword. In the scan, a
-/// name that is also a keyword, such as `name` or `status`, is a keyword.
+/// A keyword is a case-insensitive literal of a syntax rule, such as
+/// `i"select"`. A keyword with several spellings is a lexical rule with a
+/// name in upper case, such as `ANY = i"any" | i"some"`. In the scan, a name
+/// that is also a keyword, such as `name` or `status`, is a keyword.
 ///
 /// The start of a built-in function call is a literal with the name and the
 /// `(`, such as `i"count("`. The name is a function, and the `(` is an
@@ -62,6 +62,9 @@ pub fn token_rules(token: Token, input: &Input, highlights: &mut Vec<Highlight<G
         // punctuation, such as `"+"` and `"("`. The name of a literal's
         // terminal is the literal with its quotes.
         _ if terminal.starts_with('"') => push(span, Group::Operator),
+        // These two operators are lexical rules with names in upper case,
+        // like the keywords with several spellings.
+        "AT_AT_SIGN" | "NOT_EQUAL" => push(span, Group::Operator),
         _ if terminal.starts_with("i\"") && terminal.ends_with("(\"") => {
             let paren = Span::new(span.right_extent - 1, span.right_extent);
             push(
@@ -70,7 +73,9 @@ pub fn token_rules(token: Token, input: &Input, highlights: &mut Vec<Highlight<G
             );
             push(paren, Group::Operator);
         }
-        _ if is_upper_case_name(terminal) => push(span, Group::Keyword),
+        _ if terminal.starts_with("i\"") || is_upper_case_name(terminal) => {
+            push(span, Group::Keyword)
+        }
         _ => {}
     }
 }
@@ -135,6 +140,23 @@ mod tests {
         assert_eq!(
             scanned("SELECT (a) FROM {t} : +", Group::Operator),
             ["(", ")", "{", "}", ":", "+"]
+        );
+    }
+
+    #[test]
+    fn a_case_insensitive_literal_and_a_rule_of_literals_are_keywords() {
+        // `DISTINCT` is the rule `i"distinct" | i"distinctrow"`.
+        assert_eq!(
+            scanned("select Distinct a FROM t WHERE +", Group::Keyword),
+            ["select", "Distinct", "FROM", "WHERE"]
+        );
+    }
+
+    #[test]
+    fn a_lexical_rule_of_an_operator_is_an_operator() {
+        assert_eq!(
+            scanned("@@x != 1 <> +", Group::Operator),
+            ["@@", "!=", "<>", "+"]
         );
     }
 

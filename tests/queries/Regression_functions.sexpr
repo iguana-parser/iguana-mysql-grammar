@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -35,7 +35,7 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            COALESCE
+                            i"coalesce"
                             (ExprListWithParentheses
                               "("
                               (ExprList
@@ -64,7 +64,7 @@
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
                             ")")))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

@@ -3,61 +3,61 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              ROTATE
+              i"instance"
+              i"rotate"
               (RotationEngine
                 (InnodbName InnodbNameWord))
-              MASTER
+              i"master"
               KEY))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              ROTATE
+              i"instance"
+              i"rotate"
               (RotationEngine
                 (BinlogName QuotedBinlogName))
-              MASTER
+              i"master"
               KEY))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              ROTATE
+              i"instance"
+              i"rotate"
               (RotationEngine
                 (TextStringLiteral SingleQuotedText))
-              MASTER
+              i"master"
               KEY))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              ENABLE
+              i"instance"
+              i"enable"
               (InnodbName QuotedInnodbName)
               (RedoLogName QuotedRedoLogName)))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              DISABLE
+              i"instance"
+              i"disable"
               (InnodbName InnodbNameWord)
               (RedoLogName RedoLogNameWord)))))
       ";")))

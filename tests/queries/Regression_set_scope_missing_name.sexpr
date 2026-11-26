@@ -1,3 +1,3 @@
-Parse error at line 1, column 14: Expected one of KeywordQualifiedPair, BacktickIdentifier, SingleQuotedText, DoubleQuotedText, PersistQualifiedPair, AdjacentScopedWord, AdjacentScopedDigitWord, DEFAULT, IdentifierWordToken, EOF
+Parse error at line 1, column 14: Expected one of i"default", KeywordQualifiedPair, BacktickIdentifier, SingleQuotedText, DoubleQuotedText, PersistQualifiedPair, AdjacentScopedWord, AdjacentScopedDigitWord, IdentifierWordToken, EOF
 SET @@global.=2;
              ^

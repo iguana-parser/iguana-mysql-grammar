@@ -4,34 +4,34 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            SAVEPOINT
+            i"savepoint"
             (Identifier IdentifierContextGuard IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            ROLLBACK
+            i"rollback"
             (GroupSavepointStatement1
-              TO
+              i"to"
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            ROLLBACK
-            WORK
+            i"rollback"
+            i"work"
             (GroupSavepointStatement1
-              TO
-              SAVEPOINT
+              i"to"
+              i"savepoint"
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            RELEASE
-            SAVEPOINT
+            i"release"
+            i"savepoint"
             (Identifier IdentifierContextGuard IdentifierWordToken))))
       ";")))

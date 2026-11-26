@@ -4,8 +4,8 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (XaStatement
-            XA
+            i"xa"
             (GroupXaStatement1
-              RECOVER
-              (XaConvert CONVERT XID)))))
+              i"recover"
+              (XaConvert i"convert" i"xid")))))
       ";")))

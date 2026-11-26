@@ -4,44 +4,44 @@
       (SimpleStatement
         (ResourceGroupManagement
           (CreateResourceGroup
-            CREATE
-            RESOURCE
-            GROUP
+            i"create"
+            i"resource"
+            i"group"
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            TYPE
+            i"type"
             (Equal "=")
-            USER
+            i"user"
             (ResourceGroupVcpuList
-              VCPU
+              i"vcpu"
               (Equal "=")
               (VcpuNumOrRange IntegerLiteral "-" IntegerLiteral))
             (ResourceGroupPriority
-              THREAD_PRIORITY
+              i"thread_priority"
               (Equal "=")
               IntegerLiteral)
-            (ResourceGroupEnableDisable ENABLE))))
+            (ResourceGroupEnableDisable i"enable"))))
       ";")
     (Query
       (SimpleStatement
         (ResourceGroupManagement
           (AlterResourceGroup
-            ALTER
-            RESOURCE
-            GROUP
+            i"alter"
+            i"resource"
+            i"group"
             (ResourceGroupRef
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            (ResourceGroupEnableDisable DISABLE)
-            FORCE)))
+            (ResourceGroupEnableDisable i"disable")
+            i"force")))
       ";")
     (Query
       (SimpleStatement
         (ResourceGroupManagement
           (SetResourceGroup
-            SET
-            RESOURCE
-            GROUP
+            i"set"
+            i"resource"
+            i"group"
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            FOR
+            i"for"
             (ThreadIdList
               (RealUlongNumber IntegerLiteral)
               ((","? RealUlongNumber)*
@@ -52,10 +52,10 @@
       (SimpleStatement
         (ResourceGroupManagement
           (DropResourceGroup
-            DROP
-            RESOURCE
-            GROUP
+            i"drop"
+            i"resource"
+            i"group"
             (ResourceGroupRef
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            FORCE)))
+            i"force")))
       ";")))

@@ -7,14 +7,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
                           (UserFunction
                             (GroupUserFunction1
-                              USER
+                              i"user"
                               (Parentheses "(" ")"))))))
                     (("," SelectItem)*
                       ","

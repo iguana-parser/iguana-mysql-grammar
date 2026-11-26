@@ -3,10 +3,10 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            EXTERNAL
-            TABLE
+            i"external"
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -24,12 +24,12 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    FILE_FORMAT
+                    i"file_format"
                     (Equal "=")
                     "("
                     (OutfileFileInfo*
                       (OutfileFileInfo
-                        FORMAT
+                        i"format"
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken))))
                     ")")))))))
@@ -37,10 +37,10 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            EXTERNAL
-            TABLE
+            i"external"
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -58,16 +58,16 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    FILES
+                    i"files"
                     (Equal "=")
                     "("
                     (FileAttribute+
                       (FileAttribute
-                        URI
+                        i"uri"
                         (TextString
                           (TextStringLiteral SingleQuotedText)))
                       (FileAttribute
-                        STRICT_LOAD
+                        i"strict_load"
                         (Equal "=")
                         (TernaryOption
                           (UlongNumber IntegerLiteral))))
@@ -75,11 +75,11 @@
                       ","
                       (FileAttribute+
                         (FileAttribute
-                          FILE_PATTERN
+                          i"file_pattern"
                           (TextString
                             (TextStringLiteral SingleQuotedText)))
                         (FileAttribute
-                          ALLOW_MISSING_FILES
+                          i"allow_missing_files"
                           (TernaryOption
                             (UlongNumber IntegerLiteral)))))
                     ")")))))))
@@ -87,9 +87,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -107,22 +107,22 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    FILE_FORMAT
+                    i"file_format"
                     (Equal "=")
                     "("
                     (OutfileFileInfo*
                       (OutfileFileInfo
-                        FORMAT
+                        i"format"
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      (OutfileFileInfo HEADER ON)
+                      (OutfileFileInfo i"header" i"on")
                       (OutfileFileInfo
-                        COMPRESSION
+                        i"compression"
                         (TextOrIdentifier
                           (TextStringLiteral SingleQuotedText)))
                       (OutfileFileInfo
                         (CharsetClause
-                          (Charset CHAR SET)
+                          (Charset CHAR i"set")
                           (CharsetName
                             (TextOrIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken))))))
@@ -130,46 +130,46 @@
                       COLUMNS
                       (FieldTerm+
                         (FieldTerm
-                          TERMINATED
-                          BY
+                          i"terminated"
+                          i"by"
                           (TextString
                             (TextStringLiteral SingleQuotedText)))
                         (FieldTerm
-                          DATE
-                          FORMAT
+                          i"date"
+                          i"format"
                           (TextString
                             (TextStringLiteral SingleQuotedText)))))
                     (LinesClause
-                      LINES
+                      i"lines"
                       (LineTerm+
                         (LineTerm
-                          TERMINATED
-                          BY
+                          i"terminated"
+                          i"by"
                           (TextString
                             (TextStringLiteral SingleQuotedText)))))
-                    (IgnoreLines IGNORE IntegerLiteral LINES)
+                    (IgnoreLines i"ignore" IntegerLiteral i"lines")
                     ")")
                   ((","? CreateTableOption)*
                     (CreateTableOption
-                      AUTO_REFRESH
+                      i"auto_refresh"
                       (Equal "=")
                       (TernaryOption
                         (UlongNumber IntegerLiteral)))
                     (CreateTableOption
-                      AUTO_REFRESH_SOURCE
+                      i"auto_refresh_source"
                       (Equal "=")
-                      NONE)
+                      i"none")
                     (CreateTableOption
-                      VERIFY_KEY_CONSTRAINTS
+                      i"verify_key_constraints"
                       (TernaryOption
                         (UlongNumber IntegerLiteral))))))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -187,16 +187,16 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    AUTO_REFRESH_SOURCE
+                    i"auto_refresh_source"
                     (Equal "=")
                     (TextStringLiteral SingleQuotedText))))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -214,12 +214,12 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    FILES
+                    i"files"
                     (Equal "=")
                     "("
                     (FileAttribute+
                       (FileAttribute
-                        FILE_NAME
+                        i"file_name"
                         (Equal "=")
                         (TextString
                           (TextStringLiteral SingleQuotedText))))
@@ -227,7 +227,7 @@
                       ","
                       (FileAttribute+
                         (FileAttribute
-                          FILE_PREFIX
+                          i"file_prefix"
                           (TextString
                             (TextStringLiteral SingleQuotedText)))))
                     ")")))))))

@@ -2,5 +2,5 @@
   (Query*
     (Query
       (SimpleStatement
-        (ShowCountWarningsStatement SHOW i"count(" "*" ")" WARNINGS))
+        (ShowCountWarningsStatement i"show" i"count(" "*" ")" i"warnings"))
       ";")))

@@ -2,5 +2,5 @@
   (Query*
     (Query
       (SimpleStatement
-        (ShowFunctionStatusStatement SHOW FUNCTION STATUS))
+        (ShowFunctionStatusStatement i"show" i"function" i"status"))
       ";")))

@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -23,27 +23,27 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    PACK_KEYS
+                    i"pack_keys"
                     "="
                     (TernaryOption
                       (UlongNumber IntegerLiteral)))
                   ((","? CreateTableOption)*
                     (CreateTableOption
-                      STATS_PERSISTENT
+                      i"stats_persistent"
                       "="
                       (TernaryOption
                         (UlongNumber IntegerLiteral)))
                     (CreateTableOption
-                      STATS_AUTO_RECALC
+                      i"stats_auto_recalc"
                       "="
-                      (TernaryOption DEFAULT)))))))))
+                      (TernaryOption i"default")))))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -61,18 +61,18 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    PACK_KEYS
+                    i"pack_keys"
                     "="
                     (TernaryOption
                       (UlongNumber DecimalLiteral)))
                   ((","? CreateTableOption)*
                     (CreateTableOption
-                      STATS_PERSISTENT
+                      i"stats_persistent"
                       "="
                       (TernaryOption
                         (UlongNumber DecimalLiteral)))
                     (CreateTableOption
-                      STATS_AUTO_RECALC
+                      i"stats_auto_recalc"
                       "="
                       (TernaryOption
                         (UlongNumber FloatLiteral))))))))))
@@ -80,9 +80,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -100,20 +100,20 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    PACK_KEYS
+                    i"pack_keys"
                     "="
                     (TernaryOption
                       (UlongNumber
                         (HexLiteral UnquotedHexLiteral))))
                   ((","? CreateTableOption)*
                     (CreateTableOption
-                      STATS_PERSISTENT
+                      i"stats_persistent"
                       "="
                       (TernaryOption
                         (UlongNumber
                           (HexLiteral QuotedHexLiteral))))
                     (CreateTableOption
-                      STATS_AUTO_RECALC
+                      i"stats_auto_recalc"
                       "="
                       (TernaryOption
                         (UlongNumber
@@ -122,9 +122,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -142,22 +142,22 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    AUTO_REFRESH
+                    i"auto_refresh"
                     (Equal "=")
                     (TernaryOption
                       (UlongNumber IntegerLiteral)))
                   ((","? CreateTableOption)*
                     (CreateTableOption
-                      ALLOW_MISSING_FILES
+                      i"allow_missing_files"
                       (Equal "=")
                       (TernaryOption
                         (UlongNumber IntegerLiteral)))
                     (CreateTableOption
-                      VERIFY_KEY_CONSTRAINTS
+                      i"verify_key_constraints"
                       (Equal "=")
-                      (TernaryOption DEFAULT))
+                      (TernaryOption i"default"))
                     (CreateTableOption
-                      STRICT_LOAD
+                      i"strict_load"
                       (Equal "=")
                       (TernaryOption
                         (UlongNumber IntegerLiteral))))))))))
@@ -165,10 +165,10 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            EXTERNAL
-            TABLE
+            i"external"
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -186,21 +186,21 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    FILES
+                    i"files"
                     (Equal "=")
                     "("
                     (FileAttribute+
                       (FileAttribute
-                        URI
+                        i"uri"
                         (TextString
                           (TextStringLiteral SingleQuotedText)))
                       (FileAttribute
-                        STRICT_LOAD
+                        i"strict_load"
                         (Equal "=")
                         (TernaryOption
                           (UlongNumber IntegerLiteral)))
                       (FileAttribute
-                        ALLOW_MISSING_FILES
+                        i"allow_missing_files"
                         (Equal "=")
                         (TernaryOption
                           (UlongNumber IntegerLiteral))))
@@ -209,9 +209,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -229,14 +229,14 @@
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
-                    STATS_SAMPLE_PAGES
+                    i"stats_sample_pages"
                     "="
                     (UlongNumber IntegerLiteral))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterDatabase
               DATABASE
@@ -244,8 +244,8 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (AlterDatabaseOption+
                 (AlterDatabaseOption
-                  READ
-                  ONLY
+                  i"read"
+                  i"only"
                   "="
                   (TernaryOption
                     (UlongNumber IntegerLiteral))))))))

@@ -7,11 +7,11 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        VALUES
+                        i"values"
                         "("
                         (SimpleIdentifier
                           (QualifiedPair
@@ -20,7 +20,7 @@
                           (DotIdentifier DotWordIdentifier))
                         ")")))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

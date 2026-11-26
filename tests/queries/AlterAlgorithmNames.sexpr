@@ -3,10 +3,10 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -14,15 +14,15 @@
                 (AlterCommandList
                   (AlterCommandsModifierList
                     (AlterCommandsModifier
-                      (AlterAlgorithmOption ALGORITHM "=" DEFAULT)))))))))
+                      (AlterAlgorithmOption i"algorithm" "=" i"default")))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -31,17 +31,17 @@
                   (AlterCommandsModifierList
                     (AlterCommandsModifier
                       (AlterAlgorithmOption
-                        ALGORITHM
+                        i"algorithm"
                         "="
                         (AlterAlgorithmName AlgorithmNameWord))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -50,16 +50,16 @@
                   (AlterCommandsModifierList
                     (AlterCommandsModifier
                       (AlterAlgorithmOption
-                        ALGORITHM
+                        i"algorithm"
                         (AlterAlgorithmName AlgorithmNameWord))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -68,17 +68,17 @@
                   (AlterCommandsModifierList
                     (AlterCommandsModifier
                       (AlterAlgorithmOption
-                        ALGORITHM
+                        i"algorithm"
                         "="
                         (AlterAlgorithmName QuotedAlgorithmName))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -87,7 +87,7 @@
                   (AlterCommandsModifierList
                     (AlterCommandsModifier
                       (AlterAlgorithmOption
-                        ALGORITHM
+                        i"algorithm"
                         "="
                         (AlterAlgorithmName QuotedAlgorithmName))))))))))
       ";")))

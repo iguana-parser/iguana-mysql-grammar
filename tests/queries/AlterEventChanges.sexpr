@@ -3,19 +3,19 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterEvent
-              EVENT
+              i"event"
               (EventRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterEventChanges
                 (AlterEventSchedule
-                  ON
-                  SCHEDULE
+                  i"on"
+                  i"schedule"
                   (Schedule
-                    EVERY
+                    i"every"
                     (Expression
                       (Literal
                         (NumLiteral
@@ -26,73 +26,73 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterEvent
-              EVENT
+              i"event"
               (EventRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterEventChanges
-                (AlterEventSchedule ON COMPLETION NOT PRESERVE))))))
+                (AlterEventSchedule i"on" i"completion" i"not" i"preserve"))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterEvent
-              EVENT
+              i"event"
               (EventRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterEventChanges
-                RENAME
-                TO
+                i"rename"
+                i"to"
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterEvent
-              EVENT
+              i"event"
               (EventRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterEventChanges
-                (GroupAlterEvent1 ENABLE))))))
+                (GroupAlterEvent1 i"enable"))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterEvent
-              EVENT
+              i"event"
               (EventRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterEventChanges
                 (GroupAlterEvent1
-                  DISABLE
-                  ON
-                  (Replica SLAVE)))))))
+                  i"disable"
+                  i"on"
+                  (Replica i"slave")))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterEvent
-              EVENT
+              i"event"
               (EventRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterEventChanges
-                COMMENT
+                i"comment"
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText))))))))
@@ -100,15 +100,15 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterEvent
-              EVENT
+              i"event"
               (EventRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterEventChanges
-                DO
+                i"do"
                 (CompoundStatement
                   (SimpleStatement
                     (SelectStatement
@@ -116,7 +116,7 @@
                         (QueryExpressionBody
                           (QueryPrimary
                             (QuerySpecification
-                              SELECT
+                              i"select"
                               (SelectItemList
                                 (SelectItem
                                   (Expression

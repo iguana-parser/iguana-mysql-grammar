@@ -3,12 +3,12 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"data")
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -16,34 +16,34 @@
             COLUMNS
             (FieldTerm+
               (FieldTerm
-                TERMINATED
-                BY
+                i"terminated"
+                i"by"
                 (TextString
                   (TextStringLiteral SingleQuotedText)))
-              (FieldTerm NOT ENCLOSED)
+              (FieldTerm i"not" i"enclosed")
               (FieldTerm
-                NULL
-                AS
-                (TextString
-                  (TextStringLiteral SingleQuotedText)))
-              (FieldTerm
-                EMPTY
-                VALUE
+                i"null"
+                i"as"
                 (TextString
                   (TextStringLiteral SingleQuotedText)))
               (FieldTerm
-                DATE
-                FORMAT
+                i"empty"
+                i"value"
                 (TextString
                   (TextStringLiteral SingleQuotedText)))
               (FieldTerm
-                TIME
-                FORMAT
+                i"date"
+                i"format"
                 (TextString
                   (TextStringLiteral SingleQuotedText)))
               (FieldTerm
-                DATETIME
-                FORMAT
+                i"time"
+                i"format"
+                (TextString
+                  (TextStringLiteral SingleQuotedText)))
+              (FieldTerm
+                i"datetime"
+                i"format"
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))
           LoadDataFileTail))
@@ -51,13 +51,13 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadFrom FROM)
-          (LoadSourceType URI)
+          i"load"
+          (DataOrXml i"data")
+          (LoadFrom i"from")
+          (LoadSourceType i"uri")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -66,29 +66,29 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"data")
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (CharsetClause
-            (Charset CHAR SET)
+            (Charset CHAR i"set")
             (CharsetName
               (TextOrIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-          COMPRESSION
+          i"compression"
           "="
           (TextStringLiteral SingleQuotedText)
           (FieldsClause
             COLUMNS
             (FieldTerm+
               (FieldTerm
-                TERMINATED
-                BY
+                i"terminated"
+                i"by"
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))
           LoadDataFileTail))

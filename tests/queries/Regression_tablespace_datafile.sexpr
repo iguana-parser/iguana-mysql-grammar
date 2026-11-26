@@ -3,15 +3,15 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTablespace
-            TABLESPACE
+            i"tablespace"
             (TablespaceName
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (TsDataFileName
-              ADD
+              i"add"
               (TsDataFile
-                DATAFILE
+                i"datafile"
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText))))))))

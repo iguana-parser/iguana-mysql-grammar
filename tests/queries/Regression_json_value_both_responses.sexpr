@@ -7,12 +7,12 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
-                          JSON_VALUE
+                          i"json_value"
                           "("
                           (SimpleExpression
                             (Expression
@@ -26,14 +26,14 @@
                               (TextStringLiteral SingleQuotedText)))
                           (OnEmptyOrError
                             (OnEmpty
-                              (JsonOnResponse NULL)
-                              ON
-                              EMPTY)
+                              (JsonOnResponse i"null")
+                              i"on"
+                              i"empty")
                             (OnError
                               (JsonOnResponse
-                                DEFAULT
+                                i"default"
                                 (TextStringLiteral SingleQuotedText))
-                              ON
-                              ERROR))
+                              i"on"
+                              i"error"))
                           ")"))))))))))
       ";")))

@@ -4,17 +4,17 @@
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken))))
-    BETWEEN
+    i"between"
     (BitExpression
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken))))
-    AND
+    i"and"
     (Predicate
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken)))))
-  AND
+  i"and"
   (Expression
     (ExpressionColumnRef
       (Identifier IdentifierContextGuard IdentifierWordToken))))

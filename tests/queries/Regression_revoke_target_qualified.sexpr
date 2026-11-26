@@ -4,16 +4,16 @@
       (SimpleStatement
         (AccountManagementStatement
           (RevokeStatement
-            REVOKE
+            i"revoke"
             (GroupRevokeStatement2
               (RoleOrPrivilegesList
-                (RoleOrPrivilege SELECT))
-              ON
+                (RoleOrPrivilege i"select"))
+              i"on"
               (GrantIdentifier
                 (QualifiedPair
                   (Identifier IdentifierContextGuard IdentifierWordToken)
                   (DotIdentifier DotWordIdentifier)))
-              FROM
+              i"from"
               (UserList
                 (User
                   (UserIdentifierOrText

@@ -1,3 +1,3 @@
-Parse error at line 1, column 7: Expected one of BINARY, PERSIST, REPLICA
+Parse error at line 1, column 7: Expected one of i"persist", i"binary", i"replica"
 RESET MASTER;
       ^^^^^^

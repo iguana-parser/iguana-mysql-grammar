@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -24,7 +24,7 @@
     (Query
       (SimpleStatement
         (InsertStatement
-          INSERT
+          i"insert"
           INTO
           (TableRef
             (QualifiedIdentifier
@@ -32,7 +32,7 @@
           (GroupInsertStatement1
             (InsertFromConstructor
               (InsertValues
-                VALUES
+                i"values"
                 (ValueList
                   "("
                   (Values
@@ -49,10 +49,10 @@
           (QueryExpressionBody
             (QueryPrimary
               (QuerySpecification
-                SELECT
+                i"select"
                 (SelectItemList "*")
                 (FromClause
-                  FROM
+                  i"from"
                   (TableReferenceList
                     (TableReference
                       (TableFactor

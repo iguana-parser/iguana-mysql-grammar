@@ -3,10 +3,10 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -15,32 +15,32 @@
                   (AlterCommandsModifierList
                     (AlterCommandsModifier
                       (AlterAlgorithmOption
-                        ALGORITHM
+                        i"algorithm"
                         "="
                         (AlterAlgorithmName AlgorithmNameWord)))
                     (("," AlterCommandsModifier)*
                       ","
                       (AlterCommandsModifier
                         (AlterLockOption
-                          LOCK
+                          i"lock"
                           "="
                           (AlterLockName LockNameWord)))))
                   ","
                   (AlterList
                     (AlterListItem
-                      ADD
-                      COLUMN
+                      i"add"
+                      i"column"
                       (GroupAlterListItem1
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (FieldDefinition
                           (DataType INT)
                           GroupFieldDefinition1)
-                        (Place FIRST)))
+                        (Place i"first")))
                     (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
                       ","
                       (AlterListItem
-                        MODIFY
-                        COLUMN
+                        i"modify"
+                        i"column"
                         (ColumnInternalRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))
                         (FieldDefinition
@@ -52,16 +52,16 @@
                               ")"))
                           GroupFieldDefinition1)
                         (Place
-                          AFTER
+                          i"after"
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -69,13 +69,13 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      ALTER
-                      COLUMN
+                      i"alter"
+                      i"column"
                       (ColumnInternalRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (GroupAlterListItem3
-                        SET
-                        DEFAULT
+                        i"set"
+                        i"default"
                         (ExprWithParentheses
                           "("
                           (Expression
@@ -87,19 +87,19 @@
                     (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
                       ","
                       (AlterListItem
-                        ALTER
-                        COLUMN
+                        i"alter"
+                        i"column"
                         (ColumnInternalRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))
-                        (GroupAlterListItem3 DROP DEFAULT))))))))))
+                        (GroupAlterListItem3 i"drop" i"default"))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -107,23 +107,23 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      ORDER
-                      BY
+                      i"order"
+                      i"by"
                       (AlterOrderList
                         (Identifier IdentifierContextGuard IdentifierWordToken)
-                        (Direction DESC)
+                        (Direction i"desc")
                         (("," Identifier Direction?)*
                           ","
                           (Identifier IdentifierContextGuard IdentifierWordToken)
-                          (Direction ASC)))))))))))
+                          (Direction i"asc")))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -131,10 +131,10 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      DROP
+                      i"drop"
                       (GroupAlterListItem2
-                        COLUMN
+                        i"column"
                         (ColumnInternalRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))
-                        (Restrict RESTRICT))))))))))
+                        (Restrict i"restrict"))))))))))
       ";")))

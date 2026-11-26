@@ -4,8 +4,8 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
-            FOR
+            i"explain"
+            i"for"
             DATABASE
             (TextOrIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken))
@@ -15,14 +15,14 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))
                         (FromClause
-                          FROM
+                          i"from"
                           (TableReferenceList
                             (TableReference
                               (TableFactor
@@ -35,19 +35,19 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainOptions
               (ExplainFormatOptions
-                FORMAT
+                i"format"
                 "="
                 (JsonExplainFormat JsonFormatWord)))
-            FOR
+            i"for"
             DATABASE
             (TextOrIdentifier
               (Identifier BacktickIdentifier))
             (ExplainableStatement
               (InsertStatement
-                INSERT
+                i"insert"
                 INTO
                 (TableRef
                   (QualifiedIdentifier
@@ -55,7 +55,7 @@
                 (GroupInsertStatement1
                   (InsertFromConstructor
                     (InsertValues
-                      VALUES
+                      i"values"
                       (ValueList
                         "("
                         (Values
@@ -69,14 +69,14 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
-            FOR
+            i"explain"
+            i"for"
             DATABASE
             (TextOrIdentifier
               (TextStringLiteral SingleQuotedText))
             (ExplainableStatement
               (UpdateStatement
-                UPDATE
+                i"update"
                 (TableReferenceList
                   (TableReference
                     (TableFactor
@@ -84,7 +84,7 @@
                         (TableRef
                           (QualifiedIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                SET
+                i"set"
                 (UpdateList
                   (UpdateElement
                     (ColumnRef
@@ -100,16 +100,16 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
-            FOR
+            i"explain"
+            i"for"
             DATABASE
             (TextOrIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (ExplainableStatement
               (DeleteStatement
-                DELETE
+                i"delete"
                 (GroupDeleteStatement2
-                  FROM
+                  i"from"
                   (GroupDeleteStatement1
                     (TableRef
                       (QualifiedIdentifier
@@ -119,14 +119,14 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
-            FOR
+            i"explain"
+            i"for"
             DATABASE
             (TextOrIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (ExplainableStatement
               (ReplaceStatement
-                REPLACE
+                i"replace"
                 INTO
                 (TableRef
                   (QualifiedIdentifier
@@ -134,7 +134,7 @@
                 (GroupReplaceStatement1
                   (InsertFromConstructor
                     (InsertValues
-                      VALUES
+                      i"values"
                       (ValueList
                         "("
                         (Values

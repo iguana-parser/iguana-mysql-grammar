@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (ShowCreateProcedureStatement
-          SHOW
-          CREATE
-          PROCEDURE
+          i"show"
+          i"create"
+          i"procedure"
           (ProcedureRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))

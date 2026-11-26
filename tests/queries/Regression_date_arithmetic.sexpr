@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -15,7 +15,7 @@
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         "+"
-                        INTERVAL
+                        i"interval"
                         (Expression
                           (Literal
                             (NumLiteral
@@ -26,7 +26,7 @@
                       ","
                       (SelectItem
                         (Expression
-                          INTERVAL
+                          i"interval"
                           (Expression
                             (Literal
                               (NumLiteral
@@ -38,7 +38,7 @@
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

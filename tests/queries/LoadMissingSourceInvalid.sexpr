@@ -1,3 +1,3 @@
-Parse error at line 1, column 16: Expected one of INFILE, URL, S3, URI
+Parse error at line 1, column 16: Expected one of i"infile", i"url", i"uri", i"s3"
 LOAD DATA FROM 'f' INTO TABLE t;
                ^^^

@@ -4,24 +4,24 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (UserFunction
                 (GroupUserFunction1
-                  USER
+                  i"user"
                   (Parentheses "(" ")")))
               (GroupAlterUserStatement1
                 (UserRegistration
                   (Factor
                     (NumLiteral
                       (Int64Literal IntegerLiteral))
-                    FACTOR)
-                  FINISH
-                  REGISTRATION
-                  SET
-                  CHALLENGE_RESPONSE
-                  AS
+                    i"factor")
+                  i"finish"
+                  i"registration"
+                  i"set"
+                  i"challenge_response"
+                  i"as"
                   (TextStringHash
                     (TextStringLiteral SingleQuotedText))))))))
       ";")))

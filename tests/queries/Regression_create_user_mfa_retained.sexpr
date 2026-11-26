@@ -4,8 +4,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (CreateUserStatement
-            CREATE
-            USER
+            i"create"
+            i"user"
             (CreateUserList
               (CreateUser
                 (User
@@ -15,15 +15,15 @@
                 (GroupCreateUser1
                   (Identification
                     (IdentifiedByPassword
-                      IDENTIFIED
-                      BY
+                      i"identified"
+                      i"by"
                       (TextStringLiteral SingleQuotedText)))
                   (CreateUserWithMfa
-                    AND
+                    i"and"
                     (Identification
                       (IdentifiedWithPlugin
-                        IDENTIFIED
-                        WITH
+                        i"identified"
+                        i"with"
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken))))))))
             CreateUserTail)))

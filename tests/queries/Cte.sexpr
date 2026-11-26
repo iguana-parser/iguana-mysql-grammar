@@ -5,10 +5,10 @@
         (SelectStatement
           (QueryExpression
             (WithClause
-              WITH
+              i"with"
               (CommonTableExpression
                 (Identifier IdentifierContextGuard IdentifierWordToken)
-                AS
+                i"as"
                 (Subquery
                   "("
                   (QueryExpressionWithOptLockingClauses
@@ -16,7 +16,7 @@
                       (QueryExpressionBody
                         (QueryPrimary
                           (QuerySpecification
-                            SELECT
+                            i"select"
                             (SelectItemList
                               (SelectItem
                                 (Expression
@@ -24,14 +24,14 @@
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral))))
                                 (SelectAlias
-                                  AS
+                                  i"as"
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                   ")"))
               (("," CommonTableExpression)*
                 ","
                 (CommonTableExpression
                   (Identifier IdentifierContextGuard IdentifierWordToken)
-                  AS
+                  i"as"
                   (Subquery
                     "("
                     (QueryExpressionWithOptLockingClauses
@@ -39,7 +39,7 @@
                         (QueryExpressionBody
                           (QueryPrimary
                             (QuerySpecification
-                              SELECT
+                              i"select"
                               (SelectItemList
                                 (SelectItem
                                   (Expression
@@ -52,10 +52,10 @@
                                         (NumLiteral
                                           (Int64Literal IntegerLiteral)))))
                                   (SelectAlias
-                                    AS
+                                    i"as"
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
                               (FromClause
-                                FROM
+                                i"from"
                                 (TableReferenceList
                                   (TableReference
                                     (TableFactor
@@ -67,10 +67,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -84,8 +84,8 @@
         (SelectStatement
           (QueryExpression
             (WithClause
-              WITH
-              RECURSIVE
+              i"with"
+              i"recursive"
               (CommonTableExpression
                 (Identifier IdentifierContextGuard IdentifierWordToken)
                 (ColumnInternalRefList
@@ -93,7 +93,7 @@
                   (ColumnInternalRef
                     (Identifier IdentifierContextGuard IdentifierWordToken))
                   ")")
-                AS
+                i"as"
                 (Subquery
                   "("
                   (QueryExpressionWithOptLockingClauses
@@ -102,19 +102,19 @@
                         (QueryExpressionBody
                           (QueryPrimary
                             (QuerySpecification
-                              SELECT
+                              i"select"
                               (SelectItemList
                                 (SelectItem
                                   (Expression
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral)))))))))
-                        UNION
-                        (UnionOption ALL)
+                        i"union"
+                        (UnionOption i"all")
                         (QueryExpressionBody
                           (QueryPrimary
                             (QuerySpecification
-                              SELECT
+                              i"select"
                               (SelectItemList
                                 (SelectItem
                                   (Expression
@@ -127,7 +127,7 @@
                                         (NumLiteral
                                           (Int64Literal IntegerLiteral)))))))
                               (FromClause
-                                FROM
+                                i"from"
                                 (TableReferenceList
                                   (TableReference
                                     (TableFactor
@@ -136,7 +136,7 @@
                                           (QualifiedIdentifier
                                             (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                               (WhereClause
-                                WHERE
+                                i"where"
                                 (Expression
                                   (BooleanPrimary
                                     (Expression
@@ -152,10 +152,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -168,10 +168,10 @@
       (SimpleStatement
         (UpdateStatement
           (WithClause
-            WITH
+            i"with"
             (CommonTableExpression
               (Identifier IdentifierContextGuard IdentifierWordToken)
-              AS
+              i"as"
               (Subquery
                 "("
                 (QueryExpressionWithOptLockingClauses
@@ -179,7 +179,7 @@
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList
                             (SelectItem
                               (Expression
@@ -187,10 +187,10 @@
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))
                               (SelectAlias
-                                AS
+                                i"as"
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                 ")")))
-          UPDATE
+          i"update"
           (TableReferenceList
             (TableReference
               (TableReference
@@ -199,7 +199,7 @@
                     (TableRef
                       (QualifiedIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-              (InnerJoinType JOIN)
+              (InnerJoinType i"join")
               (TableReference
                 (TableFactor
                   (SingleTable
@@ -207,7 +207,7 @@
                       (QualifiedIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
               (JoinSpecification
-                ON
+                i"on"
                 (Expression
                   (BooleanPrimary
                     (Expression
@@ -222,7 +222,7 @@
                         (QualifiedPair
                           (Identifier IdentifierContextGuard IdentifierWordToken)
                           (DotIdentifier DotWordIdentifier)))))))))
-          SET
+          i"set"
           (UpdateList
             (UpdateElement
               (ColumnRef
@@ -240,10 +240,10 @@
       (SimpleStatement
         (DeleteStatement
           (WithClause
-            WITH
+            i"with"
             (CommonTableExpression
               (Identifier IdentifierContextGuard IdentifierWordToken)
-              AS
+              i"as"
               (Subquery
                 "("
                 (QueryExpressionWithOptLockingClauses
@@ -251,7 +251,7 @@
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList
                             (SelectItem
                               (Expression
@@ -259,24 +259,24 @@
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))
                               (SelectAlias
-                                AS
+                                i"as"
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                 ")")))
-          DELETE
+          i"delete"
           (GroupDeleteStatement2
-            FROM
+            i"from"
             (GroupDeleteStatement1
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (WhereClause
-                WHERE
+                i"where"
                 (Expression
                   (BitExpression
                     (Expression
                       (ExpressionColumnRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  IN
+                  i"in"
                   (Subquery
                     "("
                     (QueryExpressionWithOptLockingClauses
@@ -284,14 +284,14 @@
                         (QueryExpressionBody
                           (QueryPrimary
                             (QuerySpecification
-                              SELECT
+                              i"select"
                               (SelectItemList
                                 (SelectItem
                                   (Expression
                                     (ExpressionColumnRef
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))))
                               (FromClause
-                                FROM
+                                i"from"
                                 (TableReferenceList
                                   (TableReference
                                     (TableFactor

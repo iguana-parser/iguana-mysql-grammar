@@ -3,37 +3,37 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    ADD
-                    PARTITION
+                    i"add"
+                    i"partition"
                     (GroupAlterPartition1
-                      PARTITIONS
+                      i"partitions"
                       (RealUlongNumber IntegerLiteral)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    REBUILD
-                    PARTITION
+                    i"rebuild"
+                    i"partition"
                     (AllOrPartitionNameList
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -44,35 +44,35 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    OPTIMIZE
-                    PARTITION
-                    (AllOrPartitionNameList ALL))))))))
+                    i"optimize"
+                    i"partition"
+                    (AllOrPartitionNameList i"all"))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    ANALYZE
-                    PARTITION
+                    i"analyze"
+                    i"partition"
                     (AllOrPartitionNameList
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
@@ -80,75 +80,75 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    CHECK
-                    PARTITION
-                    (AllOrPartitionNameList ALL)
+                    i"check"
+                    i"partition"
+                    (AllOrPartitionNameList i"all")
                     (CheckOption*
-                      (CheckOption QUICK)))))))))
+                      (CheckOption i"quick")))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    REPAIR
-                    PARTITION
+                    i"repair"
+                    i"partition"
                     (AllOrPartitionNameList
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                     (RepairType*
-                      (RepairType QUICK)))))))))
+                      (RepairType i"quick")))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    COALESCE
-                    PARTITION
+                    i"coalesce"
+                    i"partition"
                     (RealUlongNumber IntegerLiteral))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    TRUNCATE
-                    PARTITION
+                    i"truncate"
+                    i"partition"
                     (AllOrPartitionNameList
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
@@ -156,90 +156,90 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    EXCHANGE
-                    PARTITION
+                    i"exchange"
+                    i"partition"
                     (Identifier IdentifierContextGuard IdentifierWordToken)
-                    WITH
-                    TABLE
+                    i"with"
+                    i"table"
                     (TableRef
                       (QualifiedIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    (WithValidation WITHOUT VALIDATION))))))))
+                    (WithValidation i"without" i"validation"))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    DISCARD
-                    PARTITION
+                    i"discard"
+                    i"partition"
                     (AllOrPartitionNameList
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    TABLESPACE)))))))
+                    i"tablespace")))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    IMPORT
-                    PARTITION
+                    i"import"
+                    i"partition"
                     (AllOrPartitionNameList
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    TABLESPACE)))))))
+                    i"tablespace")))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
-                (RemovePartitioning REMOVE PARTITIONING))))))
+                (RemovePartitioning i"remove" i"partitioning"))))))
       ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          CACHE
-          KW_INDEX
+          i"cache"
+          i"index"
           (KeyCacheListOrParts
             (AssignToKeycachePartition
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              PARTITION
+              i"partition"
               "("
               (AllOrPartitionNameList
                 (IdentifierList
@@ -249,37 +249,37 @@
                 (KeyOrIndex KEY)
                 "("
                 (KeyUsageList
-                  (KeyUsageElement PRIMARY)
+                  (KeyUsageElement i"primary")
                   (("," KeyUsageElement)*
                     ","
                     (KeyUsageElement
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
                 ")")))
-          IN
+          i"in"
           (Identifier IdentifierContextGuard IdentifierWordToken)))
       ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          LOAD
-          KW_INDEX
+          i"load"
+          i"index"
           INTO
-          CACHE
+          i"cache"
           (PreloadTail
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (AdminPartition
-              PARTITION
+              i"partition"
               "("
-              (AllOrPartitionNameList ALL)
+              (AllOrPartitionNameList i"all")
               ")")
             (CacheKeyList
               (KeyOrIndex KEY)
               "("
               (KeyUsageList
-                (KeyUsageElement PRIMARY))
+                (KeyUsageElement i"primary"))
               ")")
-            IGNORE
-            LEAVES)))
+            i"ignore"
+            i"leaves")))
       ";")))

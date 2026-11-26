@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (UpdateStatement
-          UPDATE
+          i"update"
           (TableReferenceList
             (TableReference
               (TableFactor
@@ -11,7 +11,7 @@
                   (TableRef
                     (QualifiedIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-          SET
+          i"set"
           (UpdateList
             (UpdateElement
               (ColumnRef
@@ -28,7 +28,7 @@
                     (NumLiteral
                       (Int64Literal IntegerLiteral)))))))
           (WhereClause
-            WHERE
+            i"where"
             (Expression
               (BooleanPrimary
                 (Expression

@@ -4,43 +4,43 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (LockStatement
-            LOCK
-            TABLES
+            i"lock"
+            i"tables"
             (LockItem
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (LockOption READ))
+              (LockOption i"read"))
             (("," LockItem)*
               ","
               (LockItem
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (LockOption WRITE))))))
+                (LockOption i"write"))))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
-          (LockStatement UNLOCK TABLES)))
+          (LockStatement i"unlock" i"tables")))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
-          (LockStatement LOCK INSTANCE FOR BACKUP)))
+          (LockStatement i"lock" i"instance" i"for" i"backup")))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
-          (LockStatement UNLOCK INSTANCE)))
+          (LockStatement i"unlock" i"instance")))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (XaStatement
-            XA
+            i"xa"
             (GroupXaStatement1
-              START
+              i"start"
               (Xid
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))))
@@ -49,9 +49,9 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (XaStatement
-            XA
+            i"xa"
             (GroupXaStatement1
-              END
+              i"end"
               (Xid
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))))
@@ -60,9 +60,9 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (XaStatement
-            XA
+            i"xa"
             (GroupXaStatement1
-              PREPARE
+              i"prepare"
               (Xid
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))))
@@ -71,9 +71,9 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (XaStatement
-            XA
+            i"xa"
             (GroupXaStatement1
-              COMMIT
+              i"commit"
               (Xid
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))))
@@ -82,6 +82,6 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (XaStatement
-            XA
-            (GroupXaStatement1 RECOVER))))
+            i"xa"
+            (GroupXaStatement1 i"recover"))))
       ";")))

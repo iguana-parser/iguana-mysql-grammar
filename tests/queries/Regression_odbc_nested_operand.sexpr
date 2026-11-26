@@ -7,19 +7,19 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         "{"
-                        OJ
+                        i"oj"
                         (EscapedTableReference
                           (TableReference
                             (TableReference
                               "{"
-                              OJ
+                              i"oj"
                               (EscapedTableReference
                                 (TableReference
                                   (TableFactor
@@ -28,7 +28,7 @@
                                         (QualifiedIdentifier
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                               "}")
-                            (InnerJoinType JOIN)
+                            (InnerJoinType i"join")
                             (TableReference
                               (TableFactor
                                 (SingleTable

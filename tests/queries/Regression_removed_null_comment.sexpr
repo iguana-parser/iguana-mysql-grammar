@@ -7,10 +7,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (Literal
-                          (NullLiteral NULL)))))))))))
+                          (NullLiteral i"null")))))))))))
       ";")))

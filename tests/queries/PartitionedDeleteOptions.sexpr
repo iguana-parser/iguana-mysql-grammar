@@ -3,25 +3,25 @@
     (Query
       (SimpleStatement
         (DeleteStatement
-          DELETE
+          i"delete"
           (DeleteStatementOption*
-            (DeleteStatementOption LOW_PRIORITY)
-            (DeleteStatementOption QUICK)
-            (DeleteStatementOption IGNORE))
+            (DeleteStatementOption i"low_priority")
+            (DeleteStatementOption i"quick")
+            (DeleteStatementOption i"ignore"))
           (GroupDeleteStatement2
-            FROM
+            i"from"
             (GroupDeleteStatement1
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (PartitionDelete
-                PARTITION
+                i"partition"
                 "("
                 (IdentifierList
                   (Identifier IdentifierContextGuard IdentifierWordToken))
                 ")")
               (WhereClause
-                WHERE
+                i"where"
                 (Expression
                   (BooleanPrimary
                     (Expression
@@ -34,14 +34,14 @@
                         (NumLiteral
                           (Int64Literal IntegerLiteral)))))))
               (OrderClause
-                ORDER
-                BY
+                i"order"
+                i"by"
                 (OrderList
                   (OrderExpression
                     (Expression
                       (ExpressionColumnRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
               (SimpleLimitClause
-                LIMIT
+                i"limit"
                 (LimitOption IntegerLiteral))))))
       ";")))

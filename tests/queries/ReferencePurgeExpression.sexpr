@@ -3,12 +3,12 @@
     (Query
       (SimpleStatement
         (ReplicationStatement
-          PURGE
+          i"purge"
           (PurgeOptions
-            BINARY
-            LOGS
+            i"binary"
+            i"logs"
             (GroupPurgeOptions1
-              BEFORE
+              i"before"
               (Expression
                 (RuntimeFunctionCall
                   (GroupRuntimeFunctionCall3
@@ -20,7 +20,7 @@
                           (TimeFunctionParameters "(" ")"))))
                     ","
                     (GroupRuntimeFunctionCall1
-                      INTERVAL
+                      i"interval"
                       (Expression
                         "-"
                         (Expression

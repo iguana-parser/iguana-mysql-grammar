@@ -7,18 +7,18 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectOption*
                     (SelectOption
                       (QuerySpecOption DISTINCT))
-                    (SelectOption SQL_NO_CACHE))
+                    (SelectOption i"sql_no_cache"))
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

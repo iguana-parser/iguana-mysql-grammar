@@ -7,14 +7,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (Expression
                           (Literal
                             (TemporalLiteral
-                              TIME
+                              i"time"
                               (TextStringLiteral DoubleQuotedText))))
                         "+"
                         (Expression

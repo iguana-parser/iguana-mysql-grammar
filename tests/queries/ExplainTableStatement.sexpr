@@ -4,20 +4,20 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            DESC
+            i"desc"
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
                   (QueryExpressionBody
                     (QueryPrimary
                       (ExplicitTable
-                        TABLE
+                        i"table"
                         (TableRef
                           (QualifiedIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                   (OrderClause
-                    ORDER
-                    BY
+                    i"order"
+                    i"by"
                     (OrderList
                       (OrderExpression
                         (Expression
@@ -25,5 +25,5 @@
                             (QualifiedPair
                               (Identifier IdentifierContextGuard IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier))))
-                        (Direction ASC))))))))))
+                        (Direction i"asc"))))))))))
       ";")))

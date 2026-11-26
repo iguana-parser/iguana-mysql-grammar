@@ -4,39 +4,39 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainableStatement
-              FOR
-              CONNECTION
+              i"for"
+              i"connection"
               (RealUlongNumber IntegerLiteral)))))
       ";")
     (Query
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainOptions
               (ExplainFormatOptions
-                FORMAT
+                i"format"
                 "="
                 (JsonExplainFormat JsonFormatWord)))
             (ExplainableStatement
-              FOR
-              CONNECTION
+              i"for"
+              i"connection"
               (RealUlongNumber IntegerLiteral)))))
       ";")
     (Query
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            DESC
+            i"desc"
             (ExplainOptions
               (ExplainFormatOptions
-                FORMAT
+                i"format"
                 "="
                 (OtherExplainFormat QuotedOtherFormat)))
             (ExplainableStatement
-              FOR
-              CONNECTION
+              i"for"
+              i"connection"
               (RealUlongNumber IntegerLiteral)))))
       ";")))

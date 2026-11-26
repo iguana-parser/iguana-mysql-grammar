@@ -1,3 +1,3 @@
-Parse error at line 1, column 11: Expected one of KeywordQualifiedPair, BacktickIdentifier, PersistQualifiedPair, DEFAULT, STATUS, TRANSACTION, VARIABLES, IdentifierWordToken, EOF
+Parse error at line 1, column 11: Expected one of i"default", i"transaction", i"status", i"variables", KeywordQualifiedPair, BacktickIdentifier, PersistQualifiedPair, IdentifierWordToken, EOF
 SET global.v2=2;
           ^^^

@@ -3,12 +3,12 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"data")
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -33,12 +33,12 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"data")
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -64,12 +64,12 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml XML)
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"xml")
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))

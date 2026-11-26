@@ -3,10 +3,10 @@
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          FLUSH
+          i"flush"
           (GroupOtherAdministrativeStatement1
             (FlushTables
-              TABLES
+              i"tables"
               (GroupFlushTables1
                 (FlushTableList
                   (QualifiedIdentifier
@@ -24,30 +24,30 @@
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          FLUSH
+          i"flush"
           (GroupOtherAdministrativeStatement1
             (FlushTables
-              TABLES
+              i"tables"
               (GroupFlushTables1
                 (FlushTableList
                   (QualifiedIdentifier
                     (QualifiedPair
                       (Identifier IdentifierContextGuard IdentifierWordToken)
                       (DotIdentifier DotWordIdentifier))))
-                (FlushTablesOptions WITH READ LOCK))))))
+                (FlushTablesOptions i"with" i"read" i"lock"))))))
       ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          FLUSH
+          i"flush"
           (GroupOtherAdministrativeStatement1
             (FlushTables
-              TABLE
+              i"table"
               (GroupFlushTables1
                 (FlushTableList
                   (QualifiedIdentifier
                     (QualifiedPair
                       (Identifier IdentifierContextGuard IdentifierWordToken)
                       (DotIdentifier DotWordIdentifier))))
-                (FlushTablesOptions FOR EXPORT))))))
+                (FlushTablesOptions i"for" i"export"))))))
       ";")))

@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -22,7 +22,7 @@
                             (GroupSumExpr2 "*")
                             ")")))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -31,15 +31,15 @@
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (GroupByClause
-                    GROUP
-                    BY
+                    i"group"
+                    i"by"
                     (GroupList
                       (GroupingExpression
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                   (HavingClause
-                    HAVING
+                    i"having"
                     (Expression
                       (BooleanPrimary
                         (Expression
@@ -54,15 +54,15 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))))))))
             (OrderClause
-              ORDER
-              BY
+              i"order"
+              i"by"
               (OrderList
                 (OrderExpression
                   (Expression
                     (ExpressionColumnRef
                       (Identifier IdentifierContextGuard IdentifierWordToken))))))
             (LimitClause
-              LIMIT
+              i"limit"
               (LimitOptions
                 (LimitOption IntegerLiteral))))))
       ";")))

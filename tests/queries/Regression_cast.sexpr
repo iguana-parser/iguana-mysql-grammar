@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -15,25 +15,25 @@
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        AS
+                        i"as"
                         (CastType CHAR)
                         ")"))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
-                          CONVERT
+                          i"convert"
                           "("
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          USING
+                          i"using"
                           (CharsetName
                             (TextOrIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
                           ")"))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

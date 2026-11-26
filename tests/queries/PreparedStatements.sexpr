@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (PreparedStatement
-          PREPARE
+          i"prepare"
           (Identifier IdentifierContextGuard IdentifierWordToken)
-          FROM
+          i"from"
           (TextLiteral
             (TextLiteralHead
               (TextStringLiteral SingleQuotedText)))))
@@ -14,16 +14,16 @@
       (SimpleStatement
         (PreparedStatement
           (ExecuteStatement
-            EXECUTE
+            i"execute"
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            USING
+            i"using"
             (ExecuteVarList
               (UserVariable AtTextSuffix)))))
       ";")
     (Query
       (SimpleStatement
         (PreparedStatement
-          DEALLOCATE
-          PREPARE
+          i"deallocate"
+          i"prepare"
           (Identifier IdentifierContextGuard IdentifierWordToken)))
       ";")))

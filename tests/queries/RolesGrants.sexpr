@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateRole
-            ROLE
+            i"role"
             (RoleList
               (Role
                 (RoleIdentifierOrText
@@ -15,12 +15,12 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (GroupGrantStatement1
                 (RoleOrPrivilegesList
                   (RoleOrPrivilege
-                    SELECT
+                    i"select"
                     (ColumnInternalRefList
                       "("
                       (ColumnInternalRef
@@ -28,13 +28,13 @@
                       ")"))
                   (("," RoleOrPrivilege)*
                     ","
-                    (RoleOrPrivilege UPDATE))))
-              ON
+                    (RoleOrPrivilege i"update"))))
+              i"on"
               (GrantIdentifier
                 (QualifiedPair
                   (Identifier IdentifierContextGuard IdentifierWordToken)
                   (DotIdentifier DotWordIdentifier)))
-              TO
+              i"to"
               (GrantTargetList
                 (UserList
                   (User
@@ -49,14 +49,14 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (GroupGrantStatement1
                 (RoleOrPrivilegesList
-                  (RoleOrPrivilege SELECT)))
-              ON
+                  (RoleOrPrivilege i"select")))
+              i"on"
               (GrantIdentifier "*" "." "*")
-              TO
+              i"to"
               (GrantTargetList
                 (UserList
                   (User
@@ -64,14 +64,14 @@
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))))))
               (GrantAs
-                AS
+                i"as"
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText))))
                 (WithRoles
-                  WITH
-                  ROLE
+                  i"with"
+                  i"role"
                   (GroupWithRoles1
                     (RoleList
                       (Role
@@ -82,16 +82,16 @@
       (SimpleStatement
         (AccountManagementStatement
           (RevokeStatement
-            REVOKE
+            i"revoke"
             (GroupRevokeStatement2
               (RoleOrPrivilegesList
-                (RoleOrPrivilege SELECT))
-              ON
+                (RoleOrPrivilege i"select"))
+              i"on"
               (GrantIdentifier
                 (QualifiedPair
                   (Identifier IdentifierContextGuard IdentifierWordToken)
                   (DotIdentifier DotWordIdentifier)))
-              FROM
+              i"from"
               (UserList
                 (User
                   (UserIdentifierOrText
@@ -102,14 +102,14 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (RoleOrPrivilegesList
                 (RoleOrPrivilege
                   (GroupRoleOrPrivilege2
                     (RoleIdentifierOrText
                       (TextStringLiteral SingleQuotedText)))))
-              TO
+              i"to"
               (UserList
                 (User
                   (UserIdentifierOrText
@@ -120,10 +120,10 @@
       (SimpleStatement
         (AccountManagementStatement
           (SetRoleStatement
-            SET
-            ROLE
-            ALL
-            EXCEPT
+            i"set"
+            i"role"
+            i"all"
+            i"except"
             (RoleList
               (Role
                 (RoleIdentifierOrText
@@ -133,14 +133,14 @@
       (SimpleStatement
         (AccountManagementStatement
           (SetRoleStatement
-            SET
-            DEFAULT
-            ROLE
+            i"set"
+            i"default"
+            i"role"
             (RoleList
               (Role
                 (RoleIdentifierOrText
                   (TextStringLiteral SingleQuotedText))))
-            TO
+            i"to"
             (RoleList
               (Role
                 (RoleIdentifierOrText
@@ -149,9 +149,9 @@
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropRole
-            ROLE
+            i"role"
             (RoleList
               (Role
                 (RoleIdentifierOrText

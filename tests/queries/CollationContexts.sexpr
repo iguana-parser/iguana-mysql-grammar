@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -27,8 +27,8 @@
                         (ColumnAttribute*
                           (ColumnAttribute
                             (Collate
-                              COLLATE
-                              (CollationName BINARY)))))))))
+                              i"collate"
+                              (CollationName i"binary")))))))))
               ")"))))
       ";")
     (Query
@@ -38,7 +38,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -47,7 +47,7 @@
                             (TextLiteral
                               (TextLiteralHead
                                 (TextStringLiteral SingleQuotedText)))))
-                        COLLATE
+                        i"collate"
                         (TextOrIdentifier
                           (TextStringLiteral SingleQuotedText)))))))))))
       ";")))

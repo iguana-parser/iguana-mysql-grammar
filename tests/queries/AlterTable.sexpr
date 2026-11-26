@@ -3,10 +3,10 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -14,8 +14,8 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      ADD
-                      COLUMN
+                      i"add"
+                      i"column"
                       (GroupAlterListItem1
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (FieldDefinition
@@ -24,8 +24,8 @@
                     (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
                       ","
                       (AlterListItem
-                        MODIFY
-                        COLUMN
+                        i"modify"
+                        i"column"
                         (ColumnInternalRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))
                         (FieldDefinition
@@ -38,19 +38,19 @@
                           GroupFieldDefinition1))
                       ","
                       (AlterListItem
-                        DROP
+                        i"drop"
                         (GroupAlterListItem2
-                          COLUMN
+                          i"column"
                           (ColumnInternalRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -58,20 +58,20 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      RENAME
-                      COLUMN
+                      i"rename"
+                      i"column"
                       (ColumnInternalRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))
-                      TO
+                      i"to"
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -79,9 +79,9 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      ADD
+                      i"add"
                       (TableConstraintDef
-                        KW_INDEX
+                        i"index"
                         (IndexNameAndType
                           (IndexName
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -95,23 +95,23 @@
                       ","
                       (AlterCommandsModifier
                         (AlterAlgorithmOption
-                          ALGORITHM
+                          i"algorithm"
                           "="
                           (AlterAlgorithmName AlgorithmNameWord)))
                       ","
                       (AlterCommandsModifier
                         (AlterLockOption
-                          LOCK
+                          i"lock"
                           "="
                           (AlterLockName LockNameWord)))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -119,8 +119,8 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      RENAME
-                      TO
+                      i"rename"
+                      i"to"
                       (TableName
                         (QualifiedIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))

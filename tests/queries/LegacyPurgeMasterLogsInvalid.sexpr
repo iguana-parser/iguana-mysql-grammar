@@ -1,3 +1,3 @@
-Parse error at line 1, column 7: Expected BINARY
+Parse error at line 1, column 7: Expected i"binary"
 PURGE MASTER LOGS TO 'bin.000001';
       ^^^^^^

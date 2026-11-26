@@ -1,3 +1,3 @@
-Parse error at line 1, column 46: Expected one of "=", "(", "*", "-", "<=>", ">=", ">", "<=", "<", "+", "^", "/", "%", "<<", ">>", "&", "|", "&&", "||", NOT_EQUAL, AND, BETWEEN, COLLATE, CROSS, KW_DIV, INNER, IN, IS, JOIN, LEFT, LIKE, KW_MOD, NATURAL, NOT, ON, OR, REGEXP, RIGHT, SOUNDS, STRAIGHT_JOIN, USING, XOR, MEMBER, EOF
+Parse error at line 1, column 46: Expected one of "=", i"on", i"not", "(", i"using", i"or", i"in", i"straight_join", i"between", i"and", "*", i"natural", i"inner", i"join", i"left", i"right", i"cross", "-", "<=>", ">=", ">", "<=", "<", i"mod", i"collate", i"like", "+", "^", "/", "%", i"div", "<<", ">>", "&", "|", i"member", i"sounds", i"is", "&&", i"xor", "||", NOT_EQUAL, REGEXP, EOF
 SELECT * FROM a LEFT JOIN b JOIN c ON b.x=c.x;
                                              ^

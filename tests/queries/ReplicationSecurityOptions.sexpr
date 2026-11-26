@@ -4,76 +4,76 @@
       (SimpleStatement
         (ReplicationStatement
           (ChangeSource
-            CHANGE
-            REPLICATION
-            SOURCE
-            TO
+            i"change"
+            i"replication"
+            i"source"
+            i"to"
             (SourceDefinitions
               (SourceDefinition
-                SOURCE_BIND
+                i"source_bind"
                 "="
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
               (("," SourceDefinition)*
                 ","
                 (SourceDefinition
-                  SOURCE_RETRY_COUNT
+                  i"source_retry_count"
                   "="
                   (UlongNumber IntegerLiteral))
                 ","
                 (SourceDefinition
-                  SOURCE_DELAY
+                  i"source_delay"
                   "="
                   (UlongNumber IntegerLiteral))
                 ","
                 (SourceDefinition
-                  SOURCE_HEARTBEAT_PERIOD
+                  i"source_heartbeat_period"
                   "="
                   (UlongNumber DecimalLiteral))
                 ","
                 (SourceDefinition
-                  SOURCE_SSL_CAPATH
+                  i"source_ssl_capath"
                   "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 ","
                 (SourceDefinition
-                  SOURCE_SSL_CIPHER
+                  i"source_ssl_cipher"
                   "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 ","
                 (SourceDefinition
-                  SOURCE_SSL_VERIFY_SERVER_CERT
+                  i"source_ssl_verify_server_cert"
                   "="
                   (UlongNumber IntegerLiteral))
                 ","
                 (SourceDefinition
-                  SOURCE_SSL_CRL
+                  i"source_ssl_crl"
                   "="
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText))))
                 ","
                 (SourceDefinition
-                  SOURCE_SSL_CRLPATH
+                  i"source_ssl_crlpath"
                   "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 ","
                 (SourceDefinition
-                  SOURCE_PUBLIC_KEY_PATH
+                  i"source_public_key_path"
                   "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
                 ","
                 (SourceDefinition
-                  SOURCE_TLS_CIPHERSUITES
+                  i"source_tls_ciphersuites"
                   "="
-                  (SourceTlsCiphersuitesDef NULL))
+                  (SourceTlsCiphersuitesDef i"null"))
                 ","
                 (SourceDefinition
-                  SOURCE_ZSTD_COMPRESSION_LEVEL
+                  i"source_zstd_compression_level"
                   "="
                   (UlongNumber IntegerLiteral)))))))
       ";")
@@ -81,13 +81,13 @@
       (SimpleStatement
         (ReplicationStatement
           (ChangeSource
-            CHANGE
-            REPLICATION
-            SOURCE
-            TO
+            i"change"
+            i"replication"
+            i"source"
+            i"to"
             (SourceDefinitions
               (SourceDefinition
-                PRIVILEGE_CHECKS_USER
+                i"privilege_checks_user"
                 "="
                 (PrivilegeCheckDef
                   (UserIdentifierOrText
@@ -99,22 +99,22 @@
               (("," SourceDefinition)*
                 ","
                 (SourceDefinition
-                  REQUIRE_ROW_FORMAT
+                  i"require_row_format"
                   "="
                   (UlongNumber IntegerLiteral))
                 ","
                 (SourceDefinition
-                  REQUIRE_TABLE_PRIMARY_KEY_CHECK
+                  i"require_table_primary_key_check"
                   "="
-                  (TablePrimaryKeyCheckDef ON))
+                  (TablePrimaryKeyCheckDef i"on"))
                 ","
                 (SourceDefinition
-                  ASSIGN_GTIDS_TO_ANONYMOUS_TRANSACTIONS
+                  i"assign_gtids_to_anonymous_transactions"
                   "="
-                  (AssignGtidsToAnonymousTransactionsDefinition LOCAL))
+                  (AssignGtidsToAnonymousTransactionsDefinition i"local"))
                 ","
                 (SourceDefinition
-                  IGNORE_SERVER_IDS
+                  i"ignore_server_ids"
                   "="
                   (ServerIdList
                     "("
@@ -128,25 +128,25 @@
       (SimpleStatement
         (ReplicationStatement
           (StartReplicaStatement
-            START
-            REPLICA
+            i"start"
+            i"replica"
             (UserOption
-              USER
+              i"user"
               "="
               (TextString
                 (TextStringLiteral SingleQuotedText)))
             (PasswordOption
-              PASSWORD
+              i"password"
               "="
               (TextString
                 (TextStringLiteral SingleQuotedText)))
             (DefaultAuthOption
-              DEFAULT_AUTH
+              i"default_auth"
               "="
               (TextString
                 (TextStringLiteral SingleQuotedText)))
             (PluginDirOption
-              PLUGIN_DIR
+              i"plugin_dir"
               "="
               (TextString
                 (TextStringLiteral SingleQuotedText))))))

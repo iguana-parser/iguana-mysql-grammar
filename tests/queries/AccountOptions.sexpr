@@ -4,8 +4,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (CreateUserStatement
-            CREATE
-            USER
+            i"create"
+            i"user"
             (CreateUserList
               (CreateUser
                 (User
@@ -15,39 +15,39 @@
                 (GroupCreateUser1
                   (Identification
                     (IdentifiedByPassword
-                      IDENTIFIED
-                      BY
+                      i"identified"
+                      i"by"
                       (TextStringLiteral SingleQuotedText))))))
             (CreateUserTail
               (RequireClause
-                REQUIRE
-                (GroupRequireClause1 SSL))
+                i"require"
+                (GroupRequireClause1 i"ssl"))
               (ConnectOptions
-                WITH
+                i"with"
                 (GroupConnectOptions1+
                   (GroupConnectOptions1
-                    MAX_QUERIES_PER_HOUR
+                    i"max_queries_per_hour"
                     (UlongNumber IntegerLiteral))))
               (AccountLockPasswordExpireOptions*
                 (AccountLockPasswordExpireOptions
-                  PASSWORD
+                  i"password"
                   (GroupAccountLockPasswordExpireOptions3
-                    EXPIRE
+                    i"expire"
                     (GroupAccountLockPasswordExpireOptions1
-                      INTERVAL
+                      i"interval"
                       (RealUlongNumber IntegerLiteral)
                       DAY)))
-                (AccountLockPasswordExpireOptions ACCOUNT UNLOCK))
+                (AccountLockPasswordExpireOptions i"account" i"unlock"))
               (UserAttributes
-                ATTRIBUTE
+                i"attribute"
                 (TextStringLiteral SingleQuotedText))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (AlterUserList
                 (AlterUser
@@ -56,6 +56,6 @@
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))))
                   (GroupAlterUser4
-                    (DiscardOldPassword DISCARD OLD PASSWORD))))
+                    (DiscardOldPassword i"discard" i"old" i"password"))))
               CreateUserTail))))
       ";")))

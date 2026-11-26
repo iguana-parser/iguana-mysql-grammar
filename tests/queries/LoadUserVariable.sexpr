@@ -3,12 +3,12 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"data")
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))

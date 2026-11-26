@@ -10,7 +10,7 @@
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
@@ -20,7 +20,7 @@
             (LockingClauseList
               (LockingClause+
                 (LockingClause
-                  FOR
-                  (LockStrengh UPDATE)))))
+                  i"for"
+                  (LockStrengh i"update")))))
           ")"))))
   ")")

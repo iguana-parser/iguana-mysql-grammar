@@ -3,22 +3,22 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateServer
-            SERVER
+            i"server"
             (ServerName
               (TextOrIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            FOREIGN
-            DATA
-            WRAPPER
+            i"foreign"
+            i"data"
+            i"wrapper"
             (TextOrIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (ServerOptions
-              OPTIONS
+              i"options"
               "("
               (ServerOption
-                HOST
+                i"host"
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText))))
@@ -31,7 +31,7 @@
                       (TextStringLiteral SingleQuotedText))))
                 ","
                 (ServerOption
-                  USER
+                  i"user"
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText)))))
@@ -40,18 +40,18 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterServer
-              SERVER
+              i"server"
               (ServerRef
                 (TextOrIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (ServerOptions
-                OPTIONS
+                i"options"
                 "("
                 (ServerOption
-                  HOST
+                  i"host"
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText))))
@@ -60,10 +60,10 @@
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropServer
-            SERVER
-            (IfExists IF EXISTS)
+            i"server"
+            (IfExists i"if" i"exists")
             (ServerRef
               (TextOrIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))

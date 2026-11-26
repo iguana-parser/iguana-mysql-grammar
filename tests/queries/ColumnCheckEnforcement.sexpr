@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -22,10 +22,10 @@
                         (ColumnAttribute*
                           (ColumnAttribute
                             (ConstraintName
-                              CONSTRAINT
+                              i"constraint"
                               (Identifier IdentifierContextGuard IdentifierWordToken))
                             (CheckConstraint
-                              CHECK
+                              i"check"
                               (ExprWithParentheses
                                 "("
                                 (Expression
@@ -41,19 +41,19 @@
                                           (Int64Literal IntegerLiteral))))))
                                 ")"))
                             (ConstraintEnforcement*
-                              (ConstraintEnforcement NOT ENFORCED)
-                              (ConstraintEnforcement ENFORCED)))
+                              (ConstraintEnforcement i"not" i"enforced")
+                              (ConstraintEnforcement i"enforced")))
                           (ColumnAttribute
-                            NOT
-                            (NullLiteral NULL))))))))
+                            i"not"
+                            (NullLiteral i"null"))))))))
               ")"))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -76,7 +76,7 @@
                       (FieldDefinition
                         (DataType INT)
                         (GroupFieldDefinition1
-                          AS
+                          i"as"
                           (ExprWithParentheses
                             "("
                             (Expression
@@ -89,11 +89,11 @@
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral)))))
                             ")")
-                          STORED
+                          i"stored"
                           (ColumnAttribute*
                             (ColumnAttribute
                               (CheckConstraint
-                                CHECK
+                                i"check"
                                 (ExprWithParentheses
                                   "("
                                   (Expression
@@ -109,16 +109,16 @@
                                             (Int64Literal IntegerLiteral))))))
                                   ")"))
                               (ConstraintEnforcement*
-                                (ConstraintEnforcement NOT ENFORCED))))))))))
+                                (ConstraintEnforcement i"not" i"enforced"))))))))))
               ")"))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -126,7 +126,7 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      ADD
+                      i"add"
                       (GroupAlterListItem1
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (FieldDefinition
@@ -135,7 +135,7 @@
                             (ColumnAttribute*
                               (ColumnAttribute
                                 (CheckConstraint
-                                  CHECK
+                                  i"check"
                                   (ExprWithParentheses
                                     "("
                                     (Expression
@@ -151,5 +151,5 @@
                                               (Int64Literal IntegerLiteral))))))
                                     ")"))
                                 (ConstraintEnforcement*
-                                  (ConstraintEnforcement ENFORCED)))))))))))))))
+                                  (ConstraintEnforcement i"enforced")))))))))))))))
       ";")))

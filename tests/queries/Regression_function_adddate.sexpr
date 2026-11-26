@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -55,7 +55,7 @@
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
                               ","
                               (GroupRuntimeFunctionCall2
-                                INTERVAL
+                                i"interval"
                                 (Expression
                                   (Literal
                                     (NumLiteral

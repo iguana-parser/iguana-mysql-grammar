@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -23,10 +23,10 @@
               (CreateTableOptionsEtc
                 (CreatePartitioningEtc
                   (PartitionClause
-                    PARTITION
-                    BY
+                    i"partition"
+                    i"by"
                     (PartitionTypeDef
-                      RANGE
+                      i"range"
                       (GroupPartitionTypeDef1
                         "("
                         (BitExpression
@@ -37,12 +37,12 @@
                     (PartitionDefinitions
                       "("
                       (PartitionDefinition
-                        PARTITION
+                        i"partition"
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (GroupPartitionDefinition1
-                          VALUES
-                          LESS
-                          THAN
+                          i"values"
+                          i"less"
+                          i"than"
                           (PartitionValueItemListParen
                             "("
                             (PartitionValueItem
@@ -55,17 +55,17 @@
                       (("," PartitionDefinition)*
                         ","
                         (PartitionDefinition
-                          PARTITION
+                          i"partition"
                           (Identifier IdentifierContextGuard IdentifierWordToken)
-                          (GroupPartitionDefinition1 VALUES LESS THAN MAXVALUE)))
+                          (GroupPartitionDefinition1 i"values" i"less" i"than" i"maxvalue")))
                       ")"))))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -83,46 +83,46 @@
               (CreateTableOptionsEtc
                 (CreatePartitioningEtc
                   (PartitionClause
-                    PARTITION
-                    BY
+                    i"partition"
+                    i"by"
                     (PartitionTypeDef
-                      HASH
+                      i"hash"
                       "("
                       (BitExpression
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))
                       ")")
-                    PARTITIONS
+                    i"partitions"
                     (RealUlongNumber IntegerLiteral))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
                   (AlterPartition
-                    REORGANIZE
-                    PARTITION
+                    i"reorganize"
+                    i"partition"
                     (IdentifierList
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     INTO
                     (PartitionDefinitions
                       "("
                       (PartitionDefinition
-                        PARTITION
+                        i"partition"
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (GroupPartitionDefinition1
-                          VALUES
-                          LESS
-                          THAN
+                          i"values"
+                          i"less"
+                          i"than"
                           (PartitionValueItemListParen
                             "("
                             (PartitionValueItem
@@ -135,12 +135,12 @@
                       (("," PartitionDefinition)*
                         ","
                         (PartitionDefinition
-                          PARTITION
+                          i"partition"
                           (Identifier IdentifierContextGuard IdentifierWordToken)
                           (GroupPartitionDefinition1
-                            VALUES
-                            LESS
-                            THAN
+                            i"values"
+                            i"less"
+                            i"than"
                             (PartitionValueItemListParen
                               "("
                               (PartitionValueItem

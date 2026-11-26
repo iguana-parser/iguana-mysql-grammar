@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -20,7 +20,7 @@
                       (DataType INT)
                       (GroupFieldDefinition1
                         (ColumnAttribute*
-                          (ColumnAttribute PRIMARY KEY))))))
+                          (ColumnAttribute i"primary" KEY))))))
                 (("," TableElement)*
                   ","
                   (TableElement
@@ -37,8 +37,8 @@
                         (GroupFieldDefinition1
                           (ColumnAttribute*
                             (ColumnAttribute
-                              NOT
-                              (NullLiteral NULL)))))))
+                              i"not"
+                              (NullLiteral i"null")))))))
                   ","
                   (TableElement
                     (ColumnDefinition
@@ -52,7 +52,7 @@
                         (GroupFieldDefinition1
                           (ColumnAttribute*
                             (ColumnAttribute
-                              DEFAULT
+                              i"default"
                               (NowOrSignedLiteral
                                 (SignedLiteralOrNull
                                   (SignedLiteral

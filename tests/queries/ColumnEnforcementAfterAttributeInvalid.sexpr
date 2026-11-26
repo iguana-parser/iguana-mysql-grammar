@@ -1,3 +1,3 @@
-Parse error at line 1, column 50: Expected one of NULL, SECONDARY
+Parse error at line 1, column 50: Expected one of i"null", i"secondary"
 CREATE TABLE t (a INT CHECK(a>0) COMMENT 'x' NOT ENFORCED);
                                                  ^^^^^^^^

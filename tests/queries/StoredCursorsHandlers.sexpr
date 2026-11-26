@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateProcedure
-            PROCEDURE
+            i"procedure"
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -16,16 +16,16 @@
               (CompoundStatement
                 (UnlabeledBlock
                   (BeginEndBlock
-                    BEGIN
+                    i"begin"
                     (SpDeclarations
                       ((SpDeclaration ";")+
                         (SpDeclaration
                           (VariableDeclaration
-                            DECLARE
+                            i"declare"
                             (IdentifierList
                               (Identifier IdentifierContextGuard IdentifierWordToken))
                             (DataType INT)
-                            DEFAULT
+                            i"default"
                             (Expression
                               (Literal
                                 (NumLiteral
@@ -33,30 +33,30 @@
                         ";"
                         (SpDeclaration
                           (VariableDeclaration
-                            DECLARE
+                            i"declare"
                             (IdentifierList
                               (Identifier IdentifierContextGuard IdentifierWordToken))
                             (DataType INT)))
                         ";"
                         (SpDeclaration
                           (CursorDeclaration
-                            DECLARE
+                            i"declare"
                             (Identifier IdentifierContextGuard IdentifierWordToken)
-                            CURSOR
-                            FOR
+                            i"cursor"
+                            i"for"
                             (SelectStatement
                               (QueryExpression
                                 (QueryExpressionBody
                                   (QueryPrimary
                                     (QuerySpecification
-                                      SELECT
+                                      i"select"
                                       (SelectItemList
                                         (SelectItem
                                           (Expression
                                             (ExpressionColumnRef
                                               (Identifier IdentifierContextGuard IdentifierWordToken)))))
                                       (FromClause
-                                        FROM
+                                        i"from"
                                         (TableReferenceList
                                           (TableReference
                                             (TableFactor
@@ -67,17 +67,17 @@
                         ";"
                         (SpDeclaration
                           (HandlerDeclaration
-                            DECLARE
-                            CONTINUE
-                            HANDLER
-                            FOR
+                            i"declare"
+                            i"continue"
+                            i"handler"
+                            i"for"
                             (HandlerCondition
-                              (NotRule NOT)
-                              FOUND)
+                              (NotRule i"not")
+                              i"found")
                             (CompoundStatement
                               (SimpleStatement
                                 (SetStatement
-                                  SET
+                                  i"set"
                                   (StartOptionValueList
                                     (OptionValueNoOptionType
                                       (LvalueVariable
@@ -94,12 +94,12 @@
                       ((CompoundStatement ";")+
                         (CompoundStatement
                           (CursorOpen
-                            OPEN
+                            i"open"
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         ";"
                         (CompoundStatement
                           (CursorFetch
-                            FETCH
+                            i"fetch"
                             (Identifier IdentifierContextGuard IdentifierWordToken)
                             INTO
                             (IdentifierList
@@ -107,8 +107,8 @@
                         ";"
                         (CompoundStatement
                           (CursorClose
-                            CLOSE
+                            i"close"
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         ";"))
-                    END)))))))
+                    i"end")))))))
       ";")))

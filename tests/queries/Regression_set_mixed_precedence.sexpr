@@ -9,41 +9,41 @@
                 (QueryExpressionBody
                   (QueryPrimary
                     (QuerySpecification
-                      SELECT
+                      i"select"
                       (SelectItemList
                         (SelectItem
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral)))))))))
-                UNION
+                i"union"
                 (QueryExpressionBody
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))
-                  INTERSECT
+                  i"intersect"
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))
-              EXCEPT
+              i"except"
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression

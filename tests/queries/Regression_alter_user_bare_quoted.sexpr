@@ -4,9 +4,9 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
-            (IfExists IF EXISTS)
+            i"alter"
+            i"user"
+            (IfExists i"if" i"exists")
             (GroupAlterUserStatement3
               (AlterUserList
                 (AlterUser

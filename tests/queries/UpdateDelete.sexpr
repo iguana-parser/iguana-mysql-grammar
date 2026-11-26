@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (UpdateStatement
-          UPDATE
+          i"update"
           (TableReferenceList
             (TableReference
               (TableFactor
@@ -11,7 +11,7 @@
                   (TableRef
                     (QualifiedIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-          SET
+          i"set"
           (UpdateList
             (UpdateElement
               (ColumnRef
@@ -34,9 +34,9 @@
                   (FieldIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 "="
-                DEFAULT)))
+                i"default")))
           (WhereClause
-            WHERE
+            i"where"
             (Expression
               (BooleanPrimary
                 (Expression
@@ -49,21 +49,21 @@
                     (NumLiteral
                       (Int64Literal IntegerLiteral)))))))
           (OrderClause
-            ORDER
-            BY
+            i"order"
+            i"by"
             (OrderList
               (OrderExpression
                 (Expression
                   (ExpressionColumnRef
                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
           (SimpleLimitClause
-            LIMIT
+            i"limit"
             (LimitOption IntegerLiteral))))
       ";")
     (Query
       (SimpleStatement
         (UpdateStatement
-          UPDATE
+          i"update"
           (TableReferenceList
             (TableReference
               (TableReference
@@ -72,7 +72,7 @@
                     (TableRef
                       (QualifiedIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-              (InnerJoinType JOIN)
+              (InnerJoinType i"join")
               (TableReference
                 (TableFactor
                   (SingleTable
@@ -80,7 +80,7 @@
                       (QualifiedIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
               (JoinSpecification
-                ON
+                i"on"
                 (Expression
                   (BooleanPrimary
                     (Expression
@@ -95,7 +95,7 @@
                         (QualifiedPair
                           (Identifier IdentifierContextGuard IdentifierWordToken)
                           (DotIdentifier DotWordIdentifier)))))))))
-          SET
+          i"set"
           (UpdateList
             (UpdateElement
               (ColumnRef
@@ -113,15 +113,15 @@
     (Query
       (SimpleStatement
         (DeleteStatement
-          DELETE
+          i"delete"
           (GroupDeleteStatement2
-            FROM
+            i"from"
             (GroupDeleteStatement1
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (WhereClause
-                WHERE
+                i"where"
                 (Expression
                   (BooleanPrimary
                     (Expression
@@ -134,26 +134,26 @@
                         (NumLiteral
                           (Int64Literal IntegerLiteral)))))))
               (OrderClause
-                ORDER
-                BY
+                i"order"
+                i"by"
                 (OrderList
                   (OrderExpression
                     (Expression
                       (ExpressionColumnRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
               (SimpleLimitClause
-                LIMIT
+                i"limit"
                 (LimitOption IntegerLiteral))))))
       ";")
     (Query
       (SimpleStatement
         (DeleteStatement
-          DELETE
+          i"delete"
           (GroupDeleteStatement2
             (TableAliasRefList
               (TableRefWithWildcard
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            FROM
+            i"from"
             (TableReferenceList
               (TableReference
                 (TableReference
@@ -162,7 +162,7 @@
                       (TableRef
                         (QualifiedIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                (InnerJoinType JOIN)
+                (InnerJoinType i"join")
                 (TableReference
                   (TableFactor
                     (SingleTable
@@ -170,7 +170,7 @@
                         (QualifiedIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken))))))
                 (JoinSpecification
-                  ON
+                  i"on"
                   (Expression
                     (BooleanPrimary
                       (Expression
@@ -189,14 +189,14 @@
     (Query
       (SimpleStatement
         (DeleteStatement
-          DELETE
+          i"delete"
           (GroupDeleteStatement2
-            FROM
+            i"from"
             (GroupDeleteStatement1
               (TableAliasRefList
                 (TableRefWithWildcard
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              USING
+              i"using"
               (TableReferenceList
                 (TableReference
                   (TableReference
@@ -205,7 +205,7 @@
                         (TableRef
                           (QualifiedIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                  (InnerJoinType JOIN)
+                  (InnerJoinType i"join")
                   (TableReference
                     (TableFactor
                       (SingleTable
@@ -213,7 +213,7 @@
                           (QualifiedIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                   (JoinSpecification
-                    ON
+                    i"on"
                     (Expression
                       (BooleanPrimary
                         (Expression

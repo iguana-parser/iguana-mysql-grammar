@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateProcedure
-            PROCEDURE
+            i"procedure"
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -26,12 +26,12 @@
                       (QueryExpressionBody
                         (QueryPrimary
                           (QuerySpecification
-                            SELECT
+                            i"select"
                             (SelectItemList
                               (SelectItem
                                 (Expression
                                   (WindowFunctionCall
-                                    LEAD
+                                    i"lead"
                                     "("
                                     (Expression
                                       (ExpressionColumnRef
@@ -43,10 +43,10 @@
                                           (Identifier IdentifierContextGuard IdentifierWordToken))))
                                     ")"
                                     (WindowingClause
-                                      OVER
+                                      i"over"
                                       (WindowSpec "(" WindowSpecDetails ")"))))))
                             (FromClause
-                              FROM
+                              i"from"
                               (TableReferenceList
                                 (TableReference
                                   (TableFactor

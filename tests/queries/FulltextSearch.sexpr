@@ -7,11 +7,11 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        MATCH
+                        i"match"
                         (IdentListArg
                           "("
                           (IdentList
@@ -22,7 +22,7 @@
                               (SimpleIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
                           ")")
-                        AGAINST
+                        i"against"
                         "("
                         (BitExpression
                           (Expression
@@ -39,18 +39,18 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        MATCH
+                        i"match"
                         (IdentListArg
                           "("
                           (IdentList
                             (SimpleIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
                           ")")
-                        AGAINST
+                        i"against"
                         "("
                         (BitExpression
                           (Expression
@@ -58,7 +58,7 @@
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText))))))
-                        (FulltextOptions IN BOOLEAN MODE)
+                        (FulltextOptions i"in" i"boolean" i"mode")
                         ")")))))))))
       ";")
     (Query
@@ -68,18 +68,18 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        MATCH
+                        i"match"
                         (IdentListArg
                           "("
                           (IdentList
                             (SimpleIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
                           ")")
-                        AGAINST
+                        i"against"
                         "("
                         (BitExpression
                           (Expression
@@ -87,7 +87,7 @@
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText))))))
-                        (FulltextOptions IN NATURAL LANGUAGE MODE)
+                        (FulltextOptions i"in" i"natural" i"language" i"mode")
                         ")")))))))))
       ";")
     (Query
@@ -97,18 +97,18 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        MATCH
+                        i"match"
                         (IdentListArg
                           "("
                           (IdentList
                             (SimpleIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
                           ")")
-                        AGAINST
+                        i"against"
                         "("
                         (BitExpression
                           (Expression
@@ -116,7 +116,7 @@
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText))))))
-                        (FulltextOptions IN NATURAL LANGUAGE MODE WITH QUERY EXPANSION)
+                        (FulltextOptions i"in" i"natural" i"language" i"mode" i"with" i"query" i"expansion")
                         ")")))))))))
       ";")
     (Query
@@ -126,18 +126,18 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        MATCH
+                        i"match"
                         (IdentListArg
                           (IdentList
                             (SimpleIdentifier
                               (QualifiedPair
                                 (Identifier IdentifierContextGuard IdentifierWordToken)
                                 (DotIdentifier DotWordIdentifier)))))
-                        AGAINST
+                        i"against"
                         "("
                         (BitExpression
                           (Expression
@@ -145,10 +145,10 @@
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText))))))
-                        (FulltextOptions WITH QUERY EXPANSION)
+                        (FulltextOptions i"with" i"query" i"expansion")
                         ")")))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

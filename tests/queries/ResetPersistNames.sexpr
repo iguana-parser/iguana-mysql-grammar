@@ -2,13 +2,13 @@
   (Query*
     (Query
       (SimpleStatement
-        (ReplicationStatement RESET PERSIST))
+        (ReplicationStatement i"reset" i"persist"))
       ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
-          RESET
-          PERSIST
+          i"reset"
+          i"persist"
           (IfExistsIdentifier
             (PersistedVariableIdentifier
               (QualifiedIdentifier
@@ -17,10 +17,10 @@
     (Query
       (SimpleStatement
         (ReplicationStatement
-          RESET
-          PERSIST
+          i"reset"
+          i"persist"
           (IfExistsIdentifier
-            (IfExists IF EXISTS)
+            (IfExists i"if" i"exists")
             (PersistedVariableIdentifier
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
@@ -28,8 +28,8 @@
     (Query
       (SimpleStatement
         (ReplicationStatement
-          RESET
-          PERSIST
+          i"reset"
+          i"persist"
           (IfExistsIdentifier
             (PersistedVariableIdentifier
               (QualifiedIdentifier
@@ -40,10 +40,10 @@
     (Query
       (SimpleStatement
         (ReplicationStatement
-          RESET
-          PERSIST
+          i"reset"
+          i"persist"
           (IfExistsIdentifier
-            (IfExists IF EXISTS)
+            (IfExists i"if" i"exists")
             (PersistedVariableIdentifier
               (QualifiedIdentifier
                 (QualifiedPair
@@ -53,8 +53,8 @@
     (Query
       (SimpleStatement
         (ReplicationStatement
-          RESET
-          PERSIST
+          i"reset"
+          i"persist"
           (IfExistsIdentifier
             (PersistedVariableIdentifier
               (QualifiedIdentifier
@@ -63,12 +63,12 @@
     (Query
       (SimpleStatement
         (ReplicationStatement
-          RESET
-          PERSIST
+          i"reset"
+          i"persist"
           (IfExistsIdentifier
-            (IfExists IF EXISTS)
+            (IfExists i"if" i"exists")
             (PersistedVariableIdentifier
-              DEFAULT
+              i"default"
               (DotIdentifier
                 "."
                 (IdentifierAfterDot
@@ -77,10 +77,10 @@
     (Query
       (SimpleStatement
         (ReplicationStatement
-          RESET
-          PERSIST
+          i"reset"
+          i"persist"
           (IfExistsIdentifier
-            (IfExists IF EXISTS)
+            (IfExists i"if" i"exists")
             (PersistedVariableIdentifier
               (QualifiedIdentifier
                 (Identifier BacktickIdentifier))))))
@@ -88,8 +88,8 @@
     (Query
       (SimpleStatement
         (ReplicationStatement
-          RESET
-          PERSIST
+          i"reset"
+          i"persist"
           (IfExistsIdentifier
             (PersistedVariableIdentifier
               (QualifiedIdentifier

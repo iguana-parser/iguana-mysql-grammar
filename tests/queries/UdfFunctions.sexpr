@@ -3,14 +3,14 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateUdf
-            FUNCTION
+            i"function"
             (UdfName
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            RETURNS
-            STRING
-            SONAME
+            i"returns"
+            i"string"
+            i"soname"
             (TextLiteral
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText))))))
@@ -18,15 +18,15 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateUdf
-            AGGREGATE
-            FUNCTION
+            i"aggregate"
+            i"function"
             (UdfName
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            RETURNS
-            REAL
-            SONAME
+            i"returns"
+            i"real"
+            i"soname"
             (TextLiteral
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText))))))
@@ -34,9 +34,9 @@
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropFunction
-            FUNCTION
+            i"function"
             (FunctionRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
@@ -44,9 +44,9 @@
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropFunction
-            FUNCTION
+            i"function"
             (FunctionRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))

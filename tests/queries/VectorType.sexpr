@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -18,7 +18,7 @@
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        VECTOR
+                        i"vector"
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)
@@ -31,7 +31,7 @@
                       (ColumnName
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (FieldDefinition
-                        (DataType VECTOR)
+                        (DataType i"vector")
                         GroupFieldDefinition1)))))
               ")"))))
       ";")))

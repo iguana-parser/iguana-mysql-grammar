@@ -4,7 +4,7 @@
       (SimpleStatement
         (UtilityStatement
           (DescribeStatement
-            DESCRIBE
+            i"describe"
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
@@ -13,10 +13,10 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainOptions
               (ExplainFormatOptions
-                FORMAT
+                i"format"
                 "="
                 (JsonExplainFormat JsonFormatWord)))
             (ExplainableStatement
@@ -25,10 +25,10 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList "*")
                         (FromClause
-                          FROM
+                          i"from"
                           (TableReferenceList
                             (TableReference
                               (TableFactor
@@ -41,18 +41,18 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
-            (ExplainOptions ANALYZE)
+            i"explain"
+            (ExplainOptions i"analyze")
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList "*")
                         (FromClause
-                          FROM
+                          i"from"
                           (TableReferenceList
                             (TableReference
                               (TableFactor
@@ -65,7 +65,7 @@
       (SimpleStatement
         (UtilityStatement
           (HelpCommand
-            HELP
+            i"help"
             (TextOrIdentifier
               (TextStringLiteral SingleQuotedText)))))
       ";")
@@ -73,12 +73,12 @@
       (SimpleStatement
         (UtilityStatement
           (UseCommand
-            USE
+            i"use"
             (SchemaRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
         (UtilityStatement
-          (RestartServer RESTART)))
+          (RestartServer i"restart")))
       ";")))

@@ -3,27 +3,27 @@
     (Query
       (SimpleStatement
         (GetDiagnosticsStatement
-          GET
-          DIAGNOSTICS
+          i"get"
+          i"diagnostics"
           (GroupGetDiagnosticsStatement1
             (StatementInformationItem
               (UserVariable AtTextSuffix)
               "="
-              NUMBER)
+              i"number")
             (("," StatementInformationItem)*
               ","
               (StatementInformationItem
                 (UserVariable AtTextSuffix)
                 "="
-                ROW_COUNT)))))
+                i"row_count")))))
       ";")
     (Query
       (SimpleStatement
         (GetDiagnosticsStatement
-          GET
-          DIAGNOSTICS
+          i"get"
+          i"diagnostics"
           (GroupGetDiagnosticsStatement1
-            CONDITION
+            i"condition"
             (SignalAllowedExpr
               (Literal
                 (NumLiteral
@@ -31,20 +31,20 @@
             (ConditionInformationItem
               (UserVariable AtTextSuffix)
               "="
-              (SignalInformationItemName MESSAGE_TEXT)))))
+              (SignalInformationItemName i"message_text")))))
       ";")
     (Query
       (SimpleStatement
         (SignalStatement
-          SIGNAL
+          i"signal"
           (Sqlstate
-            SQLSTATE
+            i"sqlstate"
             (TextLiteral
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText))))
-          SET
+          i"set"
           (SignalInformationItem
-            (SignalInformationItemName MESSAGE_TEXT)
+            (SignalInformationItemName i"message_text")
             "="
             (SignalAllowedExpr
               (Literal
@@ -55,15 +55,15 @@
     (Query
       (SimpleStatement
         (ResignalStatement
-          RESIGNAL
+          i"resignal"
           (Sqlstate
-            SQLSTATE
+            i"sqlstate"
             (TextLiteral
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText))))
-          SET
+          i"set"
           (SignalInformationItem
-            (SignalInformationItemName MESSAGE_TEXT)
+            (SignalInformationItemName i"message_text")
             "="
             (SignalAllowedExpr
               (Literal

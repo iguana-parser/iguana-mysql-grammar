@@ -3,45 +3,45 @@
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
-          FLUSH
-          (NoWriteToBinLog NO_WRITE_TO_BINLOG)
+          i"flush"
+          (NoWriteToBinLog i"no_write_to_binlog")
           (GroupOtherAdministrativeStatement1
             (FlushOption
-              (LogType BINARY)
-              LOGS)
+              (LogType i"binary")
+              i"logs")
             (("," FlushOption)*
               ","
               (FlushOption
-                (LogType ENGINE)
-                LOGS)
+                (LogType i"engine")
+                i"logs")
               ","
               (FlushOption
-                (LogType ERROR)
-                LOGS)
+                (LogType i"error")
+                i"logs")
               ","
               (FlushOption
-                (LogType GENERAL)
-                LOGS)
+                (LogType i"general")
+                i"logs")
               ","
               (FlushOption
-                RELAY
-                LOGS
+                i"relay"
+                i"logs"
                 (Channel
-                  FOR
-                  CHANNEL
+                  i"for"
+                  i"channel"
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText))))
               ","
               (FlushOption
-                (LogType SLOW)
-                LOGS)))))
+                (LogType i"slow")
+                i"logs")))))
       ";")
     (Query
       (SimpleStatement
         (TableAdministrationStatement
-          ANALYZE
-          (NoWriteToBinLog NO_WRITE_TO_BINLOG)
-          TABLE
+          i"analyze"
+          (NoWriteToBinLog i"no_write_to_binlog")
+          i"table"
           (TableRefList
             (TableRef
               (QualifiedIdentifier

@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -57,7 +57,7 @@
                                     (TextLiteralHead
                                       (TextStringLiteral SingleQuotedText)))))
                               (GroupSubstringFunction1
-                                FROM
+                                i"from"
                                 (Expression
                                   (Literal
                                     (NumLiteral

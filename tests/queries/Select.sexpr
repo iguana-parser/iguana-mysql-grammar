@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectOption*
                     (SelectOption
                       (QuerySpecOption DISTINCT)))
@@ -17,7 +17,7 @@
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       (SelectAlias
-                        AS
+                        i"as"
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                     (("," SelectItem)*
                       ","
@@ -28,7 +28,7 @@
                         (SelectAlias
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -37,7 +37,7 @@
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (WhereClause
-                    WHERE
+                    i"where"
                     (Expression
                       (BooleanPrimary
                         (Expression
@@ -50,8 +50,8 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))
                   (GroupByClause
-                    GROUP
-                    BY
+                    i"group"
+                    i"by"
                     (GroupList
                       (GroupingExpression
                         (Expression
@@ -64,7 +64,7 @@
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                   (HavingClause
-                    HAVING
+                    i"having"
                     (Expression
                       (BooleanPrimary
                         (Expression
@@ -79,19 +79,19 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))))))))
             (OrderClause
-              ORDER
-              BY
+              i"order"
+              i"by"
               (OrderList
                 (OrderExpression
                   (Expression
                     (ExpressionColumnRef
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  (Direction DESC))))
+                  (Direction i"desc"))))
             (LimitClause
-              LIMIT
+              i"limit"
               (LimitOptions
                 (LimitOption IntegerLiteral)
-                OFFSET
+                i"offset"
                 (LimitOption IntegerLiteral))))))
       ";")
     (Query
@@ -101,18 +101,18 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectOption*
-                    (SelectOption SQL_NO_CACHE)
+                    (SelectOption i"sql_no_cache")
                     (SelectOption
-                      (QuerySpecOption SQL_BUFFER_RESULT)))
+                      (QuerySpecOption i"sql_buffer_result")))
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -128,10 +128,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectOption*
                     (SelectOption
-                      (QuerySpecOption ALL)))
+                      (QuerySpecOption i"all")))
                   (SelectItemList
                     (SelectItem
                       (TableWild
@@ -139,7 +139,7 @@
                         "."
                         "*")))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -150,9 +150,9 @@
           (LockingClauseList
             (LockingClause+
               (LockingClause
-                FOR
-                (LockStrengh UPDATE)
-                (LockedRowAction NOWAIT))))))
+                i"for"
+                (LockStrengh i"update")
+                (LockedRowAction i"nowait"))))))
       ";")
     (Query
       (SimpleStatement
@@ -161,14 +161,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -179,7 +179,7 @@
           (LockingClauseList
             (LockingClause+
               (LockingClause
-                FOR
-                (LockStrengh SHARE)
-                (LockedRowAction SKIP LOCKED))))))
+                i"for"
+                (LockStrengh i"share")
+                (LockedRowAction i"skip" i"locked"))))))
       ";")))

@@ -3,15 +3,15 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateSpatialReference
-            SPATIAL
-            REFERENCE
-            SYSTEM
+            i"spatial"
+            i"reference"
+            i"system"
             (RealUlonglongNumber IntegerLiteral)
             (SrsAttribute*
               (SrsAttribute
-                NAME
+                i"name"
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))))))
       ";")))

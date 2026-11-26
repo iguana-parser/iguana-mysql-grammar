@@ -3,23 +3,23 @@
     (Query
       (SimpleStatement
         (ShowProcedureStatusStatement
-          SHOW
-          PROCEDURE
-          STATUS
+          i"show"
+          i"procedure"
+          i"status"
           (LikeOrWhere
             (LikeClause
-              LIKE
+              i"like"
               (TextStringLiteral SingleQuotedText)))))
       ";")
     (Query
       (SimpleStatement
         (ShowFunctionStatusStatement
-          SHOW
-          FUNCTION
-          STATUS
+          i"show"
+          i"function"
+          i"status"
           (LikeOrWhere
             (WhereClause
-              WHERE
+              i"where"
               (Expression
                 (BooleanPrimary
                   (Expression
@@ -36,9 +36,9 @@
     (Query
       (SimpleStatement
         (ShowProcedureCodeStatement
-          SHOW
-          PROCEDURE
-          CODE
+          i"show"
+          i"procedure"
+          i"code"
           (ProcedureRef
             (QualifiedIdentifier
               (QualifiedPair
@@ -48,9 +48,9 @@
     (Query
       (SimpleStatement
         (ShowFunctionCodeStatement
-          SHOW
-          FUNCTION
-          CODE
+          i"show"
+          i"function"
+          i"code"
           (FunctionRef
             (QualifiedIdentifier
               (QualifiedPair
@@ -63,9 +63,9 @@
     (Query
       (SimpleStatement
         (ShowCreateProcedureStatement
-          SHOW
-          CREATE
-          PROCEDURE
+          i"show"
+          i"create"
+          i"procedure"
           (ProcedureRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
@@ -73,9 +73,9 @@
     (Query
       (SimpleStatement
         (ShowCreateFunctionStatement
-          SHOW
-          CREATE
-          FUNCTION
+          i"show"
+          i"create"
+          i"function"
           (FunctionRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))

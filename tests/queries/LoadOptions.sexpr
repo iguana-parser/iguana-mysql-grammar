@@ -3,26 +3,26 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadDataLock LOW_PRIORITY)
-          LOCAL
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"data")
+          (LoadDataLock i"low_priority")
+          i"local"
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (UsePartition
-            PARTITION
+            i"partition"
             (IdentifierListWithParentheses
               "("
               (IdentifierList
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               ")"))
           (CharsetClause
-            (Charset CHAR SET)
+            (Charset CHAR i"set")
             (CharsetName
               (TextOrIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
@@ -30,8 +30,8 @@
             COLUMNS
             (FieldTerm+
               (FieldTerm
-                TERMINATED
-                BY
+                i"terminated"
+                i"by"
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))
           (LoadDataFileTail

@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
             (OptionValueNoOptionType
               (UserVariable AtTextSuffix)
@@ -21,7 +21,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -61,8 +61,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (CreateUserStatement
-            CREATE
-            USER
+            i"create"
+            i"user"
             (CreateUserList
               (CreateUser
                 (User
@@ -76,7 +76,7 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (RoleOrPrivilegesList
                 (RoleOrPrivilege
@@ -84,7 +84,7 @@
                     (RoleIdentifierOrText
                       (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
                     (UserVariable AtTextSuffix))))
-              TO
+              i"to"
               (UserList
                 (User
                   (UserIdentifierOrText
@@ -94,12 +94,12 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"data")
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))

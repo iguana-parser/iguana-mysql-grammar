@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -31,7 +31,7 @@
                       (SelectItem
                         (Expression
                           (SumExpr
-                            AVG
+                            i"avg"
                             "("
                             (InSumExpr
                               (Expression
@@ -61,7 +61,7 @@
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
                               ")"))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -77,7 +77,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -85,19 +85,19 @@
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        AS
-                        (CastType SIGNED)
+                        i"as"
+                        (CastType i"signed")
                         ")"))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
-                          CONVERT
+                          i"convert"
                           "("
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          USING
+                          i"using"
                           (CharsetName
                             (TextOrIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -109,13 +109,13 @@
                             i"extract("
                             (Interval
                               (IntervalTimeStamp YEAR))
-                            FROM
+                            i"from"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
                             ")")))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -131,7 +131,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -142,12 +142,12 @@
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
                             (GroupSubstringFunction1
-                              FROM
+                              i"from"
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))
-                              FOR
+                              i"for"
                               (Expression
                                 (Literal
                                   (NumLiteral
@@ -161,13 +161,13 @@
                             (TrimFunction
                               i"trim("
                               (GroupTrimFunction1
-                                BOTH
+                                i"both"
                                 (Expression
                                   (Literal
                                     (TextLiteral
                                       (TextLiteralHead
                                         (TextStringLiteral SingleQuotedText)))))
-                                FROM
+                                i"from"
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
@@ -183,13 +183,13 @@
                                   (TextLiteral
                                     (TextLiteralHead
                                       (TextStringLiteral SingleQuotedText))))))
-                            IN
+                            i"in"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
                             ")")))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -205,7 +205,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -223,7 +223,7 @@
                           (RuntimeFunctionCall
                             (UserFunction
                               (GroupUserFunction1
-                                USER
+                                i"user"
                                 (Parentheses "(" ")"))))))
                       ","
                       (SelectItem
@@ -253,7 +253,7 @@
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
                             ")")))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -269,7 +269,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -281,20 +281,20 @@
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
                           (OrderClause
-                            ORDER
-                            BY
+                            i"order"
+                            i"by"
                             (OrderList
                               (OrderExpression
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                                (Direction DESC))))
-                          SEPARATOR
+                                (Direction i"desc"))))
+                          i"separator"
                           (TextString
                             (TextStringLiteral SingleQuotedText))
                           ")"))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

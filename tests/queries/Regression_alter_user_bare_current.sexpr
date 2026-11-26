@@ -4,13 +4,13 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (AlterUserList
                 (AlterUser
                   (User
-                    CURRENT_USER
+                    i"current_user"
                     (Parentheses "(" ")"))
                   GroupAlterUser4))
               CreateUserTail))))

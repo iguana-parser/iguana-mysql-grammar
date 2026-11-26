@@ -4,8 +4,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (CreateUserStatement
-            CREATE
-            USER
+            i"create"
+            i"user"
             (CreateUserList
               (CreateUser
                 (User
@@ -18,33 +18,33 @@
                 (GroupCreateUser1
                   (Identification
                     (IdentifiedByPassword
-                      IDENTIFIED
-                      BY
+                      i"identified"
+                      i"by"
                       (TextStringLiteral SingleQuotedText))))))
             (DefaultRoleClause
-              DEFAULT
-              ROLE
+              i"default"
+              i"role"
               (RoleList
                 (Role
                   (RoleIdentifierOrText
                     (TextStringLiteral SingleQuotedText)))))
             (CreateUserTail
               (RequireClause
-                REQUIRE
+                i"require"
                 (GroupRequireClause1
                   (RequireList
                     (RequireListElement
-                      CIPHER
+                      i"cipher"
                       (TextString
                         (TextStringLiteral SingleQuotedText)))
-                    ((AND? RequireListElement)*
-                      AND
+                    ((i"and"? RequireListElement)*
+                      i"and"
                       (RequireListElement
-                        ISSUER
+                        i"issuer"
                         (TextString
                           (TextStringLiteral SingleQuotedText)))
                       (RequireListElement
-                        SUBJECT
+                        i"subject"
                         (TextString
                           (TextStringLiteral SingleQuotedText)))))))))))
       ";")
@@ -52,19 +52,19 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (GroupGrantStatement1
                 (RoleOrPrivilegesList
-                  (RoleOrPrivilege SELECT)))
-              ON
-              (AclType TABLE)
+                  (RoleOrPrivilege i"select")))
+              i"on"
+              (AclType i"table")
               (GrantIdentifier
                 (SchemaRef
                   (Identifier IdentifierContextGuard IdentifierWordToken))
                 "."
                 "*")
-              TO
+              i"to"
               (GrantTargetList
                 (UserList
                   (User
@@ -75,24 +75,24 @@
                         "@"
                         (TextStringLiteral SingleQuotedText))))))
               (GrantOptions
-                WITH
-                (GrantOption GRANT OPTION))))))
+                i"with"
+                (GrantOption i"grant" i"option"))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (GroupGrantStatement1
                 (RoleOrPrivilegesList
-                  (RoleOrPrivilege SELECT)))
-              ON
+                  (RoleOrPrivilege i"select")))
+              i"on"
               (GrantIdentifier
                 (QualifiedPair
                   (Identifier IdentifierContextGuard IdentifierWordToken)
                   (DotIdentifier DotWordIdentifier)))
-              TO
+              i"to"
               (GrantTargetList
                 (UserList
                   (User
@@ -103,18 +103,18 @@
                         "@"
                         (TextStringLiteral SingleQuotedText))))))
               (GrantAs
-                AS
+                i"as"
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText))))
                 (WithRoles
-                  WITH
-                  ROLE
+                  i"with"
+                  i"role"
                   (GroupWithRoles1
-                    ALL
+                    i"all"
                     (ExceptRoleList
-                      EXCEPT
+                      i"except"
                       (RoleList
                         (Role
                           (RoleIdentifierOrText
@@ -124,17 +124,17 @@
       (SimpleStatement
         (AccountManagementStatement
           (RevokeStatement
-            REVOKE
-            (IfExists IF EXISTS)
+            i"revoke"
+            (IfExists i"if" i"exists")
             (GroupRevokeStatement2
               (RoleOrPrivilegesList
-                (RoleOrPrivilege SELECT))
-              ON
+                (RoleOrPrivilege i"select"))
+              i"on"
               (GrantIdentifier
                 (QualifiedPair
                   (Identifier IdentifierContextGuard IdentifierWordToken)
                   (DotIdentifier DotWordIdentifier)))
-              FROM
+              i"from"
               (UserList
                 (User
                   (UserIdentifierOrText
@@ -143,5 +143,5 @@
                     (UserVariable
                       "@"
                       (TextStringLiteral SingleQuotedText))))))
-            (IgnoreUnknownUser IGNORE UNKNOWN USER))))
+            (IgnoreUnknownUser i"ignore" i"unknown" i"user"))))
       ";")))

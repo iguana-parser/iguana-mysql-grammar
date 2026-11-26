@@ -4,18 +4,18 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (GroupGrantStatement1
                 (RoleOrPrivilegesList
-                  (RoleOrPrivilege EXECUTE)))
-              ON
-              (AclType PROCEDURE)
+                  (RoleOrPrivilege i"execute")))
+              i"on"
+              (AclType i"procedure")
               (GrantIdentifier
                 (QualifiedPair
                   (Identifier IdentifierContextGuard IdentifierWordToken)
                   (DotIdentifier DotWordIdentifier)))
-              TO
+              i"to"
               (GrantTargetList
                 (UserList
                   (User

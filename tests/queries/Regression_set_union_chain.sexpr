@@ -9,29 +9,29 @@
                 (QueryExpressionBody
                   (QueryPrimary
                     (QuerySpecification
-                      SELECT
+                      i"select"
                       (SelectItemList
                         (SelectItem
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral)))))))))
-                UNION
+                i"union"
                 (QueryExpressionBody
                   (QueryPrimary
                     (QuerySpecification
-                      SELECT
+                      i"select"
                       (SelectItemList
                         (SelectItem
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral))))))))))
-              UNION
+              i"union"
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression

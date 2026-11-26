@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
             (OptionValueNoOptionType
               (UserVariable AtTextSuffix)
@@ -20,7 +20,7 @@
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
-                        GLOBAL
+                        i"global"
                         (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)))
@@ -34,9 +34,9 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
-            (OptionType SESSION)
+            (OptionType i"session")
             (StartOptionValueListFollowingOptionType
               (OptionValueFollowingOptionType
                 (LvalueVariable
@@ -53,16 +53,16 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
             (OptionValueNoOptionType
-              NAMES
+              i"names"
               (GroupOptionValueNoOptionType1
                 (CharsetName
                   (TextOrIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (Collate
-                  COLLATE
+                  i"collate"
                   (CollationName
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))))
@@ -71,14 +71,14 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
-            TRANSACTION
+            i"transaction"
             (TransactionCharacteristics
               (IsolationLevel
-                ISOLATION
-                LEVEL
-                (GroupIsolationLevel1 READ COMMITTED))))))
+                i"isolation"
+                i"level"
+                (GroupIsolationLevel1 i"read" i"committed"))))))
       ";")
     (Query
       (SimpleStatement
@@ -87,14 +87,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
                           AT_AT_SIGN
                           (RvalueSystemVariableType
-                            SESSION
+                            i"session"
                             (SystemScopeDot "."))
                           (RvalueSystemVariable
                             (ScopedRvalueName AdjacentScopedWord)))))

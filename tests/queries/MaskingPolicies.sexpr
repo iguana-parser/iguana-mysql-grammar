@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -17,11 +17,11 @@
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
-                      (DataType DATE)
+                      (DataType i"date")
                       (GroupFieldDefinition1
                         (ColumnAttribute*
                           (ColumnAttribute
-                            EXTERNAL_FORMAT
+                            i"external_format"
                             (TextStringLiteral SingleQuotedText)))))))
                 (("," TableElement)*
                   ","
@@ -34,18 +34,18 @@
                         (GroupFieldDefinition1
                           (ColumnAttribute*
                             (ColumnAttribute
-                              MASKING
-                              POLICY
+                              i"masking"
+                              i"policy"
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
               ")"))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -53,23 +53,23 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      ALTER
-                      COLUMN
+                      i"alter"
+                      i"column"
                       (ColumnInternalRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (GroupAlterListItem3
-                        SET
-                        MASKING
-                        POLICY
+                        i"set"
+                        i"masking"
+                        i"policy"
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -77,18 +77,18 @@
                 (AlterCommandList
                   (AlterList
                     (AlterListItem
-                      ALTER
+                      i"alter"
                       (ColumnInternalRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (GroupAlterListItem3 DROP MASKING POLICY)))))))))
+                      (GroupAlterListItem3 i"drop" i"masking" i"policy")))))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateMaskingPolicy
-            MASKING
-            POLICY
+            i"masking"
+            i"policy"
             (Identifier IdentifierContextGuard IdentifierWordToken)
             "("
             (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -100,28 +100,28 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateMaskingPolicy
-            MASKING
-            POLICY
+            i"masking"
+            i"policy"
             (IfNotExists
-              IF
-              (NotRule NOT)
-              EXISTS)
+              i"if"
+              (NotRule i"not")
+              i"exists")
             (Identifier IdentifierContextGuard IdentifierWordToken)
             "("
             (Identifier IdentifierContextGuard IdentifierWordToken)
             ")"
             (Expression
-              CASE
+              i"case"
               ((WhenExpression ThenExpression)+
                 (WhenExpression
-                  WHEN
+                  i"when"
                   (Expression
                     (BooleanPrimary
                       (Expression
                         (RuntimeFunctionCall
-                          CURRENT_USER
+                          i"current_user"
                           (Parentheses "(" ")"))))
                     (CompOp "=")
                     (Predicate
@@ -131,35 +131,35 @@
                             (TextLiteralHead
                               (TextStringLiteral SingleQuotedText))))))))
                 (ThenExpression
-                  THEN
+                  i"then"
                   (Expression
                     (ExpressionColumnRef
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))
               (ElseExpression
-                ELSE
+                i"else"
                 (Expression
                   (Literal
                     (TextLiteral
                       (TextLiteralHead
                         (TextStringLiteral SingleQuotedText))))))
-              END))))
+              i"end"))))
       ";")
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropMaskingPolicy
-            MASKING
-            POLICY
-            (IfExists IF EXISTS)
+            i"masking"
+            i"policy"
+            (IfExists i"if" i"exists")
             (Identifier IdentifierContextGuard IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
         (ShowCreateMaskingPolicyStatement
-          SHOW
-          CREATE
-          MASKING
-          POLICY
+          i"show"
+          i"create"
+          i"masking"
+          i"policy"
           (Identifier IdentifierContextGuard IdentifierWordToken)))
       ";")))

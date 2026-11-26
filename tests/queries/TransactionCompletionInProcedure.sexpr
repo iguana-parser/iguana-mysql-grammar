@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateProcedure
-            PROCEDURE
+            i"procedure"
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -16,29 +16,29 @@
               (CompoundStatement
                 (UnlabeledBlock
                   (BeginEndBlock
-                    BEGIN
+                    i"begin"
                     (CompoundStatementList
                       ((CompoundStatement ";")+
                         (CompoundStatement
                           (SimpleStatement
                             (TransactionOrLockingStatement
                               (TransactionStatement
-                                COMMIT
+                                i"commit"
                                 (TransactionCompletion
-                                  (TransactionChain AND CHAIN)
-                                  NO
-                                  RELEASE)))))
+                                  (TransactionChain i"and" i"chain")
+                                  i"no"
+                                  i"release")))))
                         ";"
                         (CompoundStatement
                           (SimpleStatement
                             (TransactionOrLockingStatement
                               (SavepointStatement
-                                ROLLBACK
-                                WORK
+                                i"rollback"
+                                i"work"
                                 (GroupSavepointStatement1
                                   (TransactionCompletion
-                                    (TransactionChain AND NO CHAIN)
-                                    RELEASE))))))
+                                    (TransactionChain i"and" i"no" i"chain")
+                                    i"release"))))))
                         ";"))
-                    END)))))))
+                    i"end")))))))
       ";")))

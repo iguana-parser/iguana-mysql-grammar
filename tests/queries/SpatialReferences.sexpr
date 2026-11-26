@@ -3,20 +3,20 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateSpatialReference
-            SPATIAL
-            REFERENCE
-            SYSTEM
+            i"spatial"
+            i"reference"
+            i"system"
             (RealUlonglongNumber IntegerLiteral))))
       ";")
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropSpatialReference
-            SPATIAL
-            REFERENCE
-            SYSTEM
+            i"spatial"
+            i"reference"
+            i"system"
             (RealUlonglongNumber IntegerLiteral))))
       ";")))

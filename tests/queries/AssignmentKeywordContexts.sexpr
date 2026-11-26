@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
             (OptionValueNoOptionType
               (LvalueVariable KeywordQualifiedPair)
@@ -39,9 +39,9 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
-            (OptionType GLOBAL)
+            (OptionType i"global")
             (StartOptionValueListFollowingOptionType
               (OptionValueFollowingOptionType
                 (LvalueVariable KeywordQualifiedPair)
@@ -56,13 +56,13 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
                 AT_AT_SIGN
                 (SetVarIdentType
-                  GLOBAL
+                  i"global"
                   (SystemScopeDot "."))
                 (ScopedSetVariable
                   (ScopedLvalueIdentifier AdjacentScopedWord)))
@@ -80,7 +80,7 @@
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
-                        GLOBAL
+                        i"global"
                         (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)
@@ -97,7 +97,7 @@
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
-                        GLOBAL
+                        i"global"
                         (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)
@@ -112,13 +112,13 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
                 AT_AT_SIGN
                 (SetVarIdentType
-                  GLOBAL
+                  i"global"
                   (SystemScopeDot "."))
                 (ScopedSetVariable KeywordQualifiedPair))
               (Equal "=")
@@ -135,7 +135,7 @@
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
-                        PERSIST
+                        i"persist"
                         (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)
@@ -150,13 +150,13 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
                 AT_AT_SIGN
                 (SetVarIdentType
-                  GLOBAL
+                  i"global"
                   (SystemScopeDot "."))
                 (ScopedSetVariable
                   (ScopedLvalueIdentifier AdjacentScopedWord)))
@@ -174,7 +174,7 @@
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
-                        GLOBAL
+                        i"global"
                         (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)))
@@ -188,13 +188,13 @@
     (Query
       (SimpleStatement
         (InstallStatement
-          INSTALL
+          i"install"
           (GroupInstallStatement1
-            COMPONENT
+            i"component"
             (TextStringLiteralList
               (TextStringLiteral SingleQuotedText))
             (InstallSetValueList
-              SET
+              i"set"
               (InstallSetValue
                 (InstallLvalueVariable
                   (LvalueVariable KeywordQualifiedPair))

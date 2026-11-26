@@ -7,15 +7,15 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
                           (TableFunction
-                            JSON_TABLE
+                            i"json_table"
                             "("
                             (Expression
                               (Literal
@@ -30,11 +30,11 @@
                               (JtColumn
                                 (Identifier IdentifierContextGuard IdentifierWordToken)
                                 (DataType INT)
-                                PATH
+                                i"path"
                                 (TextStringLiteral SingleQuotedText))
                               ")")
                             ")"
                             (TableAlias
-                              AS
+                              i"as"
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
       ";")))

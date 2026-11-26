@@ -25,15 +25,6 @@ The grammar has three notable design choices:
   [single-phase parsing documentation](https://iguana-parser.org/docs/concepts/single-phase-parsing/)
   explains how token matching follows the grammar context.
 
-Identifiers use one lexical word token per keyword context, with a separate
-backtick alternative. An empty `IdentifierContextGuard` checks `!>>` restrictions
-at the beginning of the word, preserving adjacent function-call, string-prefix,
-and signed-exponent distinctions. This makes the identifier rules LL(1).
-Eight shared word classes define keyword membership. Each identifier context
-derives its exclusions from these classes. The grammar is standalone and can
-be edited manually; moving a keyword changes only its class membership.
-Adding or changing a spelling requires updating its terminal and class entry.
-
 ## Scope
 
 The grammar targets MySQL 9.7.4 LTS with default SQL syntax modes. Double quotes

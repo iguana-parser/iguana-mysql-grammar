@@ -7,22 +7,22 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (WindowFunctionCall
-                          LEAD
+                          i"lead"
                           "("
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
                           ")"
                           (WindowingClause
-                            OVER
+                            i"over"
                             (WindowSpec "(" WindowSpecDetails ")"))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

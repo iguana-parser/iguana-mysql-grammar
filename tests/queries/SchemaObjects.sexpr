@@ -3,19 +3,19 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateDatabase
             DATABASE
             (IfNotExists
-              IF
-              (NotRule NOT)
-              EXISTS)
+              i"if"
+              (NotRule i"not")
+              i"exists")
             (SchemaName
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (CreateDatabaseOption*
               (CreateDatabaseOption
                 (DefaultCharset
-                  (Charset CHAR SET)
+                  (Charset CHAR i"set")
                   (CharsetName
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
@@ -23,7 +23,7 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterDatabase
               DATABASE
@@ -33,7 +33,7 @@
                 (AlterDatabaseOption
                   (CreateDatabaseOption
                     (DefaultCharset
-                      (Charset CHAR SET)
+                      (Charset CHAR i"set")
                       (CharsetName
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
@@ -41,30 +41,30 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateView
             (ViewPrefix
-              (ViewReplaceOrAlgorithm OR REPLACE))
-            VIEW
+              (ViewReplaceOrAlgorithm i"or" i"replace"))
+            i"view"
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (ViewTail
-              AS
+              i"as"
               (ViewQueryBlock
                 (QueryExpressionWithOptLockingClauses
                   (QueryExpression
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList
                             (SelectItem
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))
                           (FromClause
-                            FROM
+                            i"from"
                             (TableReferenceList
                               (TableReference
                                 (TableFactor
@@ -72,34 +72,34 @@
                                     (TableRef
                                       (QualifiedIdentifier
                                         (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                (ViewCheckOption WITH LOCAL CHECK OPTION))))))
+                (ViewCheckOption i"with" i"local" i"check" i"option"))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterView
-              VIEW
+              i"view"
               (ViewRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (ViewTail
-                AS
+                i"as"
                 (ViewQueryBlock
                   (QueryExpressionWithOptLockingClauses
                     (QueryExpression
                       (QueryExpressionBody
                         (QueryPrimary
                           (QuerySpecification
-                            SELECT
+                            i"select"
                             (SelectItemList
                               (SelectItem
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
                             (FromClause
-                              FROM
+                              i"from"
                               (TableReferenceList
                                 (TableReference
                                   (TableFactor
@@ -111,13 +111,13 @@
     (Query
       (SimpleStatement
         (RenameTableStatement
-          RENAME
-          TABLE
+          i"rename"
+          i"table"
           (RenamePair
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            TO
+            i"to"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
@@ -127,7 +127,7 @@
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              TO
+              i"to"
               (TableName
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
@@ -135,8 +135,8 @@
     (Query
       (SimpleStatement
         (TruncateTableStatement
-          TRUNCATE
-          TABLE
+          i"truncate"
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))

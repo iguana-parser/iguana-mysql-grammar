@@ -8,14 +8,14 @@
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
                     (FromClause
-                      FROM
+                      i"from"
                       (TableReferenceList
                         (TableReference
                           (TableFactor
@@ -23,19 +23,19 @@
                               (TableRef
                                 (QualifiedIdentifier
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-              UNION
-              (UnionOption ALL)
+              i"union"
+              (UnionOption i"all")
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
                     (FromClause
-                      FROM
+                      i"from"
                       (TableReferenceList
                         (TableReference
                           (TableFactor

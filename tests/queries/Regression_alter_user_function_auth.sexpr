@@ -4,16 +4,16 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (UserFunction
                 (GroupUserFunction1
-                  USER
+                  i"user"
                   (Parentheses "(" ")")))
               (GroupAlterUserStatement1
                 (IdentifiedByPassword
-                  IDENTIFIED
-                  BY
+                  i"identified"
+                  i"by"
                   (TextStringLiteral SingleQuotedText)))))))
       ";")))

@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -18,7 +18,7 @@
                       (SelectItem
                         (Expression
                           (SumExpr
-                            AVG
+                            i"avg"
                             "("
                             (InSumExpr
                               (Expression
@@ -34,7 +34,7 @@
                               (InSumExpr
                                 (Expression
                                   (SumExpr
-                                    AVG
+                                    i"avg"
                                     "("
                                     (InSumExpr
                                       (Expression
@@ -43,24 +43,24 @@
                                     ")")))
                               ")"
                               (WindowingClause
-                                OVER
+                                i"over"
                                 (WindowName
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
                       ","
                       (SelectItem
                         (Expression
                           (WindowFunctionCall
-                            NTILE
+                            i"ntile"
                             "("
                             (StableInteger
                               (Int64Literal IntegerLiteral))
                             ")"
                             (WindowingClause
-                              OVER
+                              i"over"
                               (WindowName
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -69,15 +69,15 @@
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (GroupByClause
-                    GROUP
-                    BY
+                    i"group"
+                    i"by"
                     (GroupList
                       (GroupingExpression
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                   (HavingClause
-                    HAVING
+                    i"having"
                     (Expression
                       (Expression
                         (Expression
@@ -95,14 +95,14 @@
                                     (QueryExpressionBody
                                       (QueryPrimary
                                         (QuerySpecification
-                                          SELECT
+                                          i"select"
                                           (SelectItemList
                                             (SelectItem
                                               (Expression
                                                 (ExpressionColumnRef
                                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))
                                           (FromClause
-                                            FROM
+                                            i"from"
                                             (TableReferenceList
                                               (TableReference
                                                 (TableFactor
@@ -111,11 +111,11 @@
                                                       (QualifiedIdentifier
                                                         (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
                                     (LimitClause
-                                      LIMIT
+                                      i"limit"
                                       (LimitOptions
                                         (LimitOption IntegerLiteral)))))
                                 ")"))))
-                        OR
+                        i"or"
                         (Expression
                           (BooleanPrimary
                             (Expression
@@ -128,43 +128,43 @@
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText))))))))
-                      OR
+                      i"or"
                       (Expression
                         (BooleanPrimary
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        IS
-                        NULL)))
+                        i"is"
+                        i"null")))
                   (WindowClause
-                    WINDOW
+                    i"window"
                     (WindowDefinition
                       (WindowName
                         (Identifier IdentifierContextGuard IdentifierWordToken))
-                      AS
+                      i"as"
                       (WindowSpec
                         "("
                         (WindowSpecDetails
                           (OrderClause
-                            ORDER
-                            BY
+                            i"order"
+                            i"by"
                             (OrderList
                               (OrderExpression
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
                           (WindowFrameClause
-                            (WindowFrameUnits ROWS)
+                            (WindowFrameUnits i"rows")
                             (WindowFrameExtent
-                              (WindowFrameStart UNBOUNDED PRECEDING))))
+                              (WindowFrameStart i"unbounded" i"preceding"))))
                         ")"))))))
             (OrderClause
-              ORDER
-              BY
+              i"order"
+              i"by"
               (OrderList
                 (OrderExpression
                   (Expression
                     (ExpressionColumnRef
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  (Direction DESC)))))))
+                  (Direction i"desc")))))))
       ";")))

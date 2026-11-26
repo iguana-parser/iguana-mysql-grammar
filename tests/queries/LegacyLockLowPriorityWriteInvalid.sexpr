@@ -1,3 +1,3 @@
-Parse error at line 1, column 15: Expected one of "=", ".", DotWordIdentifier, BacktickIdentifier, DotDigitIdentifier, AS, READ, WRITE, IdentifierWordToken
+Parse error at line 1, column 15: Expected one of i"read", "=", i"as", i"write", ".", DotWordIdentifier, BacktickIdentifier, DotDigitIdentifier, IdentifierWordToken
 LOCK TABLES t LOW_PRIORITY WRITE;
               ^^^^^^^^^^^^

@@ -3,147 +3,147 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTablespace
-            TABLESPACE
+            i"tablespace"
             (TablespaceName
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (TsDataFileName
-              ADD
+              i"add"
               (TsDataFile
-                DATAFILE
+                i"datafile"
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText)))))
             (TablespaceOptions
               (TablespaceOption
                 (TsOptionInitialSize
-                  INITIAL_SIZE
+                  i"initial_size"
                   "="
                   (SizeNumber StorageSizeWord)))
               ((","? TablespaceOption)*
                 (TablespaceOption
                   (TsOptionAutoextendSize
-                    AUTOEXTEND_SIZE
+                    i"autoextend_size"
                     "="
                     (SizeNumber StorageSizeWord)))
                 (TablespaceOption
                   (TsOptionMaxSize
-                    MAX_SIZE
+                    i"max_size"
                     "="
                     (SizeNumber StorageSizeWord)))
                 (TablespaceOption
                   (TsOptionExtentSize
-                    EXTENT_SIZE
+                    i"extent_size"
                     "="
                     (SizeNumber StorageSizeWord)))
                 (TablespaceOption
                   (TsOptionNodegroup
-                    NODEGROUP
+                    i"nodegroup"
                     "="
                     (RealUlongNumber IntegerLiteral)))
                 (TablespaceOption
                   (TsOptionEngine
-                    ENGINE
+                    i"engine"
                     "="
                     (EngineRef
                       (TextOrIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken)))))
                 (TablespaceOption
-                  (TsOptionWait WAIT))
+                  (TsOptionWait i"wait"))
                 (TablespaceOption
                   (TsOptionComment
-                    COMMENT
+                    i"comment"
                     "="
                     (TextLiteral
                       (TextLiteralHead
                         (TextStringLiteral SingleQuotedText)))))
                 (TablespaceOption
                   (TsOptionFileblockSize
-                    FILE_BLOCK_SIZE
+                    i"file_block_size"
                     "="
                     (SizeNumber StorageSizeWord)))
                 (TablespaceOption
                   (TsOptionEncryption
-                    ENCRYPTION
+                    i"encryption"
                     "="
                     (TextStringLiteral SingleQuotedText))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTablespace
-              TABLESPACE
+              i"tablespace"
               (TablespaceRef
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (GroupAlterTablespace1
-                ADD
-                DATAFILE
+                i"add"
+                i"datafile"
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText)))
                 (AlterTablespaceOptions
                   (AlterTablespaceOption
-                    INITIAL_SIZE
+                    i"initial_size"
                     "="
                     (SizeNumber StorageSizeWord))
                   ((","? AlterTablespaceOption)*
                     ","
                     (AlterTablespaceOption
                       (TsOptionMaxSize
-                        MAX_SIZE
+                        i"max_size"
                         "="
                         (SizeNumber StorageSizeWord)))
                     ","
                     (AlterTablespaceOption
                       (TsOptionEngine
-                        ENGINE
+                        i"engine"
                         "="
                         (EngineRef
                           (TextOrIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
                     ","
                     (AlterTablespaceOption
-                      (TsOptionWait NO_WAIT)))))))))
+                      (TsOptionWait i"no_wait")))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTablespace
-              TABLESPACE
+              i"tablespace"
               (TablespaceRef
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (GroupAlterTablespace1
                 (AlterTablespaceOptions
                   (AlterTablespaceOption
                     (TsOptionAutoextendSize
-                      AUTOEXTEND_SIZE
+                      i"autoextend_size"
                       "="
                       (SizeNumber StorageSizeWord)))))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateUndoTablespace
-            UNDO
-            TABLESPACE
+            i"undo"
+            i"tablespace"
             (TablespaceName
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            ADD
+            i"add"
             (TsDataFile
-              DATAFILE
+              i"datafile"
               (TextLiteral
                 (TextLiteralHead
                   (TextStringLiteral SingleQuotedText))))
             (UndoTableSpaceOptions
               (UndoTableSpaceOption
                 (TsOptionEngine
-                  ENGINE
+                  i"engine"
                   "="
                   (EngineRef
                     (TextOrIdentifier
@@ -152,19 +152,19 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterUndoTablespace
-              UNDO
-              TABLESPACE
+              i"undo"
+              i"tablespace"
               (TablespaceRef
                 (Identifier IdentifierContextGuard IdentifierWordToken))
-              SET
-              INACTIVE
+              i"set"
+              i"inactive"
               (UndoTableSpaceOptions
                 (UndoTableSpaceOption
                   (TsOptionEngine
-                    ENGINE
+                    i"engine"
                     "="
                     (EngineRef
                       (TextOrIdentifier

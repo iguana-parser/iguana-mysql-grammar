@@ -3,20 +3,20 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterDatabase
               DATABASE
               (AlterDatabaseOption+
                 (AlterDatabaseOption
-                  READ
-                  ONLY
-                  (TernaryOption DEFAULT)))))))
+                  i"read"
+                  i"only"
+                  (TernaryOption i"default")))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterDatabase
               DATABASE
@@ -24,8 +24,8 @@
                 (AlterDatabaseOption
                   (CreateDatabaseOption
                     (DefaultCharset
-                      DEFAULT
-                      (Charset CHAR SET)
+                      i"default"
+                      (Charset CHAR i"set")
                       (CharsetName
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
@@ -33,7 +33,7 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterDatabase
               DATABASE
@@ -41,7 +41,7 @@
                 (AlterDatabaseOption
                   (CreateDatabaseOption
                     (DefaultCollation
-                      COLLATE
+                      i"collate"
                       (CollationName
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))

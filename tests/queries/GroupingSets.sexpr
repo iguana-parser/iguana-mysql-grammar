@@ -7,14 +7,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -23,10 +23,10 @@
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (GroupByClause
-                    GROUP
-                    BY
-                    GROUPING
-                    SETS
+                    i"group"
+                    i"by"
+                    i"grouping"
+                    i"sets"
                     "("
                     (GroupingSet
                       "("
@@ -48,14 +48,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -64,10 +64,10 @@
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (GroupByClause
-                    GROUP
-                    BY
-                    GROUPING
-                    SETS
+                    i"group"
+                    i"by"
+                    i"grouping"
+                    i"sets"
                     "("
                     (GroupingSet
                       "("
@@ -104,14 +104,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -120,9 +120,9 @@
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (GroupByClause
-                    GROUP
-                    BY
-                    CUBE
+                    i"group"
+                    i"by"
+                    i"cube"
                     "("
                     (GroupList
                       (GroupingExpression

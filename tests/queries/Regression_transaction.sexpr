@@ -3,10 +3,10 @@
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
-          (TransactionStatement START TRANSACTION)))
+          (TransactionStatement i"start" i"transaction")))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
-          (TransactionStatement COMMIT TransactionCompletion)))
+          (TransactionStatement i"commit" TransactionCompletion)))
       ";")))

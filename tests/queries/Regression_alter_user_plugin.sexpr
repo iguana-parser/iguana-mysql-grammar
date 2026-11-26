@@ -4,8 +4,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (AlterUserList
                 (AlterUser
@@ -15,8 +15,8 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
                   (GroupAlterUser4
                     (IdentifiedWithPlugin
-                      IDENTIFIED
-                      WITH
+                      i"identified"
+                      i"with"
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))))))
               CreateUserTail))))

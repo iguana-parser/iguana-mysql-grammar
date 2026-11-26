@@ -3,22 +3,22 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTablespace
-            TABLESPACE
+            i"tablespace"
             (TablespaceName
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (TsDataFileName
-              ADD
+              i"add"
               (TsDataFile
-                DATAFILE
+                i"datafile"
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText)))))
             (TablespaceOptions
               (TablespaceOption
                 (TsOptionEngine
-                  ENGINE
+                  i"engine"
                   "="
                   (EngineRef
                     (TextOrIdentifier
@@ -27,38 +27,38 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTablespace
-              TABLESPACE
+              i"tablespace"
               (TablespaceRef
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (GroupAlterTablespace1
-                RENAME
-                TO
+                i"rename"
+                i"to"
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropTableSpace
-            TABLESPACE
+            i"tablespace"
             (TablespaceRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateUndoTablespace
-            UNDO
-            TABLESPACE
+            i"undo"
+            i"tablespace"
             (TablespaceName
               (Identifier IdentifierContextGuard IdentifierWordToken))
-            ADD
+            i"add"
             (TsDataFile
-              DATAFILE
+              i"datafile"
               (TextLiteral
                 (TextLiteralHead
                   (TextStringLiteral SingleQuotedText)))))))
@@ -66,23 +66,23 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterUndoTablespace
-              UNDO
-              TABLESPACE
+              i"undo"
+              i"tablespace"
               (TablespaceRef
                 (Identifier IdentifierContextGuard IdentifierWordToken))
-              SET
-              INACTIVE))))
+              i"set"
+              i"inactive"))))
       ";")
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropUndoTablespace
-            UNDO
-            TABLESPACE
+            i"undo"
+            i"tablespace"
             (TablespaceRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")))

@@ -4,25 +4,25 @@
       (SimpleStatement
         (ReplicationStatement
           (ChangeSource
-            CHANGE
-            REPLICATION
-            SOURCE
-            TO
+            i"change"
+            i"replication"
+            i"source"
+            i"to"
             (SourceDefinitions
               (SourceDefinition
-                SOURCE_HOST
+                i"source_host"
                 "="
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
               (("," SourceDefinition)*
                 ","
                 (SourceDefinition
-                  SOURCE_PORT
+                  i"source_port"
                   "="
                   (UlongNumber IntegerLiteral))
                 ","
                 (SourceDefinition
-                  SOURCE_SSL_KEY
+                  i"source_ssl_key"
                   "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText))))))))
@@ -31,25 +31,25 @@
       (SimpleStatement
         (ReplicationStatement
           (StartReplicaStatement
-            START
-            REPLICA
+            i"start"
+            i"replica"
             (ReplicaThreadOptions
-              (ReplicaThreadOption SQL_THREAD)))))
+              (ReplicaThreadOption i"sql_thread")))))
       ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
-          (StopReplicaStatement STOP REPLICA)))
+          (StopReplicaStatement i"stop" i"replica")))
       ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
           (ChangeReplication
-            CHANGE
-            REPLICATION
-            FILTER
+            i"change"
+            i"replication"
+            i"filter"
             (FilterDefinition
-              REPLICATE_DO_DB
+              i"replicate_do_db"
               "="
               "("
               (FilterDbList
@@ -59,7 +59,7 @@
             (("," FilterDefinition)*
               ","
               (FilterDefinition
-                REPLICATE_DO_TABLE
+                i"replicate_do_table"
                 "="
                 "("
                 (FilterTableList
@@ -72,12 +72,12 @@
     (Query
       (SimpleStatement
         (ReplicationStatement
-          PURGE
+          i"purge"
           (PurgeOptions
-            BINARY
-            LOGS
+            i"binary"
+            i"logs"
             (GroupPurgeOptions1
-              TO
+              i"to"
               (TextLiteral
                 (TextLiteralHead
                   (TextStringLiteral SingleQuotedText)))))))
@@ -85,16 +85,16 @@
     (Query
       (SimpleStatement
         (ReplicationStatement
-          RESET
-          (ResetOption REPLICA ALL)))
+          i"reset"
+          (ResetOption i"replica" i"all")))
       ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
-          (GroupReplication START GROUP_REPLICATION)))
+          (GroupReplication i"start" i"group_replication")))
       ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
-          (GroupReplication STOP GROUP_REPLICATION)))
+          (GroupReplication i"stop" i"group_replication")))
       ";")))

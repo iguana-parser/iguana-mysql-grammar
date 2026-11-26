@@ -8,14 +8,14 @@
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))
-              UNION
+              i"union"
               (QueryExpressionBody
                 (QueryExpressionParens
                   "("
@@ -29,7 +29,7 @@
                               (QueryExpressionBody
                                 (QueryPrimary
                                   (QuerySpecification
-                                    SELECT
+                                    i"select"
                                     (SelectItemList
                                       (SelectItem
                                         (Expression
@@ -37,8 +37,8 @@
                                             (NumLiteral
                                               (Int64Literal IntegerLiteral)))))))))
                               (OrderClause
-                                ORDER
-                                BY
+                                i"order"
+                                i"by"
                                 (OrderList
                                   (OrderExpression
                                     (Expression
@@ -46,7 +46,7 @@
                                         (NumLiteral
                                           (Int64Literal IntegerLiteral)))))))
                               (LimitClause
-                                LIMIT
+                                i"limit"
                                 (LimitOptions
                                   (LimitOption IntegerLiteral)))))
                           ")"))))

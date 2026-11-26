@@ -4,8 +4,8 @@
       (SimpleStatement
         (AccountManagementStatement
           (AlterUserStatement
-            ALTER
-            USER
+            i"alter"
+            i"user"
             (GroupAlterUserStatement3
               (User
                 (UserIdentifierOrText
@@ -16,6 +16,6 @@
                   (Factor
                     (NumLiteral
                       (Int64Literal IntegerLiteral))
-                    FACTOR)
-                  UNREGISTER))))))
+                    i"factor")
+                  i"unregister"))))))
       ";")))

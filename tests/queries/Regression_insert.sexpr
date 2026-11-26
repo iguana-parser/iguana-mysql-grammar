@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (InsertStatement
-          INSERT
+          i"insert"
           INTO
           (TableRef
             (QualifiedIdentifier
@@ -24,7 +24,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
               ")"
               (InsertValues
-                VALUES
+                i"values"
                 (ValueList
                   "("
                   (Values
@@ -32,7 +32,7 @@
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    (("," (Expression | DEFAULT))*
+                    (("," (Expression | i"default"))*
                       ","
                       (Expression
                         (Literal
@@ -48,7 +48,7 @@
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))
-                      (("," (Expression | DEFAULT))*
+                      (("," (Expression | i"default"))*
                         ","
                         (Expression
                           (Literal

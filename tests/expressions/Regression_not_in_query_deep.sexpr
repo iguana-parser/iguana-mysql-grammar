@@ -4,8 +4,8 @@
       (Literal
         (NumLiteral
           (Int64Literal IntegerLiteral)))))
-  (NotRule NOT)
-  IN
+  (NotRule i"not")
+  i"in"
   (Subquery
     "("
     (QueryExpressionWithOptLockingClauses
@@ -28,7 +28,7 @@
                                 (QueryExpressionBody
                                   (QueryPrimary
                                     (QuerySpecification
-                                      SELECT
+                                      i"select"
                                       (SelectItemList
                                         (SelectItem
                                           (Expression

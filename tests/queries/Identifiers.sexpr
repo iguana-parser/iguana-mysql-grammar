@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -44,7 +44,7 @@
                               (DotIdentifier DotWordIdentifier))
                             (DotIdentifier DotWordIdentifier))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -53,7 +53,7 @@
                               (QualifiedIdentifier
                                 (Identifier BacktickIdentifier)))
                             (TableAlias
-                              AS
+                              i"as"
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
       ";")
     (Query
@@ -63,7 +63,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -90,7 +90,7 @@
                           (ExpressionColumnRef
                             (QualifiedPair KeywordQualifiedPair))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -106,7 +106,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -124,7 +124,7 @@
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -136,9 +136,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))

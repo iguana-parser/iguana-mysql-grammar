@@ -4,7 +4,7 @@
       (Literal
         (NumLiteral
           (Int64Literal IntegerLiteral)))))
-  IN
+  i"in"
   "("
   (InListExpressions
     (Expression
@@ -16,7 +16,7 @@
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression

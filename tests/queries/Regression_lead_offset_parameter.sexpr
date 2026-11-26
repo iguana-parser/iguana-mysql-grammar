@@ -7,12 +7,12 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (WindowFunctionCall
-                          LEAD
+                          i"lead"
                           "("
                           (Expression
                             (ExpressionColumnRef
@@ -28,10 +28,10 @@
                                   (Int64Literal IntegerLiteral)))))
                           ")"
                           (WindowingClause
-                            OVER
+                            i"over"
                             (WindowSpec "(" WindowSpecDetails ")"))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

@@ -7,23 +7,23 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (Literal
-                          (NullLiteral NULL))))
+                          (NullLiteral i"null"))))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
                           (Literal
-                            (BoolLiteral TRUE))))
+                            (BoolLiteral i"true"))))
                       ","
                       (SelectItem
                         (Expression
                           (Literal
-                            (BoolLiteral FALSE))))
+                            (BoolLiteral i"false"))))
                       ","
                       (SelectItem
                         (Expression
@@ -50,7 +50,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -87,7 +87,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -139,13 +139,13 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (Literal
                           (TemporalLiteral
-                            DATE
+                            i"date"
                             (TextStringLiteral SingleQuotedText)))))
                     (("," SelectItem)*
                       ","
@@ -153,14 +153,14 @@
                         (Expression
                           (Literal
                             (TemporalLiteral
-                              TIME
+                              i"time"
                               (TextStringLiteral SingleQuotedText)))))
                       ","
                       (SelectItem
                         (Expression
                           (Literal
                             (TemporalLiteral
-                              TIMESTAMP
+                              i"timestamp"
                               (TextStringLiteral SingleQuotedText)))))))))))))
       ";")
     (Query
@@ -170,7 +170,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression

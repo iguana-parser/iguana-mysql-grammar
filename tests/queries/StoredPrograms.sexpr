@@ -3,15 +3,15 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateProcedure
-            PROCEDURE
+            i"procedure"
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
             (ProcedureParameter
-              IN
+              i"in"
               (FunctionParameter
                 (ParameterName
                   (Identifier IdentifierContextGuard IdentifierWordToken))
@@ -20,7 +20,7 @@
             (("," ProcedureParameter)*
               ","
               (ProcedureParameter
-                OUT
+                i"out"
                 (FunctionParameter
                   (ParameterName
                     (Identifier IdentifierContextGuard IdentifierWordToken))
@@ -32,16 +32,16 @@
               (CompoundStatement
                 (UnlabeledBlock
                   (BeginEndBlock
-                    BEGIN
+                    i"begin"
                     (SpDeclarations
                       ((SpDeclaration ";")+
                         (SpDeclaration
                           (VariableDeclaration
-                            DECLARE
+                            i"declare"
                             (IdentifierList
                               (Identifier IdentifierContextGuard IdentifierWordToken))
                             (DataType INT)
-                            DEFAULT
+                            i"default"
                             (Expression
                               (Expression
                                 (ExpressionColumnRef
@@ -57,7 +57,7 @@
                         (CompoundStatement
                           (SimpleStatement
                             (SetStatement
-                              SET
+                              i"set"
                               (StartOptionValueList
                                 (OptionValueNoOptionType
                                   (LvalueVariable
@@ -69,14 +69,14 @@
                                         (Identifier IdentifierContextGuard IdentifierWordToken)))))
                                 OptionValueListContinued))))
                         ";"))
-                    END)))))))
+                    i"end")))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateFunction
-            FUNCTION
+            i"function"
             (FunctionName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -87,16 +87,16 @@
               (TypeWithOptCollate
                 (DataType INT)))
             ")"
-            RETURNS
+            i"returns"
             (TypeWithOptCollate
               (DataType INT))
             (RoutineCreateOptions
               (RoutineCreateOption*
-                (RoutineCreateOption DETERMINISTIC)))
+                (RoutineCreateOption i"deterministic")))
             (StoredRoutineBody
               (CompoundStatement
                 (ReturnStatement
-                  RETURN
+                  i"return"
                   (Expression
                     (Expression
                       (ExpressionColumnRef
@@ -110,25 +110,25 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTrigger
-            TRIGGER
+            i"trigger"
             (TriggerName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            BEFORE
-            INSERT
-            ON
+            i"before"
+            i"insert"
+            i"on"
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            FOR
-            EACH
-            ROW
+            i"for"
+            i"each"
+            i"row"
             (CompoundStatement
               (SimpleStatement
                 (SetStatement
-                  SET
+                  i"set"
                   (StartOptionValueList
                     (OptionValueNoOptionType
                       (LvalueVariable
@@ -145,27 +145,27 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateEvent
-            EVENT
+            i"event"
             (EventName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            ON
-            SCHEDULE
+            i"on"
+            i"schedule"
             (Schedule
-              EVERY
+              i"every"
               (Expression
                 (Literal
                   (NumLiteral
                     (Int64Literal IntegerLiteral))))
               (Interval
                 (IntervalTimeStamp DAY)))
-            DO
+            i"do"
             (CompoundStatement
               (SimpleStatement
                 (InsertStatement
-                  INSERT
+                  i"insert"
                   INTO
                   (TableRef
                     (QualifiedIdentifier
@@ -173,7 +173,7 @@
                   (GroupInsertStatement1
                     (InsertFromConstructor
                       (InsertValues
-                        VALUES
+                        i"values"
                         (ValueList
                           "("
                           (Values
@@ -186,7 +186,7 @@
     (Query
       (SimpleStatement
         (CallStatement
-          CALL
+          i"call"
           (ProcedureRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))

@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -20,34 +20,34 @@
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
                             ")"
                             (WindowingClause
-                              OVER
+                              i"over"
                               (WindowSpec
                                 "("
                                 (WindowSpecDetails
                                   (OrderClause
-                                    ORDER
-                                    BY
+                                    i"order"
+                                    i"by"
                                     (OrderList
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
                                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                                   (WindowFrameClause
-                                    (WindowFrameUnits ROWS)
+                                    (WindowFrameUnits i"rows")
                                     (WindowFrameExtent
                                       (WindowFrameBetween
-                                        BETWEEN
+                                        i"between"
                                         (WindowFrameBound
-                                          (WindowFrameStart UNBOUNDED PRECEDING))
-                                        AND
+                                          (WindowFrameStart i"unbounded" i"preceding"))
+                                        i"and"
                                         (WindowFrameBound
-                                          (WindowFrameStart CURRENT ROW))))
+                                          (WindowFrameStart i"current" i"row"))))
                                     (WindowFrameExclusion
-                                      EXCLUDE
-                                      (GroupWindowFrameExclusion1 CURRENT ROW))))
+                                      i"exclude"
+                                      (GroupWindowFrameExclusion1 i"current" i"row"))))
                                 ")")))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -63,7 +63,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -76,30 +76,30 @@
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
                             ")"
                             (WindowingClause
-                              OVER
+                              i"over"
                               (WindowSpec
                                 "("
                                 (WindowSpecDetails
                                   (OrderClause
-                                    ORDER
-                                    BY
+                                    i"order"
+                                    i"by"
                                     (OrderList
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
                                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                                   (WindowFrameClause
-                                    (WindowFrameUnits ROWS)
+                                    (WindowFrameUnits i"rows")
                                     (WindowFrameExtent
                                       (WindowFrameStart
                                         (UlonglongNumber IntegerLiteral)
-                                        PRECEDING))
+                                        i"preceding"))
                                     (WindowFrameExclusion
-                                      EXCLUDE
-                                      (GroupWindowFrameExclusion1 GROUP))))
+                                      i"exclude"
+                                      (GroupWindowFrameExclusion1 i"group"))))
                                 ")")))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -115,7 +115,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -128,28 +128,28 @@
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
                             ")"
                             (WindowingClause
-                              OVER
+                              i"over"
                               (WindowSpec
                                 "("
                                 (WindowSpecDetails
                                   (OrderClause
-                                    ORDER
-                                    BY
+                                    i"order"
+                                    i"by"
                                     (OrderList
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
                                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                                   (WindowFrameClause
-                                    (WindowFrameUnits RANGE)
+                                    (WindowFrameUnits i"range")
                                     (WindowFrameExtent
-                                      (WindowFrameStart CURRENT ROW))
+                                      (WindowFrameStart i"current" i"row"))
                                     (WindowFrameExclusion
-                                      EXCLUDE
-                                      (GroupWindowFrameExclusion1 TIES))))
+                                      i"exclude"
+                                      (GroupWindowFrameExclusion1 i"ties"))))
                                 ")")))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -165,7 +165,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -178,37 +178,37 @@
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
                             ")"
                             (WindowingClause
-                              OVER
+                              i"over"
                               (WindowSpec
                                 "("
                                 (WindowSpecDetails
                                   (OrderClause
-                                    ORDER
-                                    BY
+                                    i"order"
+                                    i"by"
                                     (OrderList
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
                                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
                                   (WindowFrameClause
-                                    (WindowFrameUnits GROUPS)
+                                    (WindowFrameUnits i"groups")
                                     (WindowFrameExtent
                                       (WindowFrameBetween
-                                        BETWEEN
+                                        i"between"
                                         (WindowFrameBound
                                           (WindowFrameStart
                                             (UlonglongNumber IntegerLiteral)
-                                            PRECEDING))
-                                        AND
+                                            i"preceding"))
+                                        i"and"
                                         (WindowFrameBound
                                           (UlonglongNumber IntegerLiteral)
-                                          FOLLOWING)))
+                                          i"following")))
                                     (WindowFrameExclusion
-                                      EXCLUDE
-                                      (GroupWindowFrameExclusion1 NO OTHERS))))
+                                      i"exclude"
+                                      (GroupWindowFrameExclusion1 i"no" i"others"))))
                                 ")")))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

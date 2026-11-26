@@ -3,24 +3,24 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateFunction
-            FUNCTION
+            i"function"
             (FunctionName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
             ")"
-            RETURNS
+            i"returns"
             (TypeWithOptCollate
               (DataType INT))
             (RoutineCreateOptions
               (RoutineCreateOption*
                 (RoutineCreateOption
                   (RoutineOption
-                    LANGUAGE
+                    i"language"
                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-              USING
+              i"using"
               "("
               (LibraryList
                 (LibraryName
@@ -33,7 +33,7 @@
                       (QualifiedPair
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (DotIdentifier DotWordIdentifier)))
-                    AS
+                    i"as"
                     (Identifier IdentifierContextGuard IdentifierWordToken))
                   ","
                   (LibraryName
@@ -42,28 +42,28 @@
                     (Identifier IdentifierContextGuard IdentifierWordToken))))
               ")")
             (StoredRoutineBody
-              AS
+              i"as"
               (RoutineString
                 (TextStringLiteral SingleQuotedText))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateFunction
-            FUNCTION
+            i"function"
             (FunctionName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             "("
             ")"
-            RETURNS
+            i"returns"
             (TypeWithOptCollate
               (DataType INT))
             (RoutineCreateOptions
               (RoutineCreateOption*
-                (RoutineCreateOption DETERMINISTIC))
-              USING
+                (RoutineCreateOption i"deterministic"))
+              i"using"
               "("
               (LibraryList
                 (LibraryName
@@ -73,35 +73,35 @@
               (RoutineCreateOption*
                 (RoutineCreateOption
                   (RoutineOption
-                    LANGUAGE
+                    i"language"
                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
             (StoredRoutineBody
-              AS
+              i"as"
               (RoutineString
                 (TextStringLiteral SingleQuotedText))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
-            FUNCTION
+            i"function"
             (FunctionRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (RoutineAlterOptions USING "(" ")"))))
+            (RoutineAlterOptions i"using" "(" ")"))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
-            PROCEDURE
+            i"procedure"
             (ProcedureRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (RoutineAlterOptions
-              USING
+              i"using"
               "("
               (LibraryList
                 (LibraryName
@@ -110,7 +110,7 @@
               ")"
               (RoutineOption*
                 (RoutineOption
-                  COMMENT
+                  i"comment"
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText)))))))))
@@ -118,20 +118,20 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
-            FUNCTION
+            i"function"
             (FunctionRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (RoutineAlterOptions
               (RoutineOption*
                 (RoutineOption
-                  COMMENT
+                  i"comment"
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText)))))
-              USING
+              i"using"
               "("
               (LibraryList
                 (LibraryName
@@ -139,5 +139,5 @@
                     (Identifier IdentifierContextGuard IdentifierWordToken))))
               ")"
               (RoutineOption*
-                (RoutineOption LANGUAGE SQL))))))
+                (RoutineOption i"language" i"sql"))))))
       ";")))

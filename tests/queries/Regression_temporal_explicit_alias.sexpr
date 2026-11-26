@@ -7,16 +7,16 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef TemporalKeyword))
                       (SelectAlias
-                        AS
+                        i"as"
                         (TextStringLiteral SingleQuotedText))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

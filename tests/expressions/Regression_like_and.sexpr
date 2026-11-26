@@ -4,12 +4,12 @@
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken))))
-    LIKE
+    i"like"
     (SimpleExpression
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken)))))
-  AND
+  i"and"
   (Expression
     (ExpressionColumnRef
       (Identifier IdentifierContextGuard IdentifierWordToken))))

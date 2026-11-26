@@ -3,18 +3,18 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
-                  SECONDARY_LOAD
+                  i"secondary_load"
                   (UsePartition
-                    PARTITION
+                    i"partition"
                     (IdentifierListWithParentheses
                       "("
                       (IdentifierList
@@ -24,31 +24,31 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
-                (StandaloneAlterCommands SECONDARY_LOAD VALIDATE ONLY GUIDED OFF))))))
+                (StandaloneAlterCommands i"secondary_load" i"validate" i"only" i"guided" i"off"))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
-                  SECONDARY_LOAD
+                  i"secondary_load"
                   (UsePartition
-                    PARTITION
+                    i"partition"
                     (IdentifierListWithParentheses
                       "("
                       (IdentifierList
@@ -57,46 +57,46 @@
                           ","
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       ")"))
-                  VALIDATE
-                  ALL
-                  ROWS
-                  ONLY))))))
+                  i"validate"
+                  i"all"
+                  i"rows"
+                  i"only"))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
-                  SECONDARY_LOAD
-                  VALIDATE
+                  i"secondary_load"
+                  i"validate"
                   (Int64Literal IntegerLiteral)
-                  ROWS
-                  ONLY
-                  GUIDED
-                  ON))))))
+                  i"rows"
+                  i"only"
+                  i"guided"
+                  i"on"))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterTable
-              TABLE
+              i"table"
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands
-                  SECONDARY_UNLOAD
+                  i"secondary_unload"
                   (UsePartition
-                    PARTITION
+                    i"partition"
                     (IdentifierListWithParentheses
                       "("
                       (IdentifierList

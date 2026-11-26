@@ -3,25 +3,25 @@
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadFrom FROM)
-          (LoadSourceType URL)
+          i"load"
+          (DataOrXml i"data")
+          (LoadFrom i"from")
+          (LoadSourceType i"url")
           (TextStringLiteral SingleQuotedText)
           (SourceCount
             (SourceCountName SourceCountWord)
             IntegerLiteral)
-          (SourceOrder IN PRIMARY KEY ORDER)
+          (SourceOrder i"in" i"primary" KEY i"order")
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           LoadDataFileTail
-          (LoadParallel PARALLEL "=" IntegerLiteral)
+          (LoadParallel i"parallel" "=" IntegerLiteral)
           (LoadMemory
-            MEMORY
+            i"memory"
             "="
             (SizeNumber StorageSizeWord))
-          (LoadAlgorithm ALGORITHM "=" BULK)))
+          (LoadAlgorithm i"algorithm" "=" i"bulk")))
       ";")))

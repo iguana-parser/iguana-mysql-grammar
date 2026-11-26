@@ -1,3 +1,3 @@
-Parse error at line 1, column 19: Expected one of ";", ".", DotWordIdentifier, DotDigitIdentifier, COMMENT, CONTAINS, LANGUAGE, MODIFIES, NO, READS, SQL, USING, EOF
+Parse error at line 1, column 19: Expected one of ";", i"comment", i"language", i"using", i"sql", i"no", i"contains", i"reads", i"modifies", ".", DotWordIdentifier, DotDigitIdentifier, EOF
 ALTER PROCEDURE p DETERMINISTIC;
                   ^^^^^^^^^^^^^

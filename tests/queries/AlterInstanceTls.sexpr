@@ -3,50 +3,50 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
-            (AlterInstanceStatement INSTANCE RELOAD TLS))))
+            (AlterInstanceStatement i"instance" i"reload" i"tls"))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              RELOAD
-              TLS
-              (GroupAlterInstanceStatement1 NO ROLLBACK ON ERROR)))))
+              i"instance"
+              i"reload"
+              i"tls"
+              (GroupAlterInstanceStatement1 i"no" i"rollback" i"on" i"error")))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              RELOAD
-              TLS
+              i"instance"
+              i"reload"
+              i"tls"
               (GroupAlterInstanceStatement1
-                FOR
-                CHANNEL
+                i"for"
+                i"channel"
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterInstanceStatement
-              INSTANCE
-              RELOAD
-              TLS
+              i"instance"
+              i"reload"
+              i"tls"
               (GroupAlterInstanceStatement1
-                FOR
-                CHANNEL
+                i"for"
+                i"channel"
                 (Identifier IdentifierContextGuard IdentifierWordToken)
-                NO
-                ROLLBACK
-                ON
-                ERROR)))))
+                i"no"
+                i"rollback"
+                i"on"
+                i"error")))))
       ";")))

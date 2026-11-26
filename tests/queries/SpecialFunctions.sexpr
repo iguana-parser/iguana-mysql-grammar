@@ -7,12 +7,12 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
-                          WEIGHT_STRING
+                          i"weight_string"
                           "("
                           (Expression
                             (Literal
@@ -26,7 +26,7 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            WEIGHT_STRING
+                            i"weight_string"
                             "("
                             (Expression
                               (Literal
@@ -34,7 +34,7 @@
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
                             (GroupRuntimeFunctionCall6
-                              AS
+                              i"as"
                               CHAR
                               (WsNumCodepoints
                                 "("
@@ -45,7 +45,7 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            WEIGHT_STRING
+                            i"weight_string"
                             "("
                             (Expression
                               (Literal
@@ -53,8 +53,8 @@
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
                             (GroupRuntimeFunctionCall6
-                              AS
-                              BINARY
+                              i"as"
+                              i"binary"
                               (WsNumCodepoints
                                 "("
                                 (RealUlongNumber IntegerLiteral)
@@ -68,23 +68,23 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        (RuntimeFunctionCall UTC_TIME)))
+                        (RuntimeFunctionCall i"utc_time")))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            UTC_TIME
+                            i"utc_time"
                             (TimeFunctionParameters "(" ")"))))
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            UTC_TIME
+                            i"utc_time"
                             (TimeFunctionParameters
                               "("
                               (FractionalPrecision IntegerLiteral)
@@ -93,7 +93,7 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            UTC_TIMESTAMP
+                            i"utc_timestamp"
                             (TimeFunctionParameters
                               "("
                               (FractionalPrecision IntegerLiteral)
@@ -102,9 +102,9 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            GET_FORMAT
+                            i"get_format"
                             "("
-                            (DateTimeTtype DATE)
+                            (DateTimeTtype i"date")
                             ","
                             (Expression
                               (Literal
@@ -120,13 +120,13 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
                           (GeometryFunction
-                            POINT
+                            i"point"
                             "("
                             (Expression
                               (Expression
@@ -156,14 +156,14 @@
                         (Expression
                           (RuntimeFunctionCall
                             (GeometryFunction
-                              LINESTRING
+                              i"linestring"
                               (ExprListWithParentheses
                                 "("
                                 (ExprList
                                   (Expression
                                     (RuntimeFunctionCall
                                       (GeometryFunction
-                                        POINT
+                                        i"point"
                                         "("
                                         (Expression
                                           (Literal
@@ -180,7 +180,7 @@
                                     (Expression
                                       (RuntimeFunctionCall
                                         (GeometryFunction
-                                          POINT
+                                          i"point"
                                           "("
                                           (Expression
                                             (Literal
@@ -206,7 +206,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -221,7 +221,7 @@
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
-                              SESSION
+                              i"session"
                               (SystemScopeDot "."))
                             (RvalueSystemVariable
                               (ScopedRvalueName AdjacentScopedWord)))))))))))))

@@ -7,12 +7,12 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
-                          WEIGHT_STRING
+                          i"weight_string"
                           "("
                           (Expression
                             (Literal
@@ -20,7 +20,7 @@
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText)))))
                           (GroupRuntimeFunctionCall6
-                            AS
+                            i"as"
                             CHAR
                             (WsNumCodepoints
                               "("
@@ -32,7 +32,7 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            WEIGHT_STRING
+                            i"weight_string"
                             "("
                             (Expression
                               (Literal
@@ -40,8 +40,8 @@
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
                             (GroupRuntimeFunctionCall6
-                              AS
-                              BINARY
+                              i"as"
+                              i"binary"
                               (WsNumCodepoints
                                 "("
                                 (RealUlongNumber
@@ -56,12 +56,12 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
-                          WEIGHT_STRING
+                          i"weight_string"
                           "("
                           (Expression
                             (Literal
@@ -84,7 +84,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -94,7 +94,7 @@
                             (TextLiteral
                               (TextLiteralHead
                                 (TextStringLiteral SingleQuotedText)))))
-                        AS
+                        i"as"
                         (CastType
                           CHAR
                           (FieldLength

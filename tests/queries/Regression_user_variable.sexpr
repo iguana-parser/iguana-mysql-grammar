@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -29,7 +29,7 @@
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
-                              SESSION
+                              i"session"
                               (SystemScopeDot "."))
                             (RvalueSystemVariable
                               (ScopedRvalueName AdjacentScopedWord)))))))))))))

@@ -7,14 +7,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
                           AT_AT_SIGN
                           (RvalueSystemVariableType
-                            GLOBAL
+                            i"global"
                             (SystemScopeDot "."))
                           (RvalueSystemVariable
                             (ScopedRvalueName AdjacentScopedWord)))))
@@ -25,7 +25,7 @@
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
-                              GLOBAL
+                              i"global"
                               (SystemScopeDot "."))
                             (RvalueSystemVariable
                               (ScopedRvalueName AdjacentScopedWord)))))
@@ -35,7 +35,7 @@
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
-                              SESSION
+                              i"session"
                               (SystemScopeDot DigitScopeDot))
                             (RvalueSystemVariable
                               (ScopedRvalueName AdjacentScopedDigitWord)))))))))))))
@@ -47,14 +47,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
                           AT_AT_SIGN
                           (RvalueSystemVariableType
-                            GLOBAL
+                            i"global"
                             (SystemScopeDot "."))
                           (RvalueSystemVariable KeywordQualifiedPair))))
                     (("," SelectItem)*
@@ -64,7 +64,7 @@
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
-                              GLOBAL
+                              i"global"
                               (SystemScopeDot "."))
                             (RvalueSystemVariable
                               (ScopedRvalueName AdjacentScopedWord)
@@ -77,14 +77,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
                           AT_AT_SIGN
                           (RvalueSystemVariableType
-                            GLOBAL
+                            i"global"
                             (SystemScopeDot "."))
                           (RvalueSystemVariable
                             (ScopedRvalueName
@@ -97,7 +97,7 @@
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
-                              GLOBAL
+                              i"global"
                               (SystemScopeDot "."))
                             (RvalueSystemVariable
                               (ScopedRvalueName
@@ -107,13 +107,13 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
                 AT_AT_SIGN
                 (SetVarIdentType
-                  GLOBAL
+                  i"global"
                   (SystemScopeDot "."))
                 (ScopedSetVariable
                   (ScopedLvalueIdentifier AdjacentScopedWord)))
@@ -131,7 +131,7 @@
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
-                        GLOBAL
+                        i"global"
                         (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)))
@@ -147,7 +147,7 @@
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
-                        GLOBAL
+                        i"global"
                         (SystemScopeDot DigitScopeDot))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedDigitWord)))

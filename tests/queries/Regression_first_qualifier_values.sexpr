@@ -7,17 +7,17 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        VALUES
+                        i"values"
                         "("
                         (SimpleIdentifier
                           (QualifiedPair KeywordQualifiedPair))
                         ")")))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

@@ -3,51 +3,51 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTablespace
-            TABLESPACE
+            i"tablespace"
             (TablespaceName
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (TsDataFileName
-              ADD
+              i"add"
               (TsDataFile
-                DATAFILE
+                i"datafile"
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText)))))
             (TablespaceOptions
               (TablespaceOption
                 (TsOptionInitialSize
-                  INITIAL_SIZE
+                  i"initial_size"
                   "="
                   (SizeNumber StorageSizeWord)))
               ((","? TablespaceOption)*
                 (TablespaceOption
                   (TsOptionMaxSize
-                    MAX_SIZE
+                    i"max_size"
                     "="
                     (SizeNumber QuotedStorageSize)))
                 (TablespaceOption
                   (TsOptionExtentSize
-                    EXTENT_SIZE
+                    i"extent_size"
                     "="
                     (SizeNumber QuotedStorageSize))))))))
       ";")
     (Query
       (SimpleStatement
         (LoadStatement
-          LOAD
-          (DataOrXml DATA)
-          (LoadSourceType INFILE)
+          i"load"
+          (DataOrXml i"data")
+          (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
           INTO
-          TABLE
+          i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           LoadDataFileTail
           (LoadMemory
-            MEMORY
+            i"memory"
             "="
             (SizeNumber StorageSizeWord))))
       ";")))

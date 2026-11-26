@@ -7,10 +7,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -32,7 +32,7 @@
                                                   (QueryExpressionBody
                                                     (QueryPrimary
                                                       (QuerySpecification
-                                                        SELECT
+                                                        i"select"
                                                         (SelectItemList
                                                           (SelectItem
                                                             (Expression
@@ -43,6 +43,6 @@
                                       ")"))))
                               ")")
                             (TableAlias
-                              AS
+                              i"as"
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
       ";")))

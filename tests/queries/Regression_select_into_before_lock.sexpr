@@ -8,14 +8,14 @@
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
                     (FromClause
-                      FROM
+                      i"from"
                       (TableReferenceList
                         (TableReference
                           (TableFactor
@@ -30,6 +30,6 @@
             (LockingClauseList
               (LockingClause+
                 (LockingClause
-                  FOR
-                  (LockStrengh UPDATE)))))))
+                  i"for"
+                  (LockStrengh i"update")))))))
       ";")))

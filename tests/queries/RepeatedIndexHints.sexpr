@@ -7,10 +7,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -21,19 +21,19 @@
                             (IndexHintList
                               (IndexHint+
                                 (IndexHint
-                                  USE
-                                  (KeyOrIndex KW_INDEX)
+                                  i"use"
+                                  (KeyOrIndex i"index")
                                   "("
                                   (IndexList
                                     (IndexListElement
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))
                                   ")")
                                 (IndexHint
-                                  (IndexHintType IGNORE)
+                                  (IndexHintType i"ignore")
                                   (KeyOrIndex KEY)
                                   (IndexHintClause
-                                    FOR
-                                    (GroupIndexHintClause1 ORDER BY))
+                                    i"for"
+                                    (GroupIndexHintClause1 i"order" i"by"))
                                   "("
                                   (IndexList
                                     (IndexListElement
@@ -51,10 +51,10 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList "*")
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -65,16 +65,16 @@
                             (IndexHintList
                               (IndexHint+
                                 (IndexHint
-                                  (IndexHintType FORCE)
-                                  (KeyOrIndex KW_INDEX)
+                                  (IndexHintType i"force")
+                                  (KeyOrIndex i"index")
                                   "("
                                   (IndexList
                                     (IndexListElement
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))
                                   ")")
                                 (IndexHint
-                                  (IndexHintType IGNORE)
-                                  (KeyOrIndex KW_INDEX)
+                                  (IndexHintType i"ignore")
+                                  (KeyOrIndex i"index")
                                   "("
                                   (IndexList
                                     (IndexListElement
@@ -91,8 +91,8 @@
                               (IndexHintList
                                 (IndexHint+
                                   (IndexHint
-                                    USE
-                                    (KeyOrIndex KW_INDEX)
+                                    i"use"
+                                    (KeyOrIndex i"index")
                                     "("
                                     (IndexList
                                       (IndexListElement

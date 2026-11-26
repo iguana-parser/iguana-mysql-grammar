@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (InsertStatement
-          INSERT
+          i"insert"
           INTO
           (TableRef
             (QualifiedIdentifier
@@ -24,7 +24,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
               ")"
               (InsertValues
-                VALUES
+                i"values"
                 (ValueList
                   "("
                   (Values
@@ -32,7 +32,7 @@
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    (("," (Expression | DEFAULT))*
+                    (("," (Expression | i"default"))*
                       ","
                       (Expression
                         (Literal
@@ -47,13 +47,13 @@
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))
-                      (("," (Expression | DEFAULT))* "," DEFAULT))
+                      (("," (Expression | i"default"))* "," i"default"))
                     ")")))))
           (InsertUpdateList
-            ON
-            DUPLICATE
+            i"on"
+            i"duplicate"
             KEY
-            UPDATE
+            i"update"
             (UpdateList
               (UpdateElement
                 (ColumnRef
@@ -61,7 +61,7 @@
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 "="
                 (Expression
-                  VALUES
+                  i"values"
                   "("
                   (SimpleIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken))
@@ -70,13 +70,13 @@
     (Query
       (SimpleStatement
         (InsertStatement
-          INSERT
+          i"insert"
           INTO
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (GroupInsertStatement1
-            SET
+            i"set"
             (UpdateList
               (UpdateElement
                 (ColumnRef
@@ -102,7 +102,7 @@
     (Query
       (SimpleStatement
         (InsertStatement
-          INSERT
+          i"insert"
           INTO
           (TableRef
             (QualifiedIdentifier
@@ -121,14 +121,14 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList
                           (SelectItem
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))
                         (FromClause
-                          FROM
+                          i"from"
                           (TableReferenceList
                             (TableReference
                               (TableFactor
@@ -140,7 +140,7 @@
     (Query
       (SimpleStatement
         (ReplaceStatement
-          REPLACE
+          i"replace"
           INTO
           (TableRef
             (QualifiedIdentifier
@@ -161,7 +161,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
               ")"
               (InsertValues
-                VALUES
+                i"values"
                 (ValueList
                   "("
                   (Values
@@ -169,7 +169,7 @@
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    (("," (Expression | DEFAULT))*
+                    (("," (Expression | i"default"))*
                       ","
                       (Expression
                         (Literal
@@ -180,7 +180,7 @@
     (Query
       (SimpleStatement
         (ReplaceStatement
-          REPLACE
+          i"replace"
           INTO
           (TableRef
             (QualifiedIdentifier
@@ -192,10 +192,10 @@
                   (QueryExpressionBody
                     (QueryPrimary
                       (QuerySpecification
-                        SELECT
+                        i"select"
                         (SelectItemList "*")
                         (FromClause
-                          FROM
+                          i"from"
                           (TableReferenceList
                             (TableReference
                               (TableFactor

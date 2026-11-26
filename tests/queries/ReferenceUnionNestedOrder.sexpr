@@ -4,7 +4,7 @@
       (SimpleStatement
         (UtilityStatement
           (ExplainStatement
-            EXPLAIN
+            i"explain"
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
@@ -12,10 +12,10 @@
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList "*")
                           (FromClause
-                            FROM
+                            i"from"
                             (TableReferenceList
                               (TableReference
                                 (TableFactor
@@ -24,13 +24,13 @@
                                       (QualifiedIdentifier
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                           (WhereClause
-                            WHERE
+                            i"where"
                             (Expression
                               (BitExpression
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              IN
+                              i"in"
                               (Subquery
                                 "("
                                 (QueryExpressionWithOptLockingClauses
@@ -39,14 +39,14 @@
                                       (QueryExpressionBody
                                         (QueryPrimary
                                           (QuerySpecification
-                                            SELECT
+                                            i"select"
                                             (SelectItemList
                                               (SelectItem
                                                 (Expression
                                                   (ExpressionColumnRef
                                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
                                             (FromClause
-                                              FROM
+                                              i"from"
                                               (TableReferenceList
                                                 (TableReference
                                                   (TableFactor
@@ -54,18 +54,18 @@
                                                       (TableRef
                                                         (QualifiedIdentifier
                                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-                                      UNION
+                                      i"union"
                                       (QueryExpressionBody
                                         (QueryPrimary
                                           (QuerySpecification
-                                            SELECT
+                                            i"select"
                                             (SelectItemList
                                               (SelectItem
                                                 (Expression
                                                   (ExpressionColumnRef
                                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
                                             (FromClause
-                                              FROM
+                                              i"from"
                                               (TableReferenceList
                                                 (TableReference
                                                   (TableFactor
@@ -74,8 +74,8 @@
                                                         (QualifiedIdentifier
                                                           (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
                                     (OrderClause
-                                      ORDER
-                                      BY
+                                      i"order"
+                                      i"by"
                                       (OrderList
                                         (OrderExpression
                                           (Expression
@@ -86,7 +86,7 @@
                                                   (QueryExpressionBody
                                                     (QueryPrimary
                                                       (QuerySpecification
-                                                        SELECT
+                                                        i"select"
                                                         (SelectItemList
                                                           (SelectItem
                                                             (Expression
@@ -94,14 +94,14 @@
                                                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
                                               ")")))))))
                                 ")"))))))
-                    UNION
+                    i"union"
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
-                          SELECT
+                          i"select"
                           (SelectItemList "*")
                           (FromClause
-                            FROM
+                            i"from"
                             (TableReferenceList
                               (TableReference
                                 (TableFactor
@@ -110,8 +110,8 @@
                                       (QualifiedIdentifier
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
                   (OrderClause
-                    ORDER
-                    BY
+                    i"order"
+                    i"by"
                     (OrderList
                       (OrderExpression
                         (Expression
@@ -122,7 +122,7 @@
                                 (QueryExpressionBody
                                   (QueryPrimary
                                     (QuerySpecification
-                                      SELECT
+                                      i"select"
                                       (SelectItemList
                                         (SelectItem
                                           (Expression

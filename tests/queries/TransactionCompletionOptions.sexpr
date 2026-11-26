@@ -3,106 +3,106 @@
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
-          (TransactionStatement COMMIT TransactionCompletion)))
+          (TransactionStatement i"commit" TransactionCompletion)))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
-          (TransactionStatement COMMIT WORK TransactionCompletion)))
-      ";")
-    (Query
-      (SimpleStatement
-        (TransactionOrLockingStatement
-          (TransactionStatement
-            COMMIT
-            (TransactionCompletion RELEASE))))
+          (TransactionStatement i"commit" i"work" TransactionCompletion)))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            COMMIT
-            (TransactionCompletion NO RELEASE))))
+            i"commit"
+            (TransactionCompletion i"release"))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            COMMIT
+            i"commit"
+            (TransactionCompletion i"no" i"release"))))
+      ";")
+    (Query
+      (SimpleStatement
+        (TransactionOrLockingStatement
+          (TransactionStatement
+            i"commit"
             (TransactionCompletion
-              (TransactionChain AND CHAIN)))))
+              (TransactionChain i"and" i"chain")))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            COMMIT
+            i"commit"
             (TransactionCompletion
-              (TransactionChain AND CHAIN)
-              NO
-              RELEASE))))
+              (TransactionChain i"and" i"chain")
+              i"no"
+              i"release"))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            COMMIT
+            i"commit"
             (TransactionCompletion
-              (TransactionChain AND NO CHAIN)))))
+              (TransactionChain i"and" i"no" i"chain")))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            COMMIT
+            i"commit"
             (TransactionCompletion
-              (TransactionChain AND NO CHAIN)
-              RELEASE))))
+              (TransactionChain i"and" i"no" i"chain")
+              i"release"))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
-            COMMIT
+            i"commit"
             (TransactionCompletion
-              (TransactionChain AND NO CHAIN)
-              NO
-              RELEASE))))
+              (TransactionChain i"and" i"no" i"chain")
+              i"no"
+              i"release"))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            ROLLBACK
+            i"rollback"
             (GroupSavepointStatement1 TransactionCompletion))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            ROLLBACK
-            WORK
+            i"rollback"
+            i"work"
             (GroupSavepointStatement1
-              (TransactionCompletion RELEASE)))))
+              (TransactionCompletion i"release")))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            ROLLBACK
+            i"rollback"
             (GroupSavepointStatement1
               (TransactionCompletion
-                (TransactionChain AND CHAIN)
-                NO
-                RELEASE)))))
+                (TransactionChain i"and" i"chain")
+                i"no"
+                i"release")))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
-            ROLLBACK
+            i"rollback"
             (GroupSavepointStatement1
               (TransactionCompletion
-                (TransactionChain AND NO CHAIN)
-                RELEASE)))))
+                (TransactionChain i"and" i"no" i"chain")
+                i"release")))))
       ";")))

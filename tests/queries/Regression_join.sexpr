@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -16,7 +16,7 @@
                             (Identifier IdentifierContextGuard IdentifierWordToken)
                             (DotIdentifier DotWordIdentifier))))))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableReference
@@ -25,7 +25,7 @@
                               (TableRef
                                 (QualifiedIdentifier
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                        (OuterJoinType LEFT JOIN)
+                        (OuterJoinType i"left" i"join")
                         (TableReference
                           (TableFactor
                             (SingleTable
@@ -33,7 +33,7 @@
                                 (QualifiedIdentifier
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))))
                         (JoinSpecification
-                          ON
+                          i"on"
                           (Expression
                             (BooleanPrimary
                               (Expression
@@ -49,7 +49,7 @@
                                     (Identifier IdentifierContextGuard IdentifierWordToken)
                                     (DotIdentifier DotWordIdentifier))))))))))
                   (WhereClause
-                    WHERE
+                    i"where"
                     (Expression
                       (BooleanPrimary
                         (Expression
@@ -57,6 +57,6 @@
                             (QualifiedPair
                               (Identifier IdentifierContextGuard IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier)))))
-                      IS
-                      NULL))))))))
+                      i"is"
+                      i"null"))))))))
       ";")))

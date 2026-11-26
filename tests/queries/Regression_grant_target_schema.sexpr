@@ -4,18 +4,18 @@
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
-            GRANT
+            i"grant"
             (GroupGrantStatement2
               (GroupGrantStatement1
                 (RoleOrPrivilegesList
-                  (RoleOrPrivilege SELECT)))
-              ON
+                  (RoleOrPrivilege i"select")))
+              i"on"
               (GrantIdentifier
                 (SchemaRef
                   (Identifier IdentifierContextGuard IdentifierWordToken))
                 "."
                 "*")
-              TO
+              i"to"
               (GrantTargetList
                 (UserList
                   (User

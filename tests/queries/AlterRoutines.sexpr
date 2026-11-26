@@ -3,16 +3,16 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
-            PROCEDURE
+            i"procedure"
             (ProcedureRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (RoutineAlterOptions
               (RoutineOption+
                 (RoutineOption
-                  COMMENT
+                  i"comment"
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText)))))))))
@@ -20,37 +20,37 @@
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
-            FUNCTION
+            i"function"
             (FunctionRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (RoutineAlterOptions
               (RoutineOption+
-                (RoutineOption SQL SECURITY INVOKER))))))
+                (RoutineOption i"sql" i"security" i"invoker"))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
-          ALTER
+          i"alter"
           (GroupAlterStatement1
             (AlterEvent
-              EVENT
+              i"event"
               (EventRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterEventChanges
                 (AlterEventSchedule
-                  ON
-                  SCHEDULE
+                  i"on"
+                  i"schedule"
                   (Schedule
-                    EVERY
+                    i"every"
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
                     (Interval
                       (IntervalTimeStamp DAY))))
-                (GroupAlterEvent1 DISABLE))))))
+                (GroupAlterEvent1 i"disable"))))))
       ";")))

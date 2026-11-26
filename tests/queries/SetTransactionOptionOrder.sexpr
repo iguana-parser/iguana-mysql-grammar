@@ -3,46 +3,46 @@
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
-            (OptionType SESSION)
+            (OptionType i"session")
             (StartOptionValueListFollowingOptionType
-              TRANSACTION
+              i"transaction"
               (TransactionCharacteristics
-                (TransactionAccessMode READ WRITE)
+                (TransactionAccessMode i"read" i"write")
                 ","
                 (IsolationLevel
-                  ISOLATION
-                  LEVEL
-                  (GroupIsolationLevel1 READ UNCOMMITTED)))))))
+                  i"isolation"
+                  i"level"
+                  (GroupIsolationLevel1 i"read" i"uncommitted")))))))
       ";")
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
-            TRANSACTION
+            i"transaction"
             (TransactionCharacteristics
-              (TransactionAccessMode READ ONLY)
+              (TransactionAccessMode i"read" i"only")
               ","
               (IsolationLevel
-                ISOLATION
-                LEVEL
-                (GroupIsolationLevel1 SERIALIZABLE))))))
+                i"isolation"
+                i"level"
+                (GroupIsolationLevel1 i"serializable"))))))
       ";")
     (Query
       (SimpleStatement
         (SetStatement
-          SET
+          i"set"
           (StartOptionValueList
-            (OptionType GLOBAL)
+            (OptionType i"global")
             (StartOptionValueListFollowingOptionType
-              TRANSACTION
+              i"transaction"
               (TransactionCharacteristics
                 (IsolationLevel
-                  ISOLATION
-                  LEVEL
-                  (GroupIsolationLevel1 REPEATABLE READ))
+                  i"isolation"
+                  i"level"
+                  (GroupIsolationLevel1 i"repeatable" i"read"))
                 ","
-                (TransactionAccessMode READ ONLY))))))
+                (TransactionAccessMode i"read" i"only"))))))
       ";")))

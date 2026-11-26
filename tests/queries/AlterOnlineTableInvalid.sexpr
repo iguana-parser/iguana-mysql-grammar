@@ -1,3 +1,3 @@
-Parse error at line 1, column 7: Expected one of ALGORITHM, DATABASE, DEFINER, EVENT, FUNCTION, INSTANCE, JSON, LOGFILE, PROCEDURE, SERVER, USER, SQL, TABLESPACE, TABLE, UNDO, VIEW, RESOURCE, LIBRARY, MATERIALIZED
+Parse error at line 1, column 7: Expected one of i"event", i"logfile", i"server", i"table", i"tablespace", i"undo", i"view", i"materialized", i"procedure", i"library", i"function", i"sql", i"definer", i"user", i"json", i"algorithm", i"instance", i"resource", DATABASE
 ALTER ONLINE TABLE t ADD c INT;
       ^^^^^^

@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -45,7 +45,7 @@
     (Query
       (SimpleStatement
         (InsertStatement
-          INSERT
+          i"insert"
           INTO
           (TableRef
             (QualifiedIdentifier
@@ -53,14 +53,14 @@
           (GroupInsertStatement1
             (InsertFromConstructor
               (InsertValues
-                VALUES
+                i"values"
                 (ValueList
                   "("
                   (Values
                     (Expression
                       (Literal
                         (HexLiteral QuotedHexLiteral)))
-                    (("," (Expression | DEFAULT))*
+                    (("," (Expression | i"default"))*
                       ","
                       (Expression
                         (Literal

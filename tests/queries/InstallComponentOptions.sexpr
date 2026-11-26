@@ -3,13 +3,13 @@
     (Query
       (SimpleStatement
         (InstallStatement
-          INSTALL
+          i"install"
           (GroupInstallStatement1
-            COMPONENT
+            i"component"
             (TextStringLiteralList
               (TextStringLiteral SingleQuotedText))
             (InstallSetValueList
-              SET
+              i"set"
               (InstallSetValue
                 (InstallLvalueVariable
                   (LvalueVariable
@@ -37,25 +37,25 @@
     (Query
       (SimpleStatement
         (InstallStatement
-          INSTALL
+          i"install"
           (GroupInstallStatement1
-            COMPONENT
+            i"component"
             (TextStringLiteralList
               (TextStringLiteral SingleQuotedText))
             (InstallSetValueList
-              SET
+              i"set"
               (InstallSetValue
-                (InstallOptionType GLOBAL)
+                (InstallOptionType i"global")
                 (InstallLvalueVariable
                   (LvalueVariable
                     (Identifier IdentifierContextGuard IdentifierWordToken)
                     (DotIdentifier DotWordIdentifier)))
                 (Equal "=")
-                (InstallSetRvalue ON))
+                (InstallSetRvalue i"on"))
               (("," InstallSetValue)*
                 ","
                 (InstallSetValue
-                  (InstallOptionType PERSIST)
+                  (InstallOptionType i"persist")
                   (InstallLvalueVariable
                     (LvalueVariable
                       (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -71,13 +71,13 @@
     (Query
       (SimpleStatement
         (InstallStatement
-          INSTALL
+          i"install"
           (GroupInstallStatement1
-            COMPONENT
+            i"component"
             (TextStringLiteralList
               (TextStringLiteral SingleQuotedText))
             (InstallSetValueList
-              SET
+              i"set"
               (InstallSetValue
                 (InstallLvalueVariable
                   (LvalueVariable

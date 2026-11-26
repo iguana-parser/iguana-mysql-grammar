@@ -3,9 +3,9 @@
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateTable
-            TABLE
+            i"table"
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -32,7 +32,7 @@
                   (TableElement
                     (TableConstraintDef
                       (GroupTableConstraintDef2
-                        (GroupTableConstraintDef1 PRIMARY KEY)
+                        (GroupTableConstraintDef1 i"primary" KEY)
                         (KeyListWithExpression
                           "("
                           (KeyPartOrExpression
@@ -44,7 +44,7 @@
                     (TableConstraintDef
                       (GroupTableConstraintDef2
                         (GroupTableConstraintDef1
-                          UNIQUE
+                          i"unique"
                           (KeyOrIndex KEY))
                         (IndexNameAndType
                           (IndexName
@@ -59,10 +59,10 @@
                   (TableElement
                     (TableConstraintDef
                       (ConstraintName
-                        CONSTRAINT
+                        i"constraint"
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (GroupTableConstraintDef2
-                        FOREIGN
+                        i"foreign"
                         KEY
                         (KeyList
                           "("
@@ -70,7 +70,7 @@
                             (Identifier IdentifierContextGuard IdentifierWordToken))
                           ")")
                         (References
-                          REFERENCES
+                          i"references"
                           (TableRef
                             (QualifiedIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -80,18 +80,18 @@
                               (Identifier IdentifierContextGuard IdentifierWordToken))
                             ")")
                           (GroupReferences1
-                            ON
-                            DELETE
-                            (DeleteOption CASCADE))))))
+                            i"on"
+                            i"delete"
+                            (DeleteOption i"cascade"))))))
                   ","
                   (TableElement
                     (TableConstraintDef
                       (ConstraintName
-                        CONSTRAINT
+                        i"constraint"
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (GroupTableConstraintDef2
                         (CheckConstraint
-                          CHECK
+                          i"check"
                           (ExprWithParentheses
                             "("
                             (Expression
@@ -106,20 +106,20 @@
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral))))))
                             ")"))
-                        (ConstraintEnforcement ENFORCED))))))
+                        (ConstraintEnforcement i"enforced"))))))
               ")"))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateIndex
             (GroupCreateIndex1
-              KW_INDEX
+              i"index"
               (IndexName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (CreateIndexTarget
-                ON
+                i"on"
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -128,20 +128,20 @@
                   (KeyPartOrExpression
                     (KeyPart
                       (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (Direction DESC)))
+                      (Direction i"desc")))
                   ")"))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
-          CREATE
+          i"create"
           (CreateIndex
             (GroupCreateIndex1
-              KW_INDEX
+              i"index"
               (IndexName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (CreateIndexTarget
-                ON
+                i"on"
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -165,13 +165,13 @@
     (Query
       (SimpleStatement
         (DropStatement
-          DROP
+          i"drop"
           (DropIndex
-            KW_INDEX
+            i"index"
             (IndexRef
               (FieldIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            ON
+            i"on"
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))

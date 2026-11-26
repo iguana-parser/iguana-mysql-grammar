@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -18,7 +18,7 @@
                     (GroupIntoClause1
                       (UserVariable AtTextSuffix)))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor
@@ -35,14 +35,14 @@
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
                     (FromClause
-                      FROM
+                      i"from"
                       (TableReferenceList
                         (TableReference
                           (TableFactor
@@ -63,14 +63,14 @@
               (QueryExpressionBody
                 (QueryPrimary
                   (QuerySpecification
-                    SELECT
+                    i"select"
                     (SelectItemList
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
                     (FromClause
-                      FROM
+                      i"from"
                       (TableReferenceList
                         (TableReference
                           (TableFactor
@@ -81,14 +81,14 @@
             (IntoClause
               INTO
               (GroupIntoClause1
-                OUTFILE
+                i"outfile"
                 (TextStringLiteral SingleQuotedText)
                 (FieldsClause
                   COLUMNS
                   (FieldTerm+
                     (FieldTerm
-                      TERMINATED
-                      BY
+                      i"terminated"
+                      i"by"
                       (TextString
                         (TextStringLiteral SingleQuotedText))))))))))
       ";")
@@ -99,7 +99,7 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
@@ -108,10 +108,10 @@
                   (IntoClause
                     INTO
                     (GroupIntoClause1
-                      DUMPFILE
+                      i"dumpfile"
                       (TextStringLiteral SingleQuotedText)))
                   (FromClause
-                    FROM
+                    i"from"
                     (TableReferenceList
                       (TableReference
                         (TableFactor

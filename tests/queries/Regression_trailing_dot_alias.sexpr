@@ -7,14 +7,14 @@
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
-                  SELECT
+                  i"select"
                   (SelectItemList
                     (SelectItem
                       (Expression
                         (Literal
                           (NumLiteral DecimalLiteral)))
                       (SelectAlias
-                        AS
+                        i"as"
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                     (("," SelectItem)*
                       ","
