@@ -6,19 +6,16 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  (GroupAlterUser4
-                    (IdentifiedByPassword
-                      i"identified"
-                      i"by"
-                      (TextStringLiteral SingleQuotedText))
-                    (GroupAlterUser1
-                      (RetainCurrentPassword i"retain" i"current" i"password")))))
-              CreateUserTail))))
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                (IdentifiedByPassword
+                  i"identified"
+                  i"by"
+                  (TextStringLiteral SingleQuotedText))
+                (RetainCurrentPassword i"retain" i"current" i"password")))
+            CreateUserTail)))
       ";")))

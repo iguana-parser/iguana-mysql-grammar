@@ -77,19 +77,17 @@
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege
-                  (GroupRoleOrPrivilege2
-                    (RoleIdentifierOrText
-                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
-                    (UserVariable AtTextSuffix))))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege
+                (RoleIdentifierOrText
+                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
+                (UserVariable AtTextSuffix)))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement

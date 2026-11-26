@@ -9,9 +9,41 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType
+                      CHAR
+                      (FieldLength
+                        "("
+                        (RealUlonglongNumber IntegerLiteral)
+                        ")")
+                      (CharsetWithOptBinary
+                        (Ascii i"ascii" i"binary"))))))
+              (("," TableElement)*
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        VARCHAR
+                        (FieldLength
+                          "("
+                          (RealUlonglongNumber IntegerLiteral)
+                          ")")
+                        (CharsetWithOptBinary
+                          (Charset CHAR i"set")
+                          (CharsetName
+                            (TextOrIdentifier
+                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          i"binary")))))
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
@@ -24,126 +56,81 @@
                           (RealUlonglongNumber IntegerLiteral)
                           ")")
                         (CharsetWithOptBinary
-                          (Ascii i"ascii" i"binary")))
-                      GroupFieldDefinition1)))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          (GroupDataType2 VARCHAR)
-                          (FieldLength
-                            "("
-                            (RealUlonglongNumber IntegerLiteral)
-                            ")")
-                          (CharsetWithOptBinary
-                            (Charset CHAR i"set")
-                            (CharsetName
-                              (TextOrIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
-                            i"binary"))
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          CHAR
-                          (FieldLength
-                            "("
-                            (RealUlonglongNumber IntegerLiteral)
-                            ")")
-                          (CharsetWithOptBinary
-                            (Unicode i"binary" i"unicode")))
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          (GroupDataType3 i"national" VARCHAR)
-                          (FieldLength
-                            "("
-                            (RealUlonglongNumber IntegerLiteral)
-                            ")"))
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          (Nchar i"nchar")
-                          (FieldLength
-                            "("
-                            (RealUlonglongNumber IntegerLiteral)
-                            ")"))
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          i"long"
-                          (GroupDataType4 VARCHAR))
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType i"long" i"varbinary")
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          (GroupDataType1 DOUBLE i"precision"))
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          INT
-                          (FieldOptions
-                            (((i"signed" | i"unsigned" | i"zerofill"))+ i"unsigned" i"zerofill")))
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          (GroupDataType2 VARCHAR)
-                          (FieldLength
-                            "("
-                            (RealUlonglongNumber IntegerLiteral)
-                            ")"))
-                        (GroupFieldDefinition1
-                          (ColumnAttribute*
-                            (ColumnAttribute
-                              i"column_format"
-                              (ColumnFormat i"dynamic"))
-                            (ColumnAttribute
-                              i"storage"
-                              (StorageMedia i"memory")))))))))
-              ")"))))
+                          (Unicode i"binary" i"unicode"))))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        i"national"
+                        VARCHAR
+                        (FieldLength
+                          "("
+                          (RealUlonglongNumber IntegerLiteral)
+                          ")")))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        (Nchar i"nchar")
+                        (FieldLength
+                          "("
+                          (RealUlonglongNumber IntegerLiteral)
+                          ")")))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType i"long" VARCHAR))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType i"long" i"varbinary"))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType DOUBLE i"precision"))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        INT
+                        (FieldOptions
+                          ((i"signed" | i"unsigned" | i"zerofill")+ i"unsigned" i"zerofill"))))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        VARCHAR
+                        (FieldLength
+                          "("
+                          (RealUlonglongNumber IntegerLiteral)
+                          ")"))
+                      (ColumnAttribute*
+                        (ColumnAttribute
+                          i"column_format"
+                          (ColumnFormat i"dynamic"))
+                        (ColumnAttribute
+                          i"storage"
+                          (StorageMedia i"memory"))))))))
+            ")")))
       ";")))

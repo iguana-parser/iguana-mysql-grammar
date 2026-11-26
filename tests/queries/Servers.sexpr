@@ -41,21 +41,20 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterServer
-              i"server"
-              (ServerRef
-                (TextOrIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (ServerOptions
-                i"options"
-                "("
-                (ServerOption
-                  i"host"
-                  (TextLiteral
-                    (TextLiteralHead
-                      (TextStringLiteral SingleQuotedText))))
-                ")")))))
+          (AlterServer
+            i"server"
+            (ServerRef
+              (TextOrIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (ServerOptions
+              i"options"
+              "("
+              (ServerOption
+                i"host"
+                (TextLiteral
+                  (TextLiteralHead
+                    (TextStringLiteral SingleQuotedText))))
+              ")"))))
       ";")
     (Query
       (SimpleStatement

@@ -4,123 +4,116 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterEvent
-              i"event"
-              (EventRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterEventChanges
-                (AlterEventSchedule
-                  i"on"
-                  i"schedule"
-                  (Schedule
-                    i"every"
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral))))
-                    (Interval
-                      (IntervalTimeStamp DAY)))))))))
+          (AlterEvent
+            i"event"
+            (EventRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterEventChanges
+              (AlterEventSchedule
+                i"on"
+                i"schedule"
+                (Schedule
+                  i"every"
+                  (Expression
+                    (Literal
+                      (NumLiteral
+                        (Int64Literal IntegerLiteral))))
+                  (Interval
+                    (IntervalTimeStamp DAY))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterEvent
-              i"event"
-              (EventRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterEventChanges
-                (AlterEventSchedule i"on" i"completion" i"not" i"preserve"))))))
+          (AlterEvent
+            i"event"
+            (EventRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterEventChanges
+              (AlterEventSchedule i"on" i"completion" i"not" i"preserve")))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterEvent
-              i"event"
-              (EventRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterEventChanges
-                i"rename"
-                i"to"
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+          (AlterEvent
+            i"event"
+            (EventRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterEventChanges
+              i"rename"
+              i"to"
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterEvent
-              i"event"
-              (EventRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterEventChanges
-                (GroupAlterEvent1 i"enable"))))))
+          (AlterEvent
+            i"event"
+            (EventRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterEventChanges
+              (EventStatus i"enable")))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterEvent
-              i"event"
-              (EventRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterEventChanges
-                (GroupAlterEvent1
-                  i"disable"
-                  i"on"
-                  (Replica i"slave")))))))
+          (AlterEvent
+            i"event"
+            (EventRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterEventChanges
+              (EventStatus
+                i"disable"
+                i"on"
+                (Replica i"slave"))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterEvent
-              i"event"
-              (EventRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterEventChanges
-                i"comment"
-                (TextLiteral
-                  (TextLiteralHead
-                    (TextStringLiteral SingleQuotedText))))))))
+          (AlterEvent
+            i"event"
+            (EventRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterEventChanges
+              i"comment"
+              (TextLiteral
+                (TextLiteralHead
+                  (TextStringLiteral SingleQuotedText)))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterEvent
-              i"event"
-              (EventRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterEventChanges
-                i"do"
-                (CompoundStatement
-                  (SimpleStatement
-                    (SelectStatement
-                      (QueryExpression
-                        (QueryExpressionBody
-                          (QueryPrimary
-                            (QuerySpecification
-                              i"select"
-                              (SelectItemList
-                                (SelectItem
-                                  (Expression
-                                    (Literal
-                                      (NumLiteral
-                                        (Int64Literal IntegerLiteral))))))))))))))))))
+          (AlterEvent
+            i"event"
+            (EventRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterEventChanges
+              i"do"
+              (CompoundStatement
+                (SimpleStatement
+                  (SelectStatement
+                    (QueryExpression
+                      (QueryExpressionBody
+                        (QueryPrimary
+                          (QuerySpecification
+                            i"select"
+                            (SelectItemList
+                              (SelectItem
+                                (Expression
+                                  (Literal
+                                    (NumLiteral
+                                      (Int64Literal IntegerLiteral)))))))))))))))))
       ";")))

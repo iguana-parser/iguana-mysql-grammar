@@ -4,81 +4,56 @@
       (SimpleStatement
         (InstallStatement
           i"install"
-          (GroupInstallStatement1
-            i"component"
-            (TextStringLiteralList
-              (TextStringLiteral SingleQuotedText))
-            (InstallSetValueList
-              i"set"
-              (InstallSetValue
-                (InstallLvalueVariable
-                  (LvalueVariable
-                    (Identifier IdentifierContextGuard IdentifierWordToken)
-                    (DotIdentifier DotWordIdentifier)))
-                (Equal "=")
-                (InstallSetRvalue
+          i"component"
+          (TextStringLiteralList
+            (TextStringLiteral SingleQuotedText))
+          (InstallSetValueList
+            i"set"
+            (InstallSetValue
+              (InstallLvalueVariable
+                (LvalueVariable
+                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                  (DotIdentifier DotWordIdentifier)))
+              (Equal "=")
+              (InstallSetRvalue
+                (Expression
+                  (Expression
+                    (Literal
+                      (NumLiteral
+                        (Int64Literal IntegerLiteral))))
+                  "+"
                   (Expression
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    "+"
-                    (Expression
-                      (Expression
-                        (Literal
-                          (NumLiteral
-                            (Int64Literal IntegerLiteral))))
-                      "*"
-                      (Expression
-                        (Literal
-                          (NumLiteral
-                            (Int64Literal IntegerLiteral))))))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (InstallStatement
-          i"install"
-          (GroupInstallStatement1
-            i"component"
-            (TextStringLiteralList
-              (TextStringLiteral SingleQuotedText))
-            (InstallSetValueList
-              i"set"
-              (InstallSetValue
-                (InstallOptionType i"global")
-                (InstallLvalueVariable
-                  (LvalueVariable
-                    (Identifier IdentifierContextGuard IdentifierWordToken)
-                    (DotIdentifier DotWordIdentifier)))
-                (Equal "=")
-                (InstallSetRvalue i"on"))
-              (("," InstallSetValue)*
-                ","
-                (InstallSetValue
-                  (InstallOptionType i"persist")
-                  (InstallLvalueVariable
-                    (LvalueVariable
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (DotIdentifier DotWordIdentifier)))
-                  (Equal "=")
-                  (InstallSetRvalue
+                    "*"
                     (Expression
                       (Literal
-                        (TextLiteral
-                          (TextLiteralHead
-                            (TextStringLiteral SingleQuotedText))))))))))))
+                        (NumLiteral
+                          (Int64Literal IntegerLiteral)))))))))))
       ";")
     (Query
       (SimpleStatement
         (InstallStatement
           i"install"
-          (GroupInstallStatement1
-            i"component"
-            (TextStringLiteralList
-              (TextStringLiteral SingleQuotedText))
-            (InstallSetValueList
-              i"set"
+          i"component"
+          (TextStringLiteralList
+            (TextStringLiteral SingleQuotedText))
+          (InstallSetValueList
+            i"set"
+            (InstallSetValue
+              (InstallOptionType i"global")
+              (InstallLvalueVariable
+                (LvalueVariable
+                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                  (DotIdentifier DotWordIdentifier)))
+              (Equal "=")
+              (InstallSetRvalue i"on"))
+            (("," InstallSetValue)*
+              ","
               (InstallSetValue
+                (InstallOptionType i"persist")
                 (InstallLvalueVariable
                   (LvalueVariable
                     (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -87,18 +62,40 @@
                 (InstallSetRvalue
                   (Expression
                     (Literal
+                      (TextLiteral
+                        (TextLiteralHead
+                          (TextStringLiteral SingleQuotedText)))))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (InstallStatement
+          i"install"
+          i"component"
+          (TextStringLiteralList
+            (TextStringLiteral SingleQuotedText))
+          (InstallSetValueList
+            i"set"
+            (InstallSetValue
+              (InstallLvalueVariable
+                (LvalueVariable
+                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                  (DotIdentifier DotWordIdentifier)))
+              (Equal "=")
+              (InstallSetRvalue
+                (Expression
+                  (Literal
+                    (NumLiteral
+                      (Int64Literal IntegerLiteral))))))
+            (("," InstallSetValue)*
+              ","
+              (InstallSetValue
+                (InstallLvalueVariable
+                  (LvalueVariable
+                    (Identifier BacktickIdentifier)))
+                (Equal "=")
+                (InstallSetRvalue
+                  (Expression
+                    (Literal
                       (NumLiteral
-                        (Int64Literal IntegerLiteral))))))
-              (("," InstallSetValue)*
-                ","
-                (InstallSetValue
-                  (InstallLvalueVariable
-                    (LvalueVariable
-                      (Identifier BacktickIdentifier)))
-                  (Equal "=")
-                  (InstallSetRvalue
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral)))))))))))
+                        (Int64Literal IntegerLiteral))))))))))
       ";")))

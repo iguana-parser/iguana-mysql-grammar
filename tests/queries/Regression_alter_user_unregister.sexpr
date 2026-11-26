@@ -6,16 +6,14 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (User
-                (UserIdentifierOrText
-                  (TextOrIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-              (GroupAlterUserStatement2
-                (UserRegistration
-                  (Factor
-                    (NumLiteral
-                      (Int64Literal IntegerLiteral))
-                    i"factor")
-                  i"unregister"))))))
+            (User
+              (UserIdentifierOrText
+                (TextOrIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+            (UserRegistration
+              (Factor
+                (NumLiteral
+                  (Int64Literal IntegerLiteral))
+                i"factor")
+              i"unregister"))))
       ";")))

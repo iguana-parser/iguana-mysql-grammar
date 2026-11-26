@@ -5,133 +5,120 @@
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege i"select"))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"select"))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege
-                  (GroupRoleOrPrivilege2
-                    (RoleIdentifierOrText
-                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege
+                (RoleIdentifierOrText
+                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege i"execute"))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"execute"))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege
-                  (GroupRoleOrPrivilege2
-                    (RoleIdentifierOrText
-                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege
+                (RoleIdentifierOrText
+                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege i"event"))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"event"))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege
-                  (GroupRoleOrPrivilege2
-                    (RoleIdentifierOrText
-                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege
+                (RoleIdentifierOrText
+                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege
-                  (GroupRoleOrPrivilege2
-                    (RoleIdentifierOrText
-                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege
+                (RoleIdentifierOrText
+                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege
-                  (GroupRoleOrPrivilege2
-                    (RoleIdentifierOrText
-                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege
+                (RoleIdentifierOrText
+                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")))

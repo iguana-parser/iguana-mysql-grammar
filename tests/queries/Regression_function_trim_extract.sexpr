@@ -14,12 +14,11 @@
                         (RuntimeFunctionCall
                           (TrimFunction
                             i"trim("
-                            (GroupTrimFunction1
-                              (Expression
-                                (Literal
-                                  (TextLiteral
-                                    (TextLiteralHead
-                                      (TextStringLiteral SingleQuotedText))))))
+                            (Expression
+                              (Literal
+                                (TextLiteral
+                                  (TextLiteralHead
+                                    (TextStringLiteral SingleQuotedText)))))
                             ")"))))
                     (("," SelectItem)*
                       ","

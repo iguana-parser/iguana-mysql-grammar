@@ -9,34 +9,32 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1))))
-              ")"
-              (CreateTableOptionsEtc
-                (CreateTableOptions
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)))))
+            ")"
+            (CreateTableOptionsEtc
+              (CreateTableOptions
+                (CreateTableOption
+                  i"pack_keys"
+                  "="
+                  (TernaryOption
+                    (UlongNumber IntegerLiteral)))
+                ((","? CreateTableOption)*
                   (CreateTableOption
-                    i"pack_keys"
+                    i"stats_persistent"
                     "="
                     (TernaryOption
                       (UlongNumber IntegerLiteral)))
-                  ((","? CreateTableOption)*
-                    (CreateTableOption
-                      i"stats_persistent"
-                      "="
-                      (TernaryOption
-                        (UlongNumber IntegerLiteral)))
-                    (CreateTableOption
-                      i"stats_auto_recalc"
-                      "="
-                      (TernaryOption i"default")))))))))
+                  (CreateTableOption
+                    i"stats_auto_recalc"
+                    "="
+                    (TernaryOption i"default"))))))))
       ";")
     (Query
       (SimpleStatement
@@ -47,35 +45,33 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1))))
-              ")"
-              (CreateTableOptionsEtc
-                (CreateTableOptions
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)))))
+            ")"
+            (CreateTableOptionsEtc
+              (CreateTableOptions
+                (CreateTableOption
+                  i"pack_keys"
+                  "="
+                  (TernaryOption
+                    (UlongNumber DecimalLiteral)))
+                ((","? CreateTableOption)*
                   (CreateTableOption
-                    i"pack_keys"
+                    i"stats_persistent"
                     "="
                     (TernaryOption
                       (UlongNumber DecimalLiteral)))
-                  ((","? CreateTableOption)*
-                    (CreateTableOption
-                      i"stats_persistent"
-                      "="
-                      (TernaryOption
-                        (UlongNumber DecimalLiteral)))
-                    (CreateTableOption
-                      i"stats_auto_recalc"
-                      "="
-                      (TernaryOption
-                        (UlongNumber FloatLiteral))))))))))
+                  (CreateTableOption
+                    i"stats_auto_recalc"
+                    "="
+                    (TernaryOption
+                      (UlongNumber FloatLiteral)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -86,38 +82,36 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1))))
-              ")"
-              (CreateTableOptionsEtc
-                (CreateTableOptions
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)))))
+            ")"
+            (CreateTableOptionsEtc
+              (CreateTableOptions
+                (CreateTableOption
+                  i"pack_keys"
+                  "="
+                  (TernaryOption
+                    (UlongNumber
+                      (HexLiteral UnquotedHexLiteral))))
+                ((","? CreateTableOption)*
                   (CreateTableOption
-                    i"pack_keys"
+                    i"stats_persistent"
                     "="
                     (TernaryOption
                       (UlongNumber
-                        (HexLiteral UnquotedHexLiteral))))
-                  ((","? CreateTableOption)*
-                    (CreateTableOption
-                      i"stats_persistent"
-                      "="
-                      (TernaryOption
-                        (UlongNumber
-                          (HexLiteral QuotedHexLiteral))))
-                    (CreateTableOption
-                      i"stats_auto_recalc"
-                      "="
-                      (TernaryOption
-                        (UlongNumber
-                          (HexLiteral QuotedHexLiteral)))))))))))
+                        (HexLiteral QuotedHexLiteral))))
+                  (CreateTableOption
+                    i"stats_auto_recalc"
+                    "="
+                    (TernaryOption
+                      (UlongNumber
+                        (HexLiteral QuotedHexLiteral))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -128,39 +122,37 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1))))
-              ")"
-              (CreateTableOptionsEtc
-                (CreateTableOptions
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)))))
+            ")"
+            (CreateTableOptionsEtc
+              (CreateTableOptions
+                (CreateTableOption
+                  i"auto_refresh"
+                  (Equal "=")
+                  (TernaryOption
+                    (UlongNumber IntegerLiteral)))
+                ((","? CreateTableOption)*
                   (CreateTableOption
-                    i"auto_refresh"
+                    i"allow_missing_files"
                     (Equal "=")
                     (TernaryOption
                       (UlongNumber IntegerLiteral)))
-                  ((","? CreateTableOption)*
-                    (CreateTableOption
-                      i"allow_missing_files"
-                      (Equal "=")
-                      (TernaryOption
-                        (UlongNumber IntegerLiteral)))
-                    (CreateTableOption
-                      i"verify_key_constraints"
-                      (Equal "=")
-                      (TernaryOption i"default"))
-                    (CreateTableOption
-                      i"strict_load"
-                      (Equal "=")
-                      (TernaryOption
-                        (UlongNumber IntegerLiteral))))))))))
+                  (CreateTableOption
+                    i"verify_key_constraints"
+                    (Equal "=")
+                    (TernaryOption i"default"))
+                  (CreateTableOption
+                    i"strict_load"
+                    (Equal "=")
+                    (TernaryOption
+                      (UlongNumber IntegerLiteral)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -172,39 +164,37 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1))))
-              ")"
-              (CreateTableOptionsEtc
-                (CreateTableOptions
-                  (CreateTableOption
-                    i"files"
-                    (Equal "=")
-                    "("
-                    (FileAttribute+
-                      (FileAttribute
-                        i"uri"
-                        (TextString
-                          (TextStringLiteral SingleQuotedText)))
-                      (FileAttribute
-                        i"strict_load"
-                        (Equal "=")
-                        (TernaryOption
-                          (UlongNumber IntegerLiteral)))
-                      (FileAttribute
-                        i"allow_missing_files"
-                        (Equal "=")
-                        (TernaryOption
-                          (UlongNumber IntegerLiteral))))
-                    ")")))))))
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)))))
+            ")"
+            (CreateTableOptionsEtc
+              (CreateTableOptions
+                (CreateTableOption
+                  i"files"
+                  (Equal "=")
+                  "("
+                  (FileAttribute+
+                    (FileAttribute
+                      i"uri"
+                      (TextString
+                        (TextStringLiteral SingleQuotedText)))
+                    (FileAttribute
+                      i"strict_load"
+                      (Equal "=")
+                      (TernaryOption
+                        (UlongNumber IntegerLiteral)))
+                    (FileAttribute
+                      i"allow_missing_files"
+                      (Equal "=")
+                      (TernaryOption
+                        (UlongNumber IntegerLiteral))))
+                  ")"))))))
       ";")
     (Query
       (SimpleStatement
@@ -215,38 +205,35 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1))))
-              ")"
-              (CreateTableOptionsEtc
-                (CreateTableOptions
-                  (CreateTableOption
-                    i"stats_sample_pages"
-                    "="
-                    (UlongNumber IntegerLiteral))))))))
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)))))
+            ")"
+            (CreateTableOptionsEtc
+              (CreateTableOptions
+                (CreateTableOption
+                  i"stats_sample_pages"
+                  "="
+                  (UlongNumber IntegerLiteral)))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterDatabase
-              DATABASE
-              (SchemaRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (AlterDatabaseOption+
-                (AlterDatabaseOption
-                  i"read"
-                  i"only"
-                  "="
-                  (TernaryOption
-                    (UlongNumber IntegerLiteral))))))))
+          (AlterDatabase
+            DATABASE
+            (SchemaRef
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (AlterDatabaseOption+
+              (AlterDatabaseOption
+                i"read"
+                i"only"
+                "="
+                (TernaryOption
+                  (UlongNumber IntegerLiteral)))))))
       ";")))

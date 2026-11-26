@@ -15,12 +15,11 @@
                     (UserVariable
                       "@"
                       (TextStringLiteral SingleQuotedText))))
-                (GroupCreateUser1
-                  (Identification
-                    (IdentifiedByPassword
-                      i"identified"
-                      i"by"
-                      (TextStringLiteral SingleQuotedText))))))
+                (Identification
+                  (IdentifiedByPassword
+                    i"identified"
+                    i"by"
+                    (TextStringLiteral SingleQuotedText)))))
             (DefaultRoleClause
               i"default"
               i"role"
@@ -31,110 +30,38 @@
             (CreateUserTail
               (RequireClause
                 i"require"
-                (GroupRequireClause1
-                  (RequireList
+                (RequireList
+                  (RequireListElement
+                    i"cipher"
+                    (TextString
+                      (TextStringLiteral SingleQuotedText)))
+                  ((i"and"? RequireListElement)*
+                    i"and"
                     (RequireListElement
-                      i"cipher"
+                      i"issuer"
                       (TextString
                         (TextStringLiteral SingleQuotedText)))
-                    ((i"and"? RequireListElement)*
-                      i"and"
-                      (RequireListElement
-                        i"issuer"
-                        (TextString
-                          (TextStringLiteral SingleQuotedText)))
-                      (RequireListElement
-                        i"subject"
-                        (TextString
-                          (TextStringLiteral SingleQuotedText)))))))))))
+                    (RequireListElement
+                      i"subject"
+                      (TextString
+                        (TextStringLiteral SingleQuotedText))))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (GroupGrantStatement1
-                (RoleOrPrivilegesList
-                  (RoleOrPrivilege i"select")))
-              i"on"
-              (AclType i"table")
-              (GrantIdentifier
-                (SchemaRef
-                  (Identifier IdentifierContextGuard IdentifierWordToken))
-                "."
-                "*")
-              i"to"
-              (GrantTargetList
-                (UserList
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))
-                      (UserVariable
-                        "@"
-                        (TextStringLiteral SingleQuotedText))))))
-              (GrantOptions
-                i"with"
-                (GrantOption i"grant" i"option"))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AccountManagementStatement
-          (GrantStatement
-            i"grant"
-            (GroupGrantStatement2
-              (GroupGrantStatement1
-                (RoleOrPrivilegesList
-                  (RoleOrPrivilege i"select")))
-              i"on"
-              (GrantIdentifier
-                (QualifiedPair
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier)))
-              i"to"
-              (GrantTargetList
-                (UserList
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))
-                      (UserVariable
-                        "@"
-                        (TextStringLiteral SingleQuotedText))))))
-              (GrantAs
-                i"as"
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))))
-                (WithRoles
-                  i"with"
-                  i"role"
-                  (GroupWithRoles1
-                    i"all"
-                    (ExceptRoleList
-                      i"except"
-                      (RoleList
-                        (Role
-                          (RoleIdentifierOrText
-                            (TextStringLiteral SingleQuotedText))))))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AccountManagementStatement
-          (RevokeStatement
-            i"revoke"
-            (IfExists i"if" i"exists")
-            (GroupRevokeStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege i"select"))
-              i"on"
-              (GrantIdentifier
-                (QualifiedPair
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier)))
-              i"from"
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"select"))
+            i"on"
+            (AclType i"table")
+            (GrantIdentifier
+              (SchemaRef
+                (Identifier IdentifierContextGuard IdentifierWordToken))
+              "."
+              "*")
+            i"to"
+            (GrantTargetList
               (UserList
                 (User
                   (UserIdentifierOrText
@@ -143,5 +70,70 @@
                     (UserVariable
                       "@"
                       (TextStringLiteral SingleQuotedText))))))
+            (GrantOptions
+              i"with"
+              (GrantOption i"grant" i"option")))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (GrantStatement
+            i"grant"
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"select"))
+            i"on"
+            (GrantIdentifier
+              (QualifiedPair
+                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (DotIdentifier DotWordIdentifier)))
+            i"to"
+            (GrantTargetList
+              (UserList
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))
+                    (UserVariable
+                      "@"
+                      (TextStringLiteral SingleQuotedText))))))
+            (GrantAs
+              i"as"
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (TextStringLiteral SingleQuotedText))))
+              (WithRoles
+                i"with"
+                i"role"
+                i"all"
+                (ExceptRoleList
+                  i"except"
+                  (RoleList
+                    (Role
+                      (RoleIdentifierOrText
+                        (TextStringLiteral SingleQuotedText))))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (RevokeStatement
+            i"revoke"
+            (IfExists i"if" i"exists")
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"select"))
+            i"on"
+            (GrantIdentifier
+              (QualifiedPair
+                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (DotIdentifier DotWordIdentifier)))
+            i"from"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (TextStringLiteral SingleQuotedText))
+                  (UserVariable
+                    "@"
+                    (TextStringLiteral SingleQuotedText)))))
             (IgnoreUnknownUser i"ignore" i"unknown" i"user"))))
       ";")))

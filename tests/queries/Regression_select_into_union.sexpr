@@ -28,7 +28,7 @@
                               (Int64Literal IntegerLiteral))))))
                     (IntoClause
                       INTO
-                      (GroupIntoClause1
+                      (IntoDestination
                         i"outfile"
                         (TextStringLiteral SingleQuotedText))))))))))
       ";")))

@@ -5,7 +5,7 @@
         (GetDiagnosticsStatement
           i"get"
           i"diagnostics"
-          (GroupGetDiagnosticsStatement1
+          (DiagnosticsInformation
             (StatementInformationItem
               (UserVariable AtTextSuffix)
               "="
@@ -22,7 +22,7 @@
         (GetDiagnosticsStatement
           i"get"
           i"diagnostics"
-          (GroupGetDiagnosticsStatement1
+          (DiagnosticsInformation
             i"condition"
             (SignalAllowedExpr
               (Literal

@@ -9,28 +9,24 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType i"timestamp")
-                      (GroupFieldDefinition1
-                        (ColumnAttribute*
-                          (ColumnAttribute
-                            i"default"
-                            (NowOrSignedLiteral
-                              (Now
-                                (GroupNow1 i"now(" ")"))))
-                          (ColumnAttribute
-                            (GroupColumnAttribute1
-                              i"on"
-                              i"update"
-                              i"now("
-                              (FractionalPrecision IntegerLiteral)
-                              ")"))))))))
-              ")"))))
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType i"timestamp")
+                    (ColumnAttribute*
+                      (ColumnAttribute
+                        i"default"
+                        (NowOrSignedLiteral
+                          (Now i"now(" ")")))
+                      (ColumnAttribute
+                        i"on"
+                        i"update"
+                        i"now("
+                        (FractionalPrecision IntegerLiteral)
+                        ")"))))))
+            ")")))
       ";")))

@@ -5,21 +5,19 @@
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (GroupGrantStatement1
-                (RoleOrPrivilegesList
-                  (RoleOrPrivilege i"execute")))
-              i"on"
-              (AclType i"procedure")
-              (GrantIdentifier
-                (QualifiedPair
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier)))
-              i"to"
-              (GrantTargetList
-                (UserList
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"execute"))
+            i"on"
+            (AclType i"procedure")
+            (GrantIdentifier
+              (QualifiedPair
+                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (DotIdentifier DotWordIdentifier)))
+            i"to"
+            (GrantTargetList
+              (UserList
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")))

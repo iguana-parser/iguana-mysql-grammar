@@ -12,80 +12,73 @@
                     (SelectItem
                       (Expression
                         (SumExpr
-                          (GroupSumExpr4
-                            i"std("
-                            (InSumExpr
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            ")"))))
+                          i"std("
+                          (InSumExpr
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          ")")))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            (GroupSumExpr4
-                              i"stddev("
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")"))))
+                            i"stddev("
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ")")))
                       ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            (GroupSumExpr4
-                              i"stddev_pop("
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")"))))
+                            i"stddev_pop("
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ")")))
                       ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            (GroupSumExpr4
-                              i"variance("
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")"))))
+                            i"variance("
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ")")))
                       ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            (GroupSumExpr4
-                              i"var_pop("
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")"))))
+                            i"var_pop("
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ")")))
                       ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            (GroupSumExpr4
-                              i"var_samp("
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")"))))
+                            i"var_samp("
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ")")))
                       ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            (GroupSumExpr1
-                              i"bit_and("
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")"))))))
+                            i"bit_and("
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ")")))))
                   (FromClause
                     i"from"
                     (TableReferenceList

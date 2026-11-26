@@ -9,17 +9,15 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1))))
-              ")"))))
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)))))
+            ")")))
       ";")
     (Query
       (SimpleStatement
@@ -29,7 +27,7 @@
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          (GroupInsertStatement1
+          (InsertSource
             (InsertFromConstructor
               (InsertValues
                 i"values"

@@ -263,41 +263,39 @@
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
                 ")")))
           i"delete"
-          (GroupDeleteStatement2
-            i"from"
-            (GroupDeleteStatement1
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (WhereClause
-                i"where"
+          i"from"
+          (TableRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (WhereClause
+            i"where"
+            (Expression
+              (BitExpression
                 (Expression
-                  (BitExpression
-                    (Expression
-                      (ExpressionColumnRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  i"in"
-                  (Subquery
-                    "("
-                    (QueryExpressionWithOptLockingClauses
-                      (QueryExpression
-                        (QueryExpressionBody
-                          (QueryPrimary
-                            (QuerySpecification
-                              i"select"
-                              (SelectItemList
-                                (SelectItem
-                                  (Expression
-                                    (ExpressionColumnRef
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                              (FromClause
-                                i"from"
-                                (TableReferenceList
-                                  (TableReference
-                                    (TableFactor
-                                      (SingleTable
-                                        (TableRef
-                                          (QualifiedIdentifier
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                    ")")))))))
+                  (ExpressionColumnRef
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+              i"in"
+              (Subquery
+                "("
+                (QueryExpressionWithOptLockingClauses
+                  (QueryExpression
+                    (QueryExpressionBody
+                      (QueryPrimary
+                        (QuerySpecification
+                          i"select"
+                          (SelectItemList
+                            (SelectItem
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (FromClause
+                            i"from"
+                            (TableReferenceList
+                              (TableReference
+                                (TableFactor
+                                  (SingleTable
+                                    (TableRef
+                                      (QualifiedIdentifier
+                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                ")")))))
       ";")))

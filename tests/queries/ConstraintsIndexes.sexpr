@@ -9,158 +9,149 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1)))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (TableConstraintDef
-                      (GroupTableConstraintDef2
-                        (GroupTableConstraintDef1 i"primary" KEY)
-                        (KeyListWithExpression
-                          "("
-                          (KeyPartOrExpression
-                            (KeyPart
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          ")"))))
-                  ","
-                  (TableElement
-                    (TableConstraintDef
-                      (GroupTableConstraintDef2
-                        (GroupTableConstraintDef1
-                          i"unique"
-                          (KeyOrIndex KEY))
-                        (IndexNameAndType
-                          (IndexName
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        (KeyListWithExpression
-                          "("
-                          (KeyPartOrExpression
-                            (KeyPart
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          ")"))))
-                  ","
-                  (TableElement
-                    (TableConstraintDef
-                      (ConstraintName
-                        i"constraint"
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (GroupTableConstraintDef2
-                        i"foreign"
-                        KEY
-                        (KeyList
-                          "("
-                          (KeyPart
-                            (Identifier IdentifierContextGuard IdentifierWordToken))
-                          ")")
-                        (References
-                          i"references"
-                          (TableRef
-                            (QualifiedIdentifier
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          (IdentifierListWithParentheses
-                            "("
-                            (IdentifierList
-                              (Identifier IdentifierContextGuard IdentifierWordToken))
-                            ")")
-                          (GroupReferences1
-                            i"on"
-                            i"delete"
-                            (DeleteOption i"cascade"))))))
-                  ","
-                  (TableElement
-                    (TableConstraintDef
-                      (ConstraintName
-                        i"constraint"
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (GroupTableConstraintDef2
-                        (CheckConstraint
-                          i"check"
-                          (ExprWithParentheses
-                            "("
-                            (Expression
-                              (BooleanPrimary
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              (CompOp ">")
-                              (Predicate
-                                (Expression
-                                  (Literal
-                                    (NumLiteral
-                                      (Int64Literal IntegerLiteral))))))
-                            ")"))
-                        (ConstraintEnforcement i"enforced"))))))
-              ")"))))
-      ";")
-    (Query
-      (SimpleStatement
-        (CreateStatement
-          i"create"
-          (CreateIndex
-            (GroupCreateIndex1
-              i"index"
-              (IndexName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (CreateIndexTarget
-                i"on"
-                (TableRef
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (KeyListWithExpression
-                  "("
-                  (KeyPartOrExpression
-                    (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (Direction i"desc")))
-                  ")"))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (CreateStatement
-          i"create"
-          (CreateIndex
-            (GroupCreateIndex1
-              i"index"
-              (IndexName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (CreateIndexTarget
-                i"on"
-                (TableRef
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (KeyListWithExpression
-                  "("
-                  (KeyPartOrExpression
-                    (ExprWithParentheses
+                      (DataType INT))))
+                ","
+                (TableElement
+                  (TableConstraintDef
+                    i"primary"
+                    KEY
+                    (KeyListWithExpression
                       "("
+                      (KeyPartOrExpression
+                        (KeyPart
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      ")")))
+                ","
+                (TableElement
+                  (TableConstraintDef
+                    i"unique"
+                    (KeyOrIndex KEY)
+                    (IndexNameAndType
+                      (IndexName
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    (KeyListWithExpression
+                      "("
+                      (KeyPartOrExpression
+                        (KeyPart
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      ")")))
+                ","
+                (TableElement
+                  (TableConstraintDef
+                    (ConstraintName
+                      i"constraint"
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    i"foreign"
+                    KEY
+                    (KeyList
+                      "("
+                      (KeyPart
+                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                      ")")
+                    (References
+                      i"references"
+                      (TableRef
+                        (QualifiedIdentifier
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (IdentifierListWithParentheses
+                        "("
+                        (IdentifierList
+                          (Identifier IdentifierContextGuard IdentifierWordToken))
+                        ")")
+                      (OnUpdateDelete
+                        i"on"
+                        i"delete"
+                        (DeleteOption i"cascade")))))
+                ","
+                (TableElement
+                  (TableConstraintDef
+                    (ConstraintName
+                      i"constraint"
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (CheckConstraint
+                      i"check"
+                      (ExprWithParentheses
+                        "("
+                        (Expression
+                          (BooleanPrimary
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          (CompOp ">")
+                          (Predicate
+                            (Expression
+                              (Literal
+                                (NumLiteral
+                                  (Int64Literal IntegerLiteral))))))
+                        ")"))
+                    (ConstraintEnforcement i"enforced")))))
+            ")")))
+      ";")
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          i"create"
+          (CreateIndex
+            i"index"
+            (IndexName
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (CreateIndexTarget
+              i"on"
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (KeyListWithExpression
+                "("
+                (KeyPartOrExpression
+                  (KeyPart
+                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (Direction i"desc")))
+                ")")))))
+      ";")
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          i"create"
+          (CreateIndex
+            i"index"
+            (IndexName
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (CreateIndexTarget
+              i"on"
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (KeyListWithExpression
+                "("
+                (KeyPartOrExpression
+                  (ExprWithParentheses
+                    "("
+                    (Expression
                       (Expression
-                        (Expression
-                          (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        "+"
-                        (Expression
-                          (Literal
-                            (NumLiteral
-                              (Int64Literal IntegerLiteral)))))
-                      ")"))
-                  ")"))))))
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      "+"
+                      (Expression
+                        (Literal
+                          (NumLiteral
+                            (Int64Literal IntegerLiteral)))))
+                    ")"))
+                ")")))))
       ";")
     (Query
       (SimpleStatement

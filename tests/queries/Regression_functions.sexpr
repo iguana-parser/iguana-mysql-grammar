@@ -13,24 +13,22 @@
                       (Expression
                         (SumExpr
                           i"count("
-                          (GroupSumExpr2
-                            (InSumExpr
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (InSumExpr
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
                           ")")))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            (GroupSumExpr4
-                              i"sum("
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")"))))
+                            i"sum("
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ")")))
                       ","
                       (SelectItem
                         (Expression

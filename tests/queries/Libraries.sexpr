@@ -96,12 +96,11 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            i"library"
-            (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken))
-            i"comment"
-            (TextStringLiteral SingleQuotedText))))
+          i"library"
+          (QualifiedIdentifier
+            (Identifier IdentifierContextGuard IdentifierWordToken))
+          i"comment"
+          (TextStringLiteral SingleQuotedText)))
       ";")
     (Query
       (SimpleStatement
@@ -140,21 +139,19 @@
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (GroupGrantStatement1
-                (RoleOrPrivilegesList
-                  (RoleOrPrivilege i"execute")))
-              i"on"
-              (AclType i"library")
-              (GrantIdentifier
-                (QualifiedPair
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier)))
-              i"to"
-              (GrantTargetList
-                (UserList
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"execute"))
+            i"on"
+            (AclType i"library")
+            (GrantIdentifier
+              (QualifiedPair
+                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (DotIdentifier DotWordIdentifier)))
+            i"to"
+            (GrantTargetList
+              (UserList
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
       ";")))

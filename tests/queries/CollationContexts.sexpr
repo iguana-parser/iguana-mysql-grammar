@@ -9,27 +9,25 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType
-                        (GroupDataType2 VARCHAR)
-                        (FieldLength
-                          "("
-                          (RealUlonglongNumber IntegerLiteral)
-                          ")"))
-                      (GroupFieldDefinition1
-                        (ColumnAttribute*
-                          (ColumnAttribute
-                            (Collate
-                              i"collate"
-                              (CollationName i"binary")))))))))
-              ")"))))
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType
+                      VARCHAR
+                      (FieldLength
+                        "("
+                        (RealUlonglongNumber IntegerLiteral)
+                        ")"))
+                    (ColumnAttribute*
+                      (ColumnAttribute
+                        (Collate
+                          i"collate"
+                          (CollationName i"binary"))))))))
+            ")")))
       ";")
     (Query
       (SimpleStatement

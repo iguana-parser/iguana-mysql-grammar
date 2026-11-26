@@ -1,3 +1,3 @@
-Parse error at line 1, column 11: Expected one of i"default", i"user", i"current_user", i"if", i"session_user(", i"system_user(", KeywordQualifiedPair, BacktickIdentifier, SingleQuotedText, DoubleQuotedText, UnquotedHexLiteral, QuotedHexLiteral, IntegerLiteral, LongLiteral, UnsignedLongLiteral, IdentifierWordToken, RoleIdentifierWordToken, EOF
+Parse error at line 1, column 11: Expected one of i"alter", i"event", i"all", i"drop", i"index", i"default", i"create", i"user", i"trigger", i"insert", i"update", i"delete", i"lock", i"replication", i"execute", i"session_user(", i"system_user(", i"grant", i"proxy", i"select", i"references", i"usage", i"reload", i"shutdown", i"process", i"file", i"super", i"show", i"current_user", i"if", KeywordQualifiedPair, BacktickIdentifier, SingleQuotedText, DoubleQuotedText, UnquotedHexLiteral, QuotedHexLiteral, IntegerLiteral, LongLiteral, UnsignedLongLiteral, IdentifierWordToken, RoleIdentifierWordToken, EOF
 DROP VIEW .v;
           ^^

@@ -13,20 +13,17 @@
                       (Expression
                         (RuntimeFunctionCall
                           (UserFunction
-                            (GroupUserFunction1
-                              i"user"
-                              (Parentheses "(" ")"))))))
+                            i"user"
+                            (Parentheses "(" ")")))))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            (UserFunction
-                              (GroupUserFunction1 i"session_user(" ")")))))
+                            (UserFunction i"session_user(" ")"))))
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            (UserFunction
-                              (GroupUserFunction1 i"system_user(" ")")))))))))))))
+                            (UserFunction i"system_user(" ")"))))))))))))
       ";")))

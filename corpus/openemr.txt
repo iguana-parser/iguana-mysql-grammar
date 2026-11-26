@@ -94,7 +94,7 @@ sql/cvx_codes.sql	ok
 sql/database.sql	ok
 sql/example_patient_data.sql	ok
 sql/example_patient_users.sql	ok
-sql/ins_lang_def_nl.sql	error	Parse error at line 6, column 1: Expected one of i"alter", i"rename", i"do", i"table", i"import", i"drop", i"optimize", i"analyze", i"check", i"repair", i"truncate", i"with", i"change", i"set", i"create", i"replace", "(", i"use", i"insert", i"update", i"delete", i"call", i"handler", i"values", i"desc", i"lock", i"begin", i"savepoint", i"rollback", i"release", i"unlock", i"xa", i"purge", i"reset", i"start", i"stop", i"prepare", i"deallocate", i"execute", i"clone", i"grant", i"revoke", i"select", i"shutdown", i"show", i"checksum", i"uninstall", i"install", i"binlog", i"cache", i"flush", i"kill", i"load", i"explain", i"describe", i"help", i"restart", i"get", i"signal", i"resignal", i"commit", EOF
+sql/ins_lang_def_nl.sql	error	Parse error at line 6, column 1: Expected one of i"alter", i"rename", i"do", i"table", i"import", i"drop", i"optimize", i"analyze", i"check", i"repair", i"truncate", i"with", "(", i"change", i"set", i"create", i"replace", i"use", i"insert", i"update", i"delete", i"call", i"handler", i"values", i"desc", i"lock", i"begin", i"savepoint", i"rollback", i"release", i"unlock", i"xa", i"start", i"prepare", i"commit", i"purge", i"reset", i"stop", i"deallocate", i"execute", i"clone", i"grant", i"revoke", i"select", i"shutdown", i"show", i"checksum", i"uninstall", i"install", i"binlog", i"cache", i"flush", i"kill", i"load", i"explain", i"describe", i"help", i"restart", i"get", i"signal", i"resignal", EOF
 sql/ippf_layout.sql	ok
 sql/ippf_upgrade.sql	ok
 sql/official_additional_users.sql	ok

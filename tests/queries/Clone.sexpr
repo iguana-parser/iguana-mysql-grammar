@@ -4,10 +4,9 @@
       (SimpleStatement
         (CloneStatement
           i"clone"
-          (GroupCloneStatement1
-            i"local"
-            i"data"
-            i"directory"
-            (Equal "=")
-            (TextStringLiteral SingleQuotedText))))
+          i"local"
+          i"data"
+          i"directory"
+          (Equal "=")
+          (TextStringLiteral SingleQuotedText)))
       ";")))

@@ -68,10 +68,7 @@
                     (Expression
                       (BooleanPrimary
                         (Expression
-                          (SumExpr
-                            i"count("
-                            (GroupSumExpr2 "*")
-                            ")")))
+                          (SumExpr i"count(" "*" ")")))
                       (CompOp ">")
                       (Predicate
                         (Expression

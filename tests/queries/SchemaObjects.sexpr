@@ -24,19 +24,18 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterDatabase
-              DATABASE
-              (SchemaRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (AlterDatabaseOption+
-                (AlterDatabaseOption
-                  (CreateDatabaseOption
-                    (DefaultCharset
-                      (Charset CHAR i"set")
-                      (CharsetName
-                        (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+          (AlterDatabase
+            DATABASE
+            (SchemaRef
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (AlterDatabaseOption+
+              (AlterDatabaseOption
+                (CreateDatabaseOption
+                  (DefaultCharset
+                    (Charset CHAR i"set")
+                    (CharsetName
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -78,35 +77,34 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterView
-              i"view"
-              (ViewRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (ViewTail
-                i"as"
-                (ViewQueryBlock
-                  (QueryExpressionWithOptLockingClauses
-                    (QueryExpression
-                      (QueryExpressionBody
-                        (QueryPrimary
-                          (QuerySpecification
-                            i"select"
-                            (SelectItemList
-                              (SelectItem
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                            (FromClause
-                              i"from"
-                              (TableReferenceList
-                                (TableReference
-                                  (TableFactor
-                                    (SingleTable
-                                      (TableRef
-                                        (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
+          (AlterView
+            i"view"
+            (ViewRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (ViewTail
+              i"as"
+              (ViewQueryBlock
+                (QueryExpressionWithOptLockingClauses
+                  (QueryExpression
+                    (QueryExpressionBody
+                      (QueryPrimary
+                        (QuerySpecification
+                          i"select"
+                          (SelectItemList
+                            (SelectItem
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (FromClause
+                            i"from"
+                            (TableReferenceList
+                              (TableReference
+                                (TableFactor
+                                  (SingleTable
+                                    (TableRef
+                                      (QualifiedIdentifier
+                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
       ";")
     (Query
       (SimpleStatement

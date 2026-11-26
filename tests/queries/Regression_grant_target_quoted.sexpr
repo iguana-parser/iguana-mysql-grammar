@@ -5,21 +5,20 @@
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (GroupGrantStatement1 i"all")
-              i"on"
-              (GrantIdentifier
-                (QualifiedPair
-                  (Identifier BacktickIdentifier)
-                  (DotIdentifier
-                    "."
-                    (IdentifierAfterDot
-                      (Identifier BacktickIdentifier)))))
-              i"to"
-              (GrantTargetList
-                (UserList
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))))))))
+            i"all"
+            i"on"
+            (GrantIdentifier
+              (QualifiedPair
+                (Identifier BacktickIdentifier)
+                (DotIdentifier
+                  "."
+                  (IdentifierAfterDot
+                    (Identifier BacktickIdentifier)))))
+            i"to"
+            (GrantTargetList
+              (UserList
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")))

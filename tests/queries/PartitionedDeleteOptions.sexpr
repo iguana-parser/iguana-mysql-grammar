@@ -8,40 +8,38 @@
             (DeleteStatementOption i"low_priority")
             (DeleteStatementOption i"quick")
             (DeleteStatementOption i"ignore"))
-          (GroupDeleteStatement2
-            i"from"
-            (GroupDeleteStatement1
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (PartitionDelete
-                i"partition"
-                "("
-                (IdentifierList
-                  (Identifier IdentifierContextGuard IdentifierWordToken))
-                ")")
-              (WhereClause
-                i"where"
+          i"from"
+          (TableRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (PartitionDelete
+            i"partition"
+            "("
+            (IdentifierList
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            ")")
+          (WhereClause
+            i"where"
+            (Expression
+              (BooleanPrimary
                 (Expression
-                  (BooleanPrimary
-                    (Expression
-                      (ExpressionColumnRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  (CompOp "=")
-                  (Predicate
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral)))))))
-              (OrderClause
-                i"order"
-                i"by"
-                (OrderList
-                  (OrderExpression
-                    (Expression
-                      (ExpressionColumnRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
-              (SimpleLimitClause
-                i"limit"
-                (LimitOption IntegerLiteral))))))
+                  (ExpressionColumnRef
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+              (CompOp "=")
+              (Predicate
+                (Expression
+                  (Literal
+                    (NumLiteral
+                      (Int64Literal IntegerLiteral)))))))
+          (OrderClause
+            i"order"
+            i"by"
+            (OrderList
+              (OrderExpression
+                (Expression
+                  (ExpressionColumnRef
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+          (SimpleLimitClause
+            i"limit"
+            (LimitOption IntegerLiteral))))
       ";")))

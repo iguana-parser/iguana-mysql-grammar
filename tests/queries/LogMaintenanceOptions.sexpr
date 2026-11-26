@@ -5,36 +5,35 @@
         (OtherAdministrativeStatement
           i"flush"
           (NoWriteToBinLog i"no_write_to_binlog")
-          (GroupOtherAdministrativeStatement1
+          (FlushOption
+            (LogType i"binary")
+            i"logs")
+          (("," FlushOption)*
+            ","
             (FlushOption
-              (LogType i"binary")
+              (LogType i"engine")
               i"logs")
-            (("," FlushOption)*
-              ","
-              (FlushOption
-                (LogType i"engine")
-                i"logs")
-              ","
-              (FlushOption
-                (LogType i"error")
-                i"logs")
-              ","
-              (FlushOption
-                (LogType i"general")
-                i"logs")
-              ","
-              (FlushOption
-                i"relay"
-                i"logs"
-                (Channel
-                  i"for"
-                  i"channel"
-                  (TextStringNoLinebreak
-                    (TextStringLiteral SingleQuotedText))))
-              ","
-              (FlushOption
-                (LogType i"slow")
-                i"logs")))))
+            ","
+            (FlushOption
+              (LogType i"error")
+              i"logs")
+            ","
+            (FlushOption
+              (LogType i"general")
+              i"logs")
+            ","
+            (FlushOption
+              i"relay"
+              i"logs"
+              (Channel
+                i"for"
+                i"channel"
+                (TextStringNoLinebreak
+                  (TextStringLiteral SingleQuotedText))))
+            ","
+            (FlushOption
+              (LogType i"slow")
+              i"logs"))))
       ";")
     (Query
       (SimpleStatement

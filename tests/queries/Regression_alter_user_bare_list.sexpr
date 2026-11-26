@@ -6,21 +6,18 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (("," AlterUser)*
+                ","
                 (AlterUser
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  GroupAlterUser4)
-                (("," AlterUser)*
-                  ","
-                  (AlterUser
-                    (User
-                      (UserIdentifierOrText
-                        (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))
-                    GroupAlterUser4)))
-              CreateUserTail))))
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+            CreateUserTail)))
       ";")))

@@ -5,7 +5,6 @@
         (TransactionOrLockingStatement
           (XaStatement
             i"xa"
-            (GroupXaStatement1
-              i"recover"
-              (XaConvert i"convert" i"xid")))))
+            i"recover"
+            (XaConvert i"convert" i"xid"))))
       ";")))

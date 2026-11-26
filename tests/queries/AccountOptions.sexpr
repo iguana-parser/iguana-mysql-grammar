@@ -12,31 +12,26 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText))))
-                (GroupCreateUser1
-                  (Identification
-                    (IdentifiedByPassword
-                      i"identified"
-                      i"by"
-                      (TextStringLiteral SingleQuotedText))))))
+                (Identification
+                  (IdentifiedByPassword
+                    i"identified"
+                    i"by"
+                    (TextStringLiteral SingleQuotedText)))))
             (CreateUserTail
-              (RequireClause
-                i"require"
-                (GroupRequireClause1 i"ssl"))
+              (RequireClause i"require" i"ssl")
               (ConnectOptions
                 i"with"
-                (GroupConnectOptions1+
-                  (GroupConnectOptions1
+                (ConnectOption+
+                  (ConnectOption
                     i"max_queries_per_hour"
                     (UlongNumber IntegerLiteral))))
               (AccountLockPasswordExpireOptions*
                 (AccountLockPasswordExpireOptions
                   i"password"
-                  (GroupAccountLockPasswordExpireOptions3
-                    i"expire"
-                    (GroupAccountLockPasswordExpireOptions1
-                      i"interval"
-                      (RealUlongNumber IntegerLiteral)
-                      DAY)))
+                  i"expire"
+                  i"interval"
+                  (RealUlongNumber IntegerLiteral)
+                  DAY)
                 (AccountLockPasswordExpireOptions i"account" i"unlock"))
               (UserAttributes
                 i"attribute"
@@ -48,14 +43,12 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))
-                  (GroupAlterUser4
-                    (DiscardOldPassword i"discard" i"old" i"password"))))
-              CreateUserTail))))
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))))
+                (DiscardOldPassword i"discard" i"old" i"password")))
+            CreateUserTail)))
       ";")))

@@ -12,40 +12,37 @@
                     (SelectItem
                       (Expression
                         (SumExpr
-                          (GroupSumExpr4
-                            i"sum("
-                            (InSumExpr
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            ")"
-                            (WindowingClause
-                              i"over"
-                              (WindowSpec
-                                "("
-                                (WindowSpecDetails
-                                  (OrderClause
-                                    i"order"
-                                    i"by"
-                                    (OrderList
-                                      (OrderExpression
-                                        (Expression
-                                          (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                  (WindowFrameClause
-                                    (WindowFrameUnits i"rows")
-                                    (WindowFrameExtent
-                                      (WindowFrameBetween
-                                        i"between"
-                                        (WindowFrameBound
-                                          (WindowFrameStart i"unbounded" i"preceding"))
-                                        i"and"
-                                        (WindowFrameBound
-                                          (WindowFrameStart i"current" i"row"))))
-                                    (WindowFrameExclusion
-                                      i"exclude"
-                                      (GroupWindowFrameExclusion1 i"current" i"row"))))
-                                ")")))))))
+                          i"sum("
+                          (InSumExpr
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          ")"
+                          (WindowingClause
+                            i"over"
+                            (WindowSpec
+                              "("
+                              (WindowSpecDetails
+                                (OrderClause
+                                  i"order"
+                                  i"by"
+                                  (OrderList
+                                    (OrderExpression
+                                      (Expression
+                                        (ExpressionColumnRef
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                (WindowFrameClause
+                                  (WindowFrameUnits i"rows")
+                                  (WindowFrameExtent
+                                    (WindowFrameBetween
+                                      i"between"
+                                      (WindowFrameBound
+                                        (WindowFrameStart i"unbounded" i"preceding"))
+                                      i"and"
+                                      (WindowFrameBound
+                                        (WindowFrameStart i"current" i"row"))))
+                                  (WindowFrameExclusion i"exclude" i"current" i"row")))
+                              ")"))))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -68,36 +65,33 @@
                     (SelectItem
                       (Expression
                         (SumExpr
-                          (GroupSumExpr4
-                            i"sum("
-                            (InSumExpr
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            ")"
-                            (WindowingClause
-                              i"over"
-                              (WindowSpec
-                                "("
-                                (WindowSpecDetails
-                                  (OrderClause
-                                    i"order"
-                                    i"by"
-                                    (OrderList
-                                      (OrderExpression
-                                        (Expression
-                                          (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                  (WindowFrameClause
-                                    (WindowFrameUnits i"rows")
-                                    (WindowFrameExtent
-                                      (WindowFrameStart
-                                        (UlonglongNumber IntegerLiteral)
-                                        i"preceding"))
-                                    (WindowFrameExclusion
-                                      i"exclude"
-                                      (GroupWindowFrameExclusion1 i"group"))))
-                                ")")))))))
+                          i"sum("
+                          (InSumExpr
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          ")"
+                          (WindowingClause
+                            i"over"
+                            (WindowSpec
+                              "("
+                              (WindowSpecDetails
+                                (OrderClause
+                                  i"order"
+                                  i"by"
+                                  (OrderList
+                                    (OrderExpression
+                                      (Expression
+                                        (ExpressionColumnRef
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                (WindowFrameClause
+                                  (WindowFrameUnits i"rows")
+                                  (WindowFrameExtent
+                                    (WindowFrameStart
+                                      (UlonglongNumber IntegerLiteral)
+                                      i"preceding"))
+                                  (WindowFrameExclusion i"exclude" i"group")))
+                              ")"))))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -120,34 +114,31 @@
                     (SelectItem
                       (Expression
                         (SumExpr
-                          (GroupSumExpr4
-                            i"sum("
-                            (InSumExpr
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            ")"
-                            (WindowingClause
-                              i"over"
-                              (WindowSpec
-                                "("
-                                (WindowSpecDetails
-                                  (OrderClause
-                                    i"order"
-                                    i"by"
-                                    (OrderList
-                                      (OrderExpression
-                                        (Expression
-                                          (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                  (WindowFrameClause
-                                    (WindowFrameUnits i"range")
-                                    (WindowFrameExtent
-                                      (WindowFrameStart i"current" i"row"))
-                                    (WindowFrameExclusion
-                                      i"exclude"
-                                      (GroupWindowFrameExclusion1 i"ties"))))
-                                ")")))))))
+                          i"sum("
+                          (InSumExpr
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          ")"
+                          (WindowingClause
+                            i"over"
+                            (WindowSpec
+                              "("
+                              (WindowSpecDetails
+                                (OrderClause
+                                  i"order"
+                                  i"by"
+                                  (OrderList
+                                    (OrderExpression
+                                      (Expression
+                                        (ExpressionColumnRef
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                (WindowFrameClause
+                                  (WindowFrameUnits i"range")
+                                  (WindowFrameExtent
+                                    (WindowFrameStart i"current" i"row"))
+                                  (WindowFrameExclusion i"exclude" i"ties")))
+                              ")"))))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -170,43 +161,40 @@
                     (SelectItem
                       (Expression
                         (SumExpr
-                          (GroupSumExpr4
-                            i"sum("
-                            (InSumExpr
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            ")"
-                            (WindowingClause
-                              i"over"
-                              (WindowSpec
-                                "("
-                                (WindowSpecDetails
-                                  (OrderClause
-                                    i"order"
-                                    i"by"
-                                    (OrderList
-                                      (OrderExpression
-                                        (Expression
-                                          (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                  (WindowFrameClause
-                                    (WindowFrameUnits i"groups")
-                                    (WindowFrameExtent
-                                      (WindowFrameBetween
-                                        i"between"
-                                        (WindowFrameBound
-                                          (WindowFrameStart
-                                            (UlonglongNumber IntegerLiteral)
-                                            i"preceding"))
-                                        i"and"
-                                        (WindowFrameBound
+                          i"sum("
+                          (InSumExpr
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          ")"
+                          (WindowingClause
+                            i"over"
+                            (WindowSpec
+                              "("
+                              (WindowSpecDetails
+                                (OrderClause
+                                  i"order"
+                                  i"by"
+                                  (OrderList
+                                    (OrderExpression
+                                      (Expression
+                                        (ExpressionColumnRef
+                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                (WindowFrameClause
+                                  (WindowFrameUnits i"groups")
+                                  (WindowFrameExtent
+                                    (WindowFrameBetween
+                                      i"between"
+                                      (WindowFrameBound
+                                        (WindowFrameStart
                                           (UlonglongNumber IntegerLiteral)
-                                          i"following")))
-                                    (WindowFrameExclusion
-                                      i"exclude"
-                                      (GroupWindowFrameExclusion1 i"no" i"others"))))
-                                ")")))))))
+                                          i"preceding"))
+                                      i"and"
+                                      (WindowFrameBound
+                                        (UlonglongNumber IntegerLiteral)
+                                        i"following")))
+                                  (WindowFrameExclusion i"exclude" i"no" i"others")))
+                              ")"))))))
                   (FromClause
                     i"from"
                     (TableReferenceList

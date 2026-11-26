@@ -189,41 +189,40 @@
       (SimpleStatement
         (InstallStatement
           i"install"
-          (GroupInstallStatement1
-            i"component"
-            (TextStringLiteralList
-              (TextStringLiteral SingleQuotedText))
-            (InstallSetValueList
-              i"set"
+          i"component"
+          (TextStringLiteralList
+            (TextStringLiteral SingleQuotedText))
+          (InstallSetValueList
+            i"set"
+            (InstallSetValue
+              (InstallLvalueVariable
+                (LvalueVariable KeywordQualifiedPair))
+              (Equal "=")
+              (InstallSetRvalue
+                (Expression
+                  (Literal
+                    (NumLiteral
+                      (Int64Literal IntegerLiteral))))))
+            (("," InstallSetValue)*
+              ","
               (InstallSetValue
                 (InstallLvalueVariable
-                  (LvalueVariable KeywordQualifiedPair))
+                  (LvalueVariable PersistQualifiedPair))
                 (Equal "=")
                 (InstallSetRvalue
                   (Expression
                     (Literal
                       (NumLiteral
                         (Int64Literal IntegerLiteral))))))
-              (("," InstallSetValue)*
-                ","
-                (InstallSetValue
-                  (InstallLvalueVariable
-                    (LvalueVariable PersistQualifiedPair))
-                  (Equal "=")
-                  (InstallSetRvalue
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral))))))
-                ","
-                (InstallSetValue
-                  (InstallLvalueVariable
-                    (LvalueVariable
-                      (Identifier BacktickIdentifier)))
-                  (Equal "=")
-                  (InstallSetRvalue
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral)))))))))))
+              ","
+              (InstallSetValue
+                (InstallLvalueVariable
+                  (LvalueVariable
+                    (Identifier BacktickIdentifier)))
+                (Equal "=")
+                (InstallSetRvalue
+                  (Expression
+                    (Literal
+                      (NumLiteral
+                        (Int64Literal IntegerLiteral))))))))))
       ";")))

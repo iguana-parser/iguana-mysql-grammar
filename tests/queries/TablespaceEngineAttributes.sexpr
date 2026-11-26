@@ -35,62 +35,59 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTablespace
-              i"tablespace"
-              (TablespaceRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (GroupAlterTablespace1
-                (AlterTablespaceOptions
-                  (AlterTablespaceOption
-                    (TsOptionEngine
-                      i"engine"
-                      "="
-                      (EngineRef
-                        (TextOrIdentifier
-                          (TextStringLiteral SingleQuotedText)))))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AlterStatement
-          i"alter"
-          (GroupAlterStatement1
-            (AlterTablespace
-              i"tablespace"
-              (TablespaceRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (GroupAlterTablespace1
-                (AlterTablespaceOptions
-                  (AlterTablespaceOption
-                    (TsOptionEngineAttribute
-                      i"engine_attribute"
-                      "="
-                      (JsonAttribute
+          (AlterTablespace
+            i"tablespace"
+            (TablespaceRef
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (AlterTablespaceAction
+              (AlterTablespaceOptions
+                (AlterTablespaceOption
+                  (TsOptionEngine
+                    i"engine"
+                    "="
+                    (EngineRef
+                      (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTablespace
-              i"tablespace"
-              (TablespaceRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (GroupAlterTablespace1
-                (AlterTablespaceOptions
+          (AlterTablespace
+            i"tablespace"
+            (TablespaceRef
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (AlterTablespaceAction
+              (AlterTablespaceOptions
+                (AlterTablespaceOption
+                  (TsOptionEngineAttribute
+                    i"engine_attribute"
+                    "="
+                    (JsonAttribute
+                      (TextStringLiteral SingleQuotedText)))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          i"alter"
+          (AlterTablespace
+            i"tablespace"
+            (TablespaceRef
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (AlterTablespaceAction
+              (AlterTablespaceOptions
+                (AlterTablespaceOption
+                  (TsOptionEngineAttribute
+                    i"engine_attribute"
+                    "="
+                    (JsonAttribute
+                      (TextStringLiteral SingleQuotedText))))
+                ((","? AlterTablespaceOption)*
+                  ","
                   (AlterTablespaceOption
                     (TsOptionEngineAttribute
                       i"engine_attribute"
                       "="
                       (JsonAttribute
-                        (TextStringLiteral SingleQuotedText))))
-                  ((","? AlterTablespaceOption)*
-                    ","
-                    (AlterTablespaceOption
-                      (TsOptionEngineAttribute
-                        i"engine_attribute"
-                        "="
-                        (JsonAttribute
-                          (TextStringLiteral SingleQuotedText)))))))))))
+                        (TextStringLiteral SingleQuotedText))))))))))
       ";")))

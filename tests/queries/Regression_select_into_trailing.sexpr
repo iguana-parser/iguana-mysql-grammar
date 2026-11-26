@@ -37,6 +37,6 @@
                   (LimitOption IntegerLiteral))))
             (IntoClause
               INTO
-              (GroupIntoClause1
+              (IntoDestination
                 (UserVariable AtTextSuffix))))))
       ";")))

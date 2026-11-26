@@ -11,29 +11,25 @@
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        (RuntimeFunctionCall
-                          (GroupRuntimeFunctionCall5 NOW))))
+                        (RuntimeFunctionCall NOW)))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            (GroupRuntimeFunctionCall5
-                              NOW
-                              (TimeFunctionParameters
-                                "("
-                                (FractionalPrecision IntegerLiteral)
-                                ")")))))
+                            NOW
+                            (TimeFunctionParameters
+                              "("
+                              (FractionalPrecision IntegerLiteral)
+                              ")"))))
+                      ","
+                      (SelectItem
+                        (Expression
+                          (RuntimeFunctionCall NOW)))
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            (GroupRuntimeFunctionCall5 NOW))))
-                      ","
-                      (SelectItem
-                        (Expression
-                          (RuntimeFunctionCall
-                            (GroupRuntimeFunctionCall5
-                              NOW
-                              (TimeFunctionParameters "(" ")")))))))))))))
+                            NOW
+                            (TimeFunctionParameters "(" ")"))))))))))))
       ";")))

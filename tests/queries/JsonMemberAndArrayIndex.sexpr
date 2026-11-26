@@ -39,32 +39,31 @@
         (CreateStatement
           i"create"
           (CreateIndex
-            (GroupCreateIndex1
-              i"index"
-              (IndexName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (CreateIndexTarget
-                i"on"
-                (TableRef
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (KeyListWithExpression
-                  "("
-                  (KeyPartOrExpression
-                    (ExprWithParentheses
-                      "("
+            i"index"
+            (IndexName
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (CreateIndexTarget
+              i"on"
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (KeyListWithExpression
+                "("
+                (KeyPartOrExpression
+                  (ExprWithParentheses
+                    "("
+                    (Expression
+                      i"cast("
                       (Expression
-                        i"cast("
-                        (Expression
-                          (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))
-                          (JsonOperator
-                            "->"
-                            (TextStringLiteral SingleQuotedText)))
-                        i"as"
-                        (CastType i"unsigned")
-                        (ArrayCast i"array")
-                        ")")
-                      ")"))
-                  ")"))))))
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (JsonOperator
+                          "->"
+                          (TextStringLiteral SingleQuotedText)))
+                      i"as"
+                      (CastType i"unsigned")
+                      (ArrayCast i"array")
+                      ")")
+                    ")"))
+                ")")))))
       ";")))

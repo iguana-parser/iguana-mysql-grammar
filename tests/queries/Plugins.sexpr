@@ -4,36 +4,32 @@
       (SimpleStatement
         (InstallStatement
           i"install"
-          (GroupInstallStatement1
-            i"plugin"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
-            i"soname"
+          i"plugin"
+          (Identifier IdentifierContextGuard IdentifierWordToken)
+          i"soname"
+          (TextStringLiteral SingleQuotedText)))
+      ";")
+    (Query
+      (SimpleStatement
+        (UninstallStatement
+          i"uninstall"
+          i"plugin"
+          (PluginRef
+            (Identifier IdentifierContextGuard IdentifierWordToken))))
+      ";")
+    (Query
+      (SimpleStatement
+        (InstallStatement
+          i"install"
+          i"component"
+          (TextStringLiteralList
             (TextStringLiteral SingleQuotedText))))
       ";")
     (Query
       (SimpleStatement
         (UninstallStatement
           i"uninstall"
-          (GroupUninstallStatement1
-            i"plugin"
-            (PluginRef
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      ";")
-    (Query
-      (SimpleStatement
-        (InstallStatement
-          i"install"
-          (GroupInstallStatement1
-            i"component"
-            (TextStringLiteralList
-              (TextStringLiteral SingleQuotedText)))))
-      ";")
-    (Query
-      (SimpleStatement
-        (UninstallStatement
-          i"uninstall"
-          (GroupUninstallStatement1
-            i"component"
-            (ComponentRef
-              (TextStringLiteral SingleQuotedText)))))
+          i"component"
+          (ComponentRef
+            (TextStringLiteral SingleQuotedText))))
       ";")))

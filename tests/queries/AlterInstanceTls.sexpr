@@ -4,49 +4,39 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement i"instance" i"reload" i"tls"))))
+          (AlterInstanceStatement i"instance" i"reload" i"tls")))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"reload"
-              i"tls"
-              (GroupAlterInstanceStatement1 i"no" i"rollback" i"on" i"error")))))
+          (AlterInstanceStatement i"instance" i"reload" i"tls" i"no" i"rollback" i"on" i"error")))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"reload"
-              i"tls"
-              (GroupAlterInstanceStatement1
-                i"for"
-                i"channel"
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+          (AlterInstanceStatement
+            i"instance"
+            i"reload"
+            i"tls"
+            i"for"
+            i"channel"
+            (Identifier IdentifierContextGuard IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"reload"
-              i"tls"
-              (GroupAlterInstanceStatement1
-                i"for"
-                i"channel"
-                (Identifier IdentifierContextGuard IdentifierWordToken)
-                i"no"
-                i"rollback"
-                i"on"
-                i"error")))))
+          (AlterInstanceStatement
+            i"instance"
+            i"reload"
+            i"tls"
+            i"for"
+            i"channel"
+            (Identifier IdentifierContextGuard IdentifierWordToken)
+            i"no"
+            i"rollback"
+            i"on"
+            i"error")))
       ";")))

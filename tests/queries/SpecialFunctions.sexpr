@@ -19,7 +19,6 @@
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText)))))
-                          GroupRuntimeFunctionCall6
                           ")")))
                     (("," SelectItem)*
                       ","
@@ -33,13 +32,12 @@
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
-                            (GroupRuntimeFunctionCall6
-                              i"as"
-                              CHAR
-                              (WsNumCodepoints
-                                "("
-                                (RealUlongNumber IntegerLiteral)
-                                ")"))
+                            i"as"
+                            CHAR
+                            (WsNumCodepoints
+                              "("
+                              (RealUlongNumber IntegerLiteral)
+                              ")")
                             ")")))
                       ","
                       (SelectItem
@@ -52,13 +50,12 @@
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
-                            (GroupRuntimeFunctionCall6
-                              i"as"
-                              i"binary"
-                              (WsNumCodepoints
-                                "("
-                                (RealUlongNumber IntegerLiteral)
-                                ")"))
+                            i"as"
+                            i"binary"
+                            (WsNumCodepoints
+                              "("
+                              (RealUlongNumber IntegerLiteral)
+                              ")")
                             ")")))))))))))
       ";")
     (Query

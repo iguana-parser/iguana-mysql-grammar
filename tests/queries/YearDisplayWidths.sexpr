@@ -9,54 +9,49 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType YEAR))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
-                      (DataType YEAR)
-                      GroupFieldDefinition1)))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          YEAR
-                          (YearFieldLength
-                            "("
-                            (RealUlonglongNumber IntegerLiteral)
-                            ")"))
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          YEAR
-                          (YearFieldLength
-                            "("
-                            (RealUlonglongNumber IntegerLiteral)
-                            ")"))
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          YEAR
-                          (YearFieldLength "(" DecimalLiteral ")"))
-                        GroupFieldDefinition1)))))
-              ")"))))
+                      (DataType
+                        YEAR
+                        (YearFieldLength
+                          "("
+                          (RealUlonglongNumber IntegerLiteral)
+                          ")")))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        YEAR
+                        (YearFieldLength
+                          "("
+                          (RealUlonglongNumber IntegerLiteral)
+                          ")")))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        YEAR
+                        (YearFieldLength "(" DecimalLiteral ")")))))))
+            ")")))
       ";")
     (Query
       (SimpleStatement

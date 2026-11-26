@@ -154,47 +154,44 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType i"json"))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
-                      (DataType i"json")
-                      GroupFieldDefinition1)))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        (GroupFieldDefinition1
-                          i"generated"
-                          i"always"
-                          i"as"
-                          (ExprWithParentheses
+                      (DataType INT)
+                      i"generated"
+                      i"always"
+                      i"as"
+                      (ExprWithParentheses
+                        "("
+                        (Expression
+                          (RuntimeFunctionCall
+                            i"json_value"
                             "("
-                            (Expression
-                              (RuntimeFunctionCall
-                                i"json_value"
-                                "("
-                                (SimpleExpression
-                                  (Expression
-                                    (ExpressionColumnRef
-                                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                ","
-                                (TextLiteral
-                                  (TextLiteralHead
-                                    (TextStringLiteral SingleQuotedText)))
-                                (ReturningType
-                                  i"returning"
-                                  (CastType i"signed"))
-                                ")"))
-                            ")")
-                          i"stored"))))))
-              ")"))))
+                            (SimpleExpression
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ","
+                            (TextLiteral
+                              (TextLiteralHead
+                                (TextStringLiteral SingleQuotedText)))
+                            (ReturningType
+                              i"returning"
+                              (CastType i"signed"))
+                            ")"))
+                        ")")
+                      i"stored")))))
+            ")")))
       ";")))

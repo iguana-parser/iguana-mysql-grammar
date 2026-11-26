@@ -4,53 +4,50 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            i"procedure"
-            (ProcedureRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (RoutineAlterOptions
-              (RoutineOption+
-                (RoutineOption
-                  i"comment"
-                  (TextLiteral
-                    (TextLiteralHead
-                      (TextStringLiteral SingleQuotedText)))))))))
+          i"procedure"
+          (ProcedureRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (RoutineAlterOptions
+            (RoutineOption+
+              (RoutineOption
+                i"comment"
+                (TextLiteral
+                  (TextLiteralHead
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            i"function"
-            (FunctionRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (RoutineAlterOptions
-              (RoutineOption+
-                (RoutineOption i"sql" i"security" i"invoker"))))))
+          i"function"
+          (FunctionRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (RoutineAlterOptions
+            (RoutineOption+
+              (RoutineOption i"sql" i"security" i"invoker")))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterEvent
-              i"event"
-              (EventRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterEventChanges
-                (AlterEventSchedule
-                  i"on"
-                  i"schedule"
-                  (Schedule
-                    i"every"
-                    (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral))))
-                    (Interval
-                      (IntervalTimeStamp DAY))))
-                (GroupAlterEvent1 i"disable"))))))
+          (AlterEvent
+            i"event"
+            (EventRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterEventChanges
+              (AlterEventSchedule
+                i"on"
+                i"schedule"
+                (Schedule
+                  i"every"
+                  (Expression
+                    (Literal
+                      (NumLiteral
+                        (Int64Literal IntegerLiteral))))
+                  (Interval
+                    (IntervalTimeStamp DAY))))
+              (EventStatus i"disable")))))
       ";")))

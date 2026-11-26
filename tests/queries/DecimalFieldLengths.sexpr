@@ -9,38 +9,34 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType
+                      INT
+                      (FieldLength "(" DecimalLiteral ")")))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        INT
-                        (FieldLength "(" DecimalLiteral ")"))
-                      GroupFieldDefinition1)))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          (GroupDataType2 VARCHAR)
-                          (FieldLength "(" DecimalLiteral ")"))
-                        GroupFieldDefinition1)))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          i"bit"
-                          (FieldLength "(" DecimalLiteral ")"))
-                        GroupFieldDefinition1)))))
-              ")"))))
+                        VARCHAR
+                        (FieldLength "(" DecimalLiteral ")")))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        i"bit"
+                        (FieldLength "(" DecimalLiteral ")")))))))
+            ")")))
       ";")))

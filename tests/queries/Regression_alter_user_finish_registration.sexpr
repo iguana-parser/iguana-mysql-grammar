@@ -6,22 +6,19 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (UserFunction
-                (GroupUserFunction1
-                  i"user"
-                  (Parentheses "(" ")")))
-              (GroupAlterUserStatement1
-                (UserRegistration
-                  (Factor
-                    (NumLiteral
-                      (Int64Literal IntegerLiteral))
-                    i"factor")
-                  i"finish"
-                  i"registration"
-                  i"set"
-                  i"challenge_response"
-                  i"as"
-                  (TextStringHash
-                    (TextStringLiteral SingleQuotedText))))))))
+            (UserFunction
+              i"user"
+              (Parentheses "(" ")"))
+            (UserRegistration
+              (Factor
+                (NumLiteral
+                  (Int64Literal IntegerLiteral))
+                i"factor")
+              i"finish"
+              i"registration"
+              i"set"
+              i"challenge_response"
+              i"as"
+              (TextStringHash
+                (TextStringLiteral SingleQuotedText))))))
       ";")))

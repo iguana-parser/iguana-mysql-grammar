@@ -9,75 +9,71 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT)
-                      GroupFieldDefinition1)))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        (GroupFieldDefinition1
-                          i"generated"
-                          i"always"
-                          i"as"
-                          (ExprWithParentheses
-                            "("
-                            (Expression
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              "+"
-                              (Expression
-                                (Literal
-                                  (NumLiteral
-                                    (Int64Literal IntegerLiteral)))))
-                            ")")
-                          i"stored"
-                          (ColumnAttribute*
-                            (ColumnAttribute
-                              i"not"
-                              (NullLiteral i"null"))
-                            (ColumnAttribute
-                              i"comment"
-                              (TextLiteral
-                                (TextLiteralHead
-                                  (TextStringLiteral SingleQuotedText))))
-                            (ColumnAttribute i"unique" KEY))))))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        (GroupFieldDefinition1
-                          i"as"
-                          (ExprWithParentheses
-                            "("
-                            (Expression
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              "*"
-                              (Expression
-                                (Literal
-                                  (NumLiteral
-                                    (Int64Literal IntegerLiteral)))))
-                            ")")
-                          i"virtual"
-                          (ColumnAttribute*
-                            (ColumnAttribute
-                              (NullLiteral i"null")))))))))
-              ")"))))
+                      i"generated"
+                      i"always"
+                      i"as"
+                      (ExprWithParentheses
+                        "("
+                        (Expression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          "+"
+                          (Expression
+                            (Literal
+                              (NumLiteral
+                                (Int64Literal IntegerLiteral)))))
+                        ")")
+                      i"stored"
+                      (ColumnAttribute*
+                        (ColumnAttribute
+                          i"not"
+                          (NullLiteral i"null"))
+                        (ColumnAttribute
+                          i"comment"
+                          (TextLiteral
+                            (TextLiteralHead
+                              (TextStringLiteral SingleQuotedText))))
+                        (ColumnAttribute i"unique" KEY)))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      i"as"
+                      (ExprWithParentheses
+                        "("
+                        (Expression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          "*"
+                          (Expression
+                            (Literal
+                              (NumLiteral
+                                (Int64Literal IntegerLiteral)))))
+                        ")")
+                      i"virtual"
+                      (ColumnAttribute*
+                        (ColumnAttribute
+                          (NullLiteral i"null"))))))))
+            ")")))
       ";")))

@@ -15,12 +15,11 @@
                     (UserVariable
                       "@"
                       (TextStringLiteral SingleQuotedText))))
-                (GroupCreateUser1
-                  (Identification
-                    (IdentifiedByPassword
-                      i"identified"
-                      i"by"
-                      (TextStringLiteral SingleQuotedText))))))
+                (Identification
+                  (IdentifiedByPassword
+                    i"identified"
+                    i"by"
+                    (TextStringLiteral SingleQuotedText)))))
             CreateUserTail)))
       ";")
     (Query
@@ -29,21 +28,18 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))
-                      (UserVariable
-                        "@"
-                        (TextStringLiteral SingleQuotedText))))
-                  (GroupAlterUser4
-                    (IdentifiedByRandomPassword i"identified" i"by" i"random" i"password")
-                    (GroupAlterUser2
-                      (RetainCurrentPassword i"retain" i"current" i"password")))))
-              CreateUserTail))))
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))
+                    (UserVariable
+                      "@"
+                      (TextStringLiteral SingleQuotedText))))
+                (IdentifiedByRandomPassword i"identified" i"by" i"random" i"password")
+                (RetainCurrentPassword i"retain" i"current" i"password")))
+            CreateUserTail)))
       ";")
     (Query
       (SimpleStatement
@@ -51,20 +47,18 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))
-                      (UserVariable
-                        "@"
-                        (TextStringLiteral SingleQuotedText))))
-                  GroupAlterUser4))
-              (CreateUserTail
-                (AccountLockPasswordExpireOptions*
-                  (AccountLockPasswordExpireOptions i"account" i"lock")))))))
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))
+                    (UserVariable
+                      "@"
+                      (TextStringLiteral SingleQuotedText))))))
+            (CreateUserTail
+              (AccountLockPasswordExpireOptions*
+                (AccountLockPasswordExpireOptions i"account" i"lock"))))))
       ";")
     (Query
       (SimpleStatement

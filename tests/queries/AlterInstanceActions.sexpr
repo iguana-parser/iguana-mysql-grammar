@@ -4,54 +4,49 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"rotate"
-              (RotationEngine
-                (InnodbName InnodbNameWord))
-              i"master"
-              KEY))))
+          (AlterInstanceStatement
+            i"instance"
+            i"rotate"
+            (RotationEngine
+              (InnodbName InnodbNameWord))
+            i"master"
+            KEY)))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"rotate"
-              (RotationEngine
-                (BinlogName BinlogNameWord))
-              i"master"
-              KEY))))
+          (AlterInstanceStatement
+            i"instance"
+            i"rotate"
+            (RotationEngine
+              (BinlogName BinlogNameWord))
+            i"master"
+            KEY)))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement i"instance" i"reload" i"keyring"))))
+          (AlterInstanceStatement i"instance" i"reload" i"keyring")))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"enable"
-              (InnodbName InnodbNameWord)
-              (RedoLogName RedoLogNameWord)))))
+          (AlterInstanceStatement
+            i"instance"
+            i"enable"
+            (InnodbName InnodbNameWord)
+            (RedoLogName RedoLogNameWord))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"disable"
-              (InnodbName InnodbNameWord)
-              (RedoLogName RedoLogNameWord)))))
+          (AlterInstanceStatement
+            i"instance"
+            i"disable"
+            (InnodbName InnodbNameWord)
+            (RedoLogName RedoLogNameWord))))
       ";")))

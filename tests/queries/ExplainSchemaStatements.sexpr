@@ -52,7 +52,7 @@
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (GroupInsertStatement1
+                (InsertSource
                   (InsertFromConstructor
                     (InsertValues
                       i"values"
@@ -108,12 +108,10 @@
             (ExplainableStatement
               (DeleteStatement
                 i"delete"
-                (GroupDeleteStatement2
-                  i"from"
-                  (GroupDeleteStatement1
-                    (TableRef
-                      (QualifiedIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                i"from"
+                (TableRef
+                  (QualifiedIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -131,7 +129,7 @@
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (GroupReplaceStatement1
+                (ReplaceSource
                   (InsertFromConstructor
                     (InsertValues
                       i"values"

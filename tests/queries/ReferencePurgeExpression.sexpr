@@ -7,27 +7,23 @@
           (PurgeOptions
             i"binary"
             i"logs"
-            (GroupPurgeOptions1
-              i"before"
-              (Expression
-                (RuntimeFunctionCall
-                  (GroupRuntimeFunctionCall3
-                    i"adddate("
-                    (Expression
-                      (RuntimeFunctionCall
-                        (GroupRuntimeFunctionCall5
-                          NOW
-                          (TimeFunctionParameters "(" ")"))))
-                    ","
-                    (GroupRuntimeFunctionCall1
-                      i"interval"
-                      (Expression
-                        "-"
-                        (Expression
-                          (Literal
-                            (NumLiteral
-                              (Int64Literal IntegerLiteral)))))
-                      (Interval
-                        (IntervalTimeStamp DAY)))
-                    ")")))))))
+            i"before"
+            (Expression
+              (RuntimeFunctionCall
+                i"adddate("
+                (Expression
+                  (RuntimeFunctionCall
+                    NOW
+                    (TimeFunctionParameters "(" ")")))
+                ","
+                i"interval"
+                (Expression
+                  "-"
+                  (Expression
+                    (Literal
+                      (NumLiteral
+                        (Int64Literal IntegerLiteral)))))
+                (Interval
+                  (IntervalTimeStamp DAY))
+                ")")))))
       ";")))

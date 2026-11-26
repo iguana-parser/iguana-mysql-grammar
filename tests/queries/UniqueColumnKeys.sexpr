@@ -9,71 +9,64 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)
+                    (ColumnAttribute*
+                      (ColumnAttribute i"unique" KEY)))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT)
-                      (GroupFieldDefinition1
-                        (ColumnAttribute*
-                          (ColumnAttribute i"unique" KEY))))))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        (GroupFieldDefinition1
-                          (ColumnAttribute*
-                            (ColumnAttribute i"unique" KEY))))))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        (GroupFieldDefinition1
-                          i"as"
-                          (ExprWithParentheses
-                            "("
-                            (Expression
-                              (Literal
-                                (NumLiteral
-                                  (Int64Literal IntegerLiteral))))
-                            ")")
-                          i"stored"
-                          (ColumnAttribute*
-                            (ColumnAttribute i"unique" KEY))))))))
-              ")"))))
+                      (ColumnAttribute*
+                        (ColumnAttribute i"unique" KEY)))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT)
+                      i"as"
+                      (ExprWithParentheses
+                        "("
+                        (Expression
+                          (Literal
+                            (NumLiteral
+                              (Int64Literal IntegerLiteral))))
+                        ")")
+                      i"stored"
+                      (ColumnAttribute*
+                        (ColumnAttribute i"unique" KEY)))))))
+            ")")))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterList
-                    (AlterListItem
-                      i"add"
-                      (GroupAlterListItem1
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
-                        (FieldDefinition
-                          (DataType INT)
-                          (GroupFieldDefinition1
-                            (ColumnAttribute*
-                              (ColumnAttribute i"unique" KEY)
-                              (ColumnAttribute KEY)))))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterList
+                  (AlterListItem
+                    i"add"
+                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (FieldDefinition
+                      (DataType INT)
+                      (ColumnAttribute*
+                        (ColumnAttribute i"unique" KEY)
+                        (ColumnAttribute KEY))))))))))
       ";")))

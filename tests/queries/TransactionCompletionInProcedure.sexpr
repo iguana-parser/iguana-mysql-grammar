@@ -35,10 +35,9 @@
                               (SavepointStatement
                                 i"rollback"
                                 i"work"
-                                (GroupSavepointStatement1
-                                  (TransactionCompletion
-                                    (TransactionChain i"and" i"no" i"chain")
-                                    i"release"))))))
+                                (TransactionCompletion
+                                  (TransactionChain i"and" i"no" i"chain")
+                                  i"release")))))
                         ";"))
                     i"end")))))))
       ";")))

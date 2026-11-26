@@ -114,118 +114,113 @@
       (SimpleStatement
         (DeleteStatement
           i"delete"
-          (GroupDeleteStatement2
-            i"from"
-            (GroupDeleteStatement1
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (WhereClause
-                i"where"
+          i"from"
+          (TableRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (WhereClause
+            i"where"
+            (Expression
+              (BooleanPrimary
+                (Expression
+                  (ExpressionColumnRef
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+              (CompOp "=")
+              (Predicate
+                (Expression
+                  (Literal
+                    (NumLiteral
+                      (Int64Literal IntegerLiteral)))))))
+          (OrderClause
+            i"order"
+            i"by"
+            (OrderList
+              (OrderExpression
+                (Expression
+                  (ExpressionColumnRef
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+          (SimpleLimitClause
+            i"limit"
+            (LimitOption IntegerLiteral))))
+      ";")
+    (Query
+      (SimpleStatement
+        (DeleteStatement
+          i"delete"
+          (TableAliasRefList
+            (TableRefWithWildcard
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          i"from"
+          (TableReferenceList
+            (TableReference
+              (TableReference
+                (TableFactor
+                  (SingleTable
+                    (TableRef
+                      (QualifiedIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
+              (InnerJoinType i"join")
+              (TableReference
+                (TableFactor
+                  (SingleTable
+                    (TableRef
+                      (QualifiedIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
+              (JoinSpecification
+                i"on"
                 (Expression
                   (BooleanPrimary
                     (Expression
                       (ExpressionColumnRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (QualifiedPair
+                          (Identifier IdentifierContextGuard IdentifierWordToken)
+                          (DotIdentifier DotWordIdentifier)))))
                   (CompOp "=")
                   (Predicate
                     (Expression
-                      (Literal
-                        (NumLiteral
-                          (Int64Literal IntegerLiteral)))))))
-              (OrderClause
-                i"order"
-                i"by"
-                (OrderList
-                  (OrderExpression
+                      (ExpressionColumnRef
+                        (QualifiedPair
+                          (Identifier IdentifierContextGuard IdentifierWordToken)
+                          (DotIdentifier DotWordIdentifier)))))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (DeleteStatement
+          i"delete"
+          i"from"
+          (TableAliasRefList
+            (TableRefWithWildcard
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          i"using"
+          (TableReferenceList
+            (TableReference
+              (TableReference
+                (TableFactor
+                  (SingleTable
+                    (TableRef
+                      (QualifiedIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
+              (InnerJoinType i"join")
+              (TableReference
+                (TableFactor
+                  (SingleTable
+                    (TableRef
+                      (QualifiedIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
+              (JoinSpecification
+                i"on"
+                (Expression
+                  (BooleanPrimary
                     (Expression
                       (ExpressionColumnRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
-              (SimpleLimitClause
-                i"limit"
-                (LimitOption IntegerLiteral))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (DeleteStatement
-          i"delete"
-          (GroupDeleteStatement2
-            (TableAliasRefList
-              (TableRefWithWildcard
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            i"from"
-            (TableReferenceList
-              (TableReference
-                (TableReference
-                  (TableFactor
-                    (SingleTable
-                      (TableRef
-                        (QualifiedIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                (InnerJoinType i"join")
-                (TableReference
-                  (TableFactor
-                    (SingleTable
-                      (TableRef
-                        (QualifiedIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                (JoinSpecification
-                  i"on"
-                  (Expression
-                    (BooleanPrimary
-                      (Expression
-                        (ExpressionColumnRef
-                          (QualifiedPair
-                            (Identifier IdentifierContextGuard IdentifierWordToken)
-                            (DotIdentifier DotWordIdentifier)))))
-                    (CompOp "=")
-                    (Predicate
-                      (Expression
-                        (ExpressionColumnRef
-                          (QualifiedPair
-                            (Identifier IdentifierContextGuard IdentifierWordToken)
-                            (DotIdentifier DotWordIdentifier))))))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (DeleteStatement
-          i"delete"
-          (GroupDeleteStatement2
-            i"from"
-            (GroupDeleteStatement1
-              (TableAliasRefList
-                (TableRefWithWildcard
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              i"using"
-              (TableReferenceList
-                (TableReference
-                  (TableReference
-                    (TableFactor
-                      (SingleTable
-                        (TableRef
-                          (QualifiedIdentifier
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                  (InnerJoinType i"join")
-                  (TableReference
-                    (TableFactor
-                      (SingleTable
-                        (TableRef
-                          (QualifiedIdentifier
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                  (JoinSpecification
-                    i"on"
+                        (QualifiedPair
+                          (Identifier IdentifierContextGuard IdentifierWordToken)
+                          (DotIdentifier DotWordIdentifier)))))
+                  (CompOp "=")
+                  (Predicate
                     (Expression
-                      (BooleanPrimary
-                        (Expression
-                          (ExpressionColumnRef
-                            (QualifiedPair
-                              (Identifier IdentifierContextGuard IdentifierWordToken)
-                              (DotIdentifier DotWordIdentifier)))))
-                      (CompOp "=")
-                      (Predicate
-                        (Expression
-                          (ExpressionColumnRef
-                            (QualifiedPair
-                              (Identifier IdentifierContextGuard IdentifierWordToken)
-                              (DotIdentifier DotWordIdentifier)))))))))))))
+                      (ExpressionColumnRef
+                        (QualifiedPair
+                          (Identifier IdentifierContextGuard IdentifierWordToken)
+                          (DotIdentifier DotWordIdentifier)))))))))))
       ";")))

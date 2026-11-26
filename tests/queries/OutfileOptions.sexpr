@@ -15,7 +15,7 @@
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (IntoClause
                     INTO
-                    (GroupIntoClause1
+                    (IntoDestination
                       i"outfile"
                       i"uri"
                       (TextString
@@ -45,7 +45,7 @@
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (IntoClause
                     INTO
-                    (GroupIntoClause1
+                    (IntoDestination
                       i"outfile"
                       i"url"
                       (TextString
@@ -81,7 +81,7 @@
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (IntoClause
                     INTO
-                    (GroupIntoClause1
+                    (IntoDestination
                       i"outfile"
                       (TextStringLiteral SingleQuotedText)
                       (OutfileFileInfo*
@@ -128,7 +128,7 @@
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (IntoClause
                     INTO
-                    (GroupIntoClause1
+                    (IntoDestination
                       i"outfile"
                       i"with"
                       i"parameters"
@@ -169,7 +169,7 @@
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
             (IntoClause
               INTO
-              (GroupIntoClause1
+              (IntoDestination
                 i"outfile"
                 (TextStringLiteral SingleQuotedText)
                 (OutfileFileInfo*

@@ -12,18 +12,17 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (GroupCreateUser1
-                  (IdentifiedWithPlugin
+                (IdentifiedWithPlugin
+                  i"identified"
+                  i"with"
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (InitialAuth
+                  i"initial"
+                  i"authentication"
+                  (IdentifiedByPassword
                     i"identified"
-                    i"with"
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  (InitialAuth
-                    i"initial"
-                    i"authentication"
-                    (IdentifiedByPassword
-                      i"identified"
-                      i"by"
-                      (TextStringLiteral SingleQuotedText))))))
+                    i"by"
+                    (TextStringLiteral SingleQuotedText)))))
             CreateUserTail)))
       ";")))

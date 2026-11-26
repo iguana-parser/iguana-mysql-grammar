@@ -9,44 +9,42 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      (GroupFieldDefinition1
-                        (ColumnAttribute*
-                          (ColumnAttribute
-                            (ConstraintName
-                              i"constraint"
-                              (Identifier IdentifierContextGuard IdentifierWordToken))
-                            (CheckConstraint
-                              i"check"
-                              (ExprWithParentheses
-                                "("
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)
+                    (ColumnAttribute*
+                      (ColumnAttribute
+                        (ConstraintName
+                          i"constraint"
+                          (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (CheckConstraint
+                          i"check"
+                          (ExprWithParentheses
+                            "("
+                            (Expression
+                              (BooleanPrimary
                                 (Expression
-                                  (BooleanPrimary
-                                    (Expression
-                                      (ExpressionColumnRef
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                  (CompOp ">")
-                                  (Predicate
-                                    (Expression
-                                      (Literal
-                                        (NumLiteral
-                                          (Int64Literal IntegerLiteral))))))
-                                ")"))
-                            (ConstraintEnforcement*
-                              (ConstraintEnforcement i"not" i"enforced")
-                              (ConstraintEnforcement i"enforced")))
-                          (ColumnAttribute
-                            i"not"
-                            (NullLiteral i"null"))))))))
-              ")"))))
+                                  (ExpressionColumnRef
+                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                              (CompOp ">")
+                              (Predicate
+                                (Expression
+                                  (Literal
+                                    (NumLiteral
+                                      (Int64Literal IntegerLiteral))))))
+                            ")"))
+                        (ConstraintEnforcement*
+                          (ConstraintEnforcement i"not" i"enforced")
+                          (ConstraintEnforcement i"enforced")))
+                      (ColumnAttribute
+                        i"not"
+                        (NullLiteral i"null")))))))
+            ")")))
       ";")
     (Query
       (SimpleStatement
@@ -57,99 +55,93 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT)
-                      GroupFieldDefinition1)))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        (GroupFieldDefinition1
-                          i"as"
-                          (ExprWithParentheses
-                            "("
-                            (Expression
+                      i"as"
+                      (ExprWithParentheses
+                        "("
+                        (Expression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          "+"
+                          (Expression
+                            (Literal
+                              (NumLiteral
+                                (Int64Literal IntegerLiteral)))))
+                        ")")
+                      i"stored"
+                      (ColumnAttribute*
+                        (ColumnAttribute
+                          (CheckConstraint
+                            i"check"
+                            (ExprWithParentheses
+                              "("
                               (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              "+"
-                              (Expression
-                                (Literal
-                                  (NumLiteral
-                                    (Int64Literal IntegerLiteral)))))
-                            ")")
-                          i"stored"
-                          (ColumnAttribute*
-                            (ColumnAttribute
-                              (CheckConstraint
-                                i"check"
-                                (ExprWithParentheses
-                                  "("
+                                (BooleanPrimary
                                   (Expression
-                                    (BooleanPrimary
-                                      (Expression
-                                        (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                    (CompOp ">")
-                                    (Predicate
-                                      (Expression
-                                        (Literal
-                                          (NumLiteral
-                                            (Int64Literal IntegerLiteral))))))
-                                  ")"))
-                              (ConstraintEnforcement*
-                                (ConstraintEnforcement i"not" i"enforced"))))))))))
-              ")"))))
+                                    (ExpressionColumnRef
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (CompOp ">")
+                                (Predicate
+                                  (Expression
+                                    (Literal
+                                      (NumLiteral
+                                        (Int64Literal IntegerLiteral))))))
+                              ")"))
+                          (ConstraintEnforcement*
+                            (ConstraintEnforcement i"not" i"enforced")))))))))
+            ")")))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterList
-                    (AlterListItem
-                      i"add"
-                      (GroupAlterListItem1
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
-                        (FieldDefinition
-                          (DataType INT)
-                          (GroupFieldDefinition1
-                            (ColumnAttribute*
-                              (ColumnAttribute
-                                (CheckConstraint
-                                  i"check"
-                                  (ExprWithParentheses
-                                    "("
-                                    (Expression
-                                      (BooleanPrimary
-                                        (Expression
-                                          (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                      (CompOp ">")
-                                      (Predicate
-                                        (Expression
-                                          (Literal
-                                            (NumLiteral
-                                              (Int64Literal IntegerLiteral))))))
-                                    ")"))
-                                (ConstraintEnforcement*
-                                  (ConstraintEnforcement i"enforced")))))))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterList
+                  (AlterListItem
+                    i"add"
+                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (FieldDefinition
+                      (DataType INT)
+                      (ColumnAttribute*
+                        (ColumnAttribute
+                          (CheckConstraint
+                            i"check"
+                            (ExprWithParentheses
+                              "("
+                              (Expression
+                                (BooleanPrimary
+                                  (Expression
+                                    (ExpressionColumnRef
+                                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (CompOp ">")
+                                (Predicate
+                                  (Expression
+                                    (Literal
+                                      (NumLiteral
+                                        (Int64Literal IntegerLiteral))))))
+                              ")"))
+                          (ConstraintEnforcement*
+                            (ConstraintEnforcement i"enforced"))))))))))))
       ";")))

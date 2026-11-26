@@ -4,50 +4,44 @@
       (SimpleStatement
         (OtherAdministrativeStatement
           i"flush"
-          (GroupOtherAdministrativeStatement1
-            (FlushTables
-              i"tables"
-              (GroupFlushTables1
-                (FlushTableList
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
-                  (("," QualifiedIdentifier)*
-                    ","
-                    (QualifiedIdentifier
-                      (QualifiedPair
-                        (Identifier BacktickIdentifier)
-                        (DotIdentifier
-                          "."
-                          (IdentifierAfterDot
-                            (Identifier BacktickIdentifier))))))))))))
+          (FlushTables
+            i"tables"
+            (FlushTableList
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken))
+              (("," QualifiedIdentifier)*
+                ","
+                (QualifiedIdentifier
+                  (QualifiedPair
+                    (Identifier BacktickIdentifier)
+                    (DotIdentifier
+                      "."
+                      (IdentifierAfterDot
+                        (Identifier BacktickIdentifier))))))))))
       ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
           i"flush"
-          (GroupOtherAdministrativeStatement1
-            (FlushTables
-              i"tables"
-              (GroupFlushTables1
-                (FlushTableList
-                  (QualifiedIdentifier
-                    (QualifiedPair
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (DotIdentifier DotWordIdentifier))))
-                (FlushTablesOptions i"with" i"read" i"lock"))))))
+          (FlushTables
+            i"tables"
+            (FlushTableList
+              (QualifiedIdentifier
+                (QualifiedPair
+                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                  (DotIdentifier DotWordIdentifier))))
+            (FlushTablesOptions i"with" i"read" i"lock"))))
       ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
           i"flush"
-          (GroupOtherAdministrativeStatement1
-            (FlushTables
-              i"table"
-              (GroupFlushTables1
-                (FlushTableList
-                  (QualifiedIdentifier
-                    (QualifiedPair
-                      (Identifier IdentifierContextGuard IdentifierWordToken)
-                      (DotIdentifier DotWordIdentifier))))
-                (FlushTablesOptions i"for" i"export"))))))
+          (FlushTables
+            i"table"
+            (FlushTableList
+              (QualifiedIdentifier
+                (QualifiedPair
+                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                  (DotIdentifier DotWordIdentifier))))
+            (FlushTablesOptions i"for" i"export"))))
       ";")))

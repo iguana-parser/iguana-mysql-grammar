@@ -6,12 +6,10 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    i"current_user"
-                    (Parentheses "(" ")"))
-                  GroupAlterUser4))
-              CreateUserTail))))
+            (AlterUserList
+              (AlterUser
+                (User
+                  i"current_user"
+                  (Parentheses "(" ")"))))
+            CreateUserTail)))
       ";")))

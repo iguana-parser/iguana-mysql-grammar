@@ -4,90 +4,85 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterCommandsModifierList
-                    (AlterCommandsModifier
-                      (AlterAlgorithmOption i"algorithm" "=" i"default")))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterCommandsModifierList
+                  (AlterCommandsModifier
+                    (AlterAlgorithmOption i"algorithm" "=" i"default"))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterCommandsModifierList
-                    (AlterCommandsModifier
-                      (AlterAlgorithmOption
-                        i"algorithm"
-                        "="
-                        (AlterAlgorithmName AlgorithmNameWord))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterCommandsModifierList
+                  (AlterCommandsModifier
+                    (AlterAlgorithmOption
+                      i"algorithm"
+                      "="
+                      (AlterAlgorithmName AlgorithmNameWord)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterCommandsModifierList
-                    (AlterCommandsModifier
-                      (AlterAlgorithmOption
-                        i"algorithm"
-                        (AlterAlgorithmName AlgorithmNameWord))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterCommandsModifierList
+                  (AlterCommandsModifier
+                    (AlterAlgorithmOption
+                      i"algorithm"
+                      (AlterAlgorithmName AlgorithmNameWord)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterCommandsModifierList
-                    (AlterCommandsModifier
-                      (AlterAlgorithmOption
-                        i"algorithm"
-                        "="
-                        (AlterAlgorithmName QuotedAlgorithmName))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterCommandsModifierList
+                  (AlterCommandsModifier
+                    (AlterAlgorithmOption
+                      i"algorithm"
+                      "="
+                      (AlterAlgorithmName QuotedAlgorithmName)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterCommandsModifierList
-                    (AlterCommandsModifier
-                      (AlterAlgorithmOption
-                        i"algorithm"
-                        "="
-                        (AlterAlgorithmName QuotedAlgorithmName))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterCommandsModifierList
+                  (AlterCommandsModifier
+                    (AlterAlgorithmOption
+                      i"algorithm"
+                      "="
+                      (AlterAlgorithmName QuotedAlgorithmName)))))))))
       ";")))

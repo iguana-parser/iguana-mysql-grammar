@@ -81,12 +81,11 @@
             i"replica"
             i"until"
             (ReplicaUntil
-              (GroupReplicaUntil1
-                (SourceFileDef
-                  i"source_log_file"
-                  "="
-                  (TextStringNoLinebreak
-                    (TextStringLiteral SingleQuotedText))))
+              (SourceFileDef
+                i"source_log_file"
+                "="
+                (TextStringNoLinebreak
+                  (TextStringLiteral SingleQuotedText)))
               (("," SourceFileDef)*
                 ","
                 (SourceFileDef

@@ -11,10 +11,7 @@
               (TransactionCharacteristics
                 (TransactionAccessMode i"read" i"write")
                 ","
-                (IsolationLevel
-                  i"isolation"
-                  i"level"
-                  (GroupIsolationLevel1 i"read" i"uncommitted")))))))
+                (IsolationLevel i"isolation" i"level" i"read" i"uncommitted"))))))
       ";")
     (Query
       (SimpleStatement
@@ -25,10 +22,7 @@
             (TransactionCharacteristics
               (TransactionAccessMode i"read" i"only")
               ","
-              (IsolationLevel
-                i"isolation"
-                i"level"
-                (GroupIsolationLevel1 i"serializable"))))))
+              (IsolationLevel i"isolation" i"level" i"serializable")))))
       ";")
     (Query
       (SimpleStatement
@@ -39,10 +33,7 @@
             (StartOptionValueListFollowingOptionType
               i"transaction"
               (TransactionCharacteristics
-                (IsolationLevel
-                  i"isolation"
-                  i"level"
-                  (GroupIsolationLevel1 i"repeatable" i"read"))
+                (IsolationLevel i"isolation" i"level" i"repeatable" i"read")
                 ","
                 (TransactionAccessMode i"read" i"only"))))))
       ";")))

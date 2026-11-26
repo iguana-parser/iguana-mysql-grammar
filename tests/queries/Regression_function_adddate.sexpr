@@ -12,18 +12,16 @@
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
-                          (GroupRuntimeFunctionCall3
-                            i"adddate("
-                            (Expression
-                              (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
-                            ","
-                            (GroupRuntimeFunctionCall1
-                              (Expression
-                                (Literal
-                                  (NumLiteral
-                                    (Int64Literal IntegerLiteral)))))
-                            ")"))))
+                          i"adddate("
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          ","
+                          (Expression
+                            (Literal
+                              (NumLiteral
+                                (Int64Literal IntegerLiteral))))
+                          ")")))
                     (("," SelectItem)*
                       ","
                       (SelectItem
@@ -48,19 +46,17 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            (GroupRuntimeFunctionCall3
-                              i"subdate("
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              ","
-                              (GroupRuntimeFunctionCall2
-                                i"interval"
-                                (Expression
-                                  (Literal
-                                    (NumLiteral
-                                      (Int64Literal IntegerLiteral))))
-                                (Interval
-                                  (IntervalTimeStamp DAY)))
-                              ")"))))))))))))
+                            i"subdate("
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            ","
+                            i"interval"
+                            (Expression
+                              (Literal
+                                (NumLiteral
+                                  (Int64Literal IntegerLiteral))))
+                            (Interval
+                              (IntervalTimeStamp DAY))
+                            ")")))))))))))
       ";")))

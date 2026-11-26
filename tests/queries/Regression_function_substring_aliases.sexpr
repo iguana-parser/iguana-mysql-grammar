@@ -19,7 +19,7 @@
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
-                            (GroupSubstringFunction1
+                            (SubstringArguments
                               ","
                               (Expression
                                 (Literal
@@ -38,7 +38,7 @@
                                   (TextLiteral
                                     (TextLiteralHead
                                       (TextStringLiteral SingleQuotedText)))))
-                              (GroupSubstringFunction1
+                              (SubstringArguments
                                 ","
                                 (Expression
                                   (Literal
@@ -56,7 +56,7 @@
                                   (TextLiteral
                                     (TextLiteralHead
                                       (TextStringLiteral SingleQuotedText)))))
-                              (GroupSubstringFunction1
+                              (SubstringArguments
                                 i"from"
                                 (Expression
                                   (Literal

@@ -20,7 +20,7 @@
                   ","
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               ")"))
-          (GroupInsertStatement1
+          (InsertSource
             (InsertFromConstructor
               "("
               (Fields
@@ -92,7 +92,7 @@
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          (GroupInsertStatement1
+          (InsertSource
             i"set"
             (UpdateList
               (UpdateElement

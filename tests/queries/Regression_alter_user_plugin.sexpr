@@ -6,18 +6,16 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  (GroupAlterUser4
-                    (IdentifiedWithPlugin
-                      i"identified"
-                      i"with"
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))))
-              CreateUserTail))))
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                (IdentifiedWithPlugin
+                  i"identified"
+                  i"with"
+                  (TextOrIdentifier
+                    (TextStringLiteral SingleQuotedText)))))
+            CreateUserTail)))
       ";")))

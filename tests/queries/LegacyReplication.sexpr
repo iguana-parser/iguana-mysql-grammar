@@ -4,14 +4,13 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"rotate"
-              (RotationEngine
-                (InnodbName InnodbNameWord))
-              i"master"
-              KEY))))
+          (AlterInstanceStatement
+            i"instance"
+            i"rotate"
+            (RotationEngine
+              (InnodbName InnodbNameWord))
+            i"master"
+            KEY)))
       ";")
     (Query
       (SimpleStatement

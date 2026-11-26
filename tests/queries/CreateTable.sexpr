@@ -14,133 +14,127 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)
+                    (ColumnAttribute*
+                      (ColumnAttribute i"auto_increment")
+                      (ColumnAttribute i"primary" KEY)))))
+              (("," TableElement)*
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        VARCHAR
+                        (FieldLength
+                          "("
+                          (RealUlonglongNumber IntegerLiteral)
+                          ")"))
+                      (ColumnAttribute*
+                        (ColumnAttribute
+                          i"not"
+                          (NullLiteral i"null"))
+                        (ColumnAttribute
+                          i"default"
+                          (NowOrSignedLiteral
+                            (SignedLiteralOrNull
+                              (SignedLiteral
+                                (Literal
+                                  (TextLiteral
+                                    (TextLiteralHead
+                                      (TextStringLiteral SingleQuotedText))))))))))))
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT)
-                      (GroupFieldDefinition1
-                        (ColumnAttribute*
-                          (ColumnAttribute i"auto_increment")
-                          (ColumnAttribute i"primary" KEY))))))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          (GroupDataType2 VARCHAR)
-                          (FieldLength
-                            "("
-                            (RealUlonglongNumber IntegerLiteral)
-                            ")"))
-                        (GroupFieldDefinition1
-                          (ColumnAttribute*
-                            (ColumnAttribute
-                              i"not"
-                              (NullLiteral i"null"))
-                            (ColumnAttribute
-                              i"default"
-                              (NowOrSignedLiteral
-                                (SignedLiteralOrNull
-                                  (SignedLiteral
-                                    (Literal
-                                      (TextLiteral
-                                        (TextLiteralHead
-                                          (TextStringLiteral SingleQuotedText)))))))))))))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        (GroupFieldDefinition1
-                          i"generated"
-                          i"always"
-                          i"as"
-                          (ExprWithParentheses
-                            "("
-                            (Expression
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              "+"
-                              (Expression
-                                (Literal
-                                  (NumLiteral
-                                    (Int64Literal IntegerLiteral)))))
-                            ")")
-                          i"virtual"))))))
-              ")"
-              (CreateTableOptionsEtc
-                (CreateTableOptions
-                  (CreateTableOption
-                    i"engine"
-                    "="
-                    (EngineRef
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  ((","? CreateTableOption)*
-                    (CreateTableOption
-                      (DefaultCharset
-                        i"default"
-                        (Charset i"charset")
-                        "="
-                        (CharsetName
-                          (TextOrIdentifier
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (CreateStatement
-          i"create"
-          (CreateTable
-            i"table"
-            (TableName
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              i"like"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (CreateStatement
-          i"create"
-          (CreateTable
-            i"table"
-            (TableName
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              (CreateTableOptionsEtc
-                (CreatePartitioningEtc
-                  (DuplicateAsQe
-                    (AsCreateQueryExpression
+                      i"generated"
+                      i"always"
                       i"as"
-                      (QueryExpressionWithOptLockingClauses
-                        (QueryExpression
-                          (QueryExpressionBody
-                            (QueryPrimary
-                              (QuerySpecification
-                                i"select"
-                                (SelectItemList "*")
-                                (FromClause
-                                  i"from"
-                                  (TableReferenceList
-                                    (TableReference
-                                      (TableFactor
-                                        (SingleTable
-                                          (TableRef
-                                            (QualifiedIdentifier
-                                              (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))))
+                      (ExprWithParentheses
+                        "("
+                        (Expression
+                          (Expression
+                            (ExpressionColumnRef
+                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          "+"
+                          (Expression
+                            (Literal
+                              (NumLiteral
+                                (Int64Literal IntegerLiteral)))))
+                        ")")
+                      i"virtual")))))
+            ")"
+            (CreateTableOptionsEtc
+              (CreateTableOptions
+                (CreateTableOption
+                  i"engine"
+                  "="
+                  (EngineRef
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                ((","? CreateTableOption)*
+                  (CreateTableOption
+                    (DefaultCharset
+                      i"default"
+                      (Charset i"charset")
+                      "="
+                      (CharsetName
+                        (TextOrIdentifier
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          i"create"
+          (CreateTable
+            i"table"
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            i"like"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          i"create"
+          (CreateTable
+            i"table"
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (CreateTableOptionsEtc
+              (CreatePartitioningEtc
+                (DuplicateAsQe
+                  (AsCreateQueryExpression
+                    i"as"
+                    (QueryExpressionWithOptLockingClauses
+                      (QueryExpression
+                        (QueryExpressionBody
+                          (QueryPrimary
+                            (QuerySpecification
+                              i"select"
+                              (SelectItemList "*")
+                              (FromClause
+                                i"from"
+                                (TableReferenceList
+                                  (TableReference
+                                    (TableFactor
+                                      (SingleTable
+                                        (TableRef
+                                          (QualifiedIdentifier
+                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))))
       ";")))

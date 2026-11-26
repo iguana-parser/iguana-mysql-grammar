@@ -20,17 +20,16 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterDatabase
-              DATABASE
-              (SchemaRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (AlterDatabaseOption+
-                (AlterDatabaseOption
-                  (CreateDatabaseOption
-                    (DefaultEncryption
-                      i"default"
-                      i"encryption"
-                      "="
-                      (TextStringLiteral SingleQuotedText)))))))))
+          (AlterDatabase
+            DATABASE
+            (SchemaRef
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (AlterDatabaseOption+
+              (AlterDatabaseOption
+                (CreateDatabaseOption
+                  (DefaultEncryption
+                    i"default"
+                    i"encryption"
+                    "="
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")))

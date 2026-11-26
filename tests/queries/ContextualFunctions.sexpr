@@ -48,21 +48,17 @@
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        (SumExpr
-                          i"count("
-                          (GroupSumExpr2 "*")
-                          ")")))
+                        (SumExpr i"count(" "*" ")")))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             i"count("
-                            (GroupSumExpr2
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
                             ")")))
                       ","
                       (SelectItem
@@ -79,8 +75,7 @@
                       ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall
-                            (GroupRuntimeFunctionCall5 NOW))))
+                          (RuntimeFunctionCall NOW)))
                       ","
                       (SelectItem
                         (Expression
@@ -141,36 +136,33 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            (GroupRuntimeFunctionCall3
-                              i"adddate("
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              ","
-                              (GroupRuntimeFunctionCall1
-                                (Expression
-                                  (Literal
-                                    (NumLiteral
-                                      (Int64Literal IntegerLiteral)))))
-                              ")"))))
+                            i"adddate("
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            ","
+                            (Expression
+                              (Literal
+                                (NumLiteral
+                                  (Int64Literal IntegerLiteral))))
+                            ")")))
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            (GroupRuntimeFunctionCall4
-                              i"date_add("
-                              (Expression
-                                (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              ","
-                              i"interval"
-                              (Expression
-                                (Literal
-                                  (NumLiteral
-                                    (Int64Literal IntegerLiteral))))
-                              (Interval
-                                (IntervalTimeStamp DAY))
-                              ")"))))))
+                            i"date_add("
+                            (Expression
+                              (ExpressionColumnRef
+                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            ","
+                            i"interval"
+                            (Expression
+                              (Literal
+                                (NumLiteral
+                                  (Int64Literal IntegerLiteral))))
+                            (Interval
+                              (IntervalTimeStamp DAY))
+                            ")")))))
                   (FromClause
                     i"from"
                     (TableReferenceList

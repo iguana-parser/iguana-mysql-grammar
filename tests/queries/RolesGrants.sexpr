@@ -16,105 +16,97 @@
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (GroupGrantStatement1
-                (RoleOrPrivilegesList
-                  (RoleOrPrivilege
-                    i"select"
-                    (ColumnInternalRefList
-                      "("
-                      (ColumnInternalRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      ")"))
-                  (("," RoleOrPrivilege)*
-                    ","
-                    (RoleOrPrivilege i"update"))))
-              i"on"
-              (GrantIdentifier
-                (QualifiedPair
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier)))
-              i"to"
-              (GrantTargetList
-                (UserList
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))
-                      (UserVariable
-                        "@"
-                        (TextStringLiteral SingleQuotedText))))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege
+                i"select"
+                (ColumnInternalRefList
+                  "("
+                  (ColumnInternalRef
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  ")"))
+              (("," RoleOrPrivilege)*
+                ","
+                (RoleOrPrivilege i"update")))
+            i"on"
+            (GrantIdentifier
+              (QualifiedPair
+                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (DotIdentifier DotWordIdentifier)))
+            i"to"
+            (GrantTargetList
+              (UserList
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))
+                    (UserVariable
+                      "@"
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (GroupGrantStatement1
-                (RoleOrPrivilegesList
-                  (RoleOrPrivilege i"select")))
-              i"on"
-              (GrantIdentifier "*" "." "*")
-              i"to"
-              (GrantTargetList
-                (UserList
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))))
-              (GrantAs
-                i"as"
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"select"))
+            i"on"
+            (GrantIdentifier "*" "." "*")
+            i"to"
+            (GrantTargetList
+              (UserList
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText))))
-                (WithRoles
-                  i"with"
-                  i"role"
-                  (GroupWithRoles1
-                    (RoleList
-                      (Role
-                        (RoleIdentifierOrText
-                          (TextStringLiteral SingleQuotedText)))))))))))
+                      (TextStringLiteral SingleQuotedText))))))
+            (GrantAs
+              i"as"
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (TextStringLiteral SingleQuotedText))))
+              (WithRoles
+                i"with"
+                i"role"
+                (RoleList
+                  (Role
+                    (RoleIdentifierOrText
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (RevokeStatement
             i"revoke"
-            (GroupRevokeStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege i"select"))
-              i"on"
-              (GrantIdentifier
-                (QualifiedPair
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier)))
-              i"from"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"select"))
+            i"on"
+            (GrantIdentifier
+              (QualifiedPair
+                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (DotIdentifier DotWordIdentifier)))
+            i"from"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege
-                  (GroupRoleOrPrivilege2
-                    (RoleIdentifierOrText
-                      (TextStringLiteral SingleQuotedText)))))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege
+                (RoleIdentifierOrText
+                  (TextStringLiteral SingleQuotedText))))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")
     (Query
       (SimpleStatement

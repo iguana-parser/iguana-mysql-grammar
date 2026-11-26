@@ -4,230 +4,217 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"add"
-                    i"partition"
-                    (GroupAlterPartition1
-                      i"partitions"
-                      (RealUlongNumber IntegerLiteral)))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"add"
+                  i"partition"
+                  i"partitions"
+                  (RealUlongNumber IntegerLiteral)))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"rebuild"
-                    i"partition"
-                    (AllOrPartitionNameList
-                      (IdentifierList
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
-                        (("," Identifier)*
-                          ","
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AlterStatement
-          i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"optimize"
-                    i"partition"
-                    (AllOrPartitionNameList i"all"))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AlterStatement
-          i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"analyze"
-                    i"partition"
-                    (AllOrPartitionNameList
-                      (IdentifierList
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"rebuild"
+                  i"partition"
+                  (AllOrPartitionNameList
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                      (("," Identifier)*
+                        ","
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"check"
-                    i"partition"
-                    (AllOrPartitionNameList i"all")
-                    (CheckOption*
-                      (CheckOption i"quick")))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"optimize"
+                  i"partition"
+                  (AllOrPartitionNameList i"all")))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"repair"
-                    i"partition"
-                    (AllOrPartitionNameList
-                      (IdentifierList
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    (RepairType*
-                      (RepairType i"quick")))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"analyze"
+                  i"partition"
+                  (AllOrPartitionNameList
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"coalesce"
-                    i"partition"
-                    (RealUlongNumber IntegerLiteral))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"check"
+                  i"partition"
+                  (AllOrPartitionNameList i"all")
+                  (CheckOption*
+                    (CheckOption i"quick"))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"truncate"
-                    i"partition"
-                    (AllOrPartitionNameList
-                      (IdentifierList
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"repair"
+                  i"partition"
+                  (AllOrPartitionNameList
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  (RepairType*
+                    (RepairType i"quick"))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"exchange"
-                    i"partition"
-                    (Identifier IdentifierContextGuard IdentifierWordToken)
-                    i"with"
-                    i"table"
-                    (TableRef
-                      (QualifiedIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    (WithValidation i"without" i"validation"))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"coalesce"
+                  i"partition"
+                  (RealUlongNumber IntegerLiteral)))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"discard"
-                    i"partition"
-                    (AllOrPartitionNameList
-                      (IdentifierList
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    i"tablespace")))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"truncate"
+                  i"partition"
+                  (AllOrPartitionNameList
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  (AlterPartition
-                    i"import"
-                    i"partition"
-                    (AllOrPartitionNameList
-                      (IdentifierList
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    i"tablespace")))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"exchange"
+                  i"partition"
+                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                  i"with"
+                  i"table"
+                  (TableRef
+                    (QualifiedIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  (WithValidation i"without" i"validation")))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (RemovePartitioning i"remove" i"partitioning"))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"discard"
+                  i"partition"
+                  (AllOrPartitionNameList
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  i"tablespace"))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          i"alter"
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                (AlterPartition
+                  i"import"
+                  i"partition"
+                  (AllOrPartitionNameList
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  i"tablespace"))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          i"alter"
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (RemovePartitioning i"remove" i"partitioning")))))
       ";")
     (Query
       (SimpleStatement

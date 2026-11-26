@@ -31,9 +31,7 @@
                                 (IndexHint
                                   (IndexHintType i"ignore")
                                   (KeyOrIndex KEY)
-                                  (IndexHintClause
-                                    i"for"
-                                    (GroupIndexHintClause1 i"order" i"by"))
+                                  (IndexHintClause i"for" i"order" i"by")
                                   "("
                                   (IndexList
                                     (IndexListElement

@@ -6,121 +6,137 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  (GroupAlterUser4
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                (IdentifiedWithPlugin
+                  i"identified"
+                  i"with"
+                  (TextOrIdentifier
+                    (TextStringLiteral SingleQuotedText)))))
+            CreateUserTail)))
+      ";")
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (AlterUserStatement
+            i"alter"
+            i"user"
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                i"add"
+                (Factor
+                  (NumLiteral
+                    (Int64Literal IntegerLiteral))
+                  i"factor")
+                (Identification
+                  (IdentifiedWithPluginByPassword
+                    i"identified"
+                    i"with"
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    i"by"
+                    (TextStringLiteral SingleQuotedText)))))
+            CreateUserTail)))
+      ";")
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (AlterUserStatement
+            i"alter"
+            i"user"
+            (User
+              (UserIdentifierOrText
+                (TextOrIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+            (UserRegistration
+              (Factor
+                (NumLiteral
+                  (Int64Literal IntegerLiteral))
+                i"factor")
+              i"initiate"
+              i"registration"))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (AlterUserStatement
+            i"alter"
+            i"user"
+            (UserFunction
+              i"user"
+              (Parentheses "(" ")"))
+            (UserRegistration
+              (Factor
+                (NumLiteral
+                  (Int64Literal IntegerLiteral))
+                i"factor")
+              i"finish"
+              i"registration"
+              i"set"
+              i"challenge_response"
+              i"as"
+              (TextStringHash
+                (TextStringLiteral SingleQuotedText))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AccountManagementStatement
+          (CreateUserStatement
+            i"create"
+            i"user"
+            (CreateUserList
+              (CreateUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                (Identification
+                  (IdentifiedByPassword
+                    i"identified"
+                    i"by"
+                    (TextStringLiteral SingleQuotedText)))
+                (CreateUserWithMfa
+                  i"and"
+                  (Identification
                     (IdentifiedWithPlugin
                       i"identified"
                       i"with"
                       (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))))
-              CreateUserTail))))
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+            CreateUserTail)))
       ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
-          (AlterUserStatement
-            i"alter"
+          (CreateUserStatement
+            i"create"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  (GroupAlterUser4
-                    i"add"
-                    (Factor
-                      (NumLiteral
-                        (Int64Literal IntegerLiteral))
-                      i"factor")
-                    (Identification
-                      (IdentifiedWithPluginByPassword
-                        i"identified"
-                        i"with"
-                        (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken))
-                        i"by"
-                        (TextStringLiteral SingleQuotedText))))))
-              CreateUserTail))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AccountManagementStatement
-          (AlterUserStatement
-            i"alter"
-            i"user"
-            (GroupAlterUserStatement3
-              (User
-                (UserIdentifierOrText
+            (CreateUserList
+              (CreateUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                (IdentifiedWithPlugin
+                  i"identified"
+                  i"with"
                   (TextOrIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-              (GroupAlterUserStatement2
-                (UserRegistration
-                  (Factor
-                    (NumLiteral
-                      (Int64Literal IntegerLiteral))
-                    i"factor")
-                  i"initiate"
-                  i"registration"))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AccountManagementStatement
-          (AlterUserStatement
-            i"alter"
-            i"user"
-            (GroupAlterUserStatement3
-              (UserFunction
-                (GroupUserFunction1
-                  i"user"
-                  (Parentheses "(" ")")))
-              (GroupAlterUserStatement1
-                (UserRegistration
-                  (Factor
-                    (NumLiteral
-                      (Int64Literal IntegerLiteral))
-                    i"factor")
-                  i"finish"
-                  i"registration"
-                  i"set"
-                  i"challenge_response"
-                  i"as"
-                  (TextStringHash
-                    (TextStringLiteral SingleQuotedText))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AccountManagementStatement
-          (CreateUserStatement
-            i"create"
-            i"user"
-            (CreateUserList
-              (CreateUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (GroupCreateUser1
-                  (Identification
-                    (IdentifiedByPassword
-                      i"identified"
-                      i"by"
-                      (TextStringLiteral SingleQuotedText)))
-                  (CreateUserWithMfa
-                    i"and"
-                    (Identification
-                      (IdentifiedWithPlugin
-                        i"identified"
-                        i"with"
-                        (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (InitialAuth
+                  i"initial"
+                  i"authentication"
+                  (IdentifiedByPassword
+                    i"identified"
+                    i"by"
+                    (TextStringLiteral SingleQuotedText)))))
             CreateUserTail)))
       ";")
     (Query
@@ -135,42 +151,14 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (GroupCreateUser1
-                  (IdentifiedWithPlugin
-                    i"identified"
-                    i"with"
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  (InitialAuth
-                    i"initial"
-                    i"authentication"
-                    (IdentifiedByPassword
-                      i"identified"
-                      i"by"
-                      (TextStringLiteral SingleQuotedText))))))
-            CreateUserTail)))
-      ";")
-    (Query
-      (SimpleStatement
-        (AccountManagementStatement
-          (CreateUserStatement
-            i"create"
-            i"user"
-            (CreateUserList
-              (CreateUser
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (GroupCreateUser1
-                  (IdentifiedWithPlugin
-                    i"identified"
-                    i"with"
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  (InitialAuth
-                    i"initial"
-                    i"authentication"
-                    (IdentifiedByRandomPassword i"identified" i"by" i"random" i"password")))))
+                (IdentifiedWithPlugin
+                  i"identified"
+                  i"with"
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (InitialAuth
+                  i"initial"
+                  i"authentication"
+                  (IdentifiedByRandomPassword i"identified" i"by" i"random" i"password"))))
             CreateUserTail)))
       ";")))

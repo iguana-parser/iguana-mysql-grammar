@@ -15,7 +15,7 @@
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (IntoClause
                     INTO
-                    (GroupIntoClause1
+                    (IntoDestination
                       (UserVariable AtTextSuffix)))
                   (FromClause
                     i"from"
@@ -52,7 +52,7 @@
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
             (IntoClause
               INTO
-              (GroupIntoClause1
+              (IntoDestination
                 (UserVariable AtTextSuffix))))))
       ";")
     (Query
@@ -80,7 +80,7 @@
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
             (IntoClause
               INTO
-              (GroupIntoClause1
+              (IntoDestination
                 i"outfile"
                 (TextStringLiteral SingleQuotedText)
                 (FieldsClause
@@ -107,7 +107,7 @@
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
                   (IntoClause
                     INTO
-                    (GroupIntoClause1
+                    (IntoDestination
                       i"dumpfile"
                       (TextStringLiteral SingleQuotedText)))
                   (FromClause

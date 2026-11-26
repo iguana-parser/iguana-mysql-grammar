@@ -9,29 +9,26 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType
+                      i"vector"
+                      (FieldLength
+                        "("
+                        (RealUlonglongNumber IntegerLiteral)
+                        ")")))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
-                      (DataType
-                        i"vector"
-                        (FieldLength
-                          "("
-                          (RealUlonglongNumber IntegerLiteral)
-                          ")"))
-                      GroupFieldDefinition1)))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType i"vector")
-                        GroupFieldDefinition1)))))
-              ")"))))
+                      (DataType i"vector"))))))
+            ")")))
       ";")))

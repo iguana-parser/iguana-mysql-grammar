@@ -5,18 +5,17 @@
         (AccountManagementStatement
           (RevokeStatement
             i"revoke"
-            (GroupRevokeStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege i"select"))
-              i"on"
-              (GrantIdentifier
-                (QualifiedPair
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
-                  (DotIdentifier DotWordIdentifier)))
-              i"from"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (TextStringLiteral SingleQuotedText)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"select"))
+            i"on"
+            (GrantIdentifier
+              (QualifiedPair
+                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (DotIdentifier DotWordIdentifier)))
+            i"from"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")))

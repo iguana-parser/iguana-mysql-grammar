@@ -5,21 +5,19 @@
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (GroupGrantStatement1
-                (RoleOrPrivilegesList
-                  (RoleOrPrivilege i"select")))
-              i"on"
-              (GrantIdentifier
-                (SchemaRef
-                  (Identifier IdentifierContextGuard IdentifierWordToken))
-                "."
-                "*")
-              i"to"
-              (GrantTargetList
-                (UserList
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege i"select"))
+            i"on"
+            (GrantIdentifier
+              (SchemaRef
+                (Identifier IdentifierContextGuard IdentifierWordToken))
+              "."
+              "*")
+            i"to"
+            (GrantTargetList
+              (UserList
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")))

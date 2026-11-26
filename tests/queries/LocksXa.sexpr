@@ -39,49 +39,43 @@
         (TransactionOrLockingStatement
           (XaStatement
             i"xa"
-            (GroupXaStatement1
-              i"start"
-              (Xid
-                (TextString
-                  (TextStringLiteral SingleQuotedText)))))))
+            i"start"
+            (Xid
+              (TextString
+                (TextStringLiteral SingleQuotedText))))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (XaStatement
             i"xa"
-            (GroupXaStatement1
-              i"end"
-              (Xid
-                (TextString
-                  (TextStringLiteral SingleQuotedText)))))))
+            i"end"
+            (Xid
+              (TextString
+                (TextStringLiteral SingleQuotedText))))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (XaStatement
             i"xa"
-            (GroupXaStatement1
-              i"prepare"
-              (Xid
-                (TextString
-                  (TextStringLiteral SingleQuotedText)))))))
+            i"prepare"
+            (Xid
+              (TextString
+                (TextStringLiteral SingleQuotedText))))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (XaStatement
             i"xa"
-            (GroupXaStatement1
-              i"commit"
-              (Xid
-                (TextString
-                  (TextStringLiteral SingleQuotedText)))))))
+            i"commit"
+            (Xid
+              (TextString
+                (TextStringLiteral SingleQuotedText))))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
-          (XaStatement
-            i"xa"
-            (GroupXaStatement1 i"recover"))))
+          (XaStatement i"xa" i"recover")))
       ";")))

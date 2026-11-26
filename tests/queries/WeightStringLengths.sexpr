@@ -19,13 +19,12 @@
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText)))))
-                          (GroupRuntimeFunctionCall6
-                            i"as"
-                            CHAR
-                            (WsNumCodepoints
-                              "("
-                              (RealUlongNumber IntegerLiteral)
-                              ")"))
+                          i"as"
+                          CHAR
+                          (WsNumCodepoints
+                            "("
+                            (RealUlongNumber IntegerLiteral)
+                            ")")
                           ")")))
                     (("," SelectItem)*
                       ","
@@ -39,14 +38,13 @@
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
-                            (GroupRuntimeFunctionCall6
-                              i"as"
-                              i"binary"
-                              (WsNumCodepoints
-                                "("
-                                (RealUlongNumber
-                                  (HexLiteral UnquotedHexLiteral))
-                                ")"))
+                            i"as"
+                            i"binary"
+                            (WsNumCodepoints
+                              "("
+                              (RealUlongNumber
+                                (HexLiteral UnquotedHexLiteral))
+                              ")")
                             ")")))))))))))
       ";")
     (Query
@@ -68,13 +66,12 @@
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText)))))
-                          (GroupRuntimeFunctionCall6
-                            ","
-                            (UlongNumber IntegerLiteral)
-                            ","
-                            (UlongNumber IntegerLiteral)
-                            ","
-                            (UlongNumber IntegerLiteral))
+                          ","
+                          (UlongNumber IntegerLiteral)
+                          ","
+                          (UlongNumber IntegerLiteral)
+                          ","
+                          (UlongNumber IntegerLiteral)
                           ")"))))))))))
       ";")
     (Query

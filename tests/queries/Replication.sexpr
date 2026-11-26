@@ -76,11 +76,10 @@
           (PurgeOptions
             i"binary"
             i"logs"
-            (GroupPurgeOptions1
-              i"to"
-              (TextLiteral
-                (TextLiteralHead
-                  (TextStringLiteral SingleQuotedText)))))))
+            i"to"
+            (TextLiteral
+              (TextLiteralHead
+                (TextStringLiteral SingleQuotedText))))))
       ";")
     (Query
       (SimpleStatement

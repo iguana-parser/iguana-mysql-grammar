@@ -28,15 +28,14 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTablespace
-              i"tablespace"
-              (TablespaceRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (GroupAlterTablespace1
-                i"rename"
-                i"to"
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+          (AlterTablespace
+            i"tablespace"
+            (TablespaceRef
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (AlterTablespaceAction
+              i"rename"
+              i"to"
+              (Identifier IdentifierContextGuard IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -67,14 +66,13 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterUndoTablespace
-              i"undo"
-              i"tablespace"
-              (TablespaceRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              i"set"
-              i"inactive"))))
+          (AlterUndoTablespace
+            i"undo"
+            i"tablespace"
+            (TablespaceRef
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            i"set"
+            i"inactive")))
       ";")
     (Query
       (SimpleStatement

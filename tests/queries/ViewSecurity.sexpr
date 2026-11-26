@@ -57,40 +57,39 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterView
-              (ViewAlgorithmOrMaterialization
-                (ViewAlgorithm i"algorithm" "=" i"undefined"))
-              (DefinerClause
-                i"definer"
-                "="
-                (User i"current_user"))
-              (ViewSuid i"sql" i"security" i"definer")
-              i"view"
-              (ViewRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (ViewTail
-                i"as"
-                (ViewQueryBlock
-                  (QueryExpressionWithOptLockingClauses
-                    (QueryExpression
-                      (QueryExpressionBody
-                        (QueryPrimary
-                          (QuerySpecification
-                            i"select"
-                            (SelectItemList
-                              (SelectItem
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                            (FromClause
-                              i"from"
-                              (TableReferenceList
-                                (TableReference
-                                  (TableFactor
-                                    (SingleTable
-                                      (TableRef
-                                        (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
+          (AlterView
+            (ViewAlgorithmOrMaterialization
+              (ViewAlgorithm i"algorithm" "=" i"undefined"))
+            (DefinerClause
+              i"definer"
+              "="
+              (User i"current_user"))
+            (ViewSuid i"sql" i"security" i"definer")
+            i"view"
+            (ViewRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (ViewTail
+              i"as"
+              (ViewQueryBlock
+                (QueryExpressionWithOptLockingClauses
+                  (QueryExpression
+                    (QueryExpressionBody
+                      (QueryPrimary
+                        (QuerySpecification
+                          i"select"
+                          (SelectItemList
+                            (SelectItem
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (FromClause
+                            i"from"
+                            (TableReferenceList
+                              (TableReference
+                                (TableFactor
+                                  (SingleTable
+                                    (TableRef
+                                      (QualifiedIdentifier
+                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
       ";")))

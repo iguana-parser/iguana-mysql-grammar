@@ -5,51 +5,50 @@
         (CreateStatement
           i"create"
           (CreateIndex
-            (GroupCreateIndex1
-              i"index"
-              (IndexName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (IndexTypeClause
-                i"using"
-                (IndexType i"btree"))
-              (CreateIndexTarget
-                i"on"
-                (TableRef
-                  (QualifiedIdentifier
+            i"index"
+            (IndexName
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (IndexTypeClause
+              i"using"
+              (IndexType i"btree"))
+            (CreateIndexTarget
+              i"on"
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (KeyListWithExpression
+                "("
+                (KeyPartOrExpression
+                  (KeyPart
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (KeyListWithExpression
-                  "("
-                  (KeyPartOrExpression
-                    (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  ")"))
-              (IndexOption*
-                (IndexOption
-                  (CommonIndexOption
-                    i"key_block_size"
-                    "="
-                    (UlongNumber IntegerLiteral)))
-                (IndexOption
-                  (CommonIndexOption
-                    i"comment"
-                    (TextLiteral
-                      (TextLiteralHead
-                        (TextStringLiteral SingleQuotedText)))))
-                (IndexOption
-                  (CommonIndexOption
-                    (Visibility i"invisible")))
-                (IndexOption
-                  (CommonIndexOption
-                    i"engine_attribute"
-                    "="
-                    (JsonAttribute
-                      (TextStringLiteral SingleQuotedText))))
-                (IndexOption
-                  (CommonIndexOption
-                    i"secondary_engine_attribute"
-                    "="
-                    (JsonAttribute
-                      (TextStringLiteral SingleQuotedText))))))
+                ")"))
+            (IndexOption*
+              (IndexOption
+                (CommonIndexOption
+                  i"key_block_size"
+                  "="
+                  (UlongNumber IntegerLiteral)))
+              (IndexOption
+                (CommonIndexOption
+                  i"comment"
+                  (TextLiteral
+                    (TextLiteralHead
+                      (TextStringLiteral SingleQuotedText)))))
+              (IndexOption
+                (CommonIndexOption
+                  (Visibility i"invisible")))
+              (IndexOption
+                (CommonIndexOption
+                  i"engine_attribute"
+                  "="
+                  (JsonAttribute
+                    (TextStringLiteral SingleQuotedText))))
+              (IndexOption
+                (CommonIndexOption
+                  i"secondary_engine_attribute"
+                  "="
+                  (JsonAttribute
+                    (TextStringLiteral SingleQuotedText)))))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
                 i"algorithm"
@@ -65,75 +64,72 @@
         (CreateStatement
           i"create"
           (CreateIndex
-            (GroupCreateIndex1
-              i"fulltext"
-              i"index"
-              (IndexName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (CreateIndexTarget
-                i"on"
-                (TableRef
-                  (QualifiedIdentifier
+            i"fulltext"
+            i"index"
+            (IndexName
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (CreateIndexTarget
+              i"on"
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (KeyListWithExpression
+                "("
+                (KeyPartOrExpression
+                  (KeyPart
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (KeyListWithExpression
-                  "("
-                  (KeyPartOrExpression
-                    (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  ")"))
-              (FulltextIndexOption*
-                (FulltextIndexOption
-                  i"with"
-                  i"parser"
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                ")"))
+            (FulltextIndexOption*
+              (FulltextIndexOption
+                i"with"
+                i"parser"
+                (Identifier IdentifierContextGuard IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
         (CreateStatement
           i"create"
           (CreateIndex
-            (GroupCreateIndex1
-              i"spatial"
-              i"index"
-              (IndexName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (CreateIndexTarget
-                i"on"
-                (TableRef
-                  (QualifiedIdentifier
+            i"spatial"
+            i"index"
+            (IndexName
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (CreateIndexTarget
+              i"on"
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (KeyListWithExpression
+                "("
+                (KeyPartOrExpression
+                  (KeyPart
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (KeyListWithExpression
-                  "("
-                  (KeyPartOrExpression
-                    (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  ")"))
-              (SpatialIndexOption*
-                (SpatialIndexOption
-                  (CommonIndexOption
-                    i"comment"
-                    (TextLiteral
-                      (TextLiteralHead
-                        (TextStringLiteral SingleQuotedText))))))))))
+                ")"))
+            (SpatialIndexOption*
+              (SpatialIndexOption
+                (CommonIndexOption
+                  i"comment"
+                  (TextLiteral
+                    (TextLiteralHead
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterList
-                    (AlterListItem
-                      i"alter"
-                      i"index"
-                      (IndexRef
-                        (FieldIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      (Visibility i"visible")))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterList
+                  (AlterListItem
+                    i"alter"
+                    i"index"
+                    (IndexRef
+                      (FieldIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    (Visibility i"visible"))))))))
       ";")))

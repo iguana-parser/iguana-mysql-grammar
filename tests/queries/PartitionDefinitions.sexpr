@@ -9,45 +9,74 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1)))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        GroupFieldDefinition1)))))
-              ")"
-              (CreateTableOptionsEtc
-                (CreatePartitioningEtc
-                  (PartitionClause
-                    i"partition"
-                    i"by"
-                    (PartitionTypeDef
-                      i"list"
-                      (GroupPartitionTypeDef1
-                        COLUMNS
-                        "("
-                        (IdentifierList
-                          (Identifier IdentifierContextGuard IdentifierWordToken))
-                        ")"))
-                    (PartitionDefinitions
-                      "("
+                      (DataType INT))))))
+            ")"
+            (CreateTableOptionsEtc
+              (CreatePartitioningEtc
+                (PartitionClause
+                  i"partition"
+                  i"by"
+                  (PartitionTypeDef
+                    i"list"
+                    COLUMNS
+                    "("
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    ")")
+                  (PartitionDefinitions
+                    "("
+                    (PartitionDefinition
+                      i"partition"
+                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                      (PartitionValues
+                        i"values"
+                        i"in"
+                        (PartitionValuesIn
+                          (PartitionValueItemListParen
+                            "("
+                            (PartitionValueItem
+                              (BitExpression
+                                (Expression
+                                  (Literal
+                                    (NumLiteral
+                                      (Int64Literal IntegerLiteral))))))
+                            (("," PartitionValueItem)*
+                              ","
+                              (PartitionValueItem
+                                (BitExpression
+                                  (Expression
+                                    (Literal
+                                      (NumLiteral
+                                        (Int64Literal IntegerLiteral)))))))
+                            ")")))
+                      (PartitionOption*
+                        (PartitionOption
+                          i"comment"
+                          "="
+                          (TextLiteral
+                            (TextLiteralHead
+                              (TextStringLiteral SingleQuotedText))))))
+                    (("," PartitionDefinition)*
+                      ","
                       (PartitionDefinition
                         i"partition"
                         (Identifier IdentifierContextGuard IdentifierWordToken)
-                        (GroupPartitionDefinition1
+                        (PartitionValues
                           i"values"
                           i"in"
                           (PartitionValuesIn
@@ -70,45 +99,12 @@
                               ")")))
                         (PartitionOption*
                           (PartitionOption
-                            i"comment"
+                            i"engine"
                             "="
-                            (TextLiteral
-                              (TextLiteralHead
-                                (TextStringLiteral SingleQuotedText))))))
-                      (("," PartitionDefinition)*
-                        ","
-                        (PartitionDefinition
-                          i"partition"
-                          (Identifier IdentifierContextGuard IdentifierWordToken)
-                          (GroupPartitionDefinition1
-                            i"values"
-                            i"in"
-                            (PartitionValuesIn
-                              (PartitionValueItemListParen
-                                "("
-                                (PartitionValueItem
-                                  (BitExpression
-                                    (Expression
-                                      (Literal
-                                        (NumLiteral
-                                          (Int64Literal IntegerLiteral))))))
-                                (("," PartitionValueItem)*
-                                  ","
-                                  (PartitionValueItem
-                                    (BitExpression
-                                      (Expression
-                                        (Literal
-                                          (NumLiteral
-                                            (Int64Literal IntegerLiteral)))))))
-                                ")")))
-                          (PartitionOption*
-                            (PartitionOption
-                              i"engine"
-                              "="
-                              (EngineRef
-                                (TextOrIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                      ")"))))))))
+                            (EngineRef
+                              (TextOrIdentifier
+                                (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                    ")")))))))
       ";")
     (Query
       (SimpleStatement
@@ -119,112 +115,123 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      (GroupFieldDefinition1
-                        (ColumnAttribute*
-                          (ColumnAttribute i"primary" KEY)))))))
-              ")"
-              (CreateTableOptionsEtc
-                (CreatePartitioningEtc
-                  (PartitionClause
-                    i"partition"
-                    i"by"
-                    (PartitionTypeDef
-                      i"linear"
-                      KEY
-                      (PartitionKeyAlgorithm
-                        i"algorithm"
-                        "="
-                        (RealUlongNumber IntegerLiteral))
-                      "("
-                      (IdentifierList
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      ")")
-                    i"partitions"
-                    (RealUlongNumber IntegerLiteral))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (CreateStatement
-          i"create"
-          (CreateTable
-            i"table"
-            (TableName
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1)))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        GroupFieldDefinition1)))))
-              ")"
-              (CreateTableOptionsEtc
-                (CreatePartitioningEtc
-                  (PartitionClause
-                    i"partition"
-                    i"by"
-                    (PartitionTypeDef
-                      i"range"
-                      (GroupPartitionTypeDef1
-                        "("
-                        (BitExpression
-                          (Expression
-                            (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        ")"))
-                    (SubPartitions
-                      i"subpartition"
-                      i"by"
-                      (GroupSubPartitions1
-                        i"hash"
-                        "("
-                        (BitExpression
-                          (Expression
-                            (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        ")")
-                      i"subpartitions"
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)
+                    (ColumnAttribute*
+                      (ColumnAttribute i"primary" KEY))))))
+            ")"
+            (CreateTableOptionsEtc
+              (CreatePartitioningEtc
+                (PartitionClause
+                  i"partition"
+                  i"by"
+                  (PartitionTypeDef
+                    i"linear"
+                    KEY
+                    (PartitionKeyAlgorithm
+                      i"algorithm"
+                      "="
                       (RealUlongNumber IntegerLiteral))
-                    (PartitionDefinitions
+                    "("
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    ")")
+                  i"partitions"
+                  (RealUlongNumber IntegerLiteral)))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          i"create"
+          (CreateTable
+            i"table"
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT))))
+              (("," TableElement)*
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT))))))
+            ")"
+            (CreateTableOptionsEtc
+              (CreatePartitioningEtc
+                (PartitionClause
+                  i"partition"
+                  i"by"
+                  (PartitionTypeDef
+                    i"range"
+                    "("
+                    (BitExpression
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                    ")")
+                  (SubPartitions
+                    i"subpartition"
+                    i"by"
+                    i"hash"
+                    "("
+                    (BitExpression
+                      (Expression
+                        (ExpressionColumnRef
+                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                    ")"
+                    i"subpartitions"
+                    (RealUlongNumber IntegerLiteral))
+                  (PartitionDefinitions
+                    "("
+                    (PartitionDefinition
+                      i"partition"
+                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                      (PartitionValues
+                        i"values"
+                        i"less"
+                        i"than"
+                        (PartitionValueItemListParen
+                          "("
+                          (PartitionValueItem
+                            (BitExpression
+                              (Expression
+                                (Literal
+                                  (NumLiteral
+                                    (Int64Literal IntegerLiteral))))))
+                          ")"))
                       "("
+                      (SubpartitionDefinition
+                        i"subpartition"
+                        (TextOrIdentifier
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (("," SubpartitionDefinition)*
+                        ","
+                        (SubpartitionDefinition
+                          i"subpartition"
+                          (TextOrIdentifier
+                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      ")")
+                    (("," PartitionDefinition)*
+                      ","
                       (PartitionDefinition
                         i"partition"
                         (Identifier IdentifierContextGuard IdentifierWordToken)
-                        (GroupPartitionDefinition1
-                          i"values"
-                          i"less"
-                          i"than"
-                          (PartitionValueItemListParen
-                            "("
-                            (PartitionValueItem
-                              (BitExpression
-                                (Expression
-                                  (Literal
-                                    (NumLiteral
-                                      (Int64Literal IntegerLiteral))))))
-                            ")"))
+                        (PartitionValues i"values" i"less" i"than" i"maxvalue")
                         "("
                         (SubpartitionDefinition
                           i"subpartition"
@@ -236,24 +243,6 @@
                             i"subpartition"
                             (TextOrIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        ")")
-                      (("," PartitionDefinition)*
-                        ","
-                        (PartitionDefinition
-                          i"partition"
-                          (Identifier IdentifierContextGuard IdentifierWordToken)
-                          (GroupPartitionDefinition1 i"values" i"less" i"than" i"maxvalue")
-                          "("
-                          (SubpartitionDefinition
-                            i"subpartition"
-                            (TextOrIdentifier
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          (("," SubpartitionDefinition)*
-                            ","
-                            (SubpartitionDefinition
-                              i"subpartition"
-                              (TextOrIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          ")"))
-                      ")"))))))))
+                        ")"))
+                    ")")))))))
       ";")))

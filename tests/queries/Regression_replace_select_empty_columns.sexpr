@@ -8,7 +8,7 @@
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          (GroupReplaceStatement1
+          (ReplaceSource
             (InsertQueryExpression
               "("
               ")"

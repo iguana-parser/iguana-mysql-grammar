@@ -4,45 +4,42 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterDatabase
-              DATABASE
-              (AlterDatabaseOption+
-                (AlterDatabaseOption
-                  i"read"
-                  i"only"
-                  (TernaryOption i"default")))))))
+          (AlterDatabase
+            DATABASE
+            (AlterDatabaseOption+
+              (AlterDatabaseOption
+                i"read"
+                i"only"
+                (TernaryOption i"default"))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterDatabase
-              DATABASE
-              (AlterDatabaseOption+
-                (AlterDatabaseOption
-                  (CreateDatabaseOption
-                    (DefaultCharset
-                      i"default"
-                      (Charset CHAR i"set")
-                      (CharsetName
-                        (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+          (AlterDatabase
+            DATABASE
+            (AlterDatabaseOption+
+              (AlterDatabaseOption
+                (CreateDatabaseOption
+                  (DefaultCharset
+                    i"default"
+                    (Charset CHAR i"set")
+                    (CharsetName
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterDatabase
-              DATABASE
-              (AlterDatabaseOption+
-                (AlterDatabaseOption
-                  (CreateDatabaseOption
-                    (DefaultCollation
-                      i"collate"
-                      (CollationName
-                        (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+          (AlterDatabase
+            DATABASE
+            (AlterDatabaseOption+
+              (AlterDatabaseOption
+                (CreateDatabaseOption
+                  (DefaultCollation
+                    i"collate"
+                    (CollationName
+                      (TextOrIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")))

@@ -12,22 +12,21 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (GroupCreateUser1
-                  (IdentifiedWithPlugin
+                (IdentifiedWithPlugin
+                  i"identified"
+                  i"with"
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (InitialAuth
+                  i"initial"
+                  i"authentication"
+                  (IdentifiedWithPluginAsAuth
                     i"identified"
                     i"with"
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  (InitialAuth
-                    i"initial"
-                    i"authentication"
-                    (IdentifiedWithPluginAsAuth
-                      i"identified"
-                      i"with"
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      i"as"
-                      (TextStringHash
-                        (TextStringLiteral SingleQuotedText)))))))
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    i"as"
+                    (TextStringHash
+                      (TextStringLiteral SingleQuotedText))))))
             CreateUserTail)))
       ";")))

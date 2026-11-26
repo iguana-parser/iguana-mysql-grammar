@@ -84,60 +84,57 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            i"function"
-            (FunctionRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (RoutineAlterOptions i"using" "(" ")"))))
+          i"function"
+          (FunctionRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (RoutineAlterOptions i"using" "(" ")")))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            i"procedure"
-            (ProcedureRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (RoutineAlterOptions
-              i"using"
-              "("
-              (LibraryList
-                (LibraryName
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-              ")"
-              (RoutineOption*
-                (RoutineOption
-                  i"comment"
-                  (TextLiteral
-                    (TextLiteralHead
-                      (TextStringLiteral SingleQuotedText)))))))))
+          i"procedure"
+          (ProcedureRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (RoutineAlterOptions
+            i"using"
+            "("
+            (LibraryList
+              (LibraryName
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+            ")"
+            (RoutineOption*
+              (RoutineOption
+                i"comment"
+                (TextLiteral
+                  (TextLiteralHead
+                    (TextStringLiteral SingleQuotedText))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            i"function"
-            (FunctionRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (RoutineAlterOptions
-              (RoutineOption*
-                (RoutineOption
-                  i"comment"
-                  (TextLiteral
-                    (TextLiteralHead
-                      (TextStringLiteral SingleQuotedText)))))
-              i"using"
-              "("
-              (LibraryList
-                (LibraryName
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-              ")"
-              (RoutineOption*
-                (RoutineOption i"language" i"sql"))))))
+          i"function"
+          (FunctionRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (RoutineAlterOptions
+            (RoutineOption*
+              (RoutineOption
+                i"comment"
+                (TextLiteral
+                  (TextLiteralHead
+                    (TextStringLiteral SingleQuotedText)))))
+            i"using"
+            "("
+            (LibraryList
+              (LibraryName
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+            ")"
+            (RoutineOption*
+              (RoutineOption i"language" i"sql")))))
       ";")))

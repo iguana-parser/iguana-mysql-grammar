@@ -7,16 +7,14 @@
             i"alter"
             i"user"
             (IfExists i"if" i"exists")
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))
-                      (UserVariable
-                        "@"
-                        (TextStringLiteral SingleQuotedText))))
-                  GroupAlterUser4))
-              CreateUserTail))))
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))
+                    (UserVariable
+                      "@"
+                      (TextStringLiteral SingleQuotedText))))))
+            CreateUserTail)))
       ";")))

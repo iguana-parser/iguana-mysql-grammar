@@ -12,16 +12,15 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText))))
-                (GroupCreateUser1
-                  (Identification
-                    (IdentifiedWithPluginAsAuth
-                      i"identified"
-                      i"with"
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      i"as"
-                      (TextStringHash
-                        (TextStringLiteral SingleQuotedText)))))))
+                (Identification
+                  (IdentifiedWithPluginAsAuth
+                    i"identified"
+                    i"with"
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    i"as"
+                    (TextStringHash
+                      (TextStringLiteral SingleQuotedText))))))
             CreateUserTail)))
       ";")
     (Query
@@ -36,16 +35,15 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText))))
-                (GroupCreateUser1
-                  (Identification
-                    (IdentifiedWithPluginByRandomPassword
-                      i"identified"
-                      i"with"
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      i"by"
-                      i"random"
-                      i"password")))))
+                (Identification
+                  (IdentifiedWithPluginByRandomPassword
+                    i"identified"
+                    i"with"
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    i"by"
+                    i"random"
+                    i"password"))))
             CreateUserTail)))
       ";")
     (Query
@@ -54,24 +52,22 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))
-                  (GroupAlterUser4
-                    (IdentifiedWithPluginAsAuth
-                      i"identified"
-                      i"with"
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      i"as"
-                      (TextStringHash
-                        (TextStringLiteral SingleQuotedText)))
-                    (RetainCurrentPassword i"retain" i"current" i"password"))))
-              CreateUserTail))))
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))))
+                (IdentifiedWithPluginAsAuth
+                  i"identified"
+                  i"with"
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  i"as"
+                  (TextStringHash
+                    (TextStringLiteral SingleQuotedText)))
+                (RetainCurrentPassword i"retain" i"current" i"password")))
+            CreateUserTail)))
       ";")
     (Query
       (SimpleStatement
@@ -79,21 +75,19 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))
-                  (GroupAlterUser4
-                    (IdentifiedWithPluginByRandomPassword
-                      i"identified"
-                      i"with"
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      i"by"
-                      i"random"
-                      i"password"))))
-              CreateUserTail))))
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))))
+                (IdentifiedWithPluginByRandomPassword
+                  i"identified"
+                  i"with"
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  i"by"
+                  i"random"
+                  i"password")))
+            CreateUserTail)))
       ";")))

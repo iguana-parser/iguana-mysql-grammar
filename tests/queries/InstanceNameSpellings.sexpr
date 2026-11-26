@@ -4,60 +4,55 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"rotate"
-              (RotationEngine
-                (InnodbName InnodbNameWord))
-              i"master"
-              KEY))))
+          (AlterInstanceStatement
+            i"instance"
+            i"rotate"
+            (RotationEngine
+              (InnodbName InnodbNameWord))
+            i"master"
+            KEY)))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"rotate"
-              (RotationEngine
-                (BinlogName QuotedBinlogName))
-              i"master"
-              KEY))))
+          (AlterInstanceStatement
+            i"instance"
+            i"rotate"
+            (RotationEngine
+              (BinlogName QuotedBinlogName))
+            i"master"
+            KEY)))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"rotate"
-              (RotationEngine
-                (TextStringLiteral SingleQuotedText))
-              i"master"
-              KEY))))
+          (AlterInstanceStatement
+            i"instance"
+            i"rotate"
+            (RotationEngine
+              (TextStringLiteral SingleQuotedText))
+            i"master"
+            KEY)))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"enable"
-              (InnodbName QuotedInnodbName)
-              (RedoLogName QuotedRedoLogName)))))
+          (AlterInstanceStatement
+            i"instance"
+            i"enable"
+            (InnodbName QuotedInnodbName)
+            (RedoLogName QuotedRedoLogName))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterInstanceStatement
-              i"instance"
-              i"disable"
-              (InnodbName InnodbNameWord)
-              (RedoLogName RedoLogNameWord)))))
+          (AlterInstanceStatement
+            i"instance"
+            i"disable"
+            (InnodbName InnodbNameWord)
+            (RedoLogName RedoLogNameWord))))
       ";")))

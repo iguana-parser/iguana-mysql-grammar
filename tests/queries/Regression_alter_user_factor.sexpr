@@ -6,26 +6,24 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (GroupAlterUserStatement3
-              (AlterUserList
-                (AlterUser
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  (GroupAlterUser4
-                    i"add"
-                    (Factor
-                      (NumLiteral
-                        (Int64Literal IntegerLiteral))
-                      i"factor")
-                    (Identification
-                      (IdentifiedWithPluginByPassword
-                        i"identified"
-                        i"with"
-                        (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken))
-                        i"by"
-                        (TextStringLiteral SingleQuotedText))))))
-              CreateUserTail))))
+            (AlterUserList
+              (AlterUser
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                i"add"
+                (Factor
+                  (NumLiteral
+                    (Int64Literal IntegerLiteral))
+                  i"factor")
+                (Identification
+                  (IdentifiedWithPluginByPassword
+                    i"identified"
+                    i"with"
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    i"by"
+                    (TextStringLiteral SingleQuotedText)))))
+            CreateUserTail)))
       ";")))

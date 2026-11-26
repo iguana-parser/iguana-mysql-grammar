@@ -57,15 +57,14 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               i"names"
-              (GroupOptionValueNoOptionType1
-                (CharsetName
+              (CharsetName
+                (TextOrIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Collate
+                i"collate"
+                (CollationName
                   (TextOrIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (Collate
-                  i"collate"
-                  (CollationName
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
             OptionValueListContinued)))
       ";")
     (Query
@@ -75,10 +74,7 @@
           (StartOptionValueList
             i"transaction"
             (TransactionCharacteristics
-              (IsolationLevel
-                i"isolation"
-                i"level"
-                (GroupIsolationLevel1 i"read" i"committed"))))))
+              (IsolationLevel i"isolation" i"level" i"read" i"committed")))))
       ";")
     (Query
       (SimpleStatement

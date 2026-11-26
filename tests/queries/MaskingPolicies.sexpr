@@ -9,78 +9,73 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType i"date")
+                    (ColumnAttribute*
+                      (ColumnAttribute
+                        i"external_format"
+                        (TextStringLiteral SingleQuotedText))))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
-                      (DataType i"date")
-                      (GroupFieldDefinition1
-                        (ColumnAttribute*
-                          (ColumnAttribute
-                            i"external_format"
-                            (TextStringLiteral SingleQuotedText)))))))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType INT)
-                        (GroupFieldDefinition1
-                          (ColumnAttribute*
-                            (ColumnAttribute
-                              i"masking"
-                              i"policy"
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-              ")"))))
+                      (DataType INT)
+                      (ColumnAttribute*
+                        (ColumnAttribute
+                          i"masking"
+                          i"policy"
+                          (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+            ")")))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterList
-                    (AlterListItem
-                      i"alter"
-                      i"column"
-                      (ColumnInternalRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (GroupAlterListItem3
-                        i"set"
-                        i"masking"
-                        i"policy"
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterList
+                  (AlterListItem
+                    i"alter"
+                    i"column"
+                    (ColumnInternalRef
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (AlterColumnAction
+                      i"set"
+                      i"masking"
+                      i"policy"
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterList
-                    (AlterListItem
-                      i"alter"
-                      (ColumnInternalRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (GroupAlterListItem3 i"drop" i"masking" i"policy")))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterList
+                  (AlterListItem
+                    i"alter"
+                    (ColumnInternalRef
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (AlterColumnAction i"drop" i"masking" i"policy"))))))))
       ";")
     (Query
       (SimpleStatement

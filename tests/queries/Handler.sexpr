@@ -4,34 +4,30 @@
       (SimpleStatement
         (HandlerStatement
           i"handler"
-          (GroupHandlerStatement2
-            (TableRef
-              (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
-            i"open"
-            (TableAlias
-              i"as"
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+          (TableRef
+            (QualifiedIdentifier
+              (Identifier IdentifierContextGuard IdentifierWordToken)))
+          i"open"
+          (TableAlias
+            i"as"
+            (Identifier IdentifierContextGuard IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
         (HandlerStatement
           i"handler"
-          (GroupHandlerStatement2
-            (Identifier IdentifierContextGuard IdentifierWordToken)
-            (GroupHandlerStatement1
-              i"read"
-              (HandlerReadOrScan i"first")
-              (LimitClause
-                i"limit"
-                (LimitOptions
-                  (LimitOption IntegerLiteral)))))))
+          (Identifier IdentifierContextGuard IdentifierWordToken)
+          i"read"
+          (HandlerReadOrScan i"first")
+          (LimitClause
+            i"limit"
+            (LimitOptions
+              (LimitOption IntegerLiteral)))))
       ";")
     (Query
       (SimpleStatement
         (HandlerStatement
           i"handler"
-          (GroupHandlerStatement2
-            (Identifier IdentifierContextGuard IdentifierWordToken)
-            (GroupHandlerStatement1 i"close"))))
+          (Identifier IdentifierContextGuard IdentifierWordToken)
+          i"close"))
       ";")))

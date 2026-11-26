@@ -40,21 +40,18 @@
       (SimpleStatement
         (OtherAdministrativeStatement
           i"flush"
-          (GroupOtherAdministrativeStatement1
-            (FlushTables
-              i"tables"
-              (GroupFlushTables1
-                (FlushTableList
-                  (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (FlushTablesOptions i"with" i"read" i"lock"))))))
+          (FlushTables
+            i"tables"
+            (FlushTableList
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (FlushTablesOptions i"with" i"read" i"lock"))))
       ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
           i"flush"
-          (GroupOtherAdministrativeStatement1
-            (FlushOption i"privileges"))))
+          (FlushOption i"privileges")))
       ";")
     (Query
       (SimpleStatement

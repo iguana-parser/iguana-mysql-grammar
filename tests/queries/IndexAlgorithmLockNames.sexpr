@@ -5,21 +5,20 @@
         (CreateStatement
           i"create"
           (CreateIndex
-            (GroupCreateIndex1
-              i"index"
-              (IndexName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (CreateIndexTarget
-                i"on"
-                (TableRef
-                  (QualifiedIdentifier
+            i"index"
+            (IndexName
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (CreateIndexTarget
+              i"on"
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (KeyListWithExpression
+                "("
+                (KeyPartOrExpression
+                  (KeyPart
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (KeyListWithExpression
-                  "("
-                  (KeyPartOrExpression
-                    (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  ")")))
+                ")"))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
                 i"algorithm"
@@ -35,22 +34,21 @@
         (CreateStatement
           i"create"
           (CreateIndex
-            (GroupCreateIndex1
-              i"fulltext"
-              i"index"
-              (IndexName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (CreateIndexTarget
-                i"on"
-                (TableRef
-                  (QualifiedIdentifier
+            i"fulltext"
+            i"index"
+            (IndexName
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (CreateIndexTarget
+              i"on"
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (KeyListWithExpression
+                "("
+                (KeyPartOrExpression
+                  (KeyPart
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (KeyListWithExpression
-                  "("
-                  (KeyPartOrExpression
-                    (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  ")")))
+                ")"))
             (IndexLockAndAlgorithm
               (AlterLockOption
                 i"lock"
@@ -66,22 +64,21 @@
         (CreateStatement
           i"create"
           (CreateIndex
-            (GroupCreateIndex1
-              i"spatial"
-              i"index"
-              (IndexName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (CreateIndexTarget
-                i"on"
-                (TableRef
-                  (QualifiedIdentifier
+            i"spatial"
+            i"index"
+            (IndexName
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (CreateIndexTarget
+              i"on"
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (KeyListWithExpression
+                "("
+                (KeyPartOrExpression
+                  (KeyPart
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (KeyListWithExpression
-                  "("
-                  (KeyPartOrExpression
-                    (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  ")")))
+                ")"))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
                 i"algorithm"
@@ -117,21 +114,20 @@
         (CreateStatement
           i"create"
           (CreateIndex
-            (GroupCreateIndex1
-              i"index"
-              (IndexName
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              (CreateIndexTarget
-                i"on"
-                (TableRef
-                  (QualifiedIdentifier
+            i"index"
+            (IndexName
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            (CreateIndexTarget
+              i"on"
+              (TableRef
+                (QualifiedIdentifier
+                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (KeyListWithExpression
+                "("
+                (KeyPartOrExpression
+                  (KeyPart
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                (KeyListWithExpression
-                  "("
-                  (KeyPartOrExpression
-                    (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  ")")))
+                ")"))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
                 i"algorithm"

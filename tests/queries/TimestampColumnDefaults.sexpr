@@ -9,49 +9,43 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType i"timestamp")
+                    (ColumnAttribute*
+                      (ColumnAttribute
+                        i"default"
+                        (NowOrSignedLiteral
+                          (Now NOW FunctionDatetimePrecision)))))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
-                      (DataType i"timestamp")
-                      (GroupFieldDefinition1
-                        (ColumnAttribute*
-                          (ColumnAttribute
-                            i"default"
-                            (NowOrSignedLiteral
-                              (Now
-                                (GroupNow1 NOW FunctionDatetimePrecision)))))))))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          i"datetime"
-                          (TypeDatetimePrecision "(" IntegerLiteral ")"))
-                        (GroupFieldDefinition1
-                          (ColumnAttribute*
-                            (ColumnAttribute
-                              i"default"
-                              (NowOrSignedLiteral
-                                (Now
-                                  (GroupNow1
-                                    NOW
-                                    (FunctionDatetimePrecision "(" IntegerLiteral ")")))))
-                            (ColumnAttribute
-                              (GroupColumnAttribute1
-                                i"on"
-                                i"update"
-                                NOW
-                                (TimeFunctionParameters
-                                  "("
-                                  (FractionalPrecision IntegerLiteral)
-                                  ")"))))))))))
-              ")"))))
+                      (DataType
+                        i"datetime"
+                        (TypeDatetimePrecision "(" IntegerLiteral ")"))
+                      (ColumnAttribute*
+                        (ColumnAttribute
+                          i"default"
+                          (NowOrSignedLiteral
+                            (Now
+                              NOW
+                              (FunctionDatetimePrecision "(" IntegerLiteral ")"))))
+                        (ColumnAttribute
+                          i"on"
+                          i"update"
+                          NOW
+                          (TimeFunctionParameters
+                            "("
+                            (FractionalPrecision IntegerLiteral)
+                            ")"))))))))
+            ")")))
       ";")))

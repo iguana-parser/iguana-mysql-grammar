@@ -72,9 +72,7 @@
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
-          (SavepointStatement
-            i"rollback"
-            (GroupSavepointStatement1 TransactionCompletion))))
+          (SavepointStatement i"rollback" TransactionCompletion)))
       ";")
     (Query
       (SimpleStatement
@@ -82,27 +80,24 @@
           (SavepointStatement
             i"rollback"
             i"work"
-            (GroupSavepointStatement1
-              (TransactionCompletion i"release")))))
+            (TransactionCompletion i"release"))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
             i"rollback"
-            (GroupSavepointStatement1
-              (TransactionCompletion
-                (TransactionChain i"and" i"chain")
-                i"no"
-                i"release")))))
+            (TransactionCompletion
+              (TransactionChain i"and" i"chain")
+              i"no"
+              i"release"))))
       ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
             i"rollback"
-            (GroupSavepointStatement1
-              (TransactionCompletion
-                (TransactionChain i"and" i"no" i"chain")
-                i"release")))))
+            (TransactionCompletion
+              (TransactionChain i"and" i"no" i"chain")
+              i"release"))))
       ";")))

@@ -40,17 +40,16 @@
                       (SelectItem
                         (Expression
                           (SumExpr
-                            (GroupSumExpr4
-                              i"sum("
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")"
-                              (WindowingClause
-                                i"over"
-                                (WindowName
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                            i"sum("
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ")"
+                            (WindowingClause
+                              i"over"
+                              (WindowName
+                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (FromClause
                     i"from"
                     (TableReferenceList

@@ -66,9 +66,7 @@
                                   (IndexHint
                                     (IndexHintType i"force")
                                     (KeyOrIndex i"index")
-                                    (IndexHintClause
-                                      i"for"
-                                      (GroupIndexHintClause1 i"join"))
+                                    (IndexHintClause i"for" i"join")
                                     "("
                                     (IndexList
                                       (IndexListElement i"primary"))

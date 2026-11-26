@@ -153,7 +153,7 @@
                             (Int64Literal IntegerLiteral))))))
                   (IntoClause
                     INTO
-                    (GroupIntoClause1
+                    (IntoDestination
                       (UserVariable EmptyAtName)))))))))
       ";")
     (Query
@@ -176,17 +176,15 @@
         (AccountManagementStatement
           (GrantStatement
             i"grant"
-            (GroupGrantStatement2
-              (RoleOrPrivilegesList
-                (RoleOrPrivilege
-                  (GroupRoleOrPrivilege2
-                    (RoleIdentifierOrText
-                      (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
-                    (UserVariable EmptyAtName))))
-              i"to"
-              (UserList
-                (User
-                  (UserIdentifierOrText
-                    (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+            (RoleOrPrivilegesList
+              (RoleOrPrivilege
+                (RoleIdentifierOrText
+                  (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
+                (UserVariable EmptyAtName)))
+            i"to"
+            (UserList
+              (User
+                (UserIdentifierOrText
+                  (TextOrIdentifier
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
       ";")))

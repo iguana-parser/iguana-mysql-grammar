@@ -8,7 +8,7 @@
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          (GroupInsertStatement1
+          (InsertSource
             (InsertFromConstructor
               "("
               (Fields
@@ -75,7 +75,7 @@
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          (GroupInsertStatement1
+          (InsertSource
             i"set"
             (UpdateList
               (UpdateElement
@@ -107,7 +107,7 @@
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          (GroupInsertStatement1
+          (InsertSource
             (InsertQueryExpression
               "("
               (Fields
@@ -145,7 +145,7 @@
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          (GroupReplaceStatement1
+          (ReplaceSource
             (InsertFromConstructor
               "("
               (Fields
@@ -185,7 +185,7 @@
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          (GroupReplaceStatement1
+          (ReplaceSource
             (InsertQueryExpression
               (QueryExpressionWithOptLockingClauses
                 (QueryExpression

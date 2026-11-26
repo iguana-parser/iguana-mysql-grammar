@@ -55,7 +55,7 @@
                                             i"get"
                                             i"stacked"
                                             i"diagnostics"
-                                            (GroupGetDiagnosticsStatement1
+                                            (DiagnosticsInformation
                                               i"condition"
                                               (SignalAllowedExpr
                                                 (Literal

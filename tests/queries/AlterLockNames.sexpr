@@ -4,97 +4,92 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterCommandsModifierList
-                    (AlterCommandsModifier
-                      (AlterLockOption i"lock" "=" i"default")))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterCommandsModifierList
+                  (AlterCommandsModifier
+                    (AlterLockOption i"lock" "=" i"default"))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterCommandsModifierList
-                    (AlterCommandsModifier
-                      (AlterLockOption
-                        i"lock"
-                        "="
-                        (AlterLockName LockNameWord))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterCommandsModifierList
+                  (AlterCommandsModifier
+                    (AlterLockOption
+                      i"lock"
+                      "="
+                      (AlterLockName LockNameWord)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterCommandsModifierList
-                    (AlterCommandsModifier
-                      (AlterLockOption
-                        i"lock"
-                        (AlterLockName LockNameWord))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterCommandsModifierList
+                  (AlterCommandsModifier
+                    (AlterLockOption
+                      i"lock"
+                      (AlterLockName LockNameWord)))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterCommandsModifierList
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterCommandsModifierList
+                  (AlterCommandsModifier
+                    (AlterLockOption
+                      i"lock"
+                      "="
+                      (AlterLockName QuotedLockName)))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          i"alter"
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterCommandsModifierList
+                  (AlterCommandsModifier
+                    (AlterAlgorithmOption
+                      i"algorithm"
+                      "="
+                      (AlterAlgorithmName QuotedAlgorithmName)))
+                  (("," AlterCommandsModifier)*
+                    ","
                     (AlterCommandsModifier
                       (AlterLockOption
                         i"lock"
                         "="
                         (AlterLockName QuotedLockName))))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AlterStatement
-          i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterCommandsModifierList
-                    (AlterCommandsModifier
-                      (AlterAlgorithmOption
-                        i"algorithm"
-                        "="
-                        (AlterAlgorithmName QuotedAlgorithmName)))
-                    (("," AlterCommandsModifier)*
-                      ","
-                      (AlterCommandsModifier
-                        (AlterLockOption
-                          i"lock"
-                          "="
-                          (AlterLockName QuotedLockName)))))))))))
       ";")))

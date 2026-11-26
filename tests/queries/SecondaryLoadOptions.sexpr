@@ -4,102 +4,97 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  i"secondary_load"
-                  (UsePartition
-                    i"partition"
-                    (IdentifierListWithParentheses
-                      "("
-                      (IdentifierList
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      ")"))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                i"secondary_load"
+                (UsePartition
+                  i"partition"
+                  (IdentifierListWithParentheses
+                    "("
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    ")")))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands i"secondary_load" i"validate" i"only" i"guided" i"off"))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands i"secondary_load" i"validate" i"only" i"guided" i"off")))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  i"secondary_load"
-                  (UsePartition
-                    i"partition"
-                    (IdentifierListWithParentheses
-                      "("
-                      (IdentifierList
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
-                        (("," Identifier)*
-                          ","
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      ")"))
-                  i"validate"
-                  i"all"
-                  i"rows"
-                  i"only"))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                i"secondary_load"
+                (UsePartition
+                  i"partition"
+                  (IdentifierListWithParentheses
+                    "("
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                      (("," Identifier)*
+                        ","
+                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    ")"))
+                i"validate"
+                i"all"
+                i"rows"
+                i"only")))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  i"secondary_load"
-                  i"validate"
-                  (Int64Literal IntegerLiteral)
-                  i"rows"
-                  i"only"
-                  i"guided"
-                  i"on"))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                i"secondary_load"
+                i"validate"
+                (Int64Literal IntegerLiteral)
+                i"rows"
+                i"only"
+                i"guided"
+                i"on")))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (StandaloneAlterCommands
-                  i"secondary_unload"
-                  (UsePartition
-                    i"partition"
-                    (IdentifierListWithParentheses
-                      "("
-                      (IdentifierList
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      ")"))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (StandaloneAlterCommands
+                i"secondary_unload"
+                (UsePartition
+                  i"partition"
+                  (IdentifierListWithParentheses
+                    "("
+                    (IdentifierList
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    ")")))))))
       ";")))

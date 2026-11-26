@@ -4,124 +4,116 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterList
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterList
+                  (AlterListItem
+                    i"add"
+                    i"column"
+                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (FieldDefinition
+                      (DataType INT)))
+                  (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
+                    ","
                     (AlterListItem
-                      i"add"
-                      i"column"
-                      (GroupAlterListItem1
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
-                        (FieldDefinition
-                          (DataType INT)
-                          GroupFieldDefinition1)))
-                    (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
-                      ","
-                      (AlterListItem
-                        i"modify"
-                        i"column"
-                        (ColumnInternalRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken))
-                        (FieldDefinition
-                          (DataType
-                            (GroupDataType2 VARCHAR)
-                            (FieldLength
-                              "("
-                              (RealUlonglongNumber IntegerLiteral)
-                              ")"))
-                          GroupFieldDefinition1))
-                      ","
-                      (AlterListItem
-                        i"drop"
-                        (GroupAlterListItem2
-                          i"column"
-                          (ColumnInternalRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
-      ";")
-    (Query
-      (SimpleStatement
-        (AlterStatement
-          i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterList
-                    (AlterListItem
-                      i"rename"
+                      i"modify"
                       i"column"
                       (ColumnInternalRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))
-                      i"to"
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (FieldDefinition
+                        (DataType
+                          VARCHAR
+                          (FieldLength
+                            "("
+                            (RealUlonglongNumber IntegerLiteral)
+                            ")"))))
+                    ","
+                    (AlterListItem
+                      i"drop"
+                      i"column"
+                      (ColumnInternalRef
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterList
-                    (AlterListItem
-                      i"add"
-                      (TableConstraintDef
-                        i"index"
-                        (IndexNameAndType
-                          (IndexName
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterList
+                  (AlterListItem
+                    i"rename"
+                    i"column"
+                    (ColumnInternalRef
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    i"to"
+                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (AlterStatement
+          i"alter"
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterList
+                  (AlterListItem
+                    i"add"
+                    (TableConstraintDef
+                      i"index"
+                      (IndexNameAndType
+                        (IndexName
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (KeyListWithExpression
+                        "("
+                        (KeyPartOrExpression
+                          (KeyPart
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        (KeyListWithExpression
-                          "("
-                          (KeyPartOrExpression
-                            (KeyPart
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          ")")))
-                    (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
-                      ","
-                      (AlterCommandsModifier
-                        (AlterAlgorithmOption
-                          i"algorithm"
-                          "="
-                          (AlterAlgorithmName AlgorithmNameWord)))
-                      ","
-                      (AlterCommandsModifier
-                        (AlterLockOption
-                          i"lock"
-                          "="
-                          (AlterLockName LockNameWord)))))))))))
+                        ")")))
+                  (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
+                    ","
+                    (AlterCommandsModifier
+                      (AlterAlgorithmOption
+                        i"algorithm"
+                        "="
+                        (AlterAlgorithmName AlgorithmNameWord)))
+                    ","
+                    (AlterCommandsModifier
+                      (AlterLockOption
+                        i"lock"
+                        "="
+                        (AlterLockName LockNameWord))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterTable
-              i"table"
-              (TableRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (AlterTableActions
-                (AlterCommandList
-                  (AlterList
-                    (AlterListItem
-                      i"rename"
-                      i"to"
-                      (TableName
-                        (QualifiedIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+          (AlterTable
+            i"table"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (AlterTableActions
+              (AlterCommandList
+                (AlterList
+                  (AlterListItem
+                    i"rename"
+                    i"to"
+                    (TableName
+                      (QualifiedIdentifier
+                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
       ";")))

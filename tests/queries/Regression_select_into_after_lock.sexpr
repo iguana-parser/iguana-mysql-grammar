@@ -30,6 +30,6 @@
                   (LockStrengh i"update"))))
             (IntoClause
               INTO
-              (GroupIntoClause1
+              (IntoDestination
                 (UserVariable AtTextSuffix))))))
       ";")))

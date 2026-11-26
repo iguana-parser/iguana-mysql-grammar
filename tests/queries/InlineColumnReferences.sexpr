@@ -9,35 +9,33 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
-                (TableElement
-                  (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (FieldDefinition
-                      (DataType INT)
-                      GroupFieldDefinition1)
-                    (CheckOrReferences
-                      (References
-                        i"references"
-                        (TableRef
-                          (QualifiedIdentifier
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        (IdentifierListWithParentheses
-                          "("
-                          (IdentifierList
-                            (Identifier IdentifierContextGuard IdentifierWordToken))
-                          ")")
-                        (GroupReferences1
-                          i"on"
-                          i"update"
-                          (DeleteOption i"cascade")
-                          i"on"
-                          i"delete"
-                          (DeleteOption
-                            i"set"
-                            (NullLiteral i"null"))))))))
-              ")"))))
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT))
+                  (CheckOrReferences
+                    (References
+                      i"references"
+                      (TableRef
+                        (QualifiedIdentifier
+                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (IdentifierListWithParentheses
+                        "("
+                        (IdentifierList
+                          (Identifier IdentifierContextGuard IdentifierWordToken))
+                        ")")
+                      (OnUpdateDelete
+                        i"on"
+                        i"update"
+                        (DeleteOption i"cascade")
+                        i"on"
+                        i"delete"
+                        (DeleteOption
+                          i"set"
+                          (NullLiteral i"null"))))))))
+            ")")))
       ";")))

@@ -50,7 +50,7 @@
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          (GroupInsertStatement1
+          (InsertSource
             (InsertFromConstructor
               (InsertValues
                 i"values"

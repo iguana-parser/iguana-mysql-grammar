@@ -185,55 +185,53 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterView
-              (ViewAlgorithmOrMaterialization i"materialized")
-              i"view"
-              (ViewRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (ViewTail
-                i"as"
-                (ViewQueryBlock
-                  (QueryExpressionWithOptLockingClauses
-                    (QueryExpression
-                      (QueryExpressionBody
-                        (QueryPrimary
-                          (QuerySpecification
-                            i"select"
-                            (SelectItemList
-                              (SelectItem
-                                (Expression
-                                  (Literal
-                                    (NumLiteral
-                                      (Int64Literal IntegerLiteral)))))))))))))))))
+          (AlterView
+            (ViewAlgorithmOrMaterialization i"materialized")
+            i"view"
+            (ViewRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (ViewTail
+              i"as"
+              (ViewQueryBlock
+                (QueryExpressionWithOptLockingClauses
+                  (QueryExpression
+                    (QueryExpressionBody
+                      (QueryPrimary
+                        (QuerySpecification
+                          i"select"
+                          (SelectItemList
+                            (SelectItem
+                              (Expression
+                                (Literal
+                                  (NumLiteral
+                                    (Int64Literal IntegerLiteral))))))))))))))))
       ";")
     (Query
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterView
-              (ViewAlgorithmOrMaterialization
-                (ViewAlgorithm i"algorithm" "=" i"merge")
-                i"materialized")
-              i"view"
-              (ViewRef
-                (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
-              (ViewTail
-                i"as"
-                (ViewQueryBlock
-                  (QueryExpressionWithOptLockingClauses
-                    (QueryExpression
-                      (QueryExpressionBody
-                        (QueryPrimary
-                          (QuerySpecification
-                            i"select"
-                            (SelectItemList
-                              (SelectItem
-                                (Expression
-                                  (Literal
-                                    (NumLiteral
-                                      (Int64Literal IntegerLiteral)))))))))))))))))
+          (AlterView
+            (ViewAlgorithmOrMaterialization
+              (ViewAlgorithm i"algorithm" "=" i"merge")
+              i"materialized")
+            i"view"
+            (ViewRef
+              (QualifiedIdentifier
+                (Identifier IdentifierContextGuard IdentifierWordToken)))
+            (ViewTail
+              i"as"
+              (ViewQueryBlock
+                (QueryExpressionWithOptLockingClauses
+                  (QueryExpression
+                    (QueryExpressionBody
+                      (QueryPrimary
+                        (QuerySpecification
+                          i"select"
+                          (SelectItemList
+                            (SelectItem
+                              (Expression
+                                (Literal
+                                  (NumLiteral
+                                    (Int64Literal IntegerLiteral))))))))))))))))
       ";")))

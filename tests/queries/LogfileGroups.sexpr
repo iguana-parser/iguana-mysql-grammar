@@ -33,25 +33,24 @@
       (SimpleStatement
         (AlterStatement
           i"alter"
-          (GroupAlterStatement1
-            (AlterLogfileGroup
-              i"logfile"
-              i"group"
-              (LogfileGroupRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))
-              i"add"
-              i"undofile"
-              (TextLiteral
-                (TextLiteralHead
-                  (TextStringLiteral SingleQuotedText)))
-              (AlterLogfileGroupOptions
-                (AlterLogfileGroupOption
-                  (TsOptionEngine
-                    i"engine"
-                    "="
-                    (EngineRef
-                      (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+          (AlterLogfileGroup
+            i"logfile"
+            i"group"
+            (LogfileGroupRef
+              (Identifier IdentifierContextGuard IdentifierWordToken))
+            i"add"
+            i"undofile"
+            (TextLiteral
+              (TextLiteralHead
+                (TextStringLiteral SingleQuotedText)))
+            (AlterLogfileGroupOptions
+              (AlterLogfileGroupOption
+                (TsOptionEngine
+                  i"engine"
+                  "="
+                  (EngineRef
+                    (TextOrIdentifier
+                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement

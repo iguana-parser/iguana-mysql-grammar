@@ -11,10 +11,7 @@
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        (SumExpr
-                          i"count("
-                          (GroupSumExpr2 "*")
-                          ")")))
+                        (SumExpr i"count(" "*" ")")))
                     (("," SelectItem)*
                       ","
                       (SelectItem
@@ -42,24 +39,22 @@
                       (SelectItem
                         (Expression
                           (SumExpr
-                            (GroupSumExpr3
-                              i"min("
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")"))))
+                            i"min("
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ")")))
                       ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            (GroupSumExpr3
-                              i"max("
-                              (InSumExpr
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ")"))))))
+                            i"max("
+                            (InSumExpr
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            ")")))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -141,7 +136,7 @@
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-                            (GroupSubstringFunction1
+                            (SubstringArguments
                               i"from"
                               (Expression
                                 (Literal
@@ -160,17 +155,16 @@
                           (RuntimeFunctionCall
                             (TrimFunction
                               i"trim("
-                              (GroupTrimFunction1
-                                i"both"
-                                (Expression
-                                  (Literal
-                                    (TextLiteral
-                                      (TextLiteralHead
-                                        (TextStringLiteral SingleQuotedText)))))
-                                i"from"
-                                (Expression
-                                  (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                              i"both"
+                              (Expression
+                                (Literal
+                                  (TextLiteral
+                                    (TextLiteralHead
+                                      (TextStringLiteral SingleQuotedText)))))
+                              i"from"
+                              (Expression
+                                (ExpressionColumnRef
+                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
                               ")"))))
                       ","
                       (SelectItem
@@ -209,22 +203,19 @@
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        (RuntimeFunctionCall
-                          (GroupRuntimeFunctionCall5 i"now(" ")"))))
+                        (RuntimeFunctionCall i"now(" ")")))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall
-                            (GroupRuntimeFunctionCall5 NOW))))
+                          (RuntimeFunctionCall NOW)))
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (UserFunction
-                              (GroupUserFunction1
-                                i"user"
-                                (Parentheses "(" ")"))))))
+                              i"user"
+                              (Parentheses "(" ")")))))
                       ","
                       (SelectItem
                         (Expression

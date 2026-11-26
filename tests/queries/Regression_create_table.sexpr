@@ -9,55 +9,51 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (GroupCreateTable1
-              "("
-              (TableElementList
+            "("
+            (TableElementList
+              (TableElement
+                (ColumnDefinition
+                  (ColumnName
+                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (FieldDefinition
+                    (DataType INT)
+                    (ColumnAttribute*
+                      (ColumnAttribute i"primary" KEY)))))
+              (("," TableElement)*
+                ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
-                      (GroupFieldDefinition1
-                        (ColumnAttribute*
-                          (ColumnAttribute i"primary" KEY))))))
-                (("," TableElement)*
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          (GroupDataType2 VARCHAR)
-                          (FieldLength
-                            "("
-                            (RealUlonglongNumber IntegerLiteral)
-                            ")"))
-                        (GroupFieldDefinition1
-                          (ColumnAttribute*
-                            (ColumnAttribute
-                              i"not"
-                              (NullLiteral i"null")))))))
-                  ","
-                  (TableElement
-                    (ColumnDefinition
-                      (ColumnName
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
-                      (FieldDefinition
-                        (DataType
-                          DECIMAL
-                          (FloatOptions
-                            (Precision "(" IntegerLiteral "," IntegerLiteral ")")))
-                        (GroupFieldDefinition1
-                          (ColumnAttribute*
-                            (ColumnAttribute
-                              i"default"
-                              (NowOrSignedLiteral
-                                (SignedLiteralOrNull
-                                  (SignedLiteral
-                                    (Literal
-                                      (NumLiteral
-                                        (Int64Literal IntegerLiteral))))))))))))))
-              ")"))))
+                      (DataType
+                        VARCHAR
+                        (FieldLength
+                          "("
+                          (RealUlonglongNumber IntegerLiteral)
+                          ")"))
+                      (ColumnAttribute*
+                        (ColumnAttribute
+                          i"not"
+                          (NullLiteral i"null"))))))
+                ","
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType
+                        DECIMAL
+                        (FloatOptions
+                          (Precision "(" IntegerLiteral "," IntegerLiteral ")")))
+                      (ColumnAttribute*
+                        (ColumnAttribute
+                          i"default"
+                          (NowOrSignedLiteral
+                            (SignedLiteralOrNull
+                              (SignedLiteral
+                                (Literal
+                                  (NumLiteral
+                                    (Int64Literal IntegerLiteral)))))))))))))
+            ")")))
       ";")))
