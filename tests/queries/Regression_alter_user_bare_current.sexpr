@@ -11,7 +11,7 @@
                 (AlterUser
                   (User
                     CURRENT_USER
-                    (Parentheses OPEN_PAR CLOSE_PAR))
+                    (Parentheses "(" ")"))
                   GroupAlterUser4))
               CreateUserTail))))
-      SEMICOLON)))
+      ";")))

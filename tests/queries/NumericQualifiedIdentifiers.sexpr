@@ -15,15 +15,15 @@
                           (QualifiedPair
                             (Identifier IdentifierContextGuard IdentifierWordToken)
                             (DotIdentifier DotDigitIdentifier)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (QualifiedPair
                               (Identifier IdentifierContextGuard IdentifierWordToken)
                               (DotIdentifier DotDigitIdentifier)))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Expression
@@ -31,7 +31,7 @@
                               (QualifiedPair
                                 (Identifier IdentifierContextGuard IdentifierWordToken)
                                 (DotIdentifier DotDigitIdentifier))))
-                          MINUS
+                          "-"
                           (Expression
                             (Literal
                               (NumLiteral
@@ -45,4 +45,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

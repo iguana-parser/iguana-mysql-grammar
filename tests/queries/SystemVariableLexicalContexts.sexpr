@@ -15,29 +15,29 @@
                           AT_AT_SIGN
                           (UnscopedSystemVariable
                             (SystemVariableIdentifier SystemVariableWord)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (UnscopedSystemVariable
                               (SystemVariableIdentifier SystemVariableWord)))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (UnscopedSystemVariable
                               (SystemVariableIdentifier SystemVariableWord)))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (UnscopedSystemVariable
                               (SystemVariableIdentifier SystemVariableWord)))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Expression
@@ -45,12 +45,12 @@
                               AT_AT_SIGN
                               (UnscopedSystemVariable
                                 (SystemVariableIdentifier SystemVariableWord))))
-                          MINUS
+                          "-"
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -68,8 +68,8 @@
                             (SystemVariableIdentifier SystemVariableWord))))
                       (SelectAlias
                         (TextStringLiteral SingleQuotedText)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
@@ -78,7 +78,7 @@
                               (SystemVariableIdentifier SystemVariableWord))))
                         (SelectAlias
                           (TextStringLiteral SingleQuotedText)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -89,38 +89,38 @@
                 AT_AT_SIGN
                 (UnscopedSetVariable
                   (SystemVariableIdentifier SystemVariableWord)))
-              (Equal EQUAL)
+              (Equal "=")
               (SetExprOrDefault
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))))
             (OptionValueListContinued
-              ((COMMA OptionValue)*
-                COMMA
+              (("," OptionValue)*
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
                       AT_AT_SIGN
                       (UnscopedSetVariable
                         (SystemVariableIdentifier SystemVariableWord)))
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral)))))))
-                COMMA
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
                       AT_AT_SIGN
                       (UnscopedSetVariable
                         (SystemVariableIdentifier SystemVariableWord)))
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))))))))
-      SEMICOLON)))
+      ";")))

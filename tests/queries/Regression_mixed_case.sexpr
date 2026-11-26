@@ -29,10 +29,10 @@
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))
-                      (CompOp GREATER_OR_EQUAL)
+                      (CompOp ">=")
                       (Predicate
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))))))
-      SEMICOLON)))
+      ";")))

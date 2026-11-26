@@ -35,4 +35,4 @@
                     (LockingClause
                       FOR
                       (LockStrengh UPDATE)))))))))
-      SEMICOLON)))
+      ";")))

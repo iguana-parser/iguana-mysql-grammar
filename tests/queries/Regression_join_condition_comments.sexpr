@@ -8,7 +8,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -46,4 +46,4 @@
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral))))))))))))))
-      SEMICOLON)))
+      ";")))

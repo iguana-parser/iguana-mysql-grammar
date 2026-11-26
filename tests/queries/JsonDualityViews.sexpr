@@ -23,14 +23,14 @@
                             (SelectItem
                               (Expression
                                 (RuntimeFunctionCall
-                                  JSON_DUALITY_OBJECT_CALL_OPEN
+                                  i"json_duality_object("
                                   (JdvNameValue
                                     (TextStringLiteral SingleQuotedText)
-                                    COLON
+                                    ":"
                                     (Expression
                                       (ExpressionColumnRef
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                  CLOSE_PAR))))
+                                  ")"))))
                           (FromClause
                             FROM
                             (TableReferenceList
@@ -40,7 +40,7 @@
                                     (TableRef
                                       (QualifiedIdentifier
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -64,30 +64,30 @@
                             (SelectItem
                               (Expression
                                 (RuntimeFunctionCall
-                                  JSON_DUALITY_OBJECT_CALL_OPEN
+                                  i"json_duality_object("
                                   (JdvTableTags
                                     WITH
-                                    OPEN_PAR
+                                    "("
                                     (JdvTableTag INSERT)
-                                    ((COMMA JdvTableTag)*
-                                      COMMA
+                                    (("," JdvTableTag)*
+                                      ","
                                       (JdvTableTag NO UPDATE))
-                                    CLOSE_PAR)
+                                    ")")
                                   (JdvNameValue
                                     (TextStringLiteral SingleQuotedText)
-                                    COLON
+                                    ":"
                                     (Expression
                                       (ExpressionColumnRef
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                  ((COMMA JdvNameValue)*
-                                    COMMA
+                                  (("," JdvNameValue)*
+                                    ","
                                     (JdvNameValue
                                       (TextStringLiteral SingleQuotedText)
-                                      COLON
+                                      ":"
                                       (Expression
                                         (ExpressionColumnRef
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                                  CLOSE_PAR))))
+                                  ")"))))
                           (FromClause
                             FROM
                             (TableReferenceList
@@ -97,7 +97,7 @@
                                     (TableRef
                                       (QualifiedIdentifier
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -110,17 +110,17 @@
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
-                          JSON_DUALITY_OBJECT_CALL_OPEN
+                          i"json_duality_object("
                           (JdvTableTags
                             WITH
                             (JdvTableTag DELETE))
                           (JdvNameValue
                             (TextStringLiteral SingleQuotedText)
-                            COLON
+                            ":"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          CLOSE_PAR))))
+                          ")"))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -130,7 +130,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -143,24 +143,24 @@
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
-                          JSON_DUALITY_OBJECT_CALL_OPEN
+                          i"json_duality_object("
                           (JdvTableTags
                             WITH
                             (JdvTableTag NO INSERT))
                           (JdvNameValue
                             (TextStringLiteral SingleQuotedText)
-                            COLON
+                            ":"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          ((COMMA JdvNameValue)*
-                            COMMA
+                          (("," JdvNameValue)*
+                            ","
                             (JdvNameValue
                               (TextStringLiteral SingleQuotedText)
-                              COLON
+                              ":"
                               (Expression
                                 (Subquery
-                                  OPEN_PAR
+                                  "("
                                   (QueryExpressionWithOptLockingClauses
                                     (QueryExpression
                                       (QueryExpressionBody
@@ -172,19 +172,19 @@
                                                 (Expression
                                                   (SumExpr
                                                     (JsonFunction
-                                                      JSON_ARRAYAGG_CALL_OPEN
+                                                      i"json_arrayagg("
                                                       (InSumExpr
                                                         (Expression
                                                           (RuntimeFunctionCall
-                                                            JSON_DUALITY_OBJECT_CALL_OPEN
+                                                            i"json_duality_object("
                                                             (JdvNameValue
                                                               (TextStringLiteral SingleQuotedText)
-                                                              COLON
+                                                              ":"
                                                               (Expression
                                                                 (ExpressionColumnRef
                                                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                                            CLOSE_PAR)))
-                                                      CLOSE_PAR)))))
+                                                            ")")))
+                                                      ")")))))
                                             (FromClause
                                               FROM
                                               (TableReferenceList
@@ -194,8 +194,8 @@
                                                       (TableRef
                                                         (QualifiedIdentifier
                                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                                  CLOSE_PAR))))
-                          CLOSE_PAR))))
+                                  ")"))))
+                          ")"))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -205,7 +205,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -228,4 +228,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

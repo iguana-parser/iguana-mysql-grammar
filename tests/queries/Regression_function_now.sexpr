@@ -12,19 +12,19 @@
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall
-                          (GroupRuntimeFunctionCall5 NOW_CALL_OPEN CLOSE_PAR))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                          (GroupRuntimeFunctionCall5 i"now(" ")"))))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (GroupRuntimeFunctionCall5
-                              NOW_CALL_OPEN
+                              i"now("
                               (FractionalPrecision IntegerLiteral)
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
-      SEMICOLON)))
+      ";")))

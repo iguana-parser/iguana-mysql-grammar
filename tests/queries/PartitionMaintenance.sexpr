@@ -18,7 +18,7 @@
                     (GroupAlterPartition1
                       PARTITIONS
                       (RealUlongNumber IntegerLiteral)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -37,10 +37,10 @@
                     (AllOrPartitionNameList
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken)
-                        ((COMMA Identifier)*
-                          COMMA
+                        (("," Identifier)*
+                          ","
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -57,7 +57,7 @@
                     OPTIMIZE
                     PARTITION
                     (AllOrPartitionNameList ALL))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -76,7 +76,7 @@
                     (AllOrPartitionNameList
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -95,7 +95,7 @@
                     (AllOrPartitionNameList ALL)
                     (CheckOption*
                       (CheckOption QUICK)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -116,7 +116,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                     (RepairType*
                       (RepairType QUICK)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -133,7 +133,7 @@
                     COALESCE
                     PARTITION
                     (RealUlongNumber IntegerLiteral))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -152,7 +152,7 @@
                     (AllOrPartitionNameList
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -175,7 +175,7 @@
                       (QualifiedIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                     (WithValidation WITHOUT VALIDATION))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -195,7 +195,7 @@
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                     TABLESPACE)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -215,7 +215,7 @@
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                     TABLESPACE)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -228,7 +228,7 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (RemovePartitioning REMOVE PARTITIONING))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
@@ -240,24 +240,24 @@
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               PARTITION
-              OPEN_PAR
+              "("
               (AllOrPartitionNameList
                 (IdentifierList
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              CLOSE_PAR
+              ")"
               (CacheKeyList
                 (KeyOrIndex KEY)
-                OPEN_PAR
+                "("
                 (KeyUsageList
                   (KeyUsageElement PRIMARY)
-                  ((COMMA KeyUsageElement)*
-                    COMMA
+                  (("," KeyUsageElement)*
+                    ","
                     (KeyUsageElement
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                CLOSE_PAR)))
+                ")")))
           IN
           (Identifier IdentifierContextGuard IdentifierWordToken)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
@@ -271,15 +271,15 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (AdminPartition
               PARTITION
-              OPEN_PAR
+              "("
               (AllOrPartitionNameList ALL)
-              CLOSE_PAR)
+              ")")
             (CacheKeyList
               (KeyOrIndex KEY)
-              OPEN_PAR
+              "("
               (KeyUsageList
                 (KeyUsageElement PRIMARY))
-              CLOSE_PAR)
+              ")")
             IGNORE
             LEAVES)))
-      SEMICOLON)))
+      ";")))

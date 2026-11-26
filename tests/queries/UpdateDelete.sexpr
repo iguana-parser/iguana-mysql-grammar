@@ -17,23 +17,23 @@
               (ColumnRef
                 (FieldIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              EQUAL
+              "="
               (Expression
                 (Expression
                   (ExpressionColumnRef
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                PLUS
+                "+"
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))))
-            ((COMMA UpdateElement)*
-              COMMA
+            (("," UpdateElement)*
+              ","
               (UpdateElement
                 (ColumnRef
                   (FieldIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                EQUAL
+                "="
                 DEFAULT)))
           (WhereClause
             WHERE
@@ -42,7 +42,7 @@
                 (Expression
                   (ExpressionColumnRef
                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-              (CompOp EQUAL)
+              (CompOp "=")
               (Predicate
                 (Expression
                   (Literal
@@ -59,7 +59,7 @@
           (SimpleLimitClause
             LIMIT
             (LimitOption IntegerLiteral))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UpdateStatement
@@ -88,7 +88,7 @@
                         (QualifiedPair
                           (Identifier IdentifierContextGuard IdentifierWordToken)
                           (DotIdentifier DotWordIdentifier)))))
-                  (CompOp EQUAL)
+                  (CompOp "=")
                   (Predicate
                     (Expression
                       (ExpressionColumnRef
@@ -103,13 +103,13 @@
                   (QualifiedPair
                     (Identifier IdentifierContextGuard IdentifierWordToken)
                     (DotIdentifier DotWordIdentifier))))
-              EQUAL
+              "="
               (Expression
                 (ExpressionColumnRef
                   (QualifiedPair
                     (Identifier IdentifierContextGuard IdentifierWordToken)
                     (DotIdentifier DotWordIdentifier))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DeleteStatement
@@ -127,7 +127,7 @@
                     (Expression
                       (ExpressionColumnRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  (CompOp EQUAL)
+                  (CompOp "=")
                   (Predicate
                     (Expression
                       (Literal
@@ -144,7 +144,7 @@
               (SimpleLimitClause
                 LIMIT
                 (LimitOption IntegerLiteral))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DeleteStatement
@@ -178,14 +178,14 @@
                           (QualifiedPair
                             (Identifier IdentifierContextGuard IdentifierWordToken)
                             (DotIdentifier DotWordIdentifier)))))
-                    (CompOp EQUAL)
+                    (CompOp "=")
                     (Predicate
                       (Expression
                         (ExpressionColumnRef
                           (QualifiedPair
                             (Identifier IdentifierContextGuard IdentifierWordToken)
                             (DotIdentifier DotWordIdentifier))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DeleteStatement
@@ -221,11 +221,11 @@
                             (QualifiedPair
                               (Identifier IdentifierContextGuard IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier)))))
-                      (CompOp EQUAL)
+                      (CompOp "=")
                       (Predicate
                         (Expression
                           (ExpressionColumnRef
                             (QualifiedPair
                               (Identifier IdentifierContextGuard IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier)))))))))))))
-      SEMICOLON)))
+      ";")))

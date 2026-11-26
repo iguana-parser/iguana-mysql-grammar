@@ -14,8 +14,8 @@
                         (QualifiedPair
                           (Identifier IdentifierContextGuard IdentifierWordToken)
                           (DotIdentifier DotWordIdentifier))
-                        DOT
-                        MULT)))
+                        "."
+                        "*")))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -25,4 +25,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

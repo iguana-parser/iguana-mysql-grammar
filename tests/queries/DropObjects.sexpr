@@ -11,12 +11,12 @@
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              ((COMMA TableRef)*
-                COMMA
+              (("," TableRef)*
+                ","
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -28,7 +28,7 @@
               (ViewRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -38,7 +38,7 @@
             (IfExists IF EXISTS)
             (SchemaRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -49,7 +49,7 @@
             (ProcedureRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -60,7 +60,7 @@
             (FunctionRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -71,7 +71,7 @@
             (TriggerRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -82,4 +82,4 @@
             (EventRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)))
+      ";")))

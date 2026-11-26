@@ -13,13 +13,13 @@
                       (Expression
                         (SumExpr
                           (JsonFunction
-                            JSON_ARRAYAGG_CALL_OPEN
+                            i"json_arrayagg("
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
                             (JsonConstructorNullClause ABSENT ON NULL)
-                            CLOSE_PAR)))))
+                            ")")))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -29,7 +29,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -43,13 +43,13 @@
                       (Expression
                         (SumExpr
                           (JsonFunction
-                            JSON_ARRAYAGG_CALL_OPEN
+                            i"json_arrayagg("
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
                             (JsonConstructorNullClause NULL ON NULL)
-                            CLOSE_PAR)))))
+                            ")")))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -59,4 +59,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

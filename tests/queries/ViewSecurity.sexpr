@@ -7,16 +7,16 @@
           (CreateView
             (ViewPrefix
               (ViewReplaceOrAlgorithm
-                (ViewAlgorithm ALGORITHM EQUAL MERGE)))
+                (ViewAlgorithm ALGORITHM "=" MERGE)))
             (DefinerClause
               DEFINER
-              EQUAL
+              "="
               (User
                 (UserIdentifierOrText
                   (TextOrIdentifier
                     (TextStringLiteral SingleQuotedText))
                   (UserVariable
-                    AT_SIGN
+                    "@"
                     (TextStringLiteral SingleQuotedText)))))
             (ViewSuid SQL SECURITY INVOKER)
             VIEW
@@ -25,10 +25,10 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (ViewTail
               (ColumnInternalRefList
-                OPEN_PAR
+                "("
                 (ColumnInternalRef
                   (Identifier IdentifierContextGuard IdentifierWordToken))
-                CLOSE_PAR)
+                ")")
               AS
               (ViewQueryBlock
                 (QueryExpressionWithOptLockingClauses
@@ -52,7 +52,7 @@
                                       (QualifiedIdentifier
                                         (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
                 (ViewCheckOption WITH CASCADED CHECK OPTION))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -60,10 +60,10 @@
           (GroupAlterStatement1
             (AlterView
               (ViewAlgorithmOrMaterialization
-                (ViewAlgorithm ALGORITHM EQUAL UNDEFINED))
+                (ViewAlgorithm ALGORITHM "=" UNDEFINED))
               (DefinerClause
                 DEFINER
-                EQUAL
+                "="
                 (User CURRENT_USER))
               (ViewSuid SQL SECURITY DEFINER)
               VIEW
@@ -93,4 +93,4 @@
                                       (TableRef
                                         (QualifiedIdentifier
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
-      SEMICOLON)))
+      ";")))

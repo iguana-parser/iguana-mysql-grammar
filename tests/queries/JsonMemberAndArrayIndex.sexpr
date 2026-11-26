@@ -18,12 +18,12 @@
                         MEMBER
                         OF
                         (SimpleExprWithParentheses
-                          OPEN_PAR
+                          "("
                           (SimpleExpression
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          CLOSE_PAR))))
+                          ")"))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -33,7 +33,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -49,22 +49,22 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (KeyListWithExpression
-                  OPEN_PAR
+                  "("
                   (KeyPartOrExpression
                     (ExprWithParentheses
-                      OPEN_PAR
+                      "("
                       (Expression
-                        CAST_CALL_OPEN
+                        i"cast("
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))
                           (JsonOperator
-                            JSON_SEPARATOR
+                            "->"
                             (TextStringLiteral SingleQuotedText)))
                         AS
                         (CastType UNSIGNED)
                         (ArrayCast ARRAY)
-                        CLOSE_PAR)
-                      CLOSE_PAR))
-                  CLOSE_PAR))))))
-      SEMICOLON)))
+                        ")")
+                      ")"))
+                  ")"))))))
+      ";")))

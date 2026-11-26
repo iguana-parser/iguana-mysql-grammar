@@ -12,7 +12,7 @@
                   READ
                   ONLY
                   (TernaryOption DEFAULT)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -29,7 +29,7 @@
                       (CharsetName
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -45,4 +45,4 @@
                       (CollationName
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-      SEMICOLON)))
+      ";")))

@@ -6,11 +6,11 @@
           (Int64Literal IntegerLiteral)))))
   (NotRule NOT)
   IN
-  OPEN_PAR
+  "("
   (InListExpressions
     (Expression
       (Subquery
-        OPEN_PAR
+        "("
         (QueryExpressionWithOptLockingClauses
           (QueryExpression
             (QueryExpressionBody
@@ -23,12 +23,12 @@
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral)))))))))))
-        CLOSE_PAR))
-    COMMA
+        ")"))
+    ","
     (ExprList
       (Expression
         (Subquery
-          OPEN_PAR
+          "("
           (QueryExpressionWithOptLockingClauses
             (QueryExpression
               (QueryExpressionBody
@@ -41,5 +41,5 @@
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))))
-          CLOSE_PAR))))
-  CLOSE_PAR)
+          ")"))))
+  ")")

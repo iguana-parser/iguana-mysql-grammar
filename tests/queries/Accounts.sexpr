@@ -13,7 +13,7 @@
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText))
                     (UserVariable
-                      AT_SIGN
+                      "@"
                       (TextStringLiteral SingleQuotedText))))
                 (GroupCreateUser1
                   (Identification
@@ -22,7 +22,7 @@
                       BY
                       (TextStringLiteral SingleQuotedText))))))
             CreateUserTail)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -37,14 +37,14 @@
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))
                       (UserVariable
-                        AT_SIGN
+                        "@"
                         (TextStringLiteral SingleQuotedText))))
                   (GroupAlterUser4
                     (IdentifiedByRandomPassword IDENTIFIED BY RANDOM PASSWORD)
                     (GroupAlterUser2
                       (RetainCurrentPassword RETAIN CURRENT PASSWORD)))))
               CreateUserTail))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -59,13 +59,13 @@
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))
                       (UserVariable
-                        AT_SIGN
+                        "@"
                         (TextStringLiteral SingleQuotedText))))
                   GroupAlterUser4))
               (CreateUserTail
                 (AccountLockPasswordExpireOptions*
                   (AccountLockPasswordExpireOptions ACCOUNT LOCK)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -77,7 +77,7 @@
                 (TextOrIdentifier
                   (TextStringLiteral SingleQuotedText))
                 (UserVariable
-                  AT_SIGN
+                  "@"
                   (TextStringLiteral SingleQuotedText))))
             TO
             (User
@@ -85,9 +85,9 @@
                 (TextOrIdentifier
                   (TextStringLiteral SingleQuotedText))
                 (UserVariable
-                  AT_SIGN
+                  "@"
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -100,12 +100,12 @@
                 (TextOrIdentifier
                   (TextStringLiteral SingleQuotedText))
                 (UserVariable
-                  AT_SIGN
+                  "@"
                   (TextStringLiteral SingleQuotedText))))
-            (Equal EQUAL)
+            (Equal "=")
             (TextString
               (TextStringLiteral SingleQuotedText)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -119,6 +119,6 @@
                   (TextOrIdentifier
                     (TextStringLiteral SingleQuotedText))
                   (UserVariable
-                    AT_SIGN
+                    "@"
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)))
+      ";")))

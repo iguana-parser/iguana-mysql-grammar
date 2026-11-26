@@ -17,8 +17,8 @@
                       (SelectAlias
                         AS
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -27,7 +27,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -36,7 +36,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -45,7 +45,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -54,7 +54,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -63,7 +63,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -72,7 +72,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -81,7 +81,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -90,7 +90,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -99,7 +99,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -108,7 +108,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -117,7 +117,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -126,4 +126,4 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-      SEMICOLON)))
+      ";")))

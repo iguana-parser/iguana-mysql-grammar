@@ -14,15 +14,15 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (LoadDataFileTail
             (LoadDataFileTargetList
-              OPEN_PAR
+              "("
               (FieldOrVariableList
                 (FieldOrVariable
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                ((COMMA FieldOrVariable)*
-                  COMMA
+                (("," FieldOrVariable)*
+                  ","
                   (FieldOrVariable
                     (UserVariable AtTextSuffix))))
-              CLOSE_PAR))))
-      SEMICOLON)))
+              ")"))))
+      ";")))

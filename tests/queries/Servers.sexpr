@@ -16,27 +16,27 @@
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (ServerOptions
               OPTIONS
-              OPEN_PAR
+              "("
               (ServerOption
                 HOST
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText))))
-              ((COMMA ServerOption)*
-                COMMA
+              (("," ServerOption)*
+                ","
                 (ServerOption
                   DATABASE
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText))))
-                COMMA
+                ","
                 (ServerOption
                   USER
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText)))))
-              CLOSE_PAR))))
-      SEMICOLON)
+              ")"))))
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -49,14 +49,14 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (ServerOptions
                 OPTIONS
-                OPEN_PAR
+                "("
                 (ServerOption
                   HOST
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText))))
-                CLOSE_PAR)))))
-      SEMICOLON)
+                ")")))))
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -67,4 +67,4 @@
             (ServerRef
               (TextOrIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)))
+      ";")))

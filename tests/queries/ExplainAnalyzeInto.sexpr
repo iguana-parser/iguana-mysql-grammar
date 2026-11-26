@@ -9,12 +9,12 @@
               ANALYZE
               (ExplainFormatOptions
                 FORMAT
-                EQUAL
+                "="
                 (JsonExplainFormat JsonFormatWord)
                 (ExplainInto
                   INTO
                   (UserVariable
-                    AT_SIGN
+                    "@"
                     (TextStringLiteral SingleQuotedText)))))
             (ExplainableStatement
               (SelectStatement
@@ -29,4 +29,4 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))))))
-      SEMICOLON)))
+      ";")))

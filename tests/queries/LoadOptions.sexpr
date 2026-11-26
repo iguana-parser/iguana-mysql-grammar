@@ -17,10 +17,10 @@
           (UsePartition
             PARTITION
             (IdentifierListWithParentheses
-              OPEN_PAR
+              "("
               (IdentifierList
                 (Identifier IdentifierContextGuard IdentifierWordToken))
-              CLOSE_PAR))
+              ")"))
           (CharsetClause
             (Charset CHAR SET)
             (CharsetName
@@ -36,17 +36,17 @@
                   (TextStringLiteral SingleQuotedText)))))
           (LoadDataFileTail
             (LoadDataFileTargetList
-              OPEN_PAR
+              "("
               (FieldOrVariableList
                 (FieldOrVariable
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                ((COMMA FieldOrVariable)*
-                  COMMA
+                (("," FieldOrVariable)*
+                  ","
                   (FieldOrVariable
                     (ColumnRef
                       (FieldIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-              CLOSE_PAR))))
-      SEMICOLON)))
+              ")"))))
+      ";")))

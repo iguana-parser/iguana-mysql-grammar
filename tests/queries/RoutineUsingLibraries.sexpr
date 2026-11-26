@@ -9,8 +9,8 @@
             (FunctionName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            OPEN_PAR
-            CLOSE_PAR
+            "("
+            ")"
             RETURNS
             (TypeWithOptCollate
               (DataType INT))
@@ -21,13 +21,13 @@
                     LANGUAGE
                     (Identifier IdentifierContextGuard IdentifierWordToken))))
               USING
-              OPEN_PAR
+              "("
               (LibraryList
                 (LibraryName
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                ((COMMA LibraryName)*
-                  COMMA
+                (("," LibraryName)*
+                  ","
                   (LibraryName
                     (QualifiedIdentifier
                       (QualifiedPair
@@ -35,17 +35,17 @@
                         (DotIdentifier DotWordIdentifier)))
                     AS
                     (Identifier IdentifierContextGuard IdentifierWordToken))
-                  COMMA
+                  ","
                   (LibraryName
                     (QualifiedIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-              CLOSE_PAR)
+              ")")
             (StoredRoutineBody
               AS
               (RoutineString
                 (TextStringLiteral SingleQuotedText))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -55,8 +55,8 @@
             (FunctionName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            OPEN_PAR
-            CLOSE_PAR
+            "("
+            ")"
             RETURNS
             (TypeWithOptCollate
               (DataType INT))
@@ -64,12 +64,12 @@
               (RoutineCreateOption*
                 (RoutineCreateOption DETERMINISTIC))
               USING
-              OPEN_PAR
+              "("
               (LibraryList
                 (LibraryName
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-              CLOSE_PAR
+              ")"
               (RoutineCreateOption*
                 (RoutineCreateOption
                   (RoutineOption
@@ -79,7 +79,7 @@
               AS
               (RoutineString
                 (TextStringLiteral SingleQuotedText))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -89,8 +89,8 @@
             (FunctionRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            (RoutineAlterOptions USING OPEN_PAR CLOSE_PAR))))
-      SEMICOLON)
+            (RoutineAlterOptions USING "(" ")"))))
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -102,19 +102,19 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (RoutineAlterOptions
               USING
-              OPEN_PAR
+              "("
               (LibraryList
                 (LibraryName
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-              CLOSE_PAR
+              ")"
               (RoutineOption*
                 (RoutineOption
                   COMMENT
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -132,12 +132,12 @@
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText)))))
               USING
-              OPEN_PAR
+              "("
               (LibraryList
                 (LibraryName
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-              CLOSE_PAR
+              ")"
               (RoutineOption*
                 (RoutineOption LANGUAGE SQL))))))
-      SEMICOLON)))
+      ";")))

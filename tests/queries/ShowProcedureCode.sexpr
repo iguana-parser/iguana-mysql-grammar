@@ -9,4 +9,4 @@
           (ProcedureRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)))
+      ";")))

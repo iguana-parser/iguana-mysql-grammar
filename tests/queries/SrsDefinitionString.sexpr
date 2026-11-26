@@ -14,4 +14,4 @@
                 DEFINITION
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)))
+      ";")))

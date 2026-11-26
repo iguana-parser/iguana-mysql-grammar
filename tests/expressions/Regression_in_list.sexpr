@@ -5,14 +5,14 @@
         (Identifier IdentifierContextGuard IdentifierWordToken))))
   (NotRule NOT)
   IN
-  OPEN_PAR
+  "("
   (InListExpressions
     (Expression
       (ExpressionColumnRef
         (Identifier IdentifierContextGuard IdentifierWordToken)))
-    COMMA
+    ","
     (ExprList
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken)))))
-  CLOSE_PAR)
+  ")")

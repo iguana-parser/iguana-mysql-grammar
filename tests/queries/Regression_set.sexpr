@@ -8,7 +8,7 @@
             (OptionValueNoOptionType
               (LvalueVariable
                 (Identifier IdentifierContextGuard IdentifierWordToken))
-              (Equal EQUAL)
+              (Equal "=")
               (SetExprOrDefault
                 (Expression
                   (Literal
@@ -16,4 +16,4 @@
                       (TextLiteralHead
                         (TextStringLiteral SingleQuotedText)))))))
             OptionValueListContinued)))
-      SEMICOLON)))
+      ";")))

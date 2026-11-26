@@ -7,30 +7,30 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               (UserVariable AtTextSuffix)
-              (Equal EQUAL)
+              (Equal "=")
               (Expression
                 (Literal
                   (NumLiteral
                     (Int64Literal IntegerLiteral)))))
             (OptionValueListContinued
-              ((COMMA OptionValue)*
-                COMMA
+              (("," OptionValue)*
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
                         GLOBAL
-                        (SystemScopeDot DOT))
+                        (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)))
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -41,7 +41,7 @@
               (OptionValueFollowingOptionType
                 (LvalueVariable
                   (Identifier IdentifierContextGuard IdentifierWordToken))
-                (Equal EQUAL)
+                (Equal "=")
                 (SetExprOrDefault
                   (Expression
                     (Literal
@@ -49,7 +49,7 @@
                         (TextLiteralHead
                           (TextStringLiteral SingleQuotedText)))))))
               OptionValueListContinued))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -67,7 +67,7 @@
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))))
             OptionValueListContinued)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -79,7 +79,7 @@
                 ISOLATION
                 LEVEL
                 (GroupIsolationLevel1 READ COMMITTED))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -95,17 +95,17 @@
                           AT_AT_SIGN
                           (RvalueSystemVariableType
                             SESSION
-                            (SystemScopeDot DOT))
+                            (SystemScopeDot "."))
                           (RvalueSystemVariable
                             (ScopedRvalueName AdjacentScopedWord)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (UserVariable AtTextSuffix)
-                          ASSIGN
+                          ":="
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral))))))))))))))
-      SEMICOLON)))
+      ";")))

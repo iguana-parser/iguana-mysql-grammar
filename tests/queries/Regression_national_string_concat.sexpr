@@ -16,4 +16,4 @@
                             (TextLiteralHead NationalText)
                             (TextStringLiteral*
                               (TextStringLiteral SingleQuotedText)))))))))))))
-      SEMICOLON)))
+      ";")))

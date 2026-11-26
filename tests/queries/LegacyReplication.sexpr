@@ -12,7 +12,7 @@
                 (InnodbName InnodbNameWord))
               MASTER
               KEY))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -26,13 +26,13 @@
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
@@ -46,4 +46,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

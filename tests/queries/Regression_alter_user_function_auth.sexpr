@@ -10,10 +10,10 @@
               (UserFunction
                 (GroupUserFunction1
                   USER
-                  (Parentheses OPEN_PAR CLOSE_PAR)))
+                  (Parentheses "(" ")")))
               (GroupAlterUserStatement1
                 (IdentifiedByPassword
                   IDENTIFIED
                   BY
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)))
+      ";")))

@@ -22,7 +22,7 @@
                           (Int64Literal IntegerLiteral))))
                     (Interval
                       (IntervalTimeStamp DAY)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -35,7 +35,7 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterEventChanges
                 (AlterEventSchedule ON COMPLETION NOT PRESERVE))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -51,7 +51,7 @@
                 TO
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -64,7 +64,7 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterEventChanges
                 (GroupAlterEvent1 ENABLE))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -80,7 +80,7 @@
                   DISABLE
                   ON
                   (Replica SLAVE)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -96,7 +96,7 @@
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -123,4 +123,4 @@
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral))))))))))))))))))
-      SEMICOLON)))
+      ";")))

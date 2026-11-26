@@ -13,10 +13,10 @@
               (InsertValues
                 VALUES
                 (ValueList
-                  OPEN_PAR
+                  "("
                   (Values
                     (Expression
                       (Literal
                         (NullLiteral NULL))))
-                  CLOSE_PAR))))))
-      SEMICOLON)))
+                  ")"))))))
+      ";")))

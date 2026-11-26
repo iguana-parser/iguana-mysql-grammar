@@ -9,4 +9,4 @@
           (FunctionRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)))
+      ";")))

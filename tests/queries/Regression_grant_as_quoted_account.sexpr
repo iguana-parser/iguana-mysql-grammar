@@ -10,7 +10,7 @@
                 (RoleOrPrivilegesList
                   (RoleOrPrivilege SELECT)))
               ON
-              (GrantIdentifier MULT DOT MULT)
+              (GrantIdentifier "*" "." "*")
               TO
               (GrantTargetList
                 (UserList
@@ -25,6 +25,6 @@
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText))
                     (UserVariable
-                      AT_SIGN
+                      "@"
                       (TextStringLiteral SingleQuotedText)))))))))
-      SEMICOLON)))
+      ";")))

@@ -11,7 +11,7 @@
             (SourceDefinitions
               (SourceDefinition
                 SOURCE_SSL_KEY
-                EQUAL
+                "="
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)))
+      ";")))

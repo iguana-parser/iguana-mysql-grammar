@@ -10,7 +10,7 @@
               (Role
                 (RoleIdentifierOrText
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -22,12 +22,12 @@
                   (RoleOrPrivilege
                     SELECT
                     (ColumnInternalRefList
-                      OPEN_PAR
+                      "("
                       (ColumnInternalRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))
-                      CLOSE_PAR))
-                  ((COMMA RoleOrPrivilege)*
-                    COMMA
+                      ")"))
+                  (("," RoleOrPrivilege)*
+                    ","
                     (RoleOrPrivilege UPDATE))))
               ON
               (GrantIdentifier
@@ -42,9 +42,9 @@
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))
                       (UserVariable
-                        AT_SIGN
+                        "@"
                         (TextStringLiteral SingleQuotedText))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -55,7 +55,7 @@
                 (RoleOrPrivilegesList
                   (RoleOrPrivilege SELECT)))
               ON
-              (GrantIdentifier MULT DOT MULT)
+              (GrantIdentifier "*" "." "*")
               TO
               (GrantTargetList
                 (UserList
@@ -77,7 +77,7 @@
                       (Role
                         (RoleIdentifierOrText
                           (TextStringLiteral SingleQuotedText)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -97,7 +97,7 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -115,7 +115,7 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -128,7 +128,7 @@
               (Role
                 (RoleIdentifierOrText
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -145,7 +145,7 @@
               (Role
                 (RoleIdentifierOrText
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -156,4 +156,4 @@
               (Role
                 (RoleIdentifierOrText
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)))
+      ";")))

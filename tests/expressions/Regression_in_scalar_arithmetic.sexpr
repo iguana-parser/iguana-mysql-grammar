@@ -5,12 +5,12 @@
         (NumLiteral
           (Int64Literal IntegerLiteral)))))
   IN
-  OPEN_PAR
+  "("
   (InListExpressions
     (Expression
       (Expression
         (Subquery
-          OPEN_PAR
+          "("
           (QueryExpressionWithOptLockingClauses
             (QueryExpression
               (QueryExpressionBody
@@ -23,10 +23,10 @@
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))))
-          CLOSE_PAR))
-      PLUS
+          ")"))
+      "+"
       (Expression
         (Literal
           (NumLiteral
             (Int64Literal IntegerLiteral))))))
-  CLOSE_PAR)
+  ")")

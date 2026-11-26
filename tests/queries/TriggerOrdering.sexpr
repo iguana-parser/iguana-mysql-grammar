@@ -31,14 +31,14 @@
                       (LvalueVariable
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (DotIdentifier DotWordIdentifier))
-                      (Equal EQUAL)
+                      (Equal "=")
                       (SetExprOrDefault
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))))
                     OptionValueListContinued)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -70,14 +70,14 @@
                       (LvalueVariable
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (DotIdentifier DotWordIdentifier))
-                      (Equal EQUAL)
+                      (Equal "=")
                       (SetExprOrDefault
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))))
                     OptionValueListContinued)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -109,11 +109,11 @@
                       (LvalueVariable
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (DotIdentifier DotWordIdentifier))
-                      (Equal EQUAL)
+                      (Equal "=")
                       (SetExprOrDefault
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))))
                     OptionValueListContinued)))))))
-      SEMICOLON)))
+      ";")))

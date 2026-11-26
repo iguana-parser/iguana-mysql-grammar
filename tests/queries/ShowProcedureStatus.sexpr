@@ -3,4 +3,4 @@
     (Query
       (SimpleStatement
         (ShowProcedureStatusStatement SHOW PROCEDURE STATUS))
-      SEMICOLON)))
+      ";")))

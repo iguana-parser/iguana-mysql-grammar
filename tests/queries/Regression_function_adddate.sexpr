@@ -13,47 +13,47 @@
                       (Expression
                         (RuntimeFunctionCall
                           (GroupRuntimeFunctionCall3
-                            ADDDATE_CALL_OPEN
+                            i"adddate("
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-                            COMMA
+                            ","
                             (GroupRuntimeFunctionCall1
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral)))))
-                            CLOSE_PAR))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                            ")"))))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (FunctionCall
                             (UnqualifiedFunctionName ContextualFunctionName)
-                            OPEN_PAR
+                            "("
                             (UdfExprList
                               (UdfExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              ((COMMA UdfExpr)*
-                                COMMA
+                              (("," UdfExpr)*
+                                ","
                                 (UdfExpr
                                   (Expression
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral)))))))
-                            CLOSE_PAR)))
-                      COMMA
+                            ")")))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (GroupRuntimeFunctionCall3
-                              SUBDATE_CALL_OPEN
+                              i"subdate("
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              COMMA
+                              ","
                               (GroupRuntimeFunctionCall2
                                 INTERVAL
                                 (Expression
@@ -62,5 +62,5 @@
                                       (Int64Literal IntegerLiteral))))
                                 (Interval
                                   (IntervalTimeStamp DAY)))
-                              CLOSE_PAR))))))))))))
-      SEMICOLON)))
+                              ")"))))))))))))
+      ";")))

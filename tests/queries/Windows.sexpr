@@ -13,11 +13,11 @@
                       (Expression
                         (WindowFunctionCall
                           ROW_NUMBER
-                          (Parentheses OPEN_PAR CLOSE_PAR)
+                          (Parentheses "(" ")")
                           (WindowingClause
                             OVER
                             (WindowSpec
-                              OPEN_PAR
+                              "("
                               (WindowSpecDetails
                                 PARTITION
                                 BY
@@ -34,19 +34,19 @@
                                       (Expression
                                         (ExpressionColumnRef
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                              CLOSE_PAR)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                              ")")))))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (GroupSumExpr4
-                              SUM_CALL_OPEN
+                              i"sum("
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR
+                              ")"
                               (WindowingClause
                                 OVER
                                 (WindowName
@@ -67,7 +67,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       AS
                       (WindowSpec
-                        OPEN_PAR
+                        "("
                         (WindowSpecDetails
                           (OrderClause
                             ORDER
@@ -89,8 +89,8 @@
                                 AND
                                 (WindowFrameBound
                                   (WindowFrameStart CURRENT ROW))))))
-                        CLOSE_PAR)))))))))
-      SEMICOLON)
+                        ")")))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -104,24 +104,24 @@
                       (Expression
                         (WindowFunctionCall
                           LAG
-                          OPEN_PAR
+                          "("
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
                           (LeadLagInfo
-                            COMMA
+                            ","
                             (StableInteger
                               (Int64Literal IntegerLiteral))
-                            COMMA
+                            ","
                             (Expression
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))
-                          CLOSE_PAR
+                          ")"
                           (WindowingClause
                             OVER
                             (WindowSpec
-                              OPEN_PAR
+                              "("
                               (WindowSpecDetails
                                 (OrderClause
                                   ORDER
@@ -131,31 +131,31 @@
                                       (Expression
                                         (ExpressionColumnRef
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                              CLOSE_PAR)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                              ")")))))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (WindowFunctionCall
                             LEAD
-                            OPEN_PAR
+                            "("
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
                             (LeadLagInfo
-                              COMMA
+                              ","
                               (StableInteger
-                                (ParamOrVar PARAM_MARKER))
-                              COMMA
+                                (ParamOrVar "?"))
+                              ","
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral)))))
-                            CLOSE_PAR
+                            ")"
                             (WindowingClause
                               OVER
                               (WindowSpec
-                                OPEN_PAR
+                                "("
                                 (WindowSpecDetails
                                   (OrderClause
                                     ORDER
@@ -165,7 +165,7 @@
                                         (Expression
                                           (ExpressionColumnRef
                                             (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                                CLOSE_PAR)))))))
+                                ")")))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -175,7 +175,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -190,15 +190,15 @@
                         (WindowFunctionCall
                           FIRST_VALUE
                           (ExprWithParentheses
-                            OPEN_PAR
+                            "("
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-                            CLOSE_PAR)
+                            ")")
                           (WindowingClause
                             OVER
                             (WindowSpec
-                              OPEN_PAR
+                              "("
                               (WindowSpecDetails
                                 (OrderClause
                                   ORDER
@@ -218,21 +218,21 @@
                                       AND
                                       (WindowFrameBound
                                         (WindowFrameStart CURRENT ROW))))))
-                              CLOSE_PAR)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                              ")")))))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (WindowFunctionCall
                             NTILE
-                            OPEN_PAR
+                            "("
                             (StableInteger
                               (Int64Literal IntegerLiteral))
-                            CLOSE_PAR
+                            ")"
                             (WindowingClause
                               OVER
                               (WindowSpec
-                                OPEN_PAR
+                                "("
                                 (WindowSpecDetails
                                   (OrderClause
                                     ORDER
@@ -242,7 +242,7 @@
                                         (Expression
                                           (ExpressionColumnRef
                                             (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                                CLOSE_PAR)))))))
+                                ")")))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -252,4 +252,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

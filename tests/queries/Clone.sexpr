@@ -8,6 +8,6 @@
             LOCAL
             DATA
             DIRECTORY
-            (Equal EQUAL)
+            (Equal "=")
             (TextStringLiteral SingleQuotedText))))
-      SEMICOLON)))
+      ";")))

@@ -19,4 +19,4 @@
                     (GroupIntoClause1
                       OUTFILE
                       (TextStringLiteral SingleQuotedText)))))))))
-      SEMICOLON)))
+      ";")))

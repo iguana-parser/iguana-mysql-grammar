@@ -15,21 +15,21 @@
                           AT_AT_SIGN
                           (RvalueSystemVariableType
                             GLOBAL
-                            (SystemScopeDot DOT))
+                            (SystemScopeDot "."))
                           (RvalueSystemVariable
                             (ScopedRvalueName AdjacentScopedWord)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
                               GLOBAL
-                              (SystemScopeDot DOT))
+                              (SystemScopeDot "."))
                             (RvalueSystemVariable
                               (ScopedRvalueName AdjacentScopedWord)))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
@@ -39,7 +39,7 @@
                               (SystemScopeDot DigitScopeDot))
                             (RvalueSystemVariable
                               (ScopedRvalueName AdjacentScopedDigitWord)))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -55,21 +55,21 @@
                           AT_AT_SIGN
                           (RvalueSystemVariableType
                             GLOBAL
-                            (SystemScopeDot DOT))
+                            (SystemScopeDot "."))
                           (RvalueSystemVariable KeywordQualifiedPair))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
                               GLOBAL
-                              (SystemScopeDot DOT))
+                              (SystemScopeDot "."))
                             (RvalueSystemVariable
                               (ScopedRvalueName AdjacentScopedWord)
                               (DotIdentifier DotWordIdentifier)))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -85,25 +85,25 @@
                           AT_AT_SIGN
                           (RvalueSystemVariableType
                             GLOBAL
-                            (SystemScopeDot DOT))
+                            (SystemScopeDot "."))
                           (RvalueSystemVariable
                             (ScopedRvalueName
                               (TextStringLiteral SingleQuotedText))
                             (DotIdentifier DotWordIdentifier)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
                               GLOBAL
-                              (SystemScopeDot DOT))
+                              (SystemScopeDot "."))
                             (RvalueSystemVariable
                               (ScopedRvalueName
                                 (TextStringLiteral SingleQuotedText))
                               (DotIdentifier DotWordIdentifier)))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -114,34 +114,34 @@
                 AT_AT_SIGN
                 (SetVarIdentType
                   GLOBAL
-                  (SystemScopeDot DOT))
+                  (SystemScopeDot "."))
                 (ScopedSetVariable
                   (ScopedLvalueIdentifier AdjacentScopedWord)))
-              (Equal EQUAL)
+              (Equal "=")
               (SetExprOrDefault
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))))
             (OptionValueListContinued
-              ((COMMA OptionValue)*
-                COMMA
+              (("," OptionValue)*
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
                         GLOBAL
-                        (SystemScopeDot DOT))
+                        (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)))
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral)))))))
-                COMMA
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
@@ -151,10 +151,10 @@
                         (SystemScopeDot DigitScopeDot))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedDigitWord)))
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))))))))
-      SEMICOLON)))
+      ";")))

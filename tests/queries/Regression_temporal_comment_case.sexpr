@@ -15,4 +15,4 @@
                           (TemporalLiteral
                             TIME
                             (TextStringLiteral DoubleQuotedText))))))))))))
-      SEMICOLON)))
+      ";")))

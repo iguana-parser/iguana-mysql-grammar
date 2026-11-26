@@ -13,35 +13,35 @@
                       (Expression
                         (Literal
                           (HexLiteral QuotedHexLiteral))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (HexLiteral QuotedHexLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (BinaryLiteral QuotedBinaryLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (BinaryLiteral QuotedBinaryLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             CharsetIntroducer
                             (HexLiteral QuotedHexLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             CharsetIntroducer
                             (BinaryLiteral QuotedBinaryLiteral))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (InsertStatement
@@ -55,27 +55,27 @@
               (InsertValues
                 VALUES
                 (ValueList
-                  OPEN_PAR
+                  "("
                   (Values
                     (Expression
                       (Literal
                         (HexLiteral QuotedHexLiteral)))
-                    ((COMMA (Expression | DEFAULT))*
-                      COMMA
+                    (("," (Expression | DEFAULT))*
+                      ","
                       (Expression
                         (Literal
                           (BinaryLiteral QuotedBinaryLiteral)))
-                      COMMA
+                      ","
                       (Expression
                         (Literal
                           (HexLiteral QuotedHexLiteral)))
-                      COMMA
+                      ","
                       (Expression
                         (Literal
                           (HexLiteral QuotedHexLiteral)))
-                      COMMA
+                      ","
                       (Expression
                         (Literal
                           (BinaryLiteral QuotedBinaryLiteral)))))
-                  CLOSE_PAR))))))
-      SEMICOLON)))
+                  ")"))))))
+      ";")))

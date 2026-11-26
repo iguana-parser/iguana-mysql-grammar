@@ -11,22 +11,22 @@
             (SourceDefinitions
               (SourceDefinition
                 SOURCE_HOST
-                EQUAL
+                "="
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
-              ((COMMA SourceDefinition)*
-                COMMA
+              (("," SourceDefinition)*
+                ","
                 (SourceDefinition
                   SOURCE_PORT
-                  EQUAL
+                  "="
                   (UlongNumber IntegerLiteral))
-                COMMA
+                ","
                 (SourceDefinition
                   SOURCE_SSL_KEY
-                  EQUAL
+                  "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -35,12 +35,12 @@
             REPLICA
             (ReplicaThreadOptions
               (ReplicaThreadOption SQL_THREAD)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
           (StopReplicaStatement STOP REPLICA)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -50,25 +50,25 @@
             FILTER
             (FilterDefinition
               REPLICATE_DO_DB
-              EQUAL
-              OPEN_PAR
+              "="
+              "("
               (FilterDbList
                 (SchemaRef
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              CLOSE_PAR)
-            ((COMMA FilterDefinition)*
-              COMMA
+              ")")
+            (("," FilterDefinition)*
+              ","
               (FilterDefinition
                 REPLICATE_DO_TABLE
-                EQUAL
-                OPEN_PAR
+                "="
+                "("
                 (FilterTableList
                   (FilterTableRef
                     (QualifiedPair
                       (Identifier IdentifierContextGuard IdentifierWordToken)
                       (DotIdentifier DotWordIdentifier))))
-                CLOSE_PAR)))))
-      SEMICOLON)
+                ")")))))
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -81,20 +81,20 @@
               (TextLiteral
                 (TextLiteralHead
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
           RESET
           (ResetOption REPLICA ALL)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
           (GroupReplication START GROUP_REPLICATION)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
           (GroupReplication STOP GROUP_REPLICATION)))
-      SEMICOLON)))
+      ";")))

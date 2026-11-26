@@ -32,8 +32,7 @@ and signed-exponent distinctions. This makes the identifier rules LL(1).
 Eight shared word classes define keyword membership. Each identifier context
 derives its exclusions from these classes. The grammar is standalone and can
 be edited manually; moving a keyword changes only its class membership.
-Adding or changing a spelling requires updating its terminal and class entry,
-including any corresponding function-call token.
+Adding or changing a spelling requires updating its terminal and class entry.
 
 ## Scope
 
@@ -64,18 +63,6 @@ cargo build
 Generation uses default settings, including match memoization. Add
 `--first-parse true` to generate the first-parse version with the other
 settings unchanged.
-
-Run the optional keyword consistency check before regenerating golden files:
-
-```sh
-python3 scripts/check_keyword_classes.py
-```
-
-It checks terminal and class spellings, aliases, case variants and overlapping
-classes. It does not generate grammar content or determine whether a keyword
-belongs in the correct MySQL context. Golden tests check representative words
-from every class in each identifier context, rather than exhaustive MySQL
-conformance.
 
 The repository has golden-file tests for individual language features,
 including expected parse trees and rejected inputs:

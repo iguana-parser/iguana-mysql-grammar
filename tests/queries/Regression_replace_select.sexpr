@@ -22,4 +22,4 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))))))
-      SEMICOLON)))
+      ";")))

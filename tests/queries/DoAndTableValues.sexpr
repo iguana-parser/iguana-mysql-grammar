@@ -11,28 +11,28 @@
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))
-                PLUS
+                "+"
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))))
-            ((COMMA SelectItem)*
-              COMMA
+            (("," SelectItem)*
+              ","
               (SelectItem
                 (Expression
                   (FunctionCall
                     (UnqualifiedFunctionName
                       (PureIdentifier
                         (UnquotedIdentifier IdentifierContextGuard UnquotedIdentifierWordToken)))
-                    OPEN_PAR
+                    "("
                     (UdfExprList
                       (UdfExpr
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))))
-                    CLOSE_PAR)))))))
-      SEMICOLON)
+                    ")")))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -44,7 +44,7 @@
                   (TableRef
                     (QualifiedIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -55,34 +55,34 @@
                   VALUES
                   (RowValueExplicit
                     ROW
-                    OPEN_PAR
+                    "("
                     (Values
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))
-                      ((COMMA (Expression | DEFAULT))*
-                        COMMA
+                      (("," (Expression | DEFAULT))*
+                        ","
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))))
-                    CLOSE_PAR)
-                  ((COMMA RowValueExplicit)*
-                    COMMA
+                    ")")
+                  (("," RowValueExplicit)*
+                    ","
                     (RowValueExplicit
                       ROW
-                      OPEN_PAR
+                      "("
                       (Values
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
-                        ((COMMA (Expression | DEFAULT))*
-                          COMMA
+                        (("," (Expression | DEFAULT))*
+                          ","
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral))))))
-                      CLOSE_PAR))))))))
-      SEMICOLON)))
+                      ")"))))))))
+      ";")))

@@ -28,4 +28,4 @@
                         BY
                         (TextStringLiteral SingleQuotedText))))))
               CreateUserTail))))
-      SEMICOLON)))
+      ";")))

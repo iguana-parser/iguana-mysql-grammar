@@ -13,9 +13,9 @@
                 (DefaultEncryption
                   DEFAULT
                   ENCRYPTION
-                  EQUAL
+                  "="
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -31,6 +31,6 @@
                     (DefaultEncryption
                       DEFAULT
                       ENCRYPTION
-                      EQUAL
+                      "="
                       (TextStringLiteral SingleQuotedText)))))))))
-      SEMICOLON)))
+      ";")))

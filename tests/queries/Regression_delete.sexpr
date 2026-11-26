@@ -18,17 +18,17 @@
                       (ExpressionColumnRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
                   IN
-                  OPEN_PAR
+                  "("
                   (InListExpressions
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    COMMA
+                    ","
                     (ExprList
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))
-                  CLOSE_PAR))))))
-      SEMICOLON)))
+                  ")"))))))
+      ";")))

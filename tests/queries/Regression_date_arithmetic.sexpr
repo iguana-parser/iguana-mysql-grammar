@@ -14,7 +14,7 @@
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        PLUS
+                        "+"
                         INTERVAL
                         (Expression
                           (Literal
@@ -22,8 +22,8 @@
                               (Int64Literal IntegerLiteral))))
                         (Interval
                           (IntervalTimeStamp DAY))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           INTERVAL
@@ -33,7 +33,7 @@
                                 (Int64Literal IntegerLiteral))))
                           (Interval
                             (IntervalTimeStamp DAY))
-                          PLUS
+                          "+"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))
@@ -46,4 +46,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

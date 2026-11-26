@@ -10,7 +10,7 @@
         (Expression
           (ExpressionColumnRef
             (Identifier IdentifierContextGuard IdentifierWordToken))))))
-  (CompOp EQUAL)
+  (CompOp "=")
   (Predicate
     (Expression
       (ExpressionColumnRef

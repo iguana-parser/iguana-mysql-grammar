@@ -13,23 +13,23 @@
                       (Expression
                         (WindowFunctionCall
                           LEAD
-                          OPEN_PAR
+                          "("
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
                           (LeadLagInfo
-                            COMMA
+                            ","
                             (StableInteger
-                              (ParamOrVar PARAM_MARKER))
-                            COMMA
+                              (ParamOrVar "?"))
+                            ","
                             (Expression
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))
-                          CLOSE_PAR
+                          ")"
                           (WindowingClause
                             OVER
-                            (WindowSpec OPEN_PAR WindowSpecDetails CLOSE_PAR))))))
+                            (WindowSpec "(" WindowSpecDetails ")"))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -39,4 +39,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

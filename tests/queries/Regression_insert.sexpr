@@ -10,50 +10,50 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (GroupInsertStatement1
             (InsertFromConstructor
-              OPEN_PAR
+              "("
               (Fields
                 (InsertIdentifier
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                ((COMMA InsertIdentifier)*
-                  COMMA
+                (("," InsertIdentifier)*
+                  ","
                   (InsertIdentifier
                     (ColumnRef
                       (FieldIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-              CLOSE_PAR
+              ")"
               (InsertValues
                 VALUES
                 (ValueList
-                  OPEN_PAR
+                  "("
                   (Values
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    ((COMMA (Expression | DEFAULT))*
-                      COMMA
+                    (("," (Expression | DEFAULT))*
+                      ","
                       (Expression
                         (Literal
                           (TextLiteral
                             (TextLiteralHead
                               (TextStringLiteral SingleQuotedText)))))))
-                  CLOSE_PAR
-                  ((COMMA OPEN_PAR Values? CLOSE_PAR)*
-                    COMMA
-                    OPEN_PAR
+                  ")"
+                  (("," "(" Values? ")")*
+                    ","
+                    "("
                     (Values
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))
-                      ((COMMA (Expression | DEFAULT))*
-                        COMMA
+                      (("," (Expression | DEFAULT))*
+                        ","
                         (Expression
                           (Literal
                             (TextLiteral
                               (TextLiteralHead
                                 (TextStringLiteral SingleQuotedText)))))))
-                    CLOSE_PAR)))))))
-      SEMICOLON)))
+                    ")")))))))
+      ";")))

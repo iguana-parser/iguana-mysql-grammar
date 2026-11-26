@@ -8,7 +8,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -16,25 +16,25 @@
                         (TableFactor
                           (TableFunction
                             JSON_TABLE
-                            OPEN_PAR
+                            "("
                             (Expression
                               (Literal
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
-                            COMMA
+                            ","
                             (TextStringLiteral SingleQuotedText)
                             (ColumnsClause
                               COLUMNS
-                              OPEN_PAR
+                              "("
                               (JtColumn
                                 (Identifier IdentifierContextGuard IdentifierWordToken)
                                 (DataType INT)
                                 PATH
                                 (TextStringLiteral SingleQuotedText))
-                              CLOSE_PAR)
-                            CLOSE_PAR
+                              ")")
+                            ")"
                             (TableAlias
                               AS
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-      SEMICOLON)))
+      ";")))

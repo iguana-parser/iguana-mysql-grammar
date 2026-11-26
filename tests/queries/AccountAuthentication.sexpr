@@ -20,7 +20,7 @@
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))))))
               CreateUserTail))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -49,7 +49,7 @@
                         BY
                         (TextStringLiteral SingleQuotedText))))))
               CreateUserTail))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -69,7 +69,7 @@
                     FACTOR)
                   INITIATE
                   REGISTRATION))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -80,7 +80,7 @@
               (UserFunction
                 (GroupUserFunction1
                   USER
-                  (Parentheses OPEN_PAR CLOSE_PAR)))
+                  (Parentheses "(" ")")))
               (GroupAlterUserStatement1
                 (UserRegistration
                   (Factor
@@ -94,7 +94,7 @@
                   AS
                   (TextStringHash
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -122,7 +122,7 @@
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken))))))))
             CreateUserTail)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -149,7 +149,7 @@
                       BY
                       (TextStringLiteral SingleQuotedText))))))
             CreateUserTail)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -173,4 +173,4 @@
                     AUTHENTICATION
                     (IdentifiedByRandomPassword IDENTIFIED BY RANDOM PASSWORD)))))
             CreateUserTail)))
-      SEMICOLON)))
+      ";")))

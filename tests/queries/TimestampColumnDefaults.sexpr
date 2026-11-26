@@ -10,7 +10,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -25,8 +25,8 @@
                             (NowOrSignedLiteral
                               (Now
                                 (GroupNow1 NOW FunctionDatetimePrecision)))))))))
-                ((COMMA TableElement)*
-                  COMMA
+                (("," TableElement)*
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -34,7 +34,7 @@
                       (FieldDefinition
                         (DataType
                           DATETIME
-                          (TypeDatetimePrecision OPEN_PAR IntegerLiteral CLOSE_PAR))
+                          (TypeDatetimePrecision "(" IntegerLiteral ")"))
                         (GroupFieldDefinition1
                           (ColumnAttribute*
                             (ColumnAttribute
@@ -43,15 +43,15 @@
                                 (Now
                                   (GroupNow1
                                     NOW
-                                    (FunctionDatetimePrecision OPEN_PAR IntegerLiteral CLOSE_PAR)))))
+                                    (FunctionDatetimePrecision "(" IntegerLiteral ")")))))
                             (ColumnAttribute
                               (GroupColumnAttribute1
                                 ON
                                 UPDATE
                                 NOW
                                 (TimeFunctionParameters
-                                  OPEN_PAR
+                                  "("
                                   (FractionalPrecision IntegerLiteral)
-                                  CLOSE_PAR))))))))))
-              CLOSE_PAR))))
-      SEMICOLON)))
+                                  ")"))))))))))
+              ")"))))
+      ";")))

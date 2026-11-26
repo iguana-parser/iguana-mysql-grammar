@@ -8,7 +8,7 @@
             (ExplainOptions
               (ExplainFormatOptions
                 FORMAT
-                EQUAL
+                "="
                 (JsonExplainFormat JsonFormatWord)
                 (ExplainInto
                   INTO
@@ -26,7 +26,7 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -35,12 +35,12 @@
             (ExplainOptions
               (ExplainFormatOptions
                 FORMAT
-                EQUAL
+                "="
                 (JsonExplainFormat QuotedJsonFormat)
                 (ExplainInto
                   INTO
                   (UserVariable
-                    AT_SIGN
+                    "@"
                     (TextStringLiteral SingleQuotedText)))))
             (ExplainableStatement
               (SelectStatement
@@ -55,7 +55,7 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -65,7 +65,7 @@
               (ExplainFormatOptions
                 (EmptyExplainInto
                   INTO
-                  (EmptyExplainTarget AT_SIGN EmptyQuotedExplainTarget))))
+                  (EmptyExplainTarget "@" EmptyQuotedExplainTarget))))
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
@@ -79,7 +79,7 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -89,7 +89,7 @@
               (ExplainFormatOptions
                 (EmptyExplainInto
                   INTO
-                  (EmptyExplainTarget AT_SIGN EmptyQuotedExplainTarget))))
+                  (EmptyExplainTarget "@" EmptyQuotedExplainTarget))))
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
@@ -103,7 +103,7 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -112,11 +112,11 @@
             (ExplainOptions
               (ExplainFormatOptions
                 FORMAT
-                EQUAL
+                "="
                 (OtherExplainFormat OtherFormatWord)
                 (EmptyExplainInto
                   INTO
-                  (EmptyExplainTarget AT_SIGN EmptyQuotedExplainTarget))))
+                  (EmptyExplainTarget "@" EmptyQuotedExplainTarget))))
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
@@ -130,4 +130,4 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))))))
-      SEMICOLON)))
+      ";")))

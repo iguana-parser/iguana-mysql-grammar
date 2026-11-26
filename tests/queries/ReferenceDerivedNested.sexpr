@@ -15,8 +15,8 @@
                           (QualifiedPair
                             (Identifier IdentifierContextGuard IdentifierWordToken)
                             (DotIdentifier DotWordIdentifier)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
@@ -32,13 +32,13 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                      ((COMMA TableReference)*
-                        COMMA
+                      (("," TableReference)*
+                        ","
                         (TableReference
                           (TableFactor
                             (DerivedTable
                               (Subquery
-                                OPEN_PAR
+                                "("
                                 (QueryExpressionWithOptLockingClauses
                                   (QueryExpression
                                     (QueryExpressionBody
@@ -64,13 +64,13 @@
                                                     (TableRef
                                                       (QualifiedIdentifier
                                                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                              ((COMMA TableReference)*
-                                                COMMA
+                                              (("," TableReference)*
+                                                ","
                                                 (TableReference
                                                   (TableFactor
                                                     (DerivedTable
                                                       (Subquery
-                                                        OPEN_PAR
+                                                        "("
                                                         (QueryExpressionWithOptLockingClauses
                                                           (QueryExpression
                                                             (QueryExpressionBody
@@ -102,13 +102,13 @@
                                                                             (QualifiedPair
                                                                               (Identifier IdentifierContextGuard IdentifierWordToken)
                                                                               (DotIdentifier DotWordIdentifier)))))
-                                                                      (CompOp GREATER_THAN)
+                                                                      (CompOp ">")
                                                                       (Predicate
                                                                         (Expression
                                                                           (Literal
                                                                             (NumLiteral
                                                                               (Int64Literal IntegerLiteral))))))))))))
-                                                        CLOSE_PAR)
+                                                        ")")
                                                       (TableAlias
                                                         AS
                                                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))
@@ -121,14 +121,14 @@
                                                     (QualifiedPair
                                                       (Identifier IdentifierContextGuard IdentifierWordToken)
                                                       (DotIdentifier DotWordIdentifier)))))
-                                              (CompOp EQUAL)
+                                              (CompOp "=")
                                               (Predicate
                                                 (Expression
                                                   (ExpressionColumnRef
                                                     (QualifiedPair
                                                       (Identifier IdentifierContextGuard IdentifierWordToken)
                                                       (DotIdentifier DotWordIdentifier))))))))))))
-                                CLOSE_PAR)
+                                ")")
                               (TableAlias
                                 AS
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
@@ -141,11 +141,11 @@
                             (QualifiedPair
                               (Identifier IdentifierContextGuard IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier)))))
-                      (CompOp EQUAL)
+                      (CompOp "=")
                       (Predicate
                         (Expression
                           (ExpressionColumnRef
                             (QualifiedPair
                               (Identifier IdentifierContextGuard IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier)))))))))))))
-      SEMICOLON)))
+      ";")))

@@ -13,7 +13,7 @@
                       (QueryPrimary
                         (QuerySpecification
                           SELECT
-                          (SelectItemList MULT)
+                          (SelectItemList "*")
                           (FromClause
                             FROM
                             (TableReferenceList
@@ -32,7 +32,7 @@
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
                               IN
                               (Subquery
-                                OPEN_PAR
+                                "("
                                 (QueryExpressionWithOptLockingClauses
                                   (QueryExpression
                                     (QueryExpressionBody
@@ -80,7 +80,7 @@
                                         (OrderExpression
                                           (Expression
                                             (Subquery
-                                              OPEN_PAR
+                                              "("
                                               (QueryExpressionWithOptLockingClauses
                                                 (QueryExpression
                                                   (QueryExpressionBody
@@ -92,14 +92,14 @@
                                                             (Expression
                                                               (ExpressionColumnRef
                                                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-                                              CLOSE_PAR)))))))
-                                CLOSE_PAR))))))
+                                              ")")))))))
+                                ")"))))))
                     UNION
                     (QueryExpressionBody
                       (QueryPrimary
                         (QuerySpecification
                           SELECT
-                          (SelectItemList MULT)
+                          (SelectItemList "*")
                           (FromClause
                             FROM
                             (TableReferenceList
@@ -116,7 +116,7 @@
                       (OrderExpression
                         (Expression
                           (Subquery
-                            OPEN_PAR
+                            "("
                             (QueryExpressionWithOptLockingClauses
                               (QueryExpression
                                 (QueryExpressionBody
@@ -128,5 +128,5 @@
                                           (Expression
                                             (ExpressionColumnRef
                                               (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)))
+                            ")")))))))))))
+      ";")))

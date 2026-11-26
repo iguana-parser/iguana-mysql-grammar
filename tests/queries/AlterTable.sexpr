@@ -21,8 +21,8 @@
                         (FieldDefinition
                           (DataType INT)
                           GroupFieldDefinition1)))
-                    ((COMMA (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
-                      COMMA
+                    (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
+                      ","
                       (AlterListItem
                         MODIFY
                         COLUMN
@@ -32,18 +32,18 @@
                           (DataType
                             (GroupDataType2 VARCHAR)
                             (FieldLength
-                              OPEN_PAR
+                              "("
                               (RealUlonglongNumber IntegerLiteral)
-                              CLOSE_PAR))
+                              ")"))
                           GroupFieldDefinition1))
-                      COMMA
+                      ","
                       (AlterListItem
                         DROP
                         (GroupAlterListItem2
                           COLUMN
                           (ColumnInternalRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -64,7 +64,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       TO
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -86,25 +86,25 @@
                           (IndexName
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         (KeyListWithExpression
-                          OPEN_PAR
+                          "("
                           (KeyPartOrExpression
                             (KeyPart
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          CLOSE_PAR)))
-                    ((COMMA (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
-                      COMMA
+                          ")")))
+                    (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
+                      ","
                       (AlterCommandsModifier
                         (AlterAlgorithmOption
                           ALGORITHM
-                          EQUAL
+                          "="
                           (AlterAlgorithmName AlgorithmNameWord)))
-                      COMMA
+                      ","
                       (AlterCommandsModifier
                         (AlterLockOption
                           LOCK
-                          EQUAL
+                          "="
                           (AlterLockName LockNameWord)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -124,4 +124,4 @@
                       (TableName
                         (QualifiedIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-      SEMICOLON)))
+      ";")))

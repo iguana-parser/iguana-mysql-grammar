@@ -13,14 +13,14 @@
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            COUNT_CALL_OPEN
-                            (GroupSumExpr2 MULT)
-                            CLOSE_PAR)))))
+                            i"count("
+                            (GroupSumExpr2 "*")
+                            ")")))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -44,10 +44,10 @@
                       (BooleanPrimary
                         (Expression
                           (SumExpr
-                            COUNT_CALL_OPEN
-                            (GroupSumExpr2 MULT)
-                            CLOSE_PAR)))
-                      (CompOp GREATER_THAN)
+                            i"count("
+                            (GroupSumExpr2 "*")
+                            ")")))
+                      (CompOp ">")
                       (Predicate
                         (Expression
                           (Literal
@@ -65,4 +65,4 @@
               LIMIT
               (LimitOptions
                 (LimitOption IntegerLiteral))))))
-      SEMICOLON)))
+      ";")))

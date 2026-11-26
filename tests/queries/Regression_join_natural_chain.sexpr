@@ -8,7 +8,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -32,4 +32,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

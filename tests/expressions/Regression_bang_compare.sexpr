@@ -1,11 +1,11 @@
 (Expression
   (BooleanPrimary
     (Expression
-      LOGICAL_NOT
+      "!"
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken)))))
-  (CompOp EQUAL)
+  (CompOp "=")
   (Predicate
     (Expression
       (ExpressionColumnRef

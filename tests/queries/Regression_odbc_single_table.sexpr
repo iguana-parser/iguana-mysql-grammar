@@ -8,12 +8,12 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
                       (TableReference
-                        OPEN_CURLY
+                        "{"
                         OJ
                         (EscapedTableReference
                           (TableReference
@@ -22,5 +22,5 @@
                                 (TableRef
                                   (QualifiedIdentifier
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                        CLOSE_CURLY)))))))))
-      SEMICOLON)))
+                        "}")))))))))
+      ";")))

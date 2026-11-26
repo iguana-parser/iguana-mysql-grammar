@@ -10,7 +10,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -24,13 +24,13 @@
                             DEFAULT
                             (NowOrSignedLiteral
                               (Now
-                                (GroupNow1 NOW_CALL_OPEN CLOSE_PAR))))
+                                (GroupNow1 i"now(" ")"))))
                           (ColumnAttribute
                             (GroupColumnAttribute1
                               ON
                               UPDATE
-                              NOW_CALL_OPEN
+                              i"now("
                               (FractionalPrecision IntegerLiteral)
-                              CLOSE_PAR))))))))
-              CLOSE_PAR))))
-      SEMICOLON)))
+                              ")"))))))))
+              ")"))))
+      ";")))

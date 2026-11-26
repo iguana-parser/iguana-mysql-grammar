@@ -8,7 +8,7 @@
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -17,7 +17,7 @@
             (ExplainOptions
               (ExplainFormatOptions
                 FORMAT
-                EQUAL
+                "="
                 (JsonExplainFormat JsonFormatWord)))
             (ExplainableStatement
               (SelectStatement
@@ -26,7 +26,7 @@
                     (QueryPrimary
                       (QuerySpecification
                         SELECT
-                        (SelectItemList MULT)
+                        (SelectItemList "*")
                         (FromClause
                           FROM
                           (TableReferenceList
@@ -36,7 +36,7 @@
                                   (TableRef
                                     (QualifiedIdentifier
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -50,7 +50,7 @@
                     (QueryPrimary
                       (QuerySpecification
                         SELECT
-                        (SelectItemList MULT)
+                        (SelectItemList "*")
                         (FromClause
                           FROM
                           (TableReferenceList
@@ -60,7 +60,7 @@
                                   (TableRef
                                     (QualifiedIdentifier
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -68,7 +68,7 @@
             HELP
             (TextOrIdentifier
               (TextStringLiteral SingleQuotedText)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -76,9 +76,9 @@
             USE
             (SchemaRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
           (RestartServer RESTART)))
-      SEMICOLON)))
+      ";")))

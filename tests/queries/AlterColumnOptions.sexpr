@@ -16,16 +16,16 @@
                     (AlterCommandsModifier
                       (AlterAlgorithmOption
                         ALGORITHM
-                        EQUAL
+                        "="
                         (AlterAlgorithmName AlgorithmNameWord)))
-                    ((COMMA AlterCommandsModifier)*
-                      COMMA
+                    (("," AlterCommandsModifier)*
+                      ","
                       (AlterCommandsModifier
                         (AlterLockOption
                           LOCK
-                          EQUAL
+                          "="
                           (AlterLockName LockNameWord)))))
-                  COMMA
+                  ","
                   (AlterList
                     (AlterListItem
                       ADD
@@ -36,8 +36,8 @@
                           (DataType INT)
                           GroupFieldDefinition1)
                         (Place FIRST)))
-                    ((COMMA (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
-                      COMMA
+                    (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
+                      ","
                       (AlterListItem
                         MODIFY
                         COLUMN
@@ -47,14 +47,14 @@
                           (DataType
                             (GroupDataType2 VARCHAR)
                             (FieldLength
-                              OPEN_PAR
+                              "("
                               (RealUlonglongNumber IntegerLiteral)
-                              CLOSE_PAR))
+                              ")"))
                           GroupFieldDefinition1)
                         (Place
                           AFTER
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -77,22 +77,22 @@
                         SET
                         DEFAULT
                         (ExprWithParentheses
-                          OPEN_PAR
+                          "("
                           (Expression
                             (Literal
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText)))))
-                          CLOSE_PAR)))
-                    ((COMMA (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
-                      COMMA
+                          ")")))
+                    (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
+                      ","
                       (AlterListItem
                         ALTER
                         COLUMN
                         (ColumnInternalRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))
                         (GroupAlterListItem3 DROP DEFAULT))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -112,11 +112,11 @@
                       (AlterOrderList
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (Direction DESC)
-                        ((COMMA Identifier Direction?)*
-                          COMMA
+                        (("," Identifier Direction?)*
+                          ","
                           (Identifier IdentifierContextGuard IdentifierWordToken)
                           (Direction ASC)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -137,4 +137,4 @@
                         (ColumnInternalRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))
                         (Restrict RESTRICT))))))))))
-      SEMICOLON)))
+      ";")))

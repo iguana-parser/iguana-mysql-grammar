@@ -14,16 +14,16 @@
                         (WindowFunctionCall
                           FIRST_VALUE
                           (ExprWithParentheses
-                            OPEN_PAR
+                            "("
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-                            CLOSE_PAR)
+                            ")")
                           (NullTreatment RESPECT NULLS)
                           (WindowingClause
                             OVER
                             (WindowSpec
-                              OPEN_PAR
+                              "("
                               (WindowSpecDetails
                                 (OrderClause
                                   ORDER
@@ -33,24 +33,24 @@
                                       (Expression
                                         (ExpressionColumnRef
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                              CLOSE_PAR)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                              ")")))))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (WindowFunctionCall
                             LAST_VALUE
                             (ExprWithParentheses
-                              OPEN_PAR
+                              "("
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              CLOSE_PAR)
+                              ")")
                             (NullTreatment RESPECT NULLS)
                             (WindowingClause
                               OVER
                               (WindowSpec
-                                OPEN_PAR
+                                "("
                                 (WindowSpecDetails
                                   (OrderClause
                                     ORDER
@@ -60,7 +60,7 @@
                                         (Expression
                                           (ExpressionColumnRef
                                             (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                                CLOSE_PAR)))))))
+                                ")")))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -70,7 +70,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -84,24 +84,24 @@
                       (Expression
                         (WindowFunctionCall
                           NTH_VALUE
-                          OPEN_PAR
+                          "("
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          COMMA
+                          ","
                           (SimpleExpression
                             (Expression
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))
-                          CLOSE_PAR
+                          ")"
                           FROM
                           FIRST
                           (NullTreatment RESPECT NULLS)
                           (WindowingClause
                             OVER
                             (WindowSpec
-                              OPEN_PAR
+                              "("
                               (WindowSpecDetails
                                 (OrderClause
                                   ORDER
@@ -111,7 +111,7 @@
                                       (Expression
                                         (ExpressionColumnRef
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                              CLOSE_PAR))))))
+                              ")"))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -121,4 +121,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

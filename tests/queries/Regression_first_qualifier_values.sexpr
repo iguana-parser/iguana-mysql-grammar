@@ -12,10 +12,10 @@
                     (SelectItem
                       (Expression
                         VALUES
-                        OPEN_PAR
+                        "("
                         (SimpleIdentifier
                           (QualifiedPair KeywordQualifiedPair))
-                        CLOSE_PAR)))
+                        ")")))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -25,4 +25,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

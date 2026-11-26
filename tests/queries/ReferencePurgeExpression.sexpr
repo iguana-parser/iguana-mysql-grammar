@@ -12,22 +12,22 @@
               (Expression
                 (RuntimeFunctionCall
                   (GroupRuntimeFunctionCall3
-                    ADDDATE_CALL_OPEN
+                    i"adddate("
                     (Expression
                       (RuntimeFunctionCall
                         (GroupRuntimeFunctionCall5
                           NOW
-                          (TimeFunctionParameters OPEN_PAR CLOSE_PAR))))
-                    COMMA
+                          (TimeFunctionParameters "(" ")"))))
+                    ","
                     (GroupRuntimeFunctionCall1
                       INTERVAL
                       (Expression
-                        MINUS
+                        "-"
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))
                       (Interval
                         (IntervalTimeStamp DAY)))
-                    CLOSE_PAR)))))))
-      SEMICOLON)))
+                    ")")))))))
+      ";")))

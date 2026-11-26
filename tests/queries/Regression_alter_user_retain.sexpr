@@ -21,4 +21,4 @@
                     (GroupAlterUser1
                       (RetainCurrentPassword RETAIN CURRENT PASSWORD)))))
               CreateUserTail))))
-      SEMICOLON)))
+      ";")))

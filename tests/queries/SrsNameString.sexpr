@@ -14,4 +14,4 @@
                 NAME
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)))
+      ";")))

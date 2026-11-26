@@ -9,8 +9,8 @@
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            OPEN_PAR
-            CLOSE_PAR
+            "("
+            ")"
             RoutineCreateOptions
             (StoredRoutineBody
               (CompoundStatement
@@ -18,7 +18,7 @@
                   (BeginEndBlock
                     BEGIN
                     (SpDeclarations
-                      ((SpDeclaration SEMICOLON)+
+                      ((SpDeclaration ";")+
                         (SpDeclaration
                           (VariableDeclaration
                             DECLARE
@@ -30,14 +30,14 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral))))))
-                        SEMICOLON
+                        ";"
                         (SpDeclaration
                           (VariableDeclaration
                             DECLARE
                             (IdentifierList
                               (Identifier IdentifierContextGuard IdentifierWordToken))
                             (DataType INT)))
-                        SEMICOLON
+                        ";"
                         (SpDeclaration
                           (CursorDeclaration
                             DECLARE
@@ -64,7 +64,7 @@
                                                 (TableRef
                                                   (QualifiedIdentifier
                                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
-                        SEMICOLON
+                        ";"
                         (SpDeclaration
                           (HandlerDeclaration
                             DECLARE
@@ -82,21 +82,21 @@
                                     (OptionValueNoOptionType
                                       (LvalueVariable
                                         (Identifier IdentifierContextGuard IdentifierWordToken))
-                                      (Equal EQUAL)
+                                      (Equal "=")
                                       (SetExprOrDefault
                                         (Expression
                                           (Literal
                                             (NumLiteral
                                               (Int64Literal IntegerLiteral))))))
                                     OptionValueListContinued))))))
-                        SEMICOLON))
+                        ";"))
                     (CompoundStatementList
-                      ((CompoundStatement SEMICOLON)+
+                      ((CompoundStatement ";")+
                         (CompoundStatement
                           (CursorOpen
                             OPEN
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        SEMICOLON
+                        ";"
                         (CompoundStatement
                           (CursorFetch
                             FETCH
@@ -104,11 +104,11 @@
                             INTO
                             (IdentifierList
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        SEMICOLON
+                        ";"
                         (CompoundStatement
                           (CursorClose
                             CLOSE
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        SEMICOLON))
+                        ";"))
                     END)))))))
-      SEMICOLON)))
+      ";")))

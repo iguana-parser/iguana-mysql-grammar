@@ -13,14 +13,14 @@
                       (Expression
                         (RuntimeFunctionCall
                           JSON_VALUE
-                          OPEN_PAR
+                          "("
                           (SimpleExpression
                             (Expression
                               (Literal
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText))))))
-                          COMMA
+                          ","
                           (TextLiteral
                             (TextLiteralHead
                               (TextStringLiteral SingleQuotedText)))
@@ -29,13 +29,13 @@
                             (CastType
                               CHAR
                               (FieldLength
-                                OPEN_PAR
+                                "("
                                 (RealUlonglongNumber IntegerLiteral)
-                                CLOSE_PAR)
+                                ")")
                               (CharsetWithOptBinary
                                 (Charset CHAR SET)
                                 (CharsetName
                                   (TextOrIdentifier
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                          CLOSE_PAR))))))))))
-      SEMICOLON)))
+                          ")"))))))))))
+      ";")))

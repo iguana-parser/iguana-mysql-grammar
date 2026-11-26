@@ -17,4 +17,4 @@
                               (TextStringLiteral SingleQuotedText))
                             (TextStringLiteral*
                               (TextStringLiteral DoubleQuotedText)))))))))))))
-      SEMICOLON)))
+      ";")))

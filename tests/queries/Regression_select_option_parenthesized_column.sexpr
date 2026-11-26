@@ -11,11 +11,11 @@
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        OPEN_PAR
+                        "("
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        CLOSE_PAR)))
+                        ")")))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -25,4 +25,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

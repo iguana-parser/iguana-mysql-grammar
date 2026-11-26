@@ -13,16 +13,16 @@
                       (Expression
                         (SumExpr
                           (GroupSumExpr4
-                            SUM_CALL_OPEN
+                            i"sum("
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            CLOSE_PAR
+                            ")"
                             (WindowingClause
                               OVER
                               (WindowSpec
-                                OPEN_PAR
+                                "("
                                 (WindowSpecDetails
                                   (OrderClause
                                     ORDER
@@ -45,7 +45,7 @@
                                     (WindowFrameExclusion
                                       EXCLUDE
                                       (GroupWindowFrameExclusion1 CURRENT ROW))))
-                                CLOSE_PAR)))))))
+                                ")")))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -55,7 +55,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -69,16 +69,16 @@
                       (Expression
                         (SumExpr
                           (GroupSumExpr4
-                            SUM_CALL_OPEN
+                            i"sum("
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            CLOSE_PAR
+                            ")"
                             (WindowingClause
                               OVER
                               (WindowSpec
-                                OPEN_PAR
+                                "("
                                 (WindowSpecDetails
                                   (OrderClause
                                     ORDER
@@ -97,7 +97,7 @@
                                     (WindowFrameExclusion
                                       EXCLUDE
                                       (GroupWindowFrameExclusion1 GROUP))))
-                                CLOSE_PAR)))))))
+                                ")")))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -107,7 +107,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -121,16 +121,16 @@
                       (Expression
                         (SumExpr
                           (GroupSumExpr4
-                            SUM_CALL_OPEN
+                            i"sum("
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            CLOSE_PAR
+                            ")"
                             (WindowingClause
                               OVER
                               (WindowSpec
-                                OPEN_PAR
+                                "("
                                 (WindowSpecDetails
                                   (OrderClause
                                     ORDER
@@ -147,7 +147,7 @@
                                     (WindowFrameExclusion
                                       EXCLUDE
                                       (GroupWindowFrameExclusion1 TIES))))
-                                CLOSE_PAR)))))))
+                                ")")))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -157,7 +157,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -171,16 +171,16 @@
                       (Expression
                         (SumExpr
                           (GroupSumExpr4
-                            SUM_CALL_OPEN
+                            i"sum("
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            CLOSE_PAR
+                            ")"
                             (WindowingClause
                               OVER
                               (WindowSpec
-                                OPEN_PAR
+                                "("
                                 (WindowSpecDetails
                                   (OrderClause
                                     ORDER
@@ -206,7 +206,7 @@
                                     (WindowFrameExclusion
                                       EXCLUDE
                                       (GroupWindowFrameExclusion1 NO OTHERS))))
-                                CLOSE_PAR)))))))
+                                ")")))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -216,4 +216,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

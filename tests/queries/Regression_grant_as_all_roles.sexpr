@@ -10,7 +10,7 @@
                 (RoleOrPrivilegesList
                   (RoleOrPrivilege SELECT)))
               ON
-              (GrantIdentifier MULT DOT MULT)
+              (GrantIdentifier "*" "." "*")
               TO
               (GrantTargetList
                 (UserList
@@ -35,4 +35,4 @@
                         (Role
                           (RoleIdentifierOrText
                             (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))))))
-      SEMICOLON)))
+      ";")))

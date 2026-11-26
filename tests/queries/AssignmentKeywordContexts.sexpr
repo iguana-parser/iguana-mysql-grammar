@@ -7,35 +7,35 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               (LvalueVariable KeywordQualifiedPair)
-              (Equal EQUAL)
+              (Equal "=")
               (SetExprOrDefault
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))))
             (OptionValueListContinued
-              ((COMMA OptionValue)*
-                COMMA
+              (("," OptionValue)*
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (LvalueVariable PersistQualifiedPair)
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral)))))))
-                COMMA
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (LvalueVariable KeywordQualifiedPair)
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -45,14 +45,14 @@
             (StartOptionValueListFollowingOptionType
               (OptionValueFollowingOptionType
                 (LvalueVariable KeywordQualifiedPair)
-                (Equal EQUAL)
+                (Equal "=")
                 (SetExprOrDefault
                   (Expression
                     (Literal
                       (NumLiteral
                         (Int64Literal IntegerLiteral))))))
               OptionValueListContinued))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -63,52 +63,52 @@
                 AT_AT_SIGN
                 (SetVarIdentType
                   GLOBAL
-                  (SystemScopeDot DOT))
+                  (SystemScopeDot "."))
                 (ScopedSetVariable
                   (ScopedLvalueIdentifier AdjacentScopedWord)))
-              (Equal EQUAL)
+              (Equal "=")
               (SetExprOrDefault
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))))
             (OptionValueListContinued
-              ((COMMA OptionValue)*
-                COMMA
+              (("," OptionValue)*
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
                         GLOBAL
-                        (SystemScopeDot DOT))
+                        (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)
                         (DotIdentifier DotWordIdentifier)))
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral)))))))
-                COMMA
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
                         GLOBAL
-                        (SystemScopeDot DOT))
+                        (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)
                         (DotIdentifier DotWordIdentifier)))
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -119,34 +119,34 @@
                 AT_AT_SIGN
                 (SetVarIdentType
                   GLOBAL
-                  (SystemScopeDot DOT))
+                  (SystemScopeDot "."))
                 (ScopedSetVariable KeywordQualifiedPair))
-              (Equal EQUAL)
+              (Equal "=")
               (SetExprOrDefault
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))))
             (OptionValueListContinued
-              ((COMMA OptionValue)*
-                COMMA
+              (("," OptionValue)*
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
                         PERSIST
-                        (SystemScopeDot DOT))
+                        (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)
                         (DotIdentifier DotWordIdentifier)))
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -157,34 +157,34 @@
                 AT_AT_SIGN
                 (SetVarIdentType
                   GLOBAL
-                  (SystemScopeDot DOT))
+                  (SystemScopeDot "."))
                 (ScopedSetVariable
                   (ScopedLvalueIdentifier AdjacentScopedWord)))
-              (Equal EQUAL)
+              (Equal "=")
               (SetExprOrDefault
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))))
             (OptionValueListContinued
-              ((COMMA OptionValue)*
-                COMMA
+              (("," OptionValue)*
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
                       AT_AT_SIGN
                       (SetVarIdentType
                         GLOBAL
-                        (SystemScopeDot DOT))
+                        (SystemScopeDot "."))
                       (ScopedSetVariable
                         (ScopedLvalueIdentifier AdjacentScopedWord)))
-                    (Equal EQUAL)
+                    (Equal "=")
                     (SetExprOrDefault
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (InstallStatement
@@ -198,32 +198,32 @@
               (InstallSetValue
                 (InstallLvalueVariable
                   (LvalueVariable KeywordQualifiedPair))
-                (Equal EQUAL)
+                (Equal "=")
                 (InstallSetRvalue
                   (Expression
                     (Literal
                       (NumLiteral
                         (Int64Literal IntegerLiteral))))))
-              ((COMMA InstallSetValue)*
-                COMMA
+              (("," InstallSetValue)*
+                ","
                 (InstallSetValue
                   (InstallLvalueVariable
                     (LvalueVariable PersistQualifiedPair))
-                  (Equal EQUAL)
+                  (Equal "=")
                   (InstallSetRvalue
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))))
-                COMMA
+                ","
                 (InstallSetValue
                   (InstallLvalueVariable
                     (LvalueVariable
                       (Identifier BacktickIdentifier)))
-                  (Equal EQUAL)
+                  (Equal "=")
                   (InstallSetRvalue
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral)))))))))))
-      SEMICOLON)))
+      ";")))

@@ -13,14 +13,14 @@
                       (Expression
                         (RuntimeFunctionCall
                           JSON_VALUE
-                          OPEN_PAR
+                          "("
                           (SimpleExpression
                             (Expression
                               (Literal
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText))))))
-                          COMMA
+                          ","
                           (TextLiteral
                             (TextLiteralHead
                               (TextStringLiteral SingleQuotedText)))
@@ -35,5 +35,5 @@
                                 (TextStringLiteral SingleQuotedText))
                               ON
                               ERROR))
-                          CLOSE_PAR))))))))))
-      SEMICOLON)))
+                          ")"))))))))))
+      ";")))

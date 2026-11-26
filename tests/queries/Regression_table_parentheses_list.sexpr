@@ -8,18 +8,18 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
                       (TableReference
                         (TableFactor
                           (TableReferenceListParens
-                            OPEN_PAR
+                            "("
                             (TableReferenceListParens
-                              OPEN_PAR
+                              "("
                               (TableReferenceListParens
-                                OPEN_PAR
+                                "("
                                 (TableReferenceList
                                   (TableReference
                                     (TableFactor
@@ -27,22 +27,22 @@
                                         (TableRef
                                           (QualifiedIdentifier
                                             (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                  ((COMMA TableReference)*
-                                    COMMA
+                                  (("," TableReference)*
+                                    ","
                                     (TableReference
                                       (TableFactor
                                         (SingleTable
                                           (TableRef
                                             (QualifiedIdentifier
                                               (Identifier IdentifierContextGuard IdentifierWordToken))))))))
-                                COMMA
+                                ","
                                 (TableReference
                                   (TableFactor
                                     (SingleTable
                                       (TableRef
                                         (QualifiedIdentifier
                                           (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                CLOSE_PAR)
-                              CLOSE_PAR)
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)))
+                                ")")
+                              ")")
+                            ")")))))))))))
+      ";")))

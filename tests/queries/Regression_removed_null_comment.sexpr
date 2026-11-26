@@ -13,4 +13,4 @@
                       (Expression
                         (Literal
                           (NullLiteral NULL)))))))))))
-      SEMICOLON)))
+      ";")))

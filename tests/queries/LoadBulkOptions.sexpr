@@ -18,10 +18,10 @@
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           LoadDataFileTail
-          (LoadParallel PARALLEL EQUAL IntegerLiteral)
+          (LoadParallel PARALLEL "=" IntegerLiteral)
           (LoadMemory
             MEMORY
-            EQUAL
+            "="
             (SizeNumber StorageSizeWord))
-          (LoadAlgorithm ALGORITHM EQUAL BULK)))
-      SEMICOLON)))
+          (LoadAlgorithm ALGORITHM "=" BULK)))
+      ";")))

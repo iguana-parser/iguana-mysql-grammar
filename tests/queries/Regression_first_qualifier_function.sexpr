@@ -13,12 +13,12 @@
                       (Expression
                         (FunctionCall
                           (QualifiedPair KeywordQualifiedPair)
-                          OPEN_PAR
+                          "("
                           (ExprList
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          CLOSE_PAR))))
+                          ")"))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -28,4 +28,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

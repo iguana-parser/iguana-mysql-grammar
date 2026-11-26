@@ -14,22 +14,22 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (LoadDataFileTail
             (LoadDataFileTargetList
-              OPEN_PAR
+              "("
               (FieldOrVariableList
                 (FieldOrVariable
                   (UserVariable AtTextSuffix))
-                ((COMMA FieldOrVariable)*
-                  COMMA
+                (("," FieldOrVariable)*
+                  ","
                   (FieldOrVariable
                     (UserVariable AtTextSuffix))
-                  COMMA
+                  ","
                   (FieldOrVariable
                     (UserVariable AtTextSuffix))
-                  COMMA
+                  ","
                   (FieldOrVariable
                     (UserVariable AtTextSuffix))))
-              CLOSE_PAR))))
-      SEMICOLON)
+              ")"))))
+      ";")
     (Query
       (SimpleStatement
         (LoadStatement
@@ -44,23 +44,23 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (LoadDataFileTail
             (LoadDataFileTargetList
-              OPEN_PAR
+              "("
               (FieldOrVariableList
                 (FieldOrVariable
                   (UserVariable
-                    AT_SIGN
+                    "@"
                     (TextStringLiteral SingleQuotedText)))
-                ((COMMA FieldOrVariable)*
-                  COMMA
+                (("," FieldOrVariable)*
+                  ","
                   (FieldOrVariable
                     (UserVariable
-                      AT_SIGN
+                      "@"
                       (TextStringLiteral DoubleQuotedText)))
-                  COMMA
+                  ","
                   (FieldOrVariable
-                    (UserVariable AT_SIGN BacktickIdentifier))))
-              CLOSE_PAR))))
-      SEMICOLON)
+                    (UserVariable "@" BacktickIdentifier))))
+              ")"))))
+      ";")
     (Query
       (SimpleStatement
         (LoadStatement
@@ -75,18 +75,18 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (LoadDataFileTail
             (LoadDataFileTargetList
-              OPEN_PAR
+              "("
               (FieldOrVariableList
                 (FieldOrVariable
                   (UserVariable AtTextSuffix))
-                ((COMMA FieldOrVariable)*
-                  COMMA
+                (("," FieldOrVariable)*
+                  ","
                   (FieldOrVariable
                     (ColumnRef
                       (FieldIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  COMMA
+                  ","
                   (FieldOrVariable
                     (UserVariable AtTextSuffix))))
-              CLOSE_PAR))))
-      SEMICOLON)))
+              ")"))))
+      ";")))

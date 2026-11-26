@@ -4,26 +4,26 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement COMMIT TransactionCompletion)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement COMMIT WORK TransactionCompletion)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
             COMMIT
             (TransactionCompletion RELEASE))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement
             COMMIT
             (TransactionCompletion NO RELEASE))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -31,7 +31,7 @@
             COMMIT
             (TransactionCompletion
               (TransactionChain AND CHAIN)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -41,7 +41,7 @@
               (TransactionChain AND CHAIN)
               NO
               RELEASE))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -49,7 +49,7 @@
             COMMIT
             (TransactionCompletion
               (TransactionChain AND NO CHAIN)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -58,7 +58,7 @@
             (TransactionCompletion
               (TransactionChain AND NO CHAIN)
               RELEASE))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -68,14 +68,14 @@
               (TransactionChain AND NO CHAIN)
               NO
               RELEASE))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (SavepointStatement
             ROLLBACK
             (GroupSavepointStatement1 TransactionCompletion))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -84,7 +84,7 @@
             WORK
             (GroupSavepointStatement1
               (TransactionCompletion RELEASE)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -95,7 +95,7 @@
                 (TransactionChain AND CHAIN)
                 NO
                 RELEASE)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -105,4 +105,4 @@
               (TransactionCompletion
                 (TransactionChain AND NO CHAIN)
                 RELEASE)))))
-      SEMICOLON)))
+      ";")))

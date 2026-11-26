@@ -29,7 +29,7 @@
                 DESCRIPTION
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -39,4 +39,4 @@
             REFERENCE
             SYSTEM
             (RealUlonglongNumber IntegerLiteral))))
-      SEMICOLON)))
+      ";")))

@@ -6,7 +6,7 @@
   LIKE
   (SimpleExpression
     (Expression
-      MINUS
+      "-"
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken))))))

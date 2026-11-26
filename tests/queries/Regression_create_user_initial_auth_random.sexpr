@@ -23,4 +23,4 @@
                     AUTHENTICATION
                     (IdentifiedByRandomPassword IDENTIFIED BY RANDOM PASSWORD)))))
             CreateUserTail)))
-      SEMICOLON)))
+      ";")))

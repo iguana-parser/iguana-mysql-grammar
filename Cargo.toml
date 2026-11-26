@@ -25,3 +25,8 @@ dhat-heap = ["iguana-runtime/dhat-heap"]
 # much less build time than full debug information.
 [profile.release]
 debug = "line-tables-only"
+
+# The grammar uses `i"..."` literals, which are not in a published Iguana yet.
+# Remove this patch once the release that has them is out.
+[patch.crates-io]
+iguana-runtime = { path = "../iguana-rs/iguana-runtime" }

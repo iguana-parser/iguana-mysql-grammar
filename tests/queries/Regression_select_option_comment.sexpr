@@ -13,9 +13,9 @@
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        PLUS
+                        "+"
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))))))
-      SEMICOLON)))
+      ";")))

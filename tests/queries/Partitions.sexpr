@@ -10,7 +10,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -19,7 +19,7 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreatePartitioningEtc
                   (PartitionClause
@@ -28,14 +28,14 @@
                     (PartitionTypeDef
                       RANGE
                       (GroupPartitionTypeDef1
-                        OPEN_PAR
+                        "("
                         (BitExpression
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        CLOSE_PAR))
+                        ")"))
                     (PartitionDefinitions
-                      OPEN_PAR
+                      "("
                       (PartitionDefinition
                         PARTITION
                         (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -44,22 +44,22 @@
                           LESS
                           THAN
                           (PartitionValueItemListParen
-                            OPEN_PAR
+                            "("
                             (PartitionValueItem
                               (BitExpression
                                 (Expression
                                   (Literal
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral))))))
-                            CLOSE_PAR)))
-                      ((COMMA PartitionDefinition)*
-                        COMMA
+                            ")")))
+                      (("," PartitionDefinition)*
+                        ","
                         (PartitionDefinition
                           PARTITION
                           (Identifier IdentifierContextGuard IdentifierWordToken)
                           (GroupPartitionDefinition1 VALUES LESS THAN MAXVALUE)))
-                      CLOSE_PAR))))))))
-      SEMICOLON)
+                      ")"))))))))
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -70,7 +70,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -79,7 +79,7 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreatePartitioningEtc
                   (PartitionClause
@@ -87,15 +87,15 @@
                     BY
                     (PartitionTypeDef
                       HASH
-                      OPEN_PAR
+                      "("
                       (BitExpression
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))
-                      CLOSE_PAR)
+                      ")")
                     PARTITIONS
                     (RealUlongNumber IntegerLiteral))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -115,7 +115,7 @@
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     INTO
                     (PartitionDefinitions
-                      OPEN_PAR
+                      "("
                       (PartitionDefinition
                         PARTITION
                         (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -124,16 +124,16 @@
                           LESS
                           THAN
                           (PartitionValueItemListParen
-                            OPEN_PAR
+                            "("
                             (PartitionValueItem
                               (BitExpression
                                 (Expression
                                   (Literal
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral))))))
-                            CLOSE_PAR)))
-                      ((COMMA PartitionDefinition)*
-                        COMMA
+                            ")")))
+                      (("," PartitionDefinition)*
+                        ","
                         (PartitionDefinition
                           PARTITION
                           (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -142,13 +142,13 @@
                             LESS
                             THAN
                             (PartitionValueItemListParen
-                              OPEN_PAR
+                              "("
                               (PartitionValueItem
                                 (BitExpression
                                   (Expression
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral))))))
-                              CLOSE_PAR))))
-                      CLOSE_PAR))))))))
-      SEMICOLON)))
+                              ")"))))
+                      ")"))))))))
+      ";")))

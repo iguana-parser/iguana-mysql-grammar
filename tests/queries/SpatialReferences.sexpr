@@ -9,7 +9,7 @@
             REFERENCE
             SYSTEM
             (RealUlonglongNumber IntegerLiteral))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -19,4 +19,4 @@
             REFERENCE
             SYSTEM
             (RealUlonglongNumber IntegerLiteral))))
-      SEMICOLON)))
+      ";")))

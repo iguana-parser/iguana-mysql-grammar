@@ -14,8 +14,8 @@
                 (AlterCommandList
                   (AlterCommandsModifierList
                     (AlterCommandsModifier
-                      (AlterLockOption LOCK EQUAL DEFAULT)))))))))
-      SEMICOLON)
+                      (AlterLockOption LOCK "=" DEFAULT)))))))))
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -32,9 +32,9 @@
                     (AlterCommandsModifier
                       (AlterLockOption
                         LOCK
-                        EQUAL
+                        "="
                         (AlterLockName LockNameWord))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -52,7 +52,7 @@
                       (AlterLockOption
                         LOCK
                         (AlterLockName LockNameWord))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -69,9 +69,9 @@
                     (AlterCommandsModifier
                       (AlterLockOption
                         LOCK
-                        EQUAL
+                        "="
                         (AlterLockName QuotedLockName))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -88,13 +88,13 @@
                     (AlterCommandsModifier
                       (AlterAlgorithmOption
                         ALGORITHM
-                        EQUAL
+                        "="
                         (AlterAlgorithmName QuotedAlgorithmName)))
-                    ((COMMA AlterCommandsModifier)*
-                      COMMA
+                    (("," AlterCommandsModifier)*
+                      ","
                       (AlterCommandsModifier
                         (AlterLockOption
                           LOCK
-                          EQUAL
+                          "="
                           (AlterLockName QuotedLockName)))))))))))
-      SEMICOLON)))
+      ";")))

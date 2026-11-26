@@ -39,7 +39,7 @@
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -90,7 +90,7 @@
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -98,7 +98,7 @@
             (QueryExpressionBody
               (QueryExpressionBody
                 (QueryExpressionParens
-                  OPEN_PAR
+                  "("
                   (QueryExpressionWithOptLockingClauses
                     (QueryExpression
                       (QueryExpressionBody
@@ -123,7 +123,7 @@
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral))))))))))))
-                  CLOSE_PAR))
+                  ")"))
               INTERSECT
               (QueryExpressionBody
                 (QueryPrimary
@@ -135,7 +135,7 @@
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -154,7 +154,7 @@
               UNION
               (QueryExpressionBody
                 (QueryExpressionParens
-                  OPEN_PAR
+                  "("
                   (QueryExpressionWithOptLockingClauses
                     (QueryExpression
                       (QueryExpressionBody
@@ -180,5 +180,5 @@
                         LIMIT
                         (LimitOptions
                           (LimitOption IntegerLiteral)))))
-                  CLOSE_PAR))))))
-      SEMICOLON)))
+                  ")"))))))
+      ";")))

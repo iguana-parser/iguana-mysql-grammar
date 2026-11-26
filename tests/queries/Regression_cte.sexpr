@@ -10,7 +10,7 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken)
                 AS
                 (Subquery
-                  OPEN_PAR
+                  "("
                   (QueryExpressionWithOptLockingClauses
                     (QueryExpression
                       (QueryExpressionBody
@@ -31,7 +31,7 @@
                                       (TableRef
                                         (QualifiedIdentifier
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                  CLOSE_PAR)))
+                  ")")))
             (QueryExpressionBody
               (QueryPrimary
                 (QuerySpecification
@@ -50,4 +50,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

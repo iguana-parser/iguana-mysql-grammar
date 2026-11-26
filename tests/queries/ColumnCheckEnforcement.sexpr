@@ -10,7 +10,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -27,27 +27,27 @@
                             (CheckConstraint
                               CHECK
                               (ExprWithParentheses
-                                OPEN_PAR
+                                "("
                                 (Expression
                                   (BooleanPrimary
                                     (Expression
                                       (ExpressionColumnRef
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                  (CompOp GREATER_THAN)
+                                  (CompOp ">")
                                   (Predicate
                                     (Expression
                                       (Literal
                                         (NumLiteral
                                           (Int64Literal IntegerLiteral))))))
-                                CLOSE_PAR))
+                                ")"))
                             (ConstraintEnforcement*
                               (ConstraintEnforcement NOT ENFORCED)
                               (ConstraintEnforcement ENFORCED)))
                           (ColumnAttribute
                             NOT
                             (NullLiteral NULL))))))))
-              CLOSE_PAR))))
-      SEMICOLON)
+              ")"))))
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -58,7 +58,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -67,8 +67,8 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1)))
-                ((COMMA TableElement)*
-                  COMMA
+                (("," TableElement)*
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -78,40 +78,40 @@
                         (GroupFieldDefinition1
                           AS
                           (ExprWithParentheses
-                            OPEN_PAR
+                            "("
                             (Expression
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              PLUS
+                              "+"
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral)))))
-                            CLOSE_PAR)
+                            ")")
                           STORED
                           (ColumnAttribute*
                             (ColumnAttribute
                               (CheckConstraint
                                 CHECK
                                 (ExprWithParentheses
-                                  OPEN_PAR
+                                  "("
                                   (Expression
                                     (BooleanPrimary
                                       (Expression
                                         (ExpressionColumnRef
                                           (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                    (CompOp GREATER_THAN)
+                                    (CompOp ">")
                                     (Predicate
                                       (Expression
                                         (Literal
                                           (NumLiteral
                                             (Int64Literal IntegerLiteral))))))
-                                  CLOSE_PAR))
+                                  ")"))
                               (ConstraintEnforcement*
                                 (ConstraintEnforcement NOT ENFORCED))))))))))
-              CLOSE_PAR))))
-      SEMICOLON)
+              ")"))))
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -137,19 +137,19 @@
                                 (CheckConstraint
                                   CHECK
                                   (ExprWithParentheses
-                                    OPEN_PAR
+                                    "("
                                     (Expression
                                       (BooleanPrimary
                                         (Expression
                                           (ExpressionColumnRef
                                             (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                      (CompOp GREATER_THAN)
+                                      (CompOp ">")
                                       (Predicate
                                         (Expression
                                           (Literal
                                             (NumLiteral
                                               (Int64Literal IntegerLiteral))))))
-                                    CLOSE_PAR))
+                                    ")"))
                                 (ConstraintEnforcement*
                                   (ConstraintEnforcement ENFORCED)))))))))))))))
-      SEMICOLON)))
+      ";")))

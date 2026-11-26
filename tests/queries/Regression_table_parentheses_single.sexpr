@@ -8,20 +8,20 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
                       (TableReference
                         (TableFactor
                           (SingleTableParens
-                            OPEN_PAR
+                            "("
                             (SingleTableParens
-                              OPEN_PAR
+                              "("
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR)
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)))
+                              ")")
+                            ")")))))))))))
+      ";")))

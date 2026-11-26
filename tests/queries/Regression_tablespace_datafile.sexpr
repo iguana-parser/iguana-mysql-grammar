@@ -15,4 +15,4 @@
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)))
+      ";")))

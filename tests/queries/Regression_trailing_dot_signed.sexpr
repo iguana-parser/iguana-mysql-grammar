@@ -11,16 +11,16 @@
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        MINUS
+                        "-"
                         (Expression
                           (Literal
                             (NumLiteral DecimalLiteral)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
-                          PLUS
+                          "+"
                           (Expression
                             (Literal
                               (NumLiteral DecimalLiteral)))))))))))))
-      SEMICOLON)))
+      ";")))

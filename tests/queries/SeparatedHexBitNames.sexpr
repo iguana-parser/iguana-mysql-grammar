@@ -15,26 +15,26 @@
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       (SelectAlias
                         (TextStringLiteral SingleQuotedText)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         (SelectAlias
                           (TextStringLiteral SingleQuotedText)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         (SelectAlias
                           (TextStringLiteral SingleQuotedText)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         (SelectAlias
                           (TextStringLiteral SingleQuotedText)))))))))))
-      SEMICOLON)))
+      ";")))

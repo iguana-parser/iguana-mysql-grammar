@@ -9,7 +9,7 @@
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TableAdministrationStatement
@@ -27,7 +27,7 @@
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (HistogramUpdateParam
               (HistogramNumBuckets WITH IntegerLiteral BUCKETS)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TableAdministrationStatement
@@ -39,7 +39,7 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
           (CheckOption*
             (CheckOption QUICK))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TableAdministrationStatement
@@ -50,7 +50,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
           EXTENDED))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TableAdministrationStatement
@@ -60,7 +60,7 @@
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TableAdministrationStatement
@@ -72,4 +72,4 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
           (RepairType*
             (RepairType QUICK))))
-      SEMICOLON)))
+      ";")))

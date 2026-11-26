@@ -13,7 +13,7 @@
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText))
                     (UserVariable
-                      AT_SIGN
+                      "@"
                       (TextStringLiteral SingleQuotedText))))
                 (GroupCreateUser1
                   (Identification
@@ -47,7 +47,7 @@
                         SUBJECT
                         (TextString
                           (TextStringLiteral SingleQuotedText)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -62,8 +62,8 @@
               (GrantIdentifier
                 (SchemaRef
                   (Identifier IdentifierContextGuard IdentifierWordToken))
-                DOT
-                MULT)
+                "."
+                "*")
               TO
               (GrantTargetList
                 (UserList
@@ -72,12 +72,12 @@
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))
                       (UserVariable
-                        AT_SIGN
+                        "@"
                         (TextStringLiteral SingleQuotedText))))))
               (GrantOptions
                 WITH
                 (GrantOption GRANT OPTION))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -100,7 +100,7 @@
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))
                       (UserVariable
-                        AT_SIGN
+                        "@"
                         (TextStringLiteral SingleQuotedText))))))
               (GrantAs
                 AS
@@ -119,7 +119,7 @@
                         (Role
                           (RoleIdentifierOrText
                             (TextStringLiteral SingleQuotedText))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -141,7 +141,7 @@
                     (TextOrIdentifier
                       (TextStringLiteral SingleQuotedText))
                     (UserVariable
-                      AT_SIGN
+                      "@"
                       (TextStringLiteral SingleQuotedText))))))
             (IgnoreUnknownUser IGNORE UNKNOWN USER))))
-      SEMICOLON)))
+      ";")))

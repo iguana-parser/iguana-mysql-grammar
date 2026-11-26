@@ -4,7 +4,7 @@
       (SimpleStatement
         (TransactionOrLockingStatement
           (TransactionStatement START TRANSACTION)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -13,7 +13,7 @@
             TRANSACTION
             (StartTransactionOptions
               (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -21,7 +21,7 @@
             START
             TRANSACTION
             (StartTransactionOptions READ ONLY))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -29,7 +29,7 @@
             START
             TRANSACTION
             (StartTransactionOptions READ WRITE))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -37,12 +37,12 @@
             START
             TRANSACTION
             (StartTransactionOptions
-              ((StartTransactionSnapshot COMMA)*
+              ((StartTransactionSnapshot ",")*
                 (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT)
-                COMMA)
+                ",")
               READ
               ONLY))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -52,8 +52,8 @@
             (StartTransactionOptions
               READ
               WRITE
-              ((COMMA StartTransactionOptionList !ReadOnly)*
-                COMMA
+              (("," StartTransactionOptionList !ReadOnly)*
+                ","
                 (StartTransactionOptionList
                   (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT)))))))
-      SEMICOLON)))
+      ";")))

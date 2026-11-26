@@ -19,8 +19,8 @@
                       (SelectAlias
                         AS
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
@@ -43,7 +43,7 @@
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))
-                      (CompOp GREATER_THAN)
+                      (CompOp ">")
                       (Predicate
                         (Expression
                           (Literal
@@ -57,8 +57,8 @@
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))
-                      ((COMMA GroupingExpression)*
-                        COMMA
+                      (("," GroupingExpression)*
+                        ","
                         (GroupingExpression
                           (Expression
                             (ExpressionColumnRef
@@ -69,10 +69,10 @@
                       (BooleanPrimary
                         (Expression
                           (SumExpr
-                            COUNT_CALL_OPEN
-                            (GroupSumExpr2 MULT)
-                            CLOSE_PAR)))
-                      (CompOp GREATER_THAN)
+                            i"count("
+                            (GroupSumExpr2 "*")
+                            ")")))
+                      (CompOp ">")
                       (Predicate
                         (Expression
                           (Literal
@@ -93,7 +93,7 @@
                 (LimitOption IntegerLiteral)
                 OFFSET
                 (LimitOption IntegerLiteral))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -120,7 +120,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -136,8 +136,8 @@
                     (SelectItem
                       (TableWild
                         (Identifier IdentifierContextGuard IdentifierWordToken)
-                        DOT
-                        MULT)))
+                        "."
+                        "*")))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -153,7 +153,7 @@
                 FOR
                 (LockStrengh UPDATE)
                 (LockedRowAction NOWAIT))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -182,4 +182,4 @@
                 FOR
                 (LockStrengh SHARE)
                 (LockedRowAction SKIP LOCKED))))))
-      SEMICOLON)))
+      ";")))

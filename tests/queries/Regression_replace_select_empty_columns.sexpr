@@ -10,8 +10,8 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (GroupReplaceStatement1
             (InsertQueryExpression
-              OPEN_PAR
-              CLOSE_PAR
+              "("
+              ")"
               (QueryExpressionWithOptLockingClauses
                 (QueryExpression
                   (QueryExpressionBody
@@ -24,4 +24,4 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))))))
-      SEMICOLON)))
+      ";")))

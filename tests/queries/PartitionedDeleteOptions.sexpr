@@ -16,10 +16,10 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (PartitionDelete
                 PARTITION
-                OPEN_PAR
+                "("
                 (IdentifierList
                   (Identifier IdentifierContextGuard IdentifierWordToken))
-                CLOSE_PAR)
+                ")")
               (WhereClause
                 WHERE
                 (Expression
@@ -27,7 +27,7 @@
                     (Expression
                       (ExpressionColumnRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  (CompOp EQUAL)
+                  (CompOp "=")
                   (Predicate
                     (Expression
                       (Literal
@@ -44,4 +44,4 @@
               (SimpleLimitClause
                 LIMIT
                 (LimitOption IntegerLiteral))))))
-      SEMICOLON)))
+      ";")))

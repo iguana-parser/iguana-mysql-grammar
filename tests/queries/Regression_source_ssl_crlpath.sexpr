@@ -11,7 +11,7 @@
             (SourceDefinitions
               (SourceDefinition
                 SOURCE_SSL_CRLPATH
-                EQUAL
+                "="
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)))
+      ";")))

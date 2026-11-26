@@ -15,4 +15,4 @@
                           (TemporalLiteral
                             DATE
                             (TextStringLiteral SingleQuotedText))))))))))))
-      SEMICOLON)))
+      ";")))

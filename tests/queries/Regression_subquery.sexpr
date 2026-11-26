@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (Subquery
-                          OPEN_PAR
+                          "("
                           (QueryExpressionWithOptLockingClauses
                             (QueryExpression
                               (QueryExpressionBody
@@ -33,14 +33,14 @@
                                               (TableRef
                                                 (QualifiedIdentifier
                                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                          CLOSE_PAR)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                          ")")))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           EXISTS
                           (Subquery
-                            OPEN_PAR
+                            "("
                             (QueryExpressionWithOptLockingClauses
                               (QueryExpression
                                 (QueryExpressionBody
@@ -61,5 +61,5 @@
                                                 (TableRef
                                                   (QualifiedIdentifier
                                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)))
+                            ")")))))))))))
+      ";")))

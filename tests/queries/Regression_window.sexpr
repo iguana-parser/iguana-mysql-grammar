@@ -13,11 +13,11 @@
                       (Expression
                         (WindowFunctionCall
                           ROW_NUMBER
-                          (Parentheses OPEN_PAR CLOSE_PAR)
+                          (Parentheses "(" ")")
                           (WindowingClause
                             OVER
                             (WindowSpec
-                              OPEN_PAR
+                              "("
                               (WindowSpecDetails
                                 PARTITION
                                 BY
@@ -34,7 +34,7 @@
                                       (Expression
                                         (ExpressionColumnRef
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                              CLOSE_PAR))))))
+                              ")"))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -44,4 +44,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

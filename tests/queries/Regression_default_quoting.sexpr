@@ -15,15 +15,15 @@
                           (TextLiteral
                             (TextLiteralHead
                               (TextStringLiteral DoubleQuotedText))))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (TextLiteral
                               (TextLiteralHead
                                 (TextStringLiteral SingleQuotedText))))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
@@ -37,4 +37,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier BacktickIdentifier))))))))))))))
-      SEMICOLON)))
+      ";")))

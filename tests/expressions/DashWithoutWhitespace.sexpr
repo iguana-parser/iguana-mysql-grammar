@@ -3,9 +3,9 @@
     (Literal
       (NumLiteral
         (Int64Literal IntegerLiteral))))
-  MINUS
+  "-"
   (Expression
-    MINUS
+    "-"
     (Expression
       (Literal
         (NumLiteral

@@ -11,12 +11,12 @@
             (SourceDefinitions
               (SourceDefinition
                 SOURCE_COMPRESSION_ALGORITHM
-                EQUAL
+                "="
                 (TextStringLiteral SingleQuotedText))
-              ((COMMA SourceDefinition)*
-                COMMA
+              (("," SourceDefinition)*
+                ","
                 (SourceDefinition
                   GET_SOURCE_PUBLIC_KEY
-                  EQUAL
+                  "="
                   (UlongNumber IntegerLiteral)))))))
-      SEMICOLON)))
+      ";")))

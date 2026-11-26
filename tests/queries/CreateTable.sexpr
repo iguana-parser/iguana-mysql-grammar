@@ -15,7 +15,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -27,8 +27,8 @@
                         (ColumnAttribute*
                           (ColumnAttribute AUTO_INCREMENT)
                           (ColumnAttribute PRIMARY KEY))))))
-                ((COMMA TableElement)*
-                  COMMA
+                (("," TableElement)*
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -37,9 +37,9 @@
                         (DataType
                           (GroupDataType2 VARCHAR)
                           (FieldLength
-                            OPEN_PAR
+                            "("
                             (RealUlonglongNumber IntegerLiteral)
-                            CLOSE_PAR))
+                            ")"))
                         (GroupFieldDefinition1
                           (ColumnAttribute*
                             (ColumnAttribute
@@ -54,7 +54,7 @@
                                       (TextLiteral
                                         (TextLiteralHead
                                           (TextStringLiteral SingleQuotedText)))))))))))))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -66,37 +66,37 @@
                           ALWAYS
                           AS
                           (ExprWithParentheses
-                            OPEN_PAR
+                            "("
                             (Expression
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              PLUS
+                              "+"
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral)))))
-                            CLOSE_PAR)
+                            ")")
                           VIRTUAL))))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
                     ENGINE
-                    EQUAL
+                    "="
                     (EngineRef
                       (TextOrIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
-                  ((COMMA? CreateTableOption)*
+                  ((","? CreateTableOption)*
                     (CreateTableOption
                       (DefaultCharset
                         DEFAULT
                         (Charset CHARSET)
-                        EQUAL
+                        "="
                         (CharsetName
                           (TextOrIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -111,7 +111,7 @@
               (TableRef
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -133,7 +133,7 @@
                             (QueryPrimary
                               (QuerySpecification
                                 SELECT
-                                (SelectItemList MULT)
+                                (SelectItemList "*")
                                 (FromClause
                                   FROM
                                   (TableReferenceList
@@ -143,4 +143,4 @@
                                           (TableRef
                                             (QualifiedIdentifier
                                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))))
-      SEMICOLON)))
+      ";")))

@@ -20,4 +20,4 @@
                       (SelectAlias
                         AS
                         (TextStringLiteral SingleQuotedText))))))))))
-      SEMICOLON)))
+      ";")))

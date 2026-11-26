@@ -10,7 +10,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -19,10 +19,10 @@
                     (FieldDefinition
                       (DataType
                         INT
-                        (FieldLength OPEN_PAR DecimalLiteral CLOSE_PAR))
+                        (FieldLength "(" DecimalLiteral ")"))
                       GroupFieldDefinition1)))
-                ((COMMA TableElement)*
-                  COMMA
+                (("," TableElement)*
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -30,9 +30,9 @@
                       (FieldDefinition
                         (DataType
                           (GroupDataType2 VARCHAR)
-                          (FieldLength OPEN_PAR DecimalLiteral CLOSE_PAR))
+                          (FieldLength "(" DecimalLiteral ")"))
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -40,7 +40,7 @@
                       (FieldDefinition
                         (DataType
                           BIT
-                          (FieldLength OPEN_PAR DecimalLiteral CLOSE_PAR))
+                          (FieldLength "(" DecimalLiteral ")"))
                         GroupFieldDefinition1)))))
-              CLOSE_PAR))))
-      SEMICOLON)))
+              ")"))))
+      ";")))

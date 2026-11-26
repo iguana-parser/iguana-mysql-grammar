@@ -10,13 +10,13 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (GroupInsertStatement1
             (InsertQueryExpression
-              OPEN_PAR
+              "("
               (Fields
                 (InsertIdentifier
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))
-              CLOSE_PAR
+              ")"
               (QueryExpressionWithOptLockingClauses
                 (QueryExpression
                   (QueryExpressionBody
@@ -29,4 +29,4 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))))))))))
-      SEMICOLON)))
+      ";")))

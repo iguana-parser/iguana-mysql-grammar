@@ -14,7 +14,7 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -32,7 +32,7 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -47,7 +47,7 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -65,7 +65,7 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -80,7 +80,7 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -98,7 +98,7 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -116,7 +116,7 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -134,4 +134,4 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)))
+      ";")))

@@ -13,4 +13,4 @@
                       (Expression
                         (ExpressionColumnRef
                           (Identifier BacktickIdentifier)))))))))))
-      SEMICOLON)))
+      ";")))

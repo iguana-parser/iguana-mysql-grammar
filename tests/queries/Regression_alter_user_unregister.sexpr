@@ -18,4 +18,4 @@
                       (Int64Literal IntegerLiteral))
                     FACTOR)
                   UNREGISTER))))))
-      SEMICOLON)))
+      ";")))

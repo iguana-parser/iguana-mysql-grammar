@@ -7,7 +7,7 @@
           (TextLiteral
             (TextLiteralHead
               (TextStringLiteral SingleQuotedText)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
@@ -21,7 +21,7 @@
                     (Identifier IdentifierContextGuard IdentifierWordToken))))))
           IN
           DEFAULT))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
@@ -35,7 +35,7 @@
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
@@ -48,14 +48,14 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (FlushTablesOptions WITH READ LOCK))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
           FLUSH
           (GroupOtherAdministrativeStatement1
             (FlushOption PRIVILEGES))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement
@@ -65,8 +65,8 @@
             (Literal
               (NumLiteral
                 (Int64Literal IntegerLiteral))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (OtherAdministrativeStatement SHUTDOWN))
-      SEMICOLON)))
+      ";")))

@@ -9,8 +9,8 @@
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            OPEN_PAR
-            CLOSE_PAR
+            "("
+            ")"
             RoutineCreateOptions
             (StoredRoutineBody
               (CompoundStatement
@@ -18,7 +18,7 @@
                   (BeginEndBlock
                     BEGIN
                     (CompoundStatementList
-                      ((CompoundStatement SEMICOLON)+
+                      ((CompoundStatement ";")+
                         (CompoundStatement
                           (SimpleStatement
                             (SelectStatement
@@ -33,7 +33,7 @@
                                             (Literal
                                               (NumLiteral
                                                 (Int64Literal IntegerLiteral)))))))))))))
-                        SEMICOLON
+                        ";"
                         (CompoundStatement
                           (SimpleStatement
                             (SelectStatement
@@ -48,6 +48,6 @@
                                             (Literal
                                               (NumLiteral
                                                 (Int64Literal IntegerLiteral)))))))))))))
-                        SEMICOLON))
+                        ";"))
                     END)))))))
-      SEMICOLON)))
+      ";")))

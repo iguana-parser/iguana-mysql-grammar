@@ -18,16 +18,16 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (KeyListWithExpression
-                  OPEN_PAR
+                  "("
                   (KeyPartOrExpression
                     (KeyPart
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  CLOSE_PAR))
+                  ")"))
               (IndexOption*
                 (IndexOption
                   (CommonIndexOption
                     KEY_BLOCK_SIZE
-                    EQUAL
+                    "="
                     (UlongNumber IntegerLiteral)))
                 (IndexOption
                   (CommonIndexOption
@@ -41,25 +41,25 @@
                 (IndexOption
                   (CommonIndexOption
                     ENGINE_ATTRIBUTE
-                    EQUAL
+                    "="
                     (JsonAttribute
                       (TextStringLiteral SingleQuotedText))))
                 (IndexOption
                   (CommonIndexOption
                     SECONDARY_ENGINE_ATTRIBUTE
-                    EQUAL
+                    "="
                     (JsonAttribute
                       (TextStringLiteral SingleQuotedText))))))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
                 ALGORITHM
-                EQUAL
+                "="
                 (AlterAlgorithmName AlgorithmNameWord))
               (AlterLockOption
                 LOCK
-                EQUAL
+                "="
                 (AlterLockName LockNameWord))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -76,17 +76,17 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (KeyListWithExpression
-                  OPEN_PAR
+                  "("
                   (KeyPartOrExpression
                     (KeyPart
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  CLOSE_PAR))
+                  ")"))
               (FulltextIndexOption*
                 (FulltextIndexOption
                   WITH
                   PARSER
                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -103,11 +103,11 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (KeyListWithExpression
-                  OPEN_PAR
+                  "("
                   (KeyPartOrExpression
                     (KeyPart
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  CLOSE_PAR))
+                  ")"))
               (SpatialIndexOption*
                 (SpatialIndexOption
                   (CommonIndexOption
@@ -115,7 +115,7 @@
                     (TextLiteral
                       (TextLiteralHead
                         (TextStringLiteral SingleQuotedText))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -136,4 +136,4 @@
                         (FieldIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
                       (Visibility VISIBLE)))))))))
-      SEMICOLON)))
+      ";")))

@@ -13,7 +13,7 @@
                       (Expression
                         (RuntimeFunctionCall
                           WEIGHT_STRING
-                          OPEN_PAR
+                          "("
                           (Expression
                             (Literal
                               (TextLiteral
@@ -23,17 +23,17 @@
                             AS
                             CHAR
                             (WsNumCodepoints
-                              OPEN_PAR
+                              "("
                               (RealUlongNumber IntegerLiteral)
-                              CLOSE_PAR))
-                          CLOSE_PAR)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                              ")"))
+                          ")")))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             WEIGHT_STRING
-                            OPEN_PAR
+                            "("
                             (Expression
                               (Literal
                                 (TextLiteral
@@ -43,12 +43,12 @@
                               AS
                               BINARY
                               (WsNumCodepoints
-                                OPEN_PAR
+                                "("
                                 (RealUlongNumber
                                   (HexLiteral UnquotedHexLiteral))
-                                CLOSE_PAR))
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)
+                                ")"))
+                            ")")))))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -62,21 +62,21 @@
                       (Expression
                         (RuntimeFunctionCall
                           WEIGHT_STRING
-                          OPEN_PAR
+                          "("
                           (Expression
                             (Literal
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText)))))
                           (GroupRuntimeFunctionCall6
-                            COMMA
+                            ","
                             (UlongNumber IntegerLiteral)
-                            COMMA
+                            ","
                             (UlongNumber IntegerLiteral)
-                            COMMA
+                            ","
                             (UlongNumber IntegerLiteral))
-                          CLOSE_PAR))))))))))
-      SEMICOLON)
+                          ")"))))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -88,7 +88,7 @@
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        CAST_CALL_OPEN
+                        i"cast("
                         (Expression
                           (Literal
                             (TextLiteral
@@ -98,8 +98,8 @@
                         (CastType
                           CHAR
                           (FieldLength
-                            OPEN_PAR
+                            "("
                             (RealUlonglongNumber IntegerLiteral)
-                            CLOSE_PAR))
-                        CLOSE_PAR)))))))))
-      SEMICOLON)))
+                            ")"))
+                        ")")))))))))
+      ";")))

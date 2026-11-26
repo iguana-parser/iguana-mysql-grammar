@@ -15,25 +15,25 @@
                   (LvalueVariable
                     (Identifier IdentifierContextGuard IdentifierWordToken)
                     (DotIdentifier DotWordIdentifier)))
-                (Equal EQUAL)
+                (Equal "=")
                 (InstallSetRvalue
                   (Expression
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    PLUS
+                    "+"
                     (Expression
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))
-                      MULT
+                      "*"
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (InstallStatement
@@ -50,24 +50,24 @@
                   (LvalueVariable
                     (Identifier IdentifierContextGuard IdentifierWordToken)
                     (DotIdentifier DotWordIdentifier)))
-                (Equal EQUAL)
+                (Equal "=")
                 (InstallSetRvalue ON))
-              ((COMMA InstallSetValue)*
-                COMMA
+              (("," InstallSetValue)*
+                ","
                 (InstallSetValue
                   (InstallOptionType PERSIST)
                   (InstallLvalueVariable
                     (LvalueVariable
                       (Identifier IdentifierContextGuard IdentifierWordToken)
                       (DotIdentifier DotWordIdentifier)))
-                  (Equal EQUAL)
+                  (Equal "=")
                   (InstallSetRvalue
                     (Expression
                       (Literal
                         (TextLiteral
                           (TextLiteralHead
                             (TextStringLiteral SingleQuotedText))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (InstallStatement
@@ -83,22 +83,22 @@
                   (LvalueVariable
                     (Identifier IdentifierContextGuard IdentifierWordToken)
                     (DotIdentifier DotWordIdentifier)))
-                (Equal EQUAL)
+                (Equal "=")
                 (InstallSetRvalue
                   (Expression
                     (Literal
                       (NumLiteral
                         (Int64Literal IntegerLiteral))))))
-              ((COMMA InstallSetValue)*
-                COMMA
+              (("," InstallSetValue)*
+                ","
                 (InstallSetValue
                   (InstallLvalueVariable
                     (LvalueVariable
                       (Identifier BacktickIdentifier)))
-                  (Equal EQUAL)
+                  (Equal "=")
                   (InstallSetRvalue
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral)))))))))))
-      SEMICOLON)))
+      ";")))

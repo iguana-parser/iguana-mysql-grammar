@@ -13,8 +13,8 @@
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
@@ -22,7 +22,7 @@
                         (SelectAlias
                           AS
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
@@ -36,7 +36,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -49,39 +49,39 @@
                     (SelectItem
                       (Expression
                         (SumExpr
-                          COUNT_CALL_OPEN
-                          (GroupSumExpr2 MULT)
-                          CLOSE_PAR)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                          i"count("
+                          (GroupSumExpr2 "*")
+                          ")")))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            COUNT_CALL_OPEN
+                            i"count("
                             (GroupSumExpr2
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                            CLOSE_PAR)))
-                      COMMA
+                            ")")))
+                      ","
                       (SelectItem
                         (Expression
                           (FunctionCall
                             (UnqualifiedFunctionName ContextualFunctionName)
-                            OPEN_PAR
+                            "("
                             (UdfExprList
                               (UdfExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                            CLOSE_PAR)))
-                      COMMA
+                            ")")))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (GroupRuntimeFunctionCall5 NOW))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall CURRENT_USER)))))
@@ -94,7 +94,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -110,59 +110,59 @@
                           (QualifiedPair
                             (Identifier IdentifierContextGuard IdentifierWordToken)
                             (DotIdentifier DotWordIdentifier)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (FunctionCall
                             (QualifiedPair
                               (Identifier IdentifierContextGuard IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier))
-                            OPEN_PAR
+                            "("
                             (ExprList
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            CLOSE_PAR)))
-                      COMMA
+                            ")")))
+                      ","
                       (SelectItem
                         (Expression
                           (FunctionCall
                             (UnqualifiedFunctionName
                               (PureIdentifier BacktickIdentifier))
-                            OPEN_PAR
+                            "("
                             (UdfExprList
                               (UdfExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                            CLOSE_PAR)))
-                      COMMA
+                            ")")))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (GroupRuntimeFunctionCall3
-                              ADDDATE_CALL_OPEN
+                              i"adddate("
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              COMMA
+                              ","
                               (GroupRuntimeFunctionCall1
                                 (Expression
                                   (Literal
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral)))))
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (GroupRuntimeFunctionCall4
-                              DATE_ADD_CALL_OPEN
+                              i"date_add("
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              COMMA
+                              ","
                               INTERVAL
                               (Expression
                                 (Literal
@@ -170,7 +170,7 @@
                                     (Int64Literal IntegerLiteral))))
                               (Interval
                                 (IntervalTimeStamp DAY))
-                              CLOSE_PAR))))))
+                              ")"))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -180,4 +180,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

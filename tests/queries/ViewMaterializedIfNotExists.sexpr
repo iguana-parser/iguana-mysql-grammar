@@ -28,14 +28,14 @@
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
           CREATE
           (CreateView
             (ViewAlgorithmOrMaterialization
-              (ViewAlgorithm ALGORITHM EQUAL MERGE))
+              (ViewAlgorithm ALGORITHM "=" MERGE))
             VIEW
             (IfNotExists
               IF
@@ -59,7 +59,7 @@
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -89,7 +89,7 @@
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -115,7 +115,7 @@
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -125,7 +125,7 @@
               (ViewReplaceOrAlgorithm
                 OR
                 REPLACE
-                (ViewAlgorithm ALGORITHM EQUAL MERGE))
+                (ViewAlgorithm ALGORITHM "=" MERGE))
               MATERIALIZED)
             VIEW
             (ViewName
@@ -146,7 +146,7 @@
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -155,7 +155,7 @@
             (ViewPrefix MATERIALIZED)
             (DefinerClause
               DEFINER
-              EQUAL
+              "="
               (User
                 (UserIdentifierOrText
                   (TextOrIdentifier
@@ -180,7 +180,7 @@
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -207,7 +207,7 @@
                                   (Literal
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral)))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -215,7 +215,7 @@
           (GroupAlterStatement1
             (AlterView
               (ViewAlgorithmOrMaterialization
-                (ViewAlgorithm ALGORITHM EQUAL MERGE)
+                (ViewAlgorithm ALGORITHM "=" MERGE)
                 MATERIALIZED)
               VIEW
               (ViewRef
@@ -236,4 +236,4 @@
                                   (Literal
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral)))))))))))))))))
-      SEMICOLON)))
+      ";")))

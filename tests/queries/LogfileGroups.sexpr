@@ -18,17 +18,17 @@
               (LogfileGroupOption
                 (TsOptionUndoRedoBufferSize
                   UNDO_BUFFER_SIZE
-                  EQUAL
+                  "="
                   (SizeNumber StorageSizeWord)))
-              ((COMMA? LogfileGroupOption)*
+              ((","? LogfileGroupOption)*
                 (LogfileGroupOption
                   (TsOptionEngine
                     ENGINE
-                    EQUAL
+                    "="
                     (EngineRef
                       (TextOrIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -48,11 +48,11 @@
                 (AlterLogfileGroupOption
                   (TsOptionEngine
                     ENGINE
-                    EQUAL
+                    "="
                     (EngineRef
                       (TextOrIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -65,8 +65,8 @@
             (DropLogfileGroupOption
               (TsOptionEngine
                 ENGINE
-                EQUAL
+                "="
                 (EngineRef
                   (TextOrIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken))))))))
-      SEMICOLON)))
+      ";")))

@@ -21,4 +21,4 @@
                     (UserIdentifierOrText
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))))))))))
-      SEMICOLON)))
+      ";")))

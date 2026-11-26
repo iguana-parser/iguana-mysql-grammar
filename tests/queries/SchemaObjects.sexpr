@@ -19,7 +19,7 @@
                   (CharsetName
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -37,7 +37,7 @@
                       (CharsetName
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -73,7 +73,7 @@
                                       (QualifiedIdentifier
                                         (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
                 (ViewCheckOption WITH LOCAL CHECK OPTION))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -107,7 +107,7 @@
                                       (TableRef
                                         (QualifiedIdentifier
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (RenameTableStatement
@@ -121,8 +121,8 @@
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-          ((COMMA RenamePair)*
-            COMMA
+          (("," RenamePair)*
+            ","
             (RenamePair
               (TableRef
                 (QualifiedIdentifier
@@ -131,7 +131,7 @@
               (TableName
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TruncateTableStatement
@@ -140,4 +140,4 @@
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)))
+      ";")))

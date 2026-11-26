@@ -19,33 +19,33 @@
               (TablespaceOption
                 (TsOptionInitialSize
                   INITIAL_SIZE
-                  EQUAL
+                  "="
                   (SizeNumber StorageSizeWord)))
-              ((COMMA? TablespaceOption)*
+              ((","? TablespaceOption)*
                 (TablespaceOption
                   (TsOptionAutoextendSize
                     AUTOEXTEND_SIZE
-                    EQUAL
+                    "="
                     (SizeNumber StorageSizeWord)))
                 (TablespaceOption
                   (TsOptionMaxSize
                     MAX_SIZE
-                    EQUAL
+                    "="
                     (SizeNumber StorageSizeWord)))
                 (TablespaceOption
                   (TsOptionExtentSize
                     EXTENT_SIZE
-                    EQUAL
+                    "="
                     (SizeNumber StorageSizeWord)))
                 (TablespaceOption
                   (TsOptionNodegroup
                     NODEGROUP
-                    EQUAL
+                    "="
                     (RealUlongNumber IntegerLiteral)))
                 (TablespaceOption
                   (TsOptionEngine
                     ENGINE
-                    EQUAL
+                    "="
                     (EngineRef
                       (TextOrIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken)))))
@@ -54,21 +54,21 @@
                 (TablespaceOption
                   (TsOptionComment
                     COMMENT
-                    EQUAL
+                    "="
                     (TextLiteral
                       (TextLiteralHead
                         (TextStringLiteral SingleQuotedText)))))
                 (TablespaceOption
                   (TsOptionFileblockSize
                     FILE_BLOCK_SIZE
-                    EQUAL
+                    "="
                     (SizeNumber StorageSizeWord)))
                 (TablespaceOption
                   (TsOptionEncryption
                     ENCRYPTION
-                    EQUAL
+                    "="
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -87,27 +87,27 @@
                 (AlterTablespaceOptions
                   (AlterTablespaceOption
                     INITIAL_SIZE
-                    EQUAL
+                    "="
                     (SizeNumber StorageSizeWord))
-                  ((COMMA? AlterTablespaceOption)*
-                    COMMA
+                  ((","? AlterTablespaceOption)*
+                    ","
                     (AlterTablespaceOption
                       (TsOptionMaxSize
                         MAX_SIZE
-                        EQUAL
+                        "="
                         (SizeNumber StorageSizeWord)))
-                    COMMA
+                    ","
                     (AlterTablespaceOption
                       (TsOptionEngine
                         ENGINE
-                        EQUAL
+                        "="
                         (EngineRef
                           (TextOrIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                    COMMA
+                    ","
                     (AlterTablespaceOption
                       (TsOptionWait NO_WAIT)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -122,9 +122,9 @@
                   (AlterTablespaceOption
                     (TsOptionAutoextendSize
                       AUTOEXTEND_SIZE
-                      EQUAL
+                      "="
                       (SizeNumber StorageSizeWord)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -144,11 +144,11 @@
               (UndoTableSpaceOption
                 (TsOptionEngine
                   ENGINE
-                  EQUAL
+                  "="
                   (EngineRef
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -165,8 +165,8 @@
                 (UndoTableSpaceOption
                   (TsOptionEngine
                     ENGINE
-                    EQUAL
+                    "="
                     (EngineRef
                       (TextOrIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-      SEMICOLON)))
+      ";")))

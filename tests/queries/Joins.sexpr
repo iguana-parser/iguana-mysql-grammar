@@ -8,7 +8,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -43,7 +43,7 @@
                                     (QualifiedPair
                                       (Identifier IdentifierContextGuard IdentifierWordToken)
                                       (DotIdentifier DotWordIdentifier)))))
-                              (CompOp EQUAL)
+                              (CompOp "=")
                               (Predicate
                                 (Expression
                                   (ExpressionColumnRef
@@ -59,14 +59,14 @@
                                   (QualifiedPair
                                     (Identifier IdentifierContextGuard IdentifierWordToken)
                                     (DotIdentifier DotWordIdentifier)))))
-                            (CompOp EQUAL)
+                            (CompOp "=")
                             (Predicate
                               (Expression
                                 (ExpressionColumnRef
                                   (QualifiedPair
                                     (Identifier IdentifierContextGuard IdentifierWordToken)
                                     (DotIdentifier DotWordIdentifier))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -75,7 +75,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -97,10 +97,10 @@
                           (JoinSpecification
                             USING
                             (IdentifierListWithParentheses
-                              OPEN_PAR
+                              "("
                               (IdentifierList
                                 (Identifier IdentifierContextGuard IdentifierWordToken))
-                              CLOSE_PAR)))
+                              ")")))
                         (OuterJoinType RIGHT JOIN)
                         (TableReference
                           (TableFactor
@@ -117,14 +117,14 @@
                                   (QualifiedPair
                                     (Identifier IdentifierContextGuard IdentifierWordToken)
                                     (DotIdentifier DotWordIdentifier)))))
-                            (CompOp EQUAL)
+                            (CompOp "=")
                             (Predicate
                               (Expression
                                 (ExpressionColumnRef
                                   (QualifiedPair
                                     (Identifier IdentifierContextGuard IdentifierWordToken)
                                     (DotIdentifier DotWordIdentifier))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -133,7 +133,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -157,7 +157,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -166,7 +166,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -174,7 +174,7 @@
                         (TableReference
                           (TableFactor
                             (TableReferenceListParens
-                              OPEN_PAR
+                              "("
                               (TableReferenceList
                                 (TableReference
                                   (TableFactor
@@ -182,19 +182,19 @@
                                       (TableRef
                                         (QualifiedIdentifier
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                              COMMA
+                              ","
                               (TableReference
                                 (TableFactor
                                   (SingleTable
                                     (TableRef
                                       (QualifiedIdentifier
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                              CLOSE_PAR)))
+                              ")")))
                         (InnerJoinType JOIN)
                         (TableReference
                           (TableFactor
                             (JoinedTableParens
-                              OPEN_PAR
+                              "("
                               (TableReference
                                 (TableReference
                                   (TableFactor
@@ -209,7 +209,7 @@
                                       (TableRef
                                         (QualifiedIdentifier
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                              CLOSE_PAR)))
+                              ")")))
                         (JoinSpecification
                           ON
                           (Expression
@@ -219,14 +219,14 @@
                                   (QualifiedPair
                                     (Identifier IdentifierContextGuard IdentifierWordToken)
                                     (DotIdentifier DotWordIdentifier)))))
-                            (CompOp EQUAL)
+                            (CompOp "=")
                             (Predicate
                               (Expression
                                 (ExpressionColumnRef
                                   (QualifiedPair
                                     (Identifier IdentifierContextGuard IdentifierWordToken)
                                     (DotIdentifier DotWordIdentifier))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -235,12 +235,12 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
                       (TableReference
-                        OPEN_CURLY
+                        "{"
                         OJ
                         (EscapedTableReference
                           (TableReference
@@ -266,12 +266,12 @@
                                       (QualifiedPair
                                         (Identifier IdentifierContextGuard IdentifierWordToken)
                                         (DotIdentifier DotWordIdentifier)))))
-                                (CompOp EQUAL)
+                                (CompOp "=")
                                 (Predicate
                                   (Expression
                                     (ExpressionColumnRef
                                       (QualifiedPair
                                         (Identifier IdentifierContextGuard IdentifierWordToken)
                                         (DotIdentifier DotWordIdentifier)))))))))
-                        CLOSE_CURLY)))))))))
-      SEMICOLON)))
+                        "}")))))))))
+      ";")))

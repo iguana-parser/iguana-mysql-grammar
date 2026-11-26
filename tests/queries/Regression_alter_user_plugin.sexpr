@@ -20,4 +20,4 @@
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))))))
               CreateUserTail))))
-      SEMICOLON)))
+      ";")))

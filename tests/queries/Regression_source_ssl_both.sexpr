@@ -11,14 +11,14 @@
             (SourceDefinitions
               (SourceDefinition
                 SOURCE_SSL_KEY
-                EQUAL
+                "="
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
-              ((COMMA SourceDefinition)*
-                COMMA
+              (("," SourceDefinition)*
+                ","
                 (SourceDefinition
                   SOURCE_SSL_CRLPATH
-                  EQUAL
+                  "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)))
+      ";")))

@@ -47,7 +47,7 @@
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))
           LoadDataFileTail))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (LoadStatement
@@ -62,7 +62,7 @@
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           LoadDataFileTail))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (LoadStatement
@@ -81,7 +81,7 @@
               (TextOrIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))
           COMPRESSION
-          EQUAL
+          "="
           (TextStringLiteral SingleQuotedText)
           (FieldsClause
             COLUMNS
@@ -92,4 +92,4 @@
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))
           LoadDataFileTail))
-      SEMICOLON)))
+      ";")))

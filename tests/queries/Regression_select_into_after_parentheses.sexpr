@@ -7,7 +7,7 @@
             (QueryExpression
               (QueryExpressionBody
                 (QueryExpressionParens
-                  OPEN_PAR
+                  "("
                   (QueryExpressionWithOptLockingClauses
                     (QueryExpression
                       (QueryExpressionBody
@@ -20,9 +20,9 @@
                                   (Literal
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral)))))))))))
-                  CLOSE_PAR)))
+                  ")")))
             (IntoClause
               INTO
               (GroupIntoClause1
                 (UserVariable AtTextSuffix))))))
-      SEMICOLON)))
+      ";")))

@@ -13,48 +13,48 @@
                       (Expression
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             AVG
-                            OPEN_PAR
+                            "("
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            CLOSE_PAR)))
-                      COMMA
+                            ")")))
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (GroupSumExpr4
-                              SUM_CALL_OPEN
+                              i"sum("
                               (InSumExpr
                                 (Expression
                                   (SumExpr
                                     AVG
-                                    OPEN_PAR
+                                    "("
                                     (InSumExpr
                                       (Expression
                                         (ExpressionColumnRef
                                           (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                    CLOSE_PAR)))
-                              CLOSE_PAR
+                                    ")")))
+                              ")"
                               (WindowingClause
                                 OVER
                                 (WindowName
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (WindowFunctionCall
                             NTILE
-                            OPEN_PAR
+                            "("
                             (StableInteger
                               (Int64Literal IntegerLiteral))
-                            CLOSE_PAR
+                            ")"
                             (WindowingClause
                               OVER
                               (WindowName
@@ -85,11 +85,11 @@
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          (CompOp EQUAL)
+                          (CompOp "=")
                           (Predicate
                             (Expression
                               (Subquery
-                                OPEN_PAR
+                                "("
                                 (QueryExpressionWithOptLockingClauses
                                   (QueryExpression
                                     (QueryExpressionBody
@@ -114,14 +114,14 @@
                                       LIMIT
                                       (LimitOptions
                                         (LimitOption IntegerLiteral)))))
-                                CLOSE_PAR))))
+                                ")"))))
                         OR
                         (Expression
                           (BooleanPrimary
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          (CompOp EQUAL)
+                          (CompOp "=")
                           (Predicate
                             (Expression
                               (Literal
@@ -143,7 +143,7 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       AS
                       (WindowSpec
-                        OPEN_PAR
+                        "("
                         (WindowSpecDetails
                           (OrderClause
                             ORDER
@@ -157,7 +157,7 @@
                             (WindowFrameUnits ROWS)
                             (WindowFrameExtent
                               (WindowFrameStart UNBOUNDED PRECEDING))))
-                        CLOSE_PAR))))))
+                        ")"))))))
             (OrderClause
               ORDER
               BY
@@ -167,4 +167,4 @@
                     (ExpressionColumnRef
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
                   (Direction DESC)))))))
-      SEMICOLON)))
+      ";")))

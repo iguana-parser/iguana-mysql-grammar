@@ -9,7 +9,7 @@
             (Identifier IdentifierContextGuard IdentifierWordToken)
             SONAME
             (TextStringLiteral SingleQuotedText))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UninstallStatement
@@ -18,7 +18,7 @@
             PLUGIN
             (PluginRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (InstallStatement
@@ -27,7 +27,7 @@
             COMPONENT
             (TextStringLiteralList
               (TextStringLiteral SingleQuotedText)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UninstallStatement
@@ -36,4 +36,4 @@
             COMPONENT
             (ComponentRef
               (TextStringLiteral SingleQuotedText)))))
-      SEMICOLON)))
+      ";")))

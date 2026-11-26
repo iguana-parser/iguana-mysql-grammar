@@ -8,7 +8,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -16,17 +16,17 @@
                         (TableFactor
                           (DerivedTable
                             (Subquery
-                              OPEN_PAR
+                              "("
                               (QueryExpressionWithOptLockingClauses
                                 (QueryExpression
                                   (QueryExpressionBody
                                     (QueryExpressionParens
-                                      OPEN_PAR
+                                      "("
                                       (QueryExpressionWithOptLockingClauses
                                         (QueryExpression
                                           (QueryExpressionBody
                                             (QueryExpressionParens
-                                              OPEN_PAR
+                                              "("
                                               (QueryExpressionWithOptLockingClauses
                                                 (QueryExpression
                                                   (QueryExpressionBody
@@ -39,10 +39,10 @@
                                                               (Literal
                                                                 (NumLiteral
                                                                   (Int64Literal IntegerLiteral)))))))))))
-                                              CLOSE_PAR))))
-                                      CLOSE_PAR))))
-                              CLOSE_PAR)
+                                              ")"))))
+                                      ")"))))
+                              ")")
                             (TableAlias
                               AS
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-      SEMICOLON)))
+      ";")))

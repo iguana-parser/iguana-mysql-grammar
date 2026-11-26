@@ -18,12 +18,12 @@
               UNION
               (QueryExpressionBody
                 (QueryExpressionParens
-                  OPEN_PAR
+                  "("
                   (QueryExpressionWithOptLockingClauses
                     (QueryExpression
                       (QueryExpressionBody
                         (QueryExpressionParens
-                          OPEN_PAR
+                          "("
                           (QueryExpressionWithOptLockingClauses
                             (QueryExpression
                               (QueryExpressionBody
@@ -49,6 +49,6 @@
                                 LIMIT
                                 (LimitOptions
                                   (LimitOption IntegerLiteral)))))
-                          CLOSE_PAR))))
-                  CLOSE_PAR))))))
-      SEMICOLON)))
+                          ")"))))
+                  ")"))))))
+      ";")))

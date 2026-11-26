@@ -13,15 +13,15 @@
                       (Expression
                         (Literal
                           (NumLiteral FloatLiteral))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (NumLiteral FloatLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (NumLiteral FloatLiteral))))))))))))
-      SEMICOLON)))
+      ";")))

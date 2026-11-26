@@ -14,4 +14,4 @@
                         (Literal
                           CharsetIntroducer
                           (BinaryLiteral QuotedBinaryLiteral)))))))))))
-      SEMICOLON)))
+      ";")))

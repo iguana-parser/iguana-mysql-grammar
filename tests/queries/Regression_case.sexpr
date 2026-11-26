@@ -20,7 +20,7 @@
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              (CompOp GREATER_THAN)
+                              (CompOp ">")
                               (Predicate
                                 (Expression
                                   (Literal
@@ -47,4 +47,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

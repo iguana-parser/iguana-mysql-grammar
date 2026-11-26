@@ -30,7 +30,7 @@
                                   (TableRef
                                     (QualifiedIdentifier
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -39,7 +39,7 @@
             (ExplainOptions
               (ExplainFormatOptions
                 FORMAT
-                EQUAL
+                "="
                 (JsonExplainFormat JsonFormatWord)))
             FOR
             DATABASE
@@ -57,14 +57,14 @@
                     (InsertValues
                       VALUES
                       (ValueList
-                        OPEN_PAR
+                        "("
                         (Values
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral)))))
-                        CLOSE_PAR)))))))))
-      SEMICOLON)
+                        ")")))))))))
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -90,12 +90,12 @@
                     (ColumnRef
                       (FieldIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    EQUAL
+                    "="
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -114,7 +114,7 @@
                     (TableRef
                       (QualifiedIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (UtilityStatement
@@ -136,11 +136,11 @@
                     (InsertValues
                       VALUES
                       (ValueList
-                        OPEN_PAR
+                        "("
                         (Values
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral)))))
-                        CLOSE_PAR)))))))))
-      SEMICOLON)))
+                        ")")))))))))
+      ";")))

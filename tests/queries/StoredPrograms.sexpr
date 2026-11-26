@@ -9,7 +9,7 @@
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            OPEN_PAR
+            "("
             (ProcedureParameter
               IN
               (FunctionParameter
@@ -17,8 +17,8 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken))
                 (TypeWithOptCollate
                   (DataType INT))))
-            ((COMMA ProcedureParameter)*
-              COMMA
+            (("," ProcedureParameter)*
+              ","
               (ProcedureParameter
                 OUT
                 (FunctionParameter
@@ -26,7 +26,7 @@
                     (Identifier IdentifierContextGuard IdentifierWordToken))
                   (TypeWithOptCollate
                     (DataType INT)))))
-            CLOSE_PAR
+            ")"
             RoutineCreateOptions
             (StoredRoutineBody
               (CompoundStatement
@@ -34,7 +34,7 @@
                   (BeginEndBlock
                     BEGIN
                     (SpDeclarations
-                      ((SpDeclaration SEMICOLON)+
+                      ((SpDeclaration ";")+
                         (SpDeclaration
                           (VariableDeclaration
                             DECLARE
@@ -46,14 +46,14 @@
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              PLUS
+                              "+"
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral)))))))
-                        SEMICOLON))
+                        ";"))
                     (CompoundStatementList
-                      ((CompoundStatement SEMICOLON)+
+                      ((CompoundStatement ";")+
                         (CompoundStatement
                           (SimpleStatement
                             (SetStatement
@@ -62,15 +62,15 @@
                                 (OptionValueNoOptionType
                                   (LvalueVariable
                                     (Identifier IdentifierContextGuard IdentifierWordToken))
-                                  (Equal EQUAL)
+                                  (Equal "=")
                                   (SetExprOrDefault
                                     (Expression
                                       (ExpressionColumnRef
                                         (Identifier IdentifierContextGuard IdentifierWordToken)))))
                                 OptionValueListContinued))))
-                        SEMICOLON))
+                        ";"))
                     END)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -80,13 +80,13 @@
             (FunctionName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            OPEN_PAR
+            "("
             (FunctionParameter
               (ParameterName
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (TypeWithOptCollate
                 (DataType INT)))
-            CLOSE_PAR
+            ")"
             RETURNS
             (TypeWithOptCollate
               (DataType INT))
@@ -101,12 +101,12 @@
                     (Expression
                       (ExpressionColumnRef
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    PLUS
+                    "+"
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -134,14 +134,14 @@
                       (LvalueVariable
                         (Identifier IdentifierContextGuard IdentifierWordToken)
                         (DotIdentifier DotWordIdentifier))
-                      (Equal EQUAL)
+                      (Equal "=")
                       (SetExprOrDefault
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))))
                     OptionValueListContinued)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -175,14 +175,14 @@
                       (InsertValues
                         VALUES
                         (ValueList
-                          OPEN_PAR
+                          "("
                           (Values
                             (Expression
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))
-                          CLOSE_PAR))))))))))
-      SEMICOLON)
+                          ")"))))))))))
+      ";")
     (Query
       (SimpleStatement
         (CallStatement
@@ -190,16 +190,16 @@
           (ProcedureRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          OPEN_PAR
+          "("
           (ExprList
             (Expression
               (Literal
                 (NumLiteral
                   (Int64Literal IntegerLiteral))))
-            ((COMMA Expression)*
-              COMMA
+            (("," Expression)*
+              ","
               (Expression
                 (RvalueSystemOrUserVariable
                   (UserVariable AtTextSuffix)))))
-          CLOSE_PAR))
-      SEMICOLON)))
+          ")"))
+      ";")))

@@ -3,11 +3,11 @@
     (Expression
       (ExpressionColumnRef
         (Identifier IdentifierContextGuard IdentifierWordToken)))
-    MINUS
+    "-"
     (Expression
       (ExpressionColumnRef
         (Identifier IdentifierContextGuard IdentifierWordToken))))
-  MINUS
+  "-"
   (Expression
     (ExpressionColumnRef
       (Identifier IdentifierContextGuard IdentifierWordToken))))

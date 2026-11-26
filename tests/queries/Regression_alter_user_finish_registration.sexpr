@@ -10,7 +10,7 @@
               (UserFunction
                 (GroupUserFunction1
                   USER
-                  (Parentheses OPEN_PAR CLOSE_PAR)))
+                  (Parentheses "(" ")")))
               (GroupAlterUserStatement1
                 (UserRegistration
                   (Factor
@@ -24,4 +24,4 @@
                   AS
                   (TextStringHash
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)))
+      ";")))

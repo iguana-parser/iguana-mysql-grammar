@@ -8,4 +8,4 @@
             (GroupXaStatement1
               RECOVER
               (XaConvert CONVERT XID)))))
-      SEMICOLON)))
+      ";")))

@@ -41,7 +41,7 @@
                                   (QualifiedPair
                                     (Identifier IdentifierContextGuard IdentifierWordToken)
                                     (DotIdentifier DotWordIdentifier)))))
-                            (CompOp EQUAL)
+                            (CompOp "=")
                             (Predicate
                               (Expression
                                 (ExpressionColumnRef
@@ -59,4 +59,4 @@
                               (DotIdentifier DotWordIdentifier)))))
                       IS
                       NULL))))))))
-      SEMICOLON)))
+      ";")))

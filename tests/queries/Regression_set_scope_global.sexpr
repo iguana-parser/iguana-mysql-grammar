@@ -10,14 +10,14 @@
                 AT_AT_SIGN
                 (SetVarIdentType
                   GLOBAL
-                  (SystemScopeDot DOT))
+                  (SystemScopeDot "."))
                 (ScopedSetVariable
                   (ScopedLvalueIdentifier AdjacentScopedWord)))
-              (Equal EQUAL)
+              (Equal "=")
               (SetExprOrDefault
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))))
             OptionValueListContinued)))
-      SEMICOLON)))
+      ";")))

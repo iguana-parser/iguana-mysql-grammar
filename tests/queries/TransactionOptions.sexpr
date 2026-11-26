@@ -7,9 +7,9 @@
             START
             TRANSACTION
             (StartTransactionOptions
-              ((StartTransactionSnapshot COMMA)*
+              ((StartTransactionSnapshot ",")*
                 (StartTransactionSnapshot WITH CONSISTENT SNAPSHOT)
-                COMMA)
+                ",")
               READ
               ONLY))))
-      SEMICOLON)))
+      ";")))

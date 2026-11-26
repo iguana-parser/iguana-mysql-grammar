@@ -16,9 +16,9 @@
                             (TemporalLiteral
                               TIME
                               (TextStringLiteral DoubleQuotedText))))
-                        PLUS
+                        "+"
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))))))
-      SEMICOLON)))
+      ";")))

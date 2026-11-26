@@ -8,7 +8,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -37,15 +37,15 @@
                           (JoinSpecification
                             USING
                             (IdentifierListWithParentheses
-                              OPEN_PAR
+                              "("
                               (IdentifierList
                                 (Identifier IdentifierContextGuard IdentifierWordToken))
-                              CLOSE_PAR)))
+                              ")")))
                         (JoinSpecification
                           USING
                           (IdentifierListWithParentheses
-                            OPEN_PAR
+                            "("
                             (IdentifierList
                               (Identifier IdentifierContextGuard IdentifierWordToken))
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)))
+                            ")")))))))))))
+      ";")))

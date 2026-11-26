@@ -14,8 +14,8 @@
                       (TextOrIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
                   GroupAlterUser4)
-                ((COMMA AlterUser)*
-                  COMMA
+                (("," AlterUser)*
+                  ","
                   (AlterUser
                     (User
                       (UserIdentifierOrText
@@ -23,4 +23,4 @@
                           (Identifier IdentifierContextGuard IdentifierWordToken))))
                     GroupAlterUser4)))
               CreateUserTail))))
-      SEMICOLON)))
+      ";")))

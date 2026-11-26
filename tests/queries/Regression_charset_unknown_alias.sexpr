@@ -15,7 +15,7 @@
                           (UnqualifiedFunctionName
                             (PureIdentifier
                               (UnquotedIdentifier IdentifierContextGuard UnquotedIdentifierWordToken)))
-                          OPEN_PAR
+                          "("
                           (UdfExprList
                             (UdfExpr
                               (Expression
@@ -23,5 +23,5 @@
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
                               (SelectAlias
                                 (TextStringLiteral SingleQuotedText))))
-                          CLOSE_PAR))))))))))
-      SEMICOLON)))
+                          ")"))))))))))
+      ";")))

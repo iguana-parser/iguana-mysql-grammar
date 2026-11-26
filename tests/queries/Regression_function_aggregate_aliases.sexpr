@@ -13,79 +13,79 @@
                       (Expression
                         (SumExpr
                           (GroupSumExpr4
-                            STD_CALL_OPEN
+                            i"std("
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            CLOSE_PAR))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                            ")"))))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (GroupSumExpr4
-                              STD_CALL_OPEN
+                              i"stddev("
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (GroupSumExpr4
-                              STD_CALL_OPEN
+                              i"stddev_pop("
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (GroupSumExpr4
-                              VARIANCE_CALL_OPEN
+                              i"variance("
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (GroupSumExpr4
-                              VARIANCE_CALL_OPEN
+                              i"var_pop("
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (GroupSumExpr4
-                              VAR_SAMP_CALL_OPEN
+                              i"var_samp("
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (GroupSumExpr1
-                              BIT_AND_CALL_OPEN
+                              i"bit_and("
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR))))))
+                              ")"))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -95,4 +95,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

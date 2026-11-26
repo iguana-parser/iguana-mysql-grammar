@@ -11,29 +11,29 @@
                 (QualifiedIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (LockOption READ))
-            ((COMMA LockItem)*
-              COMMA
+            (("," LockItem)*
+              ","
               (LockItem
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (LockOption WRITE))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (LockStatement UNLOCK TABLES)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (LockStatement LOCK INSTANCE FOR BACKUP)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (LockStatement UNLOCK INSTANCE)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -44,7 +44,7 @@
               (Xid
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -55,7 +55,7 @@
               (Xid
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -66,7 +66,7 @@
               (Xid
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -77,11 +77,11 @@
               (Xid
                 (TextString
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (XaStatement
             XA
             (GroupXaStatement1 RECOVER))))
-      SEMICOLON)))
+      ";")))

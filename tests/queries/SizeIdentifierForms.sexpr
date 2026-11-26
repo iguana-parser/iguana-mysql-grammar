@@ -19,20 +19,20 @@
               (TablespaceOption
                 (TsOptionInitialSize
                   INITIAL_SIZE
-                  EQUAL
+                  "="
                   (SizeNumber StorageSizeWord)))
-              ((COMMA? TablespaceOption)*
+              ((","? TablespaceOption)*
                 (TablespaceOption
                   (TsOptionMaxSize
                     MAX_SIZE
-                    EQUAL
+                    "="
                     (SizeNumber QuotedStorageSize)))
                 (TablespaceOption
                   (TsOptionExtentSize
                     EXTENT_SIZE
-                    EQUAL
+                    "="
                     (SizeNumber QuotedStorageSize))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (LoadStatement
@@ -48,6 +48,6 @@
           LoadDataFileTail
           (LoadMemory
             MEMORY
-            EQUAL
+            "="
             (SizeNumber StorageSizeWord))))
-      SEMICOLON)))
+      ";")))

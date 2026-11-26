@@ -14,4 +14,4 @@
                         (Literal
                           CharsetIntroducer
                           (HexLiteral QuotedHexLiteral)))))))))))
-      SEMICOLON)))
+      ";")))

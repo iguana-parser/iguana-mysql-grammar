@@ -19,4 +19,4 @@
                     FACTOR)
                   INITIATE
                   REGISTRATION))))))
-      SEMICOLON)))
+      ";")))

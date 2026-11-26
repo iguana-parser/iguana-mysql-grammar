@@ -10,7 +10,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -23,8 +23,8 @@
                           (ColumnAttribute
                             EXTERNAL_FORMAT
                             (TextStringLiteral SingleQuotedText)))))))
-                ((COMMA TableElement)*
-                  COMMA
+                (("," TableElement)*
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -37,8 +37,8 @@
                               MASKING
                               POLICY
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-              CLOSE_PAR))))
-      SEMICOLON)
+              ")"))))
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -62,7 +62,7 @@
                         MASKING
                         POLICY
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -81,7 +81,7 @@
                       (ColumnInternalRef
                         (Identifier IdentifierContextGuard IdentifierWordToken))
                       (GroupAlterListItem3 DROP MASKING POLICY)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -90,13 +90,13 @@
             MASKING
             POLICY
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            OPEN_PAR
+            "("
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            CLOSE_PAR
+            ")"
             (Expression
               (ExpressionColumnRef
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -109,9 +109,9 @@
               (NotRule NOT)
               EXISTS)
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            OPEN_PAR
+            "("
             (Identifier IdentifierContextGuard IdentifierWordToken)
-            CLOSE_PAR
+            ")"
             (Expression
               CASE
               ((WhenExpression ThenExpression)+
@@ -122,8 +122,8 @@
                       (Expression
                         (RuntimeFunctionCall
                           CURRENT_USER
-                          (Parentheses OPEN_PAR CLOSE_PAR))))
-                    (CompOp EQUAL)
+                          (Parentheses "(" ")"))))
+                    (CompOp "=")
                     (Predicate
                       (Expression
                         (Literal
@@ -143,7 +143,7 @@
                       (TextLiteralHead
                         (TextStringLiteral SingleQuotedText))))))
               END))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -153,7 +153,7 @@
             POLICY
             (IfExists IF EXISTS)
             (Identifier IdentifierContextGuard IdentifierWordToken))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ShowCreateMaskingPolicyStatement
@@ -162,4 +162,4 @@
           MASKING
           POLICY
           (Identifier IdentifierContextGuard IdentifierWordToken)))
-      SEMICOLON)))
+      ";")))

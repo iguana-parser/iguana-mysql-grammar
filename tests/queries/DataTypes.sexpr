@@ -10,7 +10,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -22,8 +22,8 @@
                         (FieldOptions
                           (((SIGNED | UNSIGNED | ZEROFILL))+ UNSIGNED)))
                       GroupFieldDefinition1)))
-                ((COMMA TableElement)*
-                  COMMA
+                (("," TableElement)*
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -31,7 +31,7 @@
                       (FieldDefinition
                         (DataType BIGINT)
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -40,9 +40,9 @@
                         (DataType
                           DECIMAL
                           (FloatOptions
-                            (Precision OPEN_PAR IntegerLiteral COMMA IntegerLiteral CLOSE_PAR)))
+                            (Precision "(" IntegerLiteral "," IntegerLiteral ")")))
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -51,7 +51,7 @@
                         (DataType
                           (GroupDataType1 DOUBLE))
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -60,11 +60,11 @@
                         (DataType
                           CHAR
                           (FieldLength
-                            OPEN_PAR
+                            "("
                             (RealUlonglongNumber IntegerLiteral)
-                            CLOSE_PAR))
+                            ")"))
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -73,11 +73,11 @@
                         (DataType
                           (GroupDataType2 VARCHAR)
                           (FieldLength
-                            OPEN_PAR
+                            "("
                             (RealUlonglongNumber IntegerLiteral)
-                            CLOSE_PAR))
+                            ")"))
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -86,11 +86,11 @@
                         (DataType
                           VARBINARY
                           (FieldLength
-                            OPEN_PAR
+                            "("
                             (RealUlonglongNumber IntegerLiteral)
-                            CLOSE_PAR))
+                            ")"))
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -98,7 +98,7 @@
                       (FieldDefinition
                         (DataType BLOB)
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -106,7 +106,7 @@
                       (FieldDefinition
                         (DataType TEXT)
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -114,7 +114,7 @@
                       (FieldDefinition
                         (DataType DATE)
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -122,9 +122,9 @@
                       (FieldDefinition
                         (DataType
                           TIME
-                          (TypeDatetimePrecision OPEN_PAR IntegerLiteral CLOSE_PAR))
+                          (TypeDatetimePrecision "(" IntegerLiteral ")"))
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -132,9 +132,9 @@
                       (FieldDefinition
                         (DataType
                           TIMESTAMP
-                          (TypeDatetimePrecision OPEN_PAR IntegerLiteral CLOSE_PAR))
+                          (TypeDatetimePrecision "(" IntegerLiteral ")"))
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -142,7 +142,7 @@
                       (FieldDefinition
                         (DataType JSON)
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -151,16 +151,16 @@
                         (DataType
                           ENUM
                           (StringList
-                            OPEN_PAR
+                            "("
                             (TextString
                               (TextStringLiteral SingleQuotedText))
-                            ((COMMA TextString)*
-                              COMMA
+                            (("," TextString)*
+                              ","
                               (TextString
                                 (TextStringLiteral SingleQuotedText)))
-                            CLOSE_PAR))
+                            ")"))
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -169,16 +169,16 @@
                         (DataType
                           SET
                           (StringList
-                            OPEN_PAR
+                            "("
                             (TextString
                               (TextStringLiteral SingleQuotedText))
-                            ((COMMA TextString)*
-                              COMMA
+                            (("," TextString)*
+                              ","
                               (TextString
                                 (TextStringLiteral SingleQuotedText)))
-                            CLOSE_PAR))
+                            ")"))
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -190,5 +190,5 @@
                             (ColumnAttribute
                               SRID
                               (RealUlonglongNumber IntegerLiteral)))))))))
-              CLOSE_PAR))))
-      SEMICOLON)))
+              ")"))))
+      ";")))

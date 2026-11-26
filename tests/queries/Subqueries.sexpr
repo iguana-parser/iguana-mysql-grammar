@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (Subquery
-                          OPEN_PAR
+                          "("
                           (QueryExpressionWithOptLockingClauses
                             (QueryExpression
                               (QueryExpressionBody
@@ -25,18 +25,18 @@
                                           (Literal
                                             (NumLiteral
                                               (Int64Literal IntegerLiteral)))))))))))
-                          CLOSE_PAR)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                          ")")))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Subquery
-                            OPEN_PAR
+                            "("
                             (QueryExpressionWithOptLockingClauses
                               (QueryExpression
                                 (QueryExpressionBody
                                   (QueryExpressionParens
-                                    OPEN_PAR
+                                    "("
                                     (QueryExpressionWithOptLockingClauses
                                       (QueryExpression
                                         (QueryExpressionBody
@@ -49,8 +49,8 @@
                                                     (Literal
                                                       (NumLiteral
                                                         (Int64Literal IntegerLiteral)))))))))))
-                                    CLOSE_PAR))))
-                            CLOSE_PAR)))))
+                                    ")"))))
+                            ")")))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -69,7 +69,7 @@
                             (Identifier IdentifierContextGuard IdentifierWordToken))))
                       IN
                       (Subquery
-                        OPEN_PAR
+                        "("
                         (QueryExpressionWithOptLockingClauses
                           (QueryExpression
                             (QueryExpressionBody
@@ -90,8 +90,8 @@
                                             (TableRef
                                               (QualifiedIdentifier
                                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                        CLOSE_PAR)))))))))
-      SEMICOLON)
+                        ")")))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -109,12 +109,12 @@
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
                         IN
                         (Subquery
-                          OPEN_PAR
+                          "("
                           (QueryExpressionWithOptLockingClauses
                             (QueryExpression
                               (QueryExpressionBody
                                 (QueryExpressionParens
-                                  OPEN_PAR
+                                  "("
                                   (QueryExpressionWithOptLockingClauses
                                     (QueryExpression
                                       (QueryExpressionBody
@@ -135,10 +135,10 @@
                                                       (TableRef
                                                         (QualifiedIdentifier
                                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                                  CLOSE_PAR))))
-                          CLOSE_PAR)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                                  ")"))))
+                          ")")))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (BitExpression
@@ -146,11 +146,11 @@
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
                           IN
-                          OPEN_PAR
+                          "("
                           (InListExpressions
                             (Expression
                               (Subquery
-                                OPEN_PAR
+                                "("
                                 (QueryExpressionWithOptLockingClauses
                                   (QueryExpression
                                     (QueryExpressionBody
@@ -171,14 +171,14 @@
                                                     (TableRef
                                                       (QualifiedIdentifier
                                                         (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-                                CLOSE_PAR))
-                            COMMA
+                                ")"))
+                            ","
                             (ExprList
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))))
-                          CLOSE_PAR))))
+                          ")"))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -188,7 +188,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -197,7 +197,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -205,17 +205,17 @@
                         (TableFactor
                           (DerivedTable
                             (Subquery
-                              OPEN_PAR
+                              "("
                               (QueryExpressionWithOptLockingClauses
                                 (QueryExpression
                                   (QueryExpressionBody
                                     (QueryExpressionParens
-                                      OPEN_PAR
+                                      "("
                                       (QueryExpressionWithOptLockingClauses
                                         (QueryExpression
                                           (QueryExpressionBody
                                             (QueryExpressionParens
-                                              OPEN_PAR
+                                              "("
                                               (QueryExpressionWithOptLockingClauses
                                                 (QueryExpression
                                                   (QueryExpressionBody
@@ -228,13 +228,13 @@
                                                               (Literal
                                                                 (NumLiteral
                                                                   (Int64Literal IntegerLiteral)))))))))))
-                                              CLOSE_PAR))))
-                                      CLOSE_PAR))))
-                              CLOSE_PAR)
+                                              ")"))))
+                                      ")"))))
+                              ")")
                             (TableAlias
                               AS
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -243,7 +243,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -260,7 +260,7 @@
                             (DerivedTable
                               LATERAL
                               (Subquery
-                                OPEN_PAR
+                                "("
                                 (QueryExpressionWithOptLockingClauses
                                   (QueryExpression
                                     (QueryExpressionBody
@@ -274,7 +274,7 @@
                                                   (QualifiedPair
                                                     (Identifier IdentifierContextGuard IdentifierWordToken)
                                                     (DotIdentifier DotWordIdentifier)))))))))))
-                                CLOSE_PAR)
+                                ")")
                               (TableAlias
                                 AS
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))
@@ -283,7 +283,7 @@
                           (Expression
                             (Literal
                               (BoolLiteral TRUE)))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -292,16 +292,16 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
                       (TableReference
                         (TableFactor
                           (SingleTableParens
-                            OPEN_PAR
+                            "("
                             (SingleTableParens
-                              OPEN_PAR
+                              "("
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
@@ -309,6 +309,6 @@
                                 (TableAlias
                                   AS
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              CLOSE_PAR)
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)))
+                              ")")
+                            ")")))))))))))
+      ";")))

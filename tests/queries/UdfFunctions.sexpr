@@ -14,7 +14,7 @@
             (TextLiteral
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -30,7 +30,7 @@
             (TextLiteral
               (TextLiteralHead
                 (TextStringLiteral SingleQuotedText))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -40,7 +40,7 @@
             (FunctionRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -50,4 +50,4 @@
             (FunctionRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)))
+      ";")))

@@ -8,7 +8,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -18,4 +18,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (QualifiedPair KeywordQualifiedPair))))))))))))))
-      SEMICOLON)))
+      ";")))

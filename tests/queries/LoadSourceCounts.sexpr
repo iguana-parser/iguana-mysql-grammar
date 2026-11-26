@@ -17,7 +17,7 @@
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           LoadDataFileTail))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (LoadStatement
@@ -34,4 +34,4 @@
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           LoadDataFileTail))
-      SEMICOLON)))
+      ";")))

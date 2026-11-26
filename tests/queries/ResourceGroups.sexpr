@@ -9,18 +9,18 @@
             GROUP
             (Identifier IdentifierContextGuard IdentifierWordToken)
             TYPE
-            (Equal EQUAL)
+            (Equal "=")
             USER
             (ResourceGroupVcpuList
               VCPU
-              (Equal EQUAL)
-              (VcpuNumOrRange IntegerLiteral MINUS IntegerLiteral))
+              (Equal "=")
+              (VcpuNumOrRange IntegerLiteral "-" IntegerLiteral))
             (ResourceGroupPriority
               THREAD_PRIORITY
-              (Equal EQUAL)
+              (Equal "=")
               IntegerLiteral)
             (ResourceGroupEnableDisable ENABLE))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ResourceGroupManagement
@@ -32,7 +32,7 @@
               (Identifier IdentifierContextGuard IdentifierWordToken))
             (ResourceGroupEnableDisable DISABLE)
             FORCE)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ResourceGroupManagement
@@ -44,10 +44,10 @@
             FOR
             (ThreadIdList
               (RealUlongNumber IntegerLiteral)
-              ((COMMA? RealUlongNumber)*
-                COMMA
+              ((","? RealUlongNumber)*
+                ","
                 (RealUlongNumber IntegerLiteral))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ResourceGroupManagement
@@ -58,4 +58,4 @@
             (ResourceGroupRef
               (Identifier IdentifierContextGuard IdentifierWordToken))
             FORCE)))
-      SEMICOLON)))
+      ";")))

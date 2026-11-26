@@ -13,8 +13,8 @@
               (GrantIdentifier
                 (SchemaRef
                   (Identifier IdentifierContextGuard IdentifierWordToken))
-                DOT
-                MULT)
+                "."
+                "*")
               TO
               (GrantTargetList
                 (UserList
@@ -22,4 +22,4 @@
                     (UserIdentifierOrText
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))))))))))
-      SEMICOLON)))
+      ";")))

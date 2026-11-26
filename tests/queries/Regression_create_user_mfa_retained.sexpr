@@ -27,4 +27,4 @@
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken))))))))
             CreateUserTail)))
-      SEMICOLON)))
+      ";")))

@@ -10,45 +10,45 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (GroupInsertStatement1
             (InsertFromConstructor
-              OPEN_PAR
+              "("
               (Fields
                 (InsertIdentifier
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                ((COMMA InsertIdentifier)*
-                  COMMA
+                (("," InsertIdentifier)*
+                  ","
                   (InsertIdentifier
                     (ColumnRef
                       (FieldIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-              CLOSE_PAR
+              ")"
               (InsertValues
                 VALUES
                 (ValueList
-                  OPEN_PAR
+                  "("
                   (Values
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    ((COMMA (Expression | DEFAULT))*
-                      COMMA
+                    (("," (Expression | DEFAULT))*
+                      ","
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))
-                  CLOSE_PAR
-                  ((COMMA OPEN_PAR Values? CLOSE_PAR)*
-                    COMMA
-                    OPEN_PAR
+                  ")"
+                  (("," "(" Values? ")")*
+                    ","
+                    "("
                     (Values
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))
-                      ((COMMA (Expression | DEFAULT))* COMMA DEFAULT))
-                    CLOSE_PAR)))))
+                      (("," (Expression | DEFAULT))* "," DEFAULT))
+                    ")")))))
           (InsertUpdateList
             ON
             DUPLICATE
@@ -59,14 +59,14 @@
                 (ColumnRef
                   (FieldIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                EQUAL
+                "="
                 (Expression
                   VALUES
-                  OPEN_PAR
+                  "("
                   (SimpleIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken))
-                  CLOSE_PAR))))))
-      SEMICOLON)
+                  ")"))))))
+      ";")
     (Query
       (SimpleStatement
         (InsertStatement
@@ -82,23 +82,23 @@
                 (ColumnRef
                   (FieldIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                EQUAL
+                "="
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral)))))
-              ((COMMA UpdateElement)*
-                COMMA
+              (("," UpdateElement)*
+                ","
                 (UpdateElement
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  EQUAL
+                  "="
                   (Expression
                     (Literal
                       (NumLiteral
                         (Int64Literal IntegerLiteral))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (InsertStatement
@@ -109,13 +109,13 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (GroupInsertStatement1
             (InsertQueryExpression
-              OPEN_PAR
+              "("
               (Fields
                 (InsertIdentifier
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))
-              CLOSE_PAR
+              ")"
               (QueryExpressionWithOptLockingClauses
                 (QueryExpression
                   (QueryExpressionBody
@@ -136,7 +136,7 @@
                                   (TableRef
                                     (QualifiedIdentifier
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplaceStatement
@@ -147,36 +147,36 @@
               (Identifier IdentifierContextGuard IdentifierWordToken)))
           (GroupReplaceStatement1
             (InsertFromConstructor
-              OPEN_PAR
+              "("
               (Fields
                 (InsertIdentifier
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                ((COMMA InsertIdentifier)*
-                  COMMA
+                (("," InsertIdentifier)*
+                  ","
                   (InsertIdentifier
                     (ColumnRef
                       (FieldIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-              CLOSE_PAR
+              ")"
               (InsertValues
                 VALUES
                 (ValueList
-                  OPEN_PAR
+                  "("
                   (Values
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    ((COMMA (Expression | DEFAULT))*
-                      COMMA
+                    (("," (Expression | DEFAULT))*
+                      ","
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))
-                  CLOSE_PAR))))))
-      SEMICOLON)
+                  ")"))))))
+      ";")
     (Query
       (SimpleStatement
         (ReplaceStatement
@@ -193,7 +193,7 @@
                     (QueryPrimary
                       (QuerySpecification
                         SELECT
-                        (SelectItemList MULT)
+                        (SelectItemList "*")
                         (FromClause
                           FROM
                           (TableReferenceList
@@ -203,4 +203,4 @@
                                   (TableRef
                                     (QualifiedIdentifier
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))
-      SEMICOLON)))
+      ";")))

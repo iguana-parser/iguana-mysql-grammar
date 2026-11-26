@@ -8,20 +8,20 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
                       (TableReference
                         (TableFactor
                           (JoinedTableParens
-                            OPEN_PAR
+                            "("
                             (TableReference
                               (TableReference
                                 (TableFactor
                                   (DerivedTable
                                     (Subquery
-                                      OPEN_PAR
+                                      "("
                                       (QueryExpressionWithOptLockingClauses
                                         (QueryExpression
                                           (QueryExpressionBody
@@ -34,7 +34,7 @@
                                                       (Literal
                                                         (NumLiteral
                                                           (Int64Literal IntegerLiteral)))))))))))
-                                      CLOSE_PAR)
+                                      ")")
                                     (TableAlias
                                       AS
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))))
@@ -51,5 +51,5 @@
                                   (Literal
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral))))))
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)))
+                            ")")))))))))))
+      ";")))

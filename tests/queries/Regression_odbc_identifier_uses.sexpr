@@ -25,4 +25,4 @@
                             (TableAlias
                               AS
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-      SEMICOLON)))
+      ";")))

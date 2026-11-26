@@ -9,7 +9,7 @@
           (TextLiteral
             (TextLiteralHead
               (TextStringLiteral SingleQuotedText)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (PreparedStatement
@@ -19,11 +19,11 @@
             USING
             (ExecuteVarList
               (UserVariable AtTextSuffix)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (PreparedStatement
           DEALLOCATE
           PREPARE
           (Identifier IdentifierContextGuard IdentifierWordToken)))
-      SEMICOLON)))
+      ";")))

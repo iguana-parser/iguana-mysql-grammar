@@ -15,21 +15,21 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (KeyListWithExpression
-                  OPEN_PAR
+                  "("
                   (KeyPartOrExpression
                     (KeyPart
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  CLOSE_PAR)))
+                  ")")))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
                 ALGORITHM
-                EQUAL
+                "="
                 (AlterAlgorithmName AlgorithmNameWord))
               (AlterLockOption
                 LOCK
-                EQUAL
+                "="
                 (AlterLockName LockNameWord))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -46,21 +46,21 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (KeyListWithExpression
-                  OPEN_PAR
+                  "("
                   (KeyPartOrExpression
                     (KeyPart
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  CLOSE_PAR)))
+                  ")")))
             (IndexLockAndAlgorithm
               (AlterLockOption
                 LOCK
-                EQUAL
+                "="
                 (AlterLockName QuotedLockName))
               (AlterAlgorithmOption
                 ALGORITHM
-                EQUAL
+                "="
                 (AlterAlgorithmName QuotedAlgorithmName))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -77,18 +77,18 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (KeyListWithExpression
-                  OPEN_PAR
+                  "("
                   (KeyPartOrExpression
                     (KeyPart
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  CLOSE_PAR)))
+                  ")")))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
                 ALGORITHM
-                EQUAL
+                "="
                 (AlterAlgorithmName QuotedAlgorithmName))
-              (AlterLockOption LOCK EQUAL DEFAULT)))))
-      SEMICOLON)
+              (AlterLockOption LOCK "=" DEFAULT)))))
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -105,13 +105,13 @@
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
                 ALGORITHM
-                EQUAL
+                "="
                 (AlterAlgorithmName AlgorithmNameWord))
               (AlterLockOption
                 LOCK
-                EQUAL
+                "="
                 (AlterLockName QuotedLockName))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -127,18 +127,18 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (KeyListWithExpression
-                  OPEN_PAR
+                  "("
                   (KeyPartOrExpression
                     (KeyPart
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  CLOSE_PAR)))
+                  ")")))
             (IndexLockAndAlgorithm
               (AlterAlgorithmOption
                 ALGORITHM
-                EQUAL
+                "="
                 (AlterAlgorithmName QuotedAlgorithmName))
               (AlterLockOption
                 LOCK
-                EQUAL
+                "="
                 (AlterLockName QuotedLockName))))))
-      SEMICOLON)))
+      ";")))

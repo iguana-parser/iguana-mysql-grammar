@@ -15,26 +15,26 @@
                           (HexLiteral QuotedHexLiteral)))
                       (SelectAlias
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (HexLiteral QuotedHexLiteral)))
                         (SelectAlias
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (BinaryLiteral QuotedBinaryLiteral)))
                         (SelectAlias
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (BinaryLiteral QuotedBinaryLiteral)))
                         (SelectAlias
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-      SEMICOLON)))
+      ";")))

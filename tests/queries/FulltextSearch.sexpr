@@ -13,25 +13,25 @@
                       (Expression
                         MATCH
                         (IdentListArg
-                          OPEN_PAR
+                          "("
                           (IdentList
                             (SimpleIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken))
-                            ((COMMA SimpleIdentifier)*
-                              COMMA
+                            (("," SimpleIdentifier)*
+                              ","
                               (SimpleIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          CLOSE_PAR)
+                          ")")
                         AGAINST
-                        OPEN_PAR
+                        "("
                         (BitExpression
                           (Expression
                             (Literal
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText))))))
-                        CLOSE_PAR)))))))))
-      SEMICOLON)
+                        ")")))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -45,13 +45,13 @@
                       (Expression
                         MATCH
                         (IdentListArg
-                          OPEN_PAR
+                          "("
                           (IdentList
                             (SimpleIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          CLOSE_PAR)
+                          ")")
                         AGAINST
-                        OPEN_PAR
+                        "("
                         (BitExpression
                           (Expression
                             (Literal
@@ -59,8 +59,8 @@
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText))))))
                         (FulltextOptions IN BOOLEAN MODE)
-                        CLOSE_PAR)))))))))
-      SEMICOLON)
+                        ")")))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -74,13 +74,13 @@
                       (Expression
                         MATCH
                         (IdentListArg
-                          OPEN_PAR
+                          "("
                           (IdentList
                             (SimpleIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          CLOSE_PAR)
+                          ")")
                         AGAINST
-                        OPEN_PAR
+                        "("
                         (BitExpression
                           (Expression
                             (Literal
@@ -88,8 +88,8 @@
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText))))))
                         (FulltextOptions IN NATURAL LANGUAGE MODE)
-                        CLOSE_PAR)))))))))
-      SEMICOLON)
+                        ")")))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -103,13 +103,13 @@
                       (Expression
                         MATCH
                         (IdentListArg
-                          OPEN_PAR
+                          "("
                           (IdentList
                             (SimpleIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          CLOSE_PAR)
+                          ")")
                         AGAINST
-                        OPEN_PAR
+                        "("
                         (BitExpression
                           (Expression
                             (Literal
@@ -117,8 +117,8 @@
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText))))))
                         (FulltextOptions IN NATURAL LANGUAGE MODE WITH QUERY EXPANSION)
-                        CLOSE_PAR)))))))))
-      SEMICOLON)
+                        ")")))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -138,7 +138,7 @@
                                 (Identifier IdentifierContextGuard IdentifierWordToken)
                                 (DotIdentifier DotWordIdentifier)))))
                         AGAINST
-                        OPEN_PAR
+                        "("
                         (BitExpression
                           (Expression
                             (Literal
@@ -146,7 +146,7 @@
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText))))))
                         (FulltextOptions WITH QUERY EXPANSION)
-                        CLOSE_PAR)))
+                        ")")))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -156,4 +156,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

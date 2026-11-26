@@ -11,60 +11,60 @@
             (SourceDefinitions
               (SourceDefinition
                 SOURCE_USER
-                EQUAL
+                "="
                 (TextStringNoLinebreak
                   (TextStringLiteral SingleQuotedText)))
-              ((COMMA SourceDefinition)*
-                COMMA
+              (("," SourceDefinition)*
+                ","
                 (SourceDefinition
                   SOURCE_PASSWORD
-                  EQUAL
+                  "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
-                COMMA
+                ","
                 (SourceDefinition
                   (SourceFileDef
                     SOURCE_LOG_FILE
-                    EQUAL
+                    "="
                     (TextStringNoLinebreak
                       (TextStringLiteral SingleQuotedText))))
-                COMMA
+                ","
                 (SourceDefinition
                   (SourceFileDef
                     SOURCE_LOG_POS
-                    EQUAL
+                    "="
                     (UlonglongNumber IntegerLiteral)))
-                COMMA
+                ","
                 (SourceDefinition
                   SOURCE_AUTO_POSITION
-                  EQUAL
+                  "="
                   (UlongNumber IntegerLiteral))
-                COMMA
+                ","
                 (SourceDefinition
                   SOURCE_CONNECT_RETRY
-                  EQUAL
+                  "="
                   (UlongNumber IntegerLiteral))
-                COMMA
+                ","
                 (SourceDefinition
                   SOURCE_SSL
-                  EQUAL
+                  "="
                   (UlongNumber IntegerLiteral))
-                COMMA
+                ","
                 (SourceDefinition
                   SOURCE_SSL_CA
-                  EQUAL
+                  "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
-                COMMA
+                ","
                 (SourceDefinition
                   SOURCE_SSL_CERT
-                  EQUAL
+                  "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))
-                COMMA
+                ","
                 (SourceDefinition
                   SOURCE_TLS_VERSION
-                  EQUAL
+                  "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText)))))
             (Channel
@@ -72,7 +72,7 @@
               CHANNEL
               (TextStringNoLinebreak
                 (TextStringLiteral SingleQuotedText))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -84,21 +84,21 @@
               (GroupReplicaUntil1
                 (SourceFileDef
                   SOURCE_LOG_FILE
-                  EQUAL
+                  "="
                   (TextStringNoLinebreak
                     (TextStringLiteral SingleQuotedText))))
-              ((COMMA SourceFileDef)*
-                COMMA
+              (("," SourceFileDef)*
+                ","
                 (SourceFileDef
                   SOURCE_LOG_POS
-                  EQUAL
+                  "="
                   (UlonglongNumber IntegerLiteral))))
             (Channel
               FOR
               CHANNEL
               (TextStringNoLinebreak
                 (TextStringLiteral SingleQuotedText))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -108,27 +108,27 @@
             FILTER
             (FilterDefinition
               REPLICATE_REWRITE_DB
-              EQUAL
-              OPEN_PAR
+              "="
+              "("
               (FilterDbPairList
                 (SchemaIdentifierPair
-                  OPEN_PAR
+                  "("
                   (SchemaRef
                     (Identifier IdentifierContextGuard IdentifierWordToken))
-                  COMMA
+                  ","
                   (SchemaRef
                     (Identifier IdentifierContextGuard IdentifierWordToken))
-                  CLOSE_PAR))
-              CLOSE_PAR)
-            ((COMMA FilterDefinition)*
-              COMMA
+                  ")"))
+              ")")
+            (("," FilterDefinition)*
+              ","
               (FilterDefinition
                 REPLICATE_WILD_DO_TABLE
-                EQUAL
-                OPEN_PAR
+                "="
+                "("
                 (FilterStringList
                   (FilterWildDbTableString
                     (TextStringNoLinebreak
                       (TextStringLiteral SingleQuotedText))))
-                CLOSE_PAR)))))
-      SEMICOLON)))
+                ")")))))
+      ";")))

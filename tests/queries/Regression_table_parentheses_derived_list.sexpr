@@ -8,22 +8,22 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
                       (TableReference
                         (TableFactor
                           (TableReferenceListParens
-                            OPEN_PAR
+                            "("
                             (TableReferenceListParens
-                              OPEN_PAR
+                              "("
                               (TableReferenceList
                                 (TableReference
                                   (TableFactor
                                     (DerivedTable
                                       (Subquery
-                                        OPEN_PAR
+                                        "("
                                         (QueryExpressionWithOptLockingClauses
                                           (QueryExpression
                                             (QueryExpressionBody
@@ -36,17 +36,17 @@
                                                         (Literal
                                                           (NumLiteral
                                                             (Int64Literal IntegerLiteral)))))))))))
-                                        CLOSE_PAR)
+                                        ")")
                                       (TableAlias
                                         AS
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                              COMMA
+                              ","
                               (TableReference
                                 (TableFactor
                                   (SingleTable
                                     (TableRef
                                       (QualifiedIdentifier
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                              CLOSE_PAR)
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)))
+                              ")")
+                            ")")))))))))))
+      ";")))

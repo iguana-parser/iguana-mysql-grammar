@@ -16,8 +16,8 @@
                             (TextLiteralHead
                               CharsetIntroducer
                               (TextStringLiteral SingleQuotedText))))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
@@ -25,13 +25,13 @@
                               (TextLiteralHead
                                 CharsetIntroducer
                                 (TextStringLiteral SingleQuotedText))))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             CharsetIntroducer
                             (HexLiteral QuotedHexLiteral))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -48,20 +48,20 @@
                             (TextLiteralHead
                               CharsetIntroducer
                               (TextStringLiteral SingleQuotedText))))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         (SelectAlias
                           (TextStringLiteral SingleQuotedText)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier BacktickIdentifier))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
@@ -77,4 +77,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

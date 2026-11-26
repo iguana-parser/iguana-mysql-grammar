@@ -37,30 +37,30 @@
           (LoadDataFileTail
             (IgnoreLines IGNORE IntegerLiteral LINES)
             (LoadDataFileTargetList
-              OPEN_PAR
+              "("
               (FieldOrVariableList
                 (FieldOrVariable
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                ((COMMA FieldOrVariable)*
-                  COMMA
+                (("," FieldOrVariable)*
+                  ","
                   (FieldOrVariable
                     (ColumnRef
                       (FieldIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-              CLOSE_PAR)
+              ")")
             SET
             (UpdateList
               (UpdateElement
                 (ColumnRef
                   (FieldIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                EQUAL
+                "="
                 (Expression
                   (RvalueSystemOrUserVariable
                     (UserVariable AtTextSuffix))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (LoadStatement
@@ -80,7 +80,7 @@
             (TextString
               (TextStringLiteral SingleQuotedText)))
           LoadDataFileTail))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ImportStatement
@@ -89,4 +89,4 @@
           FROM
           (TextStringLiteralList
             (TextStringLiteral SingleQuotedText))))
-      SEMICOLON)))
+      ";")))

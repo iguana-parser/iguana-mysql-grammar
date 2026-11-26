@@ -11,11 +11,11 @@
                 (UnscopedSetVariable
                   (SystemVariableIdentifier SystemVariableWord)
                   (DotIdentifier DotWordIdentifier)))
-              (Equal EQUAL)
+              (Equal "=")
               (SetExprOrDefault
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral))))))
             OptionValueListContinued)))
-      SEMICOLON)))
+      ";")))

@@ -17,4 +17,4 @@
                               (TextStringLiteral SingleQuotedText)))))
                       (SelectAlias
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-      SEMICOLON)))
+      ";")))

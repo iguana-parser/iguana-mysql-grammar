@@ -16,12 +16,12 @@
                       (SelectAlias
                         AS
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (NumLiteral FloatLiteral)))
                         (SelectAlias
                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
-      SEMICOLON)))
+      ";")))

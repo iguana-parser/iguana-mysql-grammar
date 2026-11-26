@@ -8,19 +8,19 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
                       (TableReference
                         (TableFactor
                           (JoinedTableParens
-                            OPEN_PAR
+                            "("
                             (TableReference
                               (TableReference
                                 (TableFactor
                                   (TableReferenceListParens
-                                    OPEN_PAR
+                                    "("
                                     (TableReferenceList
                                       (TableReference
                                         (TableFactor
@@ -28,21 +28,21 @@
                                             (TableRef
                                               (QualifiedIdentifier
                                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                                    COMMA
+                                    ","
                                     (TableReference
                                       (TableFactor
                                         (SingleTable
                                           (TableRef
                                             (QualifiedIdentifier
                                               (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                    CLOSE_PAR)))
+                                    ")")))
                               (InnerJoinType JOIN)
                               (TableReference
                                 (TableFactor
                                   (TableReferenceListParens
-                                    OPEN_PAR
+                                    "("
                                     (TableReferenceListParens
-                                      OPEN_PAR
+                                      "("
                                       (TableReferenceList
                                         (TableReference
                                           (TableFactor
@@ -50,15 +50,15 @@
                                               (TableRef
                                                 (QualifiedIdentifier
                                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                                      COMMA
+                                      ","
                                       (TableReference
                                         (TableFactor
                                           (SingleTable
                                             (TableRef
                                               (QualifiedIdentifier
                                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                                      CLOSE_PAR)
-                                    CLOSE_PAR)))
+                                      ")")
+                                    ")")))
                               (JoinSpecification
                                 ON
                                 (Expression
@@ -68,12 +68,12 @@
                                         (QualifiedPair
                                           (Identifier IdentifierContextGuard IdentifierWordToken)
                                           (DotIdentifier DotWordIdentifier)))))
-                                  (CompOp EQUAL)
+                                  (CompOp "=")
                                   (Predicate
                                     (Expression
                                       (ExpressionColumnRef
                                         (QualifiedPair
                                           (Identifier IdentifierContextGuard IdentifierWordToken)
                                           (DotIdentifier DotWordIdentifier))))))))
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)))
+                            ")")))))))))))
+      ";")))

@@ -12,57 +12,57 @@
                     (SelectItem
                       (Expression
                         (SumExpr
-                          COUNT_CALL_OPEN
+                          i"count("
                           (GroupSumExpr2
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                          CLOSE_PAR)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                          ")")))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (GroupSumExpr4
-                              SUM_CALL_OPEN
+                              i"sum("
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             COALESCE
                             (ExprListWithParentheses
-                              OPEN_PAR
+                              "("
                               (ExprList
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                                ((COMMA Expression)*
-                                  COMMA
+                                (("," Expression)*
+                                  ","
                                   (Expression
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral))))))
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (FunctionCall
                             (UnqualifiedFunctionName
                               (PureIdentifier
                                 (UnquotedIdentifier IdentifierContextGuard UnquotedIdentifierWordToken)))
-                            OPEN_PAR
+                            "("
                             (UdfExprList
                               (UdfExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                            CLOSE_PAR)))))
+                            ")")))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -72,4 +72,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

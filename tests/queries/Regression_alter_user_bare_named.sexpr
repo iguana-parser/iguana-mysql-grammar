@@ -15,4 +15,4 @@
                         (Identifier IdentifierContextGuard IdentifierWordToken))))
                   GroupAlterUser4))
               CreateUserTail))))
-      SEMICOLON)))
+      ";")))

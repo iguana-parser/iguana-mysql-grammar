@@ -12,86 +12,86 @@
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall CURRENT_DATE)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             CURRENT_DATE
-                            (Parentheses OPEN_PAR CLOSE_PAR))))
-                      COMMA
+                            (Parentheses "(" ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall CURRENT_TIME)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             CURRENT_TIME
                             (TimeFunctionParameters
-                              OPEN_PAR
+                              "("
                               (FractionalPrecision IntegerLiteral)
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall CURDATE_CALL_OPEN CLOSE_PAR)))
-                      COMMA
+                          (RuntimeFunctionCall i"curdate(" ")")))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            CURTIME_CALL_OPEN
+                            i"curtime("
                             (FractionalPrecision IntegerLiteral)
-                            CLOSE_PAR)))
-                      COMMA
+                            ")")))
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (JsonFunction
-                              JSON_ARRAYAGG_CALL_OPEN
+                              i"json_arrayagg("
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
                             (JsonFunction
-                              JSON_OBJECTAGG_CALL_OPEN
+                              i"json_objectagg("
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              COMMA
+                              ","
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (SumExpr
-                            ST_COLLECT_CALL_OPEN
+                            i"st_collect("
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            CLOSE_PAR)))
-                      COMMA
+                            ")")))
+                      ","
                       (SelectItem
                         (Expression
                           (FunctionCall
                             (UnqualifiedFunctionName ContextualFunctionName)
-                            OPEN_PAR
+                            "("
                             (UdfExprList
                               (UdfExpr
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                            CLOSE_PAR)))))
+                            ")")))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -101,4 +101,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

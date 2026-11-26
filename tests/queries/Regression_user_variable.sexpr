@@ -12,25 +12,25 @@
                     (SelectItem
                       (Expression
                         (UserVariable AtTextSuffix)
-                        ASSIGN
+                        ":="
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             (UserVariable AtTextSuffix))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
                               SESSION
-                              (SystemScopeDot DOT))
+                              (SystemScopeDot "."))
                             (RvalueSystemVariable
                               (ScopedRvalueName AdjacentScopedWord)))))))))))))
-      SEMICOLON)))
+      ";")))

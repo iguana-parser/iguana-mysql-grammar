@@ -2,7 +2,7 @@
   (Expression
     (ExpressionColumnRef
       (Identifier BacktickIdentifier)))
-  MINUS
+  "-"
   (Expression
     (Literal
       (NumLiteral

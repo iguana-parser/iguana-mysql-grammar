@@ -7,13 +7,13 @@
   LIKE
   (SimpleExpression
     (Expression
-      OPEN_PAR
+      "("
       (Expression
         (Expression
           (ExpressionColumnRef
             (Identifier IdentifierContextGuard IdentifierWordToken)))
-        PLUS
+        "+"
         (Expression
           (ExpressionColumnRef
             (Identifier IdentifierContextGuard IdentifierWordToken))))
-      CLOSE_PAR)))
+      ")")))

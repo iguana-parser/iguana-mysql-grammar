@@ -15,8 +15,8 @@
                       (TextOrIdentifier
                         (TextStringLiteral SingleQuotedText))
                       (UserVariable
-                        AT_SIGN
+                        "@"
                         (TextStringLiteral SingleQuotedText))))
                   GroupAlterUser4))
               CreateUserTail))))
-      SEMICOLON)))
+      ";")))

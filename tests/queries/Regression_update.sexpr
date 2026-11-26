@@ -17,12 +17,12 @@
               (ColumnRef
                 (FieldIdentifier
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              EQUAL
+              "="
               (Expression
                 (Expression
                   (ExpressionColumnRef
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                PLUS
+                "+"
                 (Expression
                   (Literal
                     (NumLiteral
@@ -34,10 +34,10 @@
                 (Expression
                   (ExpressionColumnRef
                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-              (CompOp EQUAL)
+              (CompOp "=")
               (Predicate
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral)))))))))
-      SEMICOLON)))
+      ";")))

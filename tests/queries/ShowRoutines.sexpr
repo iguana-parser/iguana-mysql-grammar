@@ -10,7 +10,7 @@
             (LikeClause
               LIKE
               (TextStringLiteral SingleQuotedText)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ShowFunctionStatusStatement
@@ -25,14 +25,14 @@
                   (Expression
                     (ExpressionColumnRef
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                (CompOp EQUAL)
+                (CompOp "=")
                 (Predicate
                   (Expression
                     (Literal
                       (TextLiteral
                         (TextLiteralHead
                           (TextStringLiteral SingleQuotedText)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ShowProcedureCodeStatement
@@ -44,7 +44,7 @@
               (QualifiedPair
                 (Identifier IdentifierContextGuard IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ShowFunctionCodeStatement
@@ -56,10 +56,10 @@
               (QualifiedPair
                 (Identifier BacktickIdentifier)
                 (DotIdentifier
-                  DOT
+                  "."
                   (IdentifierAfterDot
                     (Identifier BacktickIdentifier))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ShowCreateProcedureStatement
@@ -69,7 +69,7 @@
           (ProcedureRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ShowCreateFunctionStatement
@@ -79,4 +79,4 @@
           (FunctionRef
             (QualifiedIdentifier
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)))
+      ";")))

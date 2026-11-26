@@ -26,4 +26,4 @@
                               (Identifier IdentifierContextGuard IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier))))
                         (Direction ASC))))))))))
-      SEMICOLON)))
+      ";")))

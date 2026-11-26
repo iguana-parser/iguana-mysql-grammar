@@ -9,19 +9,19 @@
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            OPEN_PAR
-            CLOSE_PAR
+            "("
+            ")"
             RoutineCreateOptions
             (StoredRoutineBody
               (CompoundStatement
                 (LabeledBlock
                   (Label
                     (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken)
-                    COLON)
+                    ":")
                   (BeginEndBlock
                     BEGIN
                     (SpDeclarations
-                      ((SpDeclaration SEMICOLON)+
+                      ((SpDeclaration ";")+
                         (SpDeclaration
                           (ConditionDeclaration
                             DECLARE
@@ -34,7 +34,7 @@
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))))
-                        SEMICOLON
+                        ";"
                         (SpDeclaration
                           (HandlerDeclaration
                             DECLARE
@@ -48,7 +48,7 @@
                                 (BeginEndBlock
                                   BEGIN
                                   (CompoundStatementList
-                                    ((CompoundStatement SEMICOLON)+
+                                    ((CompoundStatement ";")+
                                       (CompoundStatement
                                         (SimpleStatement
                                           (GetDiagnosticsStatement
@@ -63,24 +63,24 @@
                                                     (Int64Literal IntegerLiteral))))
                                               (ConditionInformationItem
                                                 (UserVariable AtTextSuffix)
-                                                EQUAL
+                                                "="
                                                 (SignalInformationItemName MESSAGE_TEXT))))))
-                                      SEMICOLON
+                                      ";"
                                       (CompoundStatement
                                         (SimpleStatement
                                           (ResignalStatement RESIGNAL)))
-                                      SEMICOLON))
+                                      ";"))
                                   END)))))
-                        SEMICOLON))
+                        ";"))
                     (CompoundStatementList
-                      ((CompoundStatement SEMICOLON)+
+                      ((CompoundStatement ";")+
                         (CompoundStatement
                           (SimpleStatement
                             (SignalStatement
                               SIGNAL
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        SEMICOLON))
+                        ";"))
                     END)
                   (LabelRef
                     (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken))))))))
-      SEMICOLON)))
+      ";")))

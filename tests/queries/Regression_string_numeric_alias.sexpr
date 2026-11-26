@@ -16,4 +16,4 @@
                             (Int64Literal IntegerLiteral))))
                       (SelectAlias
                         (TextStringLiteral SingleQuotedText))))))))))
-      SEMICOLON)))
+      ";")))

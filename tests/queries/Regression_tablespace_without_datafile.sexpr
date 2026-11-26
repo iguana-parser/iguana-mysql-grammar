@@ -9,4 +9,4 @@
             (TablespaceName
               (Identifier IdentifierContextGuard IdentifierWordToken))
             TsDataFileName)))
-      SEMICOLON)))
+      ";")))

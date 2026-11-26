@@ -15,7 +15,7 @@
                           (QualifiedPair
                             (Identifier BacktickIdentifier)
                             (DotIdentifier
-                              DOT
+                              "."
                               (IdentifierAfterDot
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))
                   (FromClause
@@ -27,4 +27,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

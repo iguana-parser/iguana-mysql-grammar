@@ -14,13 +14,13 @@
                         (Expression
                           (Literal
                             (NumLiteral DecimalLiteral)))
-                        PLUS
+                        "+"
                         (Expression
                           (Expression
                             (Literal
                               (NumLiteral DecimalLiteral)))
-                          MULT
+                          "*"
                           (Expression
                             (Literal
                               (NumLiteral DecimalLiteral)))))))))))))
-      SEMICOLON)))
+      ";")))

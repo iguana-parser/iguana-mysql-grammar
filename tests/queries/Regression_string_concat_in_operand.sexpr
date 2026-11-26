@@ -15,7 +15,7 @@
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
-                        PLUS
+                        "+"
                         (Expression
                           (Literal
                             (TextLiteral
@@ -23,4 +23,4 @@
                                 (TextStringLiteral SingleQuotedText))
                               (TextStringLiteral*
                                 (TextStringLiteral SingleQuotedText))))))))))))))
-      SEMICOLON)))
+      ";")))

@@ -15,18 +15,18 @@
                           (UserFunction
                             (GroupUserFunction1
                               USER
-                              (Parentheses OPEN_PAR CLOSE_PAR))))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                              (Parentheses "(" ")"))))))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (UserFunction
-                              (GroupUserFunction1 USER_CALL_OPEN CLOSE_PAR)))))
-                      COMMA
+                              (GroupUserFunction1 i"session_user(" ")")))))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (UserFunction
-                              (GroupUserFunction1 USER_CALL_OPEN CLOSE_PAR)))))))))))))
-      SEMICOLON)))
+                              (GroupUserFunction1 i"system_user(" ")")))))))))))))
+      ";")))

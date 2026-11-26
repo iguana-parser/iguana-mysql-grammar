@@ -13,19 +13,19 @@
                       (Expression
                         (WindowFunctionCall
                           LAG
-                          OPEN_PAR
+                          "("
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
                           (LeadLagInfo
-                            COMMA
+                            ","
                             (StableInteger
                               (ParamOrVar
                                 (UserVariable AtTextSuffix))))
-                          CLOSE_PAR
+                          ")"
                           (WindowingClause
                             OVER
-                            (WindowSpec OPEN_PAR WindowSpecDetails CLOSE_PAR))))))
+                            (WindowSpec "(" WindowSpecDetails ")"))))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -35,4 +35,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

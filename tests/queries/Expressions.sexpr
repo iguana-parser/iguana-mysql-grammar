@@ -14,86 +14,86 @@
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        PLUS
+                        "+"
                         (Expression
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          MULT
+                          "*"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken))))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Expression
-                            OPEN_PAR
+                            "("
                             (Expression
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              PLUS
+                              "+"
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            CLOSE_PAR)
-                          MULT
+                            ")")
+                          "*"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Expression
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-                            MINUS
+                            "-"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          MINUS
+                          "-"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          SHIFT_LEFT
+                          "<<"
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral))))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Expression
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-                            BITWISE_AND
+                            "&"
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          BITWISE_OR
+                          "|"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
-                          BITWISE_NOT
+                          "~"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
-                          LOGICAL_NOT
+                          "!"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))
@@ -106,7 +106,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -126,7 +126,7 @@
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              (CompOp EQUAL)
+                              (CompOp "=")
                               (Predicate
                                 (Expression
                                   (ExpressionColumnRef
@@ -139,8 +139,8 @@
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (BitExpression
@@ -159,7 +159,7 @@
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral)))))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (BitExpression
@@ -168,19 +168,19 @@
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
                           (NotRule NOT)
                           IN
-                          OPEN_PAR
+                          "("
                           (InListExpressions
                             (Expression
                               (Literal
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral))))
-                            COMMA
+                            ","
                             (ExprList
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))))
-                          CLOSE_PAR))))
+                          ")"))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -190,7 +190,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -209,16 +209,16 @@
                         LIKE
                         (SimpleExpression
                           (Expression
-                            OPEN_PAR
+                            "("
                             (Expression
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-                              PLUS
+                              "+"
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            CLOSE_PAR))
+                            ")"))
                         ESCAPE
                         (SimpleExpression
                           (Expression
@@ -226,8 +226,8 @@
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText))))))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (BitExpression
@@ -241,7 +241,7 @@
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText))))))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (BooleanPrimary
@@ -251,14 +251,14 @@
                           IS
                           (NotRule NOT)
                           NULL))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (BooleanPrimary
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          (CompOp NULL_SAFE_EQUAL)
+                          (CompOp "<=>")
                           (Predicate
                             (Expression
                               (ExpressionColumnRef
@@ -272,7 +272,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -302,8 +302,8 @@
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
                         END))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           CASE
@@ -332,7 +332,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -345,24 +345,24 @@
                     (SelectItem
                       (Expression
                         ROW
-                        OPEN_PAR
+                        "("
                         (ExprList
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          ((COMMA Expression)*
-                            COMMA
+                          (("," Expression)*
+                            ","
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                        CLOSE_PAR))
-                    ((COMMA SelectItem)*
-                      COMMA
+                        ")"))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           EXISTS
                           (Subquery
-                            OPEN_PAR
+                            "("
                             (QueryExpressionWithOptLockingClauses
                               (QueryExpression
                                 (QueryExpressionBody
@@ -375,8 +375,8 @@
                                             (Literal
                                               (NumLiteral
                                                 (Int64Literal IntegerLiteral)))))))))))
-                            CLOSE_PAR)))
-                      COMMA
+                            ")")))
+                      ","
                       (SelectItem
                         (Expression
                           INTERVAL
@@ -386,7 +386,7 @@
                                 (Int64Literal IntegerLiteral))))
                           (Interval
                             (IntervalTimeStamp DAY))
-                          PLUS
+                          "+"
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))
@@ -399,4 +399,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

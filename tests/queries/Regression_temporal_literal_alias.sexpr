@@ -17,4 +17,4 @@
                             (TextStringLiteral SingleQuotedText))))
                       (SelectAlias
                         (TextStringLiteral SingleQuotedText))))))))))
-      SEMICOLON)))
+      ";")))

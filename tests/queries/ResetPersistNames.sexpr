@@ -3,7 +3,7 @@
     (Query
       (SimpleStatement
         (ReplicationStatement RESET PERSIST))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -13,7 +13,7 @@
             (PersistedVariableIdentifier
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -24,7 +24,7 @@
             (PersistedVariableIdentifier
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -36,7 +36,7 @@
                 (QualifiedPair
                   (Identifier IdentifierContextGuard IdentifierWordToken)
                   (DotIdentifier DotWordIdentifier)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -49,7 +49,7 @@
                 (QualifiedPair
                   (Identifier IdentifierContextGuard IdentifierWordToken)
                   (DotIdentifier DotWordIdentifier)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -59,7 +59,7 @@
             (PersistedVariableIdentifier
               (QualifiedIdentifier
                 (QualifiedPair KeywordQualifiedPair))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -70,10 +70,10 @@
             (PersistedVariableIdentifier
               DEFAULT
               (DotIdentifier
-                DOT
+                "."
                 (IdentifierAfterDot
                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -84,7 +84,7 @@
             (PersistedVariableIdentifier
               (QualifiedIdentifier
                 (Identifier BacktickIdentifier))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ReplicationStatement
@@ -96,4 +96,4 @@
                 (QualifiedPair
                   (Identifier IdentifierContextGuard IdentifierWordToken)
                   (DotIdentifier DotWordIdentifier)))))))
-      SEMICOLON)))
+      ";")))

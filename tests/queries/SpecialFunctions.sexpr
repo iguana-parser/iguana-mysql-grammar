@@ -13,21 +13,21 @@
                       (Expression
                         (RuntimeFunctionCall
                           WEIGHT_STRING
-                          OPEN_PAR
+                          "("
                           (Expression
                             (Literal
                               (TextLiteral
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText)))))
                           GroupRuntimeFunctionCall6
-                          CLOSE_PAR)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                          ")")))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             WEIGHT_STRING
-                            OPEN_PAR
+                            "("
                             (Expression
                               (Literal
                                 (TextLiteral
@@ -37,16 +37,16 @@
                               AS
                               CHAR
                               (WsNumCodepoints
-                                OPEN_PAR
+                                "("
                                 (RealUlongNumber IntegerLiteral)
-                                CLOSE_PAR))
-                            CLOSE_PAR)))
-                      COMMA
+                                ")"))
+                            ")")))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             WEIGHT_STRING
-                            OPEN_PAR
+                            "("
                             (Expression
                               (Literal
                                 (TextLiteral
@@ -56,11 +56,11 @@
                               AS
                               BINARY
                               (WsNumCodepoints
-                                OPEN_PAR
+                                "("
                                 (RealUlongNumber IntegerLiteral)
-                                CLOSE_PAR))
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)
+                                ")"))
+                            ")")))))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -73,46 +73,46 @@
                     (SelectItem
                       (Expression
                         (RuntimeFunctionCall UTC_TIME)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             UTC_TIME
-                            (TimeFunctionParameters OPEN_PAR CLOSE_PAR))))
-                      COMMA
+                            (TimeFunctionParameters "(" ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             UTC_TIME
                             (TimeFunctionParameters
-                              OPEN_PAR
+                              "("
                               (FractionalPrecision IntegerLiteral)
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             UTC_TIMESTAMP
                             (TimeFunctionParameters
-                              OPEN_PAR
+                              "("
                               (FractionalPrecision IntegerLiteral)
-                              CLOSE_PAR))))
-                      COMMA
+                              ")"))))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             GET_FORMAT
-                            OPEN_PAR
+                            "("
                             (DateTimeTtype DATE)
-                            COMMA
+                            ","
                             (Expression
                               (Literal
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)
+                            ")")))))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -127,78 +127,78 @@
                         (RuntimeFunctionCall
                           (GeometryFunction
                             POINT
-                            OPEN_PAR
+                            "("
                             (Expression
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))
-                              PLUS
+                              "+"
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral)))))
-                            COMMA
+                            ","
                             (Expression
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral))))
-                              MULT
+                              "*"
                               (Expression
                                 (Literal
                                   (NumLiteral
                                     (Int64Literal IntegerLiteral)))))
-                            CLOSE_PAR))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                            ")"))))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (GeometryFunction
                               LINESTRING
                               (ExprListWithParentheses
-                                OPEN_PAR
+                                "("
                                 (ExprList
                                   (Expression
                                     (RuntimeFunctionCall
                                       (GeometryFunction
                                         POINT
-                                        OPEN_PAR
+                                        "("
                                         (Expression
                                           (Literal
                                             (NumLiteral
                                               (Int64Literal IntegerLiteral))))
-                                        COMMA
+                                        ","
                                         (Expression
                                           (Literal
                                             (NumLiteral
                                               (Int64Literal IntegerLiteral))))
-                                        CLOSE_PAR)))
-                                  ((COMMA Expression)*
-                                    COMMA
+                                        ")")))
+                                  (("," Expression)*
+                                    ","
                                     (Expression
                                       (RuntimeFunctionCall
                                         (GeometryFunction
                                           POINT
-                                          OPEN_PAR
+                                          "("
                                           (Expression
                                             (Literal
                                               (NumLiteral
                                                 (Int64Literal IntegerLiteral))))
-                                          COMMA
+                                          ","
                                           (Expression
                                             (Literal
                                               (NumLiteral
                                                 (Int64Literal IntegerLiteral))))
-                                          CLOSE_PAR)))))
-                                CLOSE_PAR)))))
-                      COMMA
+                                          ")")))))
+                                ")")))))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            (GeometryFunction GEOMETRYCOLLECTION OPEN_PAR CLOSE_PAR))))))))))))
-      SEMICOLON)
+                            (GeometryFunction GEOMETRYCOLLECTION "(" ")"))))))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -214,15 +214,15 @@
                           AT_AT_SIGN
                           (UnscopedSystemVariable
                             (SystemVariableIdentifier SystemVariableWord)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             AT_AT_SIGN
                             (RvalueSystemVariableType
                               SESSION
-                              (SystemScopeDot DOT))
+                              (SystemScopeDot "."))
                             (RvalueSystemVariable
                               (ScopedRvalueName AdjacentScopedWord)))))))))))))
-      SEMICOLON)))
+      ";")))

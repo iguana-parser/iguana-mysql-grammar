@@ -13,13 +13,13 @@
               (InsertValues
                 VALUES
                 (ValueList
-                  OPEN_PAR
+                  "("
                   (Values
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral)))))
-                  CLOSE_PAR))))
+                  ")"))))
           (InsertUpdateList
             ON
             DUPLICATE
@@ -30,11 +30,11 @@
                 (ColumnRef
                   (FieldIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                EQUAL
+                "="
                 (Expression
                   VALUES
-                  OPEN_PAR
+                  "("
                   (SimpleIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken))
-                  CLOSE_PAR))))))
-      SEMICOLON)))
+                  ")"))))))
+      ";")))

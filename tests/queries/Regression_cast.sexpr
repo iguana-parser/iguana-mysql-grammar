@@ -11,19 +11,19 @@
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        CAST_CALL_OPEN
+                        i"cast("
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         AS
                         (CastType CHAR)
-                        CLOSE_PAR))
-                    ((COMMA SelectItem)*
-                      COMMA
+                        ")"))
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           CONVERT
-                          OPEN_PAR
+                          "("
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
@@ -31,7 +31,7 @@
                           (CharsetName
                             (TextOrIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          CLOSE_PAR))))
+                          ")"))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -41,4 +41,4 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)))
+      ";")))

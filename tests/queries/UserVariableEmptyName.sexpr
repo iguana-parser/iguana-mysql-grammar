@@ -13,7 +13,7 @@
                       (Expression
                         (RvalueSystemOrUserVariable
                           (UserVariable EmptyAtName)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -27,25 +27,25 @@
                       (Expression
                         (RvalueSystemOrUserVariable
                           (UserVariable EmptyAtName))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Expression
                             (RvalueSystemOrUserVariable
                               (UserVariable EmptyAtName)))
-                          PLUS
+                          "+"
                           (Expression
                             (Literal
                               (NumLiteral
                                 (Int64Literal IntegerLiteral))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -61,22 +61,22 @@
                           (UserVariable EmptyAtName)))
                       (SelectAlias
                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             (UserVariable EmptyAtName)))
                         (SelectAlias
                           (TextStringLiteral SingleQuotedText)))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
                             (UserVariable EmptyAtName)))
                         (SelectAlias
                           (Identifier BacktickIdentifier)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -107,12 +107,12 @@
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))))
-                      (CompOp EQUAL)
+                      (CompOp "=")
                       (Predicate
                         (Expression
                           (RvalueSystemOrUserVariable
                             (UserVariable EmptyAtName))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SetStatement
@@ -120,23 +120,23 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               (UserVariable EmptyAtName)
-              (Equal EQUAL)
+              (Equal "=")
               (Expression
                 (Literal
                   (NumLiteral
                     (Int64Literal IntegerLiteral)))))
             (OptionValueListContinued
-              ((COMMA OptionValue)*
-                COMMA
+              (("," OptionValue)*
+                ","
                 (OptionValue
                   (OptionValueNoOptionType
                     (UserVariable EmptyAtName)
-                    (Equal ASSIGN)
+                    (Equal ":=")
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -155,7 +155,7 @@
                     INTO
                     (GroupIntoClause1
                       (UserVariable EmptyAtName)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -170,7 +170,7 @@
                       (Identifier IdentifierContextGuard IdentifierWordToken))
                     (UserVariable EmptyAtName)))))
             CreateUserTail)))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -189,4 +189,4 @@
                   (UserIdentifierOrText
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)))
+      ";")))

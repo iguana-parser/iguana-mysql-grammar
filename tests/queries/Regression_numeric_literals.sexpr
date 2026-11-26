@@ -14,40 +14,40 @@
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral)))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (NumLiteral DecimalLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (NumLiteral DecimalLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (NumLiteral FloatLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (HexLiteral UnquotedHexLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (BinaryLiteral UnquotedBinaryLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (HexLiteral QuotedHexLiteral))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (Literal
                             (BinaryLiteral QuotedBinaryLiteral))))))))))))
-      SEMICOLON)))
+      ";")))

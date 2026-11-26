@@ -19,18 +19,18 @@
               (TablespaceOption
                 (TsOptionEngine
                   ENGINE
-                  EQUAL
+                  "="
                   (EngineRef
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))
-              ((COMMA? TablespaceOption)*
+              ((","? TablespaceOption)*
                 (TablespaceOption
                   (TsOptionEngineAttribute
                     ENGINE_ATTRIBUTE
-                    EQUAL
+                    "="
                     (JsonAttribute
                       (TextStringLiteral SingleQuotedText)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -45,11 +45,11 @@
                   (AlterTablespaceOption
                     (TsOptionEngine
                       ENGINE
-                      EQUAL
+                      "="
                       (EngineRef
                         (TextOrIdentifier
                           (TextStringLiteral SingleQuotedText)))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -64,10 +64,10 @@
                   (AlterTablespaceOption
                     (TsOptionEngineAttribute
                       ENGINE_ATTRIBUTE
-                      EQUAL
+                      "="
                       (JsonAttribute
                         (TextStringLiteral SingleQuotedText))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -82,15 +82,15 @@
                   (AlterTablespaceOption
                     (TsOptionEngineAttribute
                       ENGINE_ATTRIBUTE
-                      EQUAL
+                      "="
                       (JsonAttribute
                         (TextStringLiteral SingleQuotedText))))
-                  ((COMMA? AlterTablespaceOption)*
-                    COMMA
+                  ((","? AlterTablespaceOption)*
+                    ","
                     (AlterTablespaceOption
                       (TsOptionEngineAttribute
                         ENGINE_ATTRIBUTE
-                        EQUAL
+                        "="
                         (JsonAttribute
                           (TextStringLiteral SingleQuotedText)))))))))))
-      SEMICOLON)))
+      ";")))

@@ -7,7 +7,7 @@
             (QueryExpressionBody
               (QueryExpressionBody
                 (QueryExpressionParens
-                  OPEN_PAR
+                  "("
                   (QueryExpressionWithOptLockingClauses
                     (QueryExpression
                       (QueryExpressionBody
@@ -32,7 +32,7 @@
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral))))))))))))
-                  CLOSE_PAR))
+                  ")"))
               INTERSECT
               (QueryExpressionBody
                 (QueryPrimary
@@ -44,4 +44,4 @@
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))))))))))
-      SEMICOLON)))
+      ";")))

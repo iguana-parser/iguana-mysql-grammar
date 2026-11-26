@@ -8,18 +8,18 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
                       (TableReference
                         (TableFactor
                           (JoinedTableParens
-                            OPEN_PAR
+                            "("
                             (JoinedTableParens
-                              OPEN_PAR
+                              "("
                               (JoinedTableParens
-                                OPEN_PAR
+                                "("
                                 (TableReference
                                   (TableReference
                                     (TableFactor
@@ -43,14 +43,14 @@
                                             (QualifiedPair
                                               (Identifier IdentifierContextGuard IdentifierWordToken)
                                               (DotIdentifier DotWordIdentifier)))))
-                                      (CompOp EQUAL)
+                                      (CompOp "=")
                                       (Predicate
                                         (Expression
                                           (ExpressionColumnRef
                                             (QualifiedPair
                                               (Identifier IdentifierContextGuard IdentifierWordToken)
                                               (DotIdentifier DotWordIdentifier))))))))
-                                CLOSE_PAR)
-                              CLOSE_PAR)
-                            CLOSE_PAR)))))))))))
-      SEMICOLON)))
+                                ")")
+                              ")")
+                            ")")))))))))))
+      ";")))

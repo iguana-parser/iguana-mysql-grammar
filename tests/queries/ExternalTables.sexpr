@@ -11,7 +11,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -20,20 +20,20 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
                     FILE_FORMAT
-                    (Equal EQUAL)
-                    OPEN_PAR
+                    (Equal "=")
+                    "("
                     (OutfileFileInfo*
                       (OutfileFileInfo
                         FORMAT
                         (TextOrIdentifier
                           (Identifier IdentifierContextGuard IdentifierWordToken))))
-                    CLOSE_PAR)))))))
-      SEMICOLON)
+                    ")")))))))
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -45,7 +45,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -54,13 +54,13 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
                     FILES
-                    (Equal EQUAL)
-                    OPEN_PAR
+                    (Equal "=")
+                    "("
                     (FileAttribute+
                       (FileAttribute
                         URI
@@ -68,11 +68,11 @@
                           (TextStringLiteral SingleQuotedText)))
                       (FileAttribute
                         STRICT_LOAD
-                        (Equal EQUAL)
+                        (Equal "=")
                         (TernaryOption
                           (UlongNumber IntegerLiteral))))
-                    ((COMMA FileAttribute+)*
-                      COMMA
+                    (("," FileAttribute+)*
+                      ","
                       (FileAttribute+
                         (FileAttribute
                           FILE_PATTERN
@@ -82,8 +82,8 @@
                           ALLOW_MISSING_FILES
                           (TernaryOption
                             (UlongNumber IntegerLiteral)))))
-                    CLOSE_PAR)))))))
-      SEMICOLON)
+                    ")")))))))
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -94,7 +94,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -103,13 +103,13 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
                     FILE_FORMAT
-                    (Equal EQUAL)
-                    OPEN_PAR
+                    (Equal "=")
+                    "("
                     (OutfileFileInfo*
                       (OutfileFileInfo
                         FORMAT
@@ -148,22 +148,22 @@
                           (TextString
                             (TextStringLiteral SingleQuotedText)))))
                     (IgnoreLines IGNORE IntegerLiteral LINES)
-                    CLOSE_PAR)
-                  ((COMMA? CreateTableOption)*
+                    ")")
+                  ((","? CreateTableOption)*
                     (CreateTableOption
                       AUTO_REFRESH
-                      (Equal EQUAL)
+                      (Equal "=")
                       (TernaryOption
                         (UlongNumber IntegerLiteral)))
                     (CreateTableOption
                       AUTO_REFRESH_SOURCE
-                      (Equal EQUAL)
+                      (Equal "=")
                       NONE)
                     (CreateTableOption
                       VERIFY_KEY_CONSTRAINTS
                       (TernaryOption
                         (UlongNumber IntegerLiteral))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -174,7 +174,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -183,14 +183,14 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
                     AUTO_REFRESH_SOURCE
-                    (Equal EQUAL)
+                    (Equal "=")
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -201,7 +201,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -210,25 +210,25 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreateTableOptions
                   (CreateTableOption
                     FILES
-                    (Equal EQUAL)
-                    OPEN_PAR
+                    (Equal "=")
+                    "("
                     (FileAttribute+
                       (FileAttribute
                         FILE_NAME
-                        (Equal EQUAL)
+                        (Equal "=")
                         (TextString
                           (TextStringLiteral SingleQuotedText))))
-                    ((COMMA FileAttribute+)*
-                      COMMA
+                    (("," FileAttribute+)*
+                      ","
                       (FileAttribute+
                         (FileAttribute
                           FILE_PREFIX
                           (TextString
                             (TextStringLiteral SingleQuotedText)))))
-                    CLOSE_PAR)))))))
-      SEMICOLON)))
+                    ")")))))))
+      ";")))

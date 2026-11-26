@@ -14,32 +14,32 @@
                         (ExpressionColumnRef
                           (Identifier IdentifierContextGuard IdentifierWordToken))
                         (JsonOperator
-                          JSON_SEPARATOR
+                          "->"
                           (TextStringLiteral SingleQuotedText))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken))
                           (JsonOperator
-                            JSON_UNQUOTED_SEPARATOR
+                            "->>"
                             (TextStringLiteral SingleQuotedText))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             JSON_VALUE
-                            OPEN_PAR
+                            "("
                             (SimpleExpression
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken))))
-                            COMMA
+                            ","
                             (TextLiteral
                               (TextLiteralHead
                                 (TextStringLiteral SingleQuotedText)))
-                            CLOSE_PAR)))))
+                            ")")))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -49,7 +49,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -63,12 +63,12 @@
                       (Expression
                         (RuntimeFunctionCall
                           JSON_VALUE
-                          OPEN_PAR
+                          "("
                           (SimpleExpression
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          COMMA
+                          ","
                           (TextLiteral
                             (TextLiteralHead
                               (TextStringLiteral SingleQuotedText)))
@@ -84,7 +84,7 @@
                               (JsonOnResponse ERROR)
                               ON
                               ERROR))
-                          CLOSE_PAR))))
+                          ")"))))
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -94,7 +94,7 @@
                             (TableRef
                               (QualifiedIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -103,7 +103,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -111,23 +111,23 @@
                         (TableFactor
                           (TableFunction
                             JSON_TABLE
-                            OPEN_PAR
+                            "("
                             (Expression
                               (Literal
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
-                            COMMA
+                            ","
                             (TextStringLiteral SingleQuotedText)
                             (ColumnsClause
                               COLUMNS
-                              OPEN_PAR
+                              "("
                               (JtColumn
                                 (Identifier IdentifierContextGuard IdentifierWordToken)
                                 FOR
                                 ORDINALITY)
-                              ((COMMA JtColumn)*
-                                COMMA
+                              (("," JtColumn)*
+                                ","
                                 (JtColumn
                                   (Identifier IdentifierContextGuard IdentifierWordToken)
                                   (DataType INT)
@@ -139,12 +139,12 @@
                                         (JsonOnResponse NULL)
                                         ON
                                         EMPTY)))))
-                              CLOSE_PAR)
-                            CLOSE_PAR
+                              ")")
+                            ")"
                             (TableAlias
                               AS
                               (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -155,7 +155,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -164,8 +164,8 @@
                     (FieldDefinition
                       (DataType JSON)
                       GroupFieldDefinition1)))
-                ((COMMA TableElement)*
-                  COMMA
+                (("," TableElement)*
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -177,24 +177,24 @@
                           ALWAYS
                           AS
                           (ExprWithParentheses
-                            OPEN_PAR
+                            "("
                             (Expression
                               (RuntimeFunctionCall
                                 JSON_VALUE
-                                OPEN_PAR
+                                "("
                                 (SimpleExpression
                                   (Expression
                                     (ExpressionColumnRef
                                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                COMMA
+                                ","
                                 (TextLiteral
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))
                                 (ReturningType
                                   RETURNING
                                   (CastType SIGNED))
-                                CLOSE_PAR))
-                            CLOSE_PAR)
+                                ")"))
+                            ")")
                           STORED))))))
-              CLOSE_PAR))))
-      SEMICOLON)))
+              ")"))))
+      ";")))

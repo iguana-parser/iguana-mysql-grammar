@@ -13,56 +13,56 @@
           (UsePartition
             PARTITION
             (IdentifierListWithParentheses
-              OPEN_PAR
+              "("
               (IdentifierList
                 (Identifier IdentifierContextGuard IdentifierWordToken)
-                ((COMMA Identifier)*
-                  COMMA
+                (("," Identifier)*
+                  ","
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
-              CLOSE_PAR))
+              ")"))
           (GroupInsertStatement1
             (InsertFromConstructor
-              OPEN_PAR
+              "("
               (Fields
                 (InsertIdentifier
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken))))
-                ((COMMA InsertIdentifier)*
-                  COMMA
+                (("," InsertIdentifier)*
+                  ","
                   (InsertIdentifier
                     (ColumnRef
                       (FieldIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))
-              CLOSE_PAR
+              ")"
               (InsertValues
                 VALUES
                 (ValueList
-                  OPEN_PAR
+                  "("
                   (Values
                     (Expression
                       (Literal
                         (NumLiteral
                           (Int64Literal IntegerLiteral))))
-                    ((COMMA (Expression | DEFAULT))*
-                      COMMA
+                    (("," (Expression | DEFAULT))*
+                      ","
                       (Expression
                         (Literal
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))))
-                  CLOSE_PAR)))
+                  ")")))
             (ValuesReference
               AS
               (Identifier IdentifierContextGuard IdentifierWordToken)
               (ColumnInternalRefList
-                OPEN_PAR
+                "("
                 (ColumnInternalRef
                   (Identifier IdentifierContextGuard IdentifierWordToken))
-                ((COMMA ColumnInternalRef)*
-                  COMMA
+                (("," ColumnInternalRef)*
+                  ","
                   (ColumnInternalRef
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                CLOSE_PAR)))
+                ")")))
           (InsertUpdateList
             ON
             DUPLICATE
@@ -73,16 +73,16 @@
                 (ColumnRef
                   (FieldIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                EQUAL
+                "="
                 (Expression
                   (Expression
                     (ExpressionColumnRef
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  PLUS
+                  "+"
                   (Expression
                     (ExpressionColumnRef
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (InsertStatement
@@ -99,18 +99,18 @@
                 (ColumnRef
                   (FieldIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                EQUAL
+                "="
                 (Expression
                   (Literal
                     (NumLiteral
                       (Int64Literal IntegerLiteral)))))
-              ((COMMA UpdateElement)*
-                COMMA
+              (("," UpdateElement)*
+                ","
                 (UpdateElement
                   (ColumnRef
                     (FieldIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                  EQUAL
+                  "="
                   (Expression
                     (Literal
                       (NumLiteral
@@ -128,10 +128,10 @@
                 (ColumnRef
                   (FieldIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
-                EQUAL
+                "="
                 (Expression
                   (ExpressionColumnRef
                     (QualifiedPair
                       (Identifier IdentifierContextGuard IdentifierWordToken)
                       (DotIdentifier DotWordIdentifier)))))))))
-      SEMICOLON)))
+      ";")))

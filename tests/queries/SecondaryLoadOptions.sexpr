@@ -16,11 +16,11 @@
                   (UsePartition
                     PARTITION
                     (IdentifierListWithParentheses
-                      OPEN_PAR
+                      "("
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken))
-                      CLOSE_PAR))))))))
-      SEMICOLON)
+                      ")"))))))))
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -33,7 +33,7 @@
                   (Identifier IdentifierContextGuard IdentifierWordToken)))
               (AlterTableActions
                 (StandaloneAlterCommands SECONDARY_LOAD VALIDATE ONLY GUIDED OFF))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -50,18 +50,18 @@
                   (UsePartition
                     PARTITION
                     (IdentifierListWithParentheses
-                      OPEN_PAR
+                      "("
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken)
-                        ((COMMA Identifier)*
-                          COMMA
+                        (("," Identifier)*
+                          ","
                           (Identifier IdentifierContextGuard IdentifierWordToken)))
-                      CLOSE_PAR))
+                      ")"))
                   VALIDATE
                   ALL
                   ROWS
                   ONLY))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -81,7 +81,7 @@
                   ONLY
                   GUIDED
                   ON))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -98,8 +98,8 @@
                   (UsePartition
                     PARTITION
                     (IdentifierListWithParentheses
-                      OPEN_PAR
+                      "("
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken))
-                      CLOSE_PAR))))))))
-      SEMICOLON)))
+                      ")"))))))))
+      ";")))

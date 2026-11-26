@@ -6,7 +6,7 @@
   LIKE
   (SimpleExpression
     (Expression
-      OPEN_PAR
+      "("
       (Expression
         (BitExpression
           (Expression
@@ -17,4 +17,4 @@
           (Expression
             (ExpressionColumnRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      CLOSE_PAR)))
+      ")")))

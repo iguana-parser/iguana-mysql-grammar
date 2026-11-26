@@ -10,7 +10,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -26,10 +26,10 @@
                           (QualifiedIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         (IdentifierListWithParentheses
-                          OPEN_PAR
+                          "("
                           (IdentifierList
                             (Identifier IdentifierContextGuard IdentifierWordToken))
-                          CLOSE_PAR)
+                          ")")
                         (GroupReferences1
                           ON
                           UPDATE
@@ -39,5 +39,5 @@
                           (DeleteOption
                             SET
                             (NullLiteral NULL))))))))
-              CLOSE_PAR))))
-      SEMICOLON)))
+              ")"))))
+      ";")))

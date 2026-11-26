@@ -14,8 +14,8 @@
                 (AlterCommandList
                   (AlterCommandsModifierList
                     (AlterCommandsModifier
-                      (AlterAlgorithmOption ALGORITHM EQUAL DEFAULT)))))))))
-      SEMICOLON)
+                      (AlterAlgorithmOption ALGORITHM "=" DEFAULT)))))))))
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -32,9 +32,9 @@
                     (AlterCommandsModifier
                       (AlterAlgorithmOption
                         ALGORITHM
-                        EQUAL
+                        "="
                         (AlterAlgorithmName AlgorithmNameWord))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -52,7 +52,7 @@
                       (AlterAlgorithmOption
                         ALGORITHM
                         (AlterAlgorithmName AlgorithmNameWord))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -69,9 +69,9 @@
                     (AlterCommandsModifier
                       (AlterAlgorithmOption
                         ALGORITHM
-                        EQUAL
+                        "="
                         (AlterAlgorithmName QuotedAlgorithmName))))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -88,6 +88,6 @@
                     (AlterCommandsModifier
                       (AlterAlgorithmOption
                         ALGORITHM
-                        EQUAL
+                        "="
                         (AlterAlgorithmName QuotedAlgorithmName))))))))))
-      SEMICOLON)))
+      ";")))

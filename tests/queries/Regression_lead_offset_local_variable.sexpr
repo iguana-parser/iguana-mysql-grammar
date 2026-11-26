@@ -9,14 +9,14 @@
             (ProcedureName
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
-            OPEN_PAR
+            "("
             (ProcedureParameter
               (FunctionParameter
                 (ParameterName
                   (Identifier IdentifierContextGuard IdentifierWordToken))
                 (TypeWithOptCollate
                   (DataType INT))))
-            CLOSE_PAR
+            ")"
             RoutineCreateOptions
             (StoredRoutineBody
               (CompoundStatement
@@ -32,19 +32,19 @@
                                 (Expression
                                   (WindowFunctionCall
                                     LEAD
-                                    OPEN_PAR
+                                    "("
                                     (Expression
                                       (ExpressionColumnRef
                                         (Identifier IdentifierContextGuard IdentifierWordToken)))
                                     (LeadLagInfo
-                                      COMMA
+                                      ","
                                       (StableInteger
                                         (ParamOrVar
                                           (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                    CLOSE_PAR
+                                    ")"
                                     (WindowingClause
                                       OVER
-                                      (WindowSpec OPEN_PAR WindowSpecDetails CLOSE_PAR))))))
+                                      (WindowSpec "(" WindowSpecDetails ")"))))))
                             (FromClause
                               FROM
                               (TableReferenceList
@@ -54,4 +54,4 @@
                                       (TableRef
                                         (QualifiedIdentifier
                                           (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
-      SEMICOLON)))
+      ";")))

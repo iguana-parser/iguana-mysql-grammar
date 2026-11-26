@@ -39,4 +39,4 @@
               INTO
               (GroupIntoClause1
                 (UserVariable AtTextSuffix))))))
-      SEMICOLON)))
+      ";")))

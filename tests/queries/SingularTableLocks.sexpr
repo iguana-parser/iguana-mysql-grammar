@@ -14,9 +14,9 @@
                 AS
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               (LockOption READ)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
           (LockStatement UNLOCK TABLE)))
-      SEMICOLON)))
+      ";")))

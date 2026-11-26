@@ -13,27 +13,27 @@
                       (Expression
                         (RuntimeFunctionCall
                           (GroupRuntimeFunctionCall5 NOW))))
-                    ((COMMA SelectItem)*
-                      COMMA
+                    (("," SelectItem)*
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (GroupRuntimeFunctionCall5
                               NOW
                               (TimeFunctionParameters
-                                OPEN_PAR
+                                "("
                                 (FractionalPrecision IntegerLiteral)
-                                CLOSE_PAR)))))
-                      COMMA
+                                ")")))))
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (GroupRuntimeFunctionCall5 NOW))))
-                      COMMA
+                      ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             (GroupRuntimeFunctionCall5
                               NOW
-                              (TimeFunctionParameters OPEN_PAR CLOSE_PAR)))))))))))))
-      SEMICOLON)))
+                              (TimeFunctionParameters "(" ")")))))))))))))
+      ";")))

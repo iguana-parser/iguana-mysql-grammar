@@ -10,7 +10,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -19,8 +19,8 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1)))
-                ((COMMA TableElement)*
-                  COMMA
+                (("," TableElement)*
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -28,7 +28,7 @@
                       (FieldDefinition
                         (DataType INT)
                         GroupFieldDefinition1)))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreatePartitioningEtc
                   (PartitionClause
@@ -38,12 +38,12 @@
                       LIST
                       (GroupPartitionTypeDef1
                         COLUMNS
-                        OPEN_PAR
+                        "("
                         (IdentifierList
                           (Identifier IdentifierContextGuard IdentifierWordToken))
-                        CLOSE_PAR))
+                        ")"))
                     (PartitionDefinitions
-                      OPEN_PAR
+                      "("
                       (PartitionDefinition
                         PARTITION
                         (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -52,31 +52,31 @@
                           IN
                           (PartitionValuesIn
                             (PartitionValueItemListParen
-                              OPEN_PAR
+                              "("
                               (PartitionValueItem
                                 (BitExpression
                                   (Expression
                                     (Literal
                                       (NumLiteral
                                         (Int64Literal IntegerLiteral))))))
-                              ((COMMA PartitionValueItem)*
-                                COMMA
+                              (("," PartitionValueItem)*
+                                ","
                                 (PartitionValueItem
                                   (BitExpression
                                     (Expression
                                       (Literal
                                         (NumLiteral
                                           (Int64Literal IntegerLiteral)))))))
-                              CLOSE_PAR)))
+                              ")")))
                         (PartitionOption*
                           (PartitionOption
                             COMMENT
-                            EQUAL
+                            "="
                             (TextLiteral
                               (TextLiteralHead
                                 (TextStringLiteral SingleQuotedText))))))
-                      ((COMMA PartitionDefinition)*
-                        COMMA
+                      (("," PartitionDefinition)*
+                        ","
                         (PartitionDefinition
                           PARTITION
                           (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -85,31 +85,31 @@
                             IN
                             (PartitionValuesIn
                               (PartitionValueItemListParen
-                                OPEN_PAR
+                                "("
                                 (PartitionValueItem
                                   (BitExpression
                                     (Expression
                                       (Literal
                                         (NumLiteral
                                           (Int64Literal IntegerLiteral))))))
-                                ((COMMA PartitionValueItem)*
-                                  COMMA
+                                (("," PartitionValueItem)*
+                                  ","
                                   (PartitionValueItem
                                     (BitExpression
                                       (Expression
                                         (Literal
                                           (NumLiteral
                                             (Int64Literal IntegerLiteral)))))))
-                                CLOSE_PAR)))
+                                ")")))
                           (PartitionOption*
                             (PartitionOption
                               ENGINE
-                              EQUAL
+                              "="
                               (EngineRef
                                 (TextOrIdentifier
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))))
-                      CLOSE_PAR))))))))
-      SEMICOLON)
+                      ")"))))))))
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -120,7 +120,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -131,7 +131,7 @@
                       (GroupFieldDefinition1
                         (ColumnAttribute*
                           (ColumnAttribute PRIMARY KEY)))))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreatePartitioningEtc
                   (PartitionClause
@@ -142,15 +142,15 @@
                       KEY
                       (PartitionKeyAlgorithm
                         ALGORITHM
-                        EQUAL
+                        "="
                         (RealUlongNumber IntegerLiteral))
-                      OPEN_PAR
+                      "("
                       (IdentifierList
                         (Identifier IdentifierContextGuard IdentifierWordToken))
-                      CLOSE_PAR)
+                      ")")
                     PARTITIONS
                     (RealUlongNumber IntegerLiteral))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -161,7 +161,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -170,8 +170,8 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1)))
-                ((COMMA TableElement)*
-                  COMMA
+                (("," TableElement)*
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -179,7 +179,7 @@
                       (FieldDefinition
                         (DataType INT)
                         GroupFieldDefinition1)))))
-              CLOSE_PAR
+              ")"
               (CreateTableOptionsEtc
                 (CreatePartitioningEtc
                   (PartitionClause
@@ -188,27 +188,27 @@
                     (PartitionTypeDef
                       RANGE
                       (GroupPartitionTypeDef1
-                        OPEN_PAR
+                        "("
                         (BitExpression
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        CLOSE_PAR))
+                        ")"))
                     (SubPartitions
                       SUBPARTITION
                       BY
                       (GroupSubPartitions1
                         HASH
-                        OPEN_PAR
+                        "("
                         (BitExpression
                           (Expression
                             (ExpressionColumnRef
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        CLOSE_PAR)
+                        ")")
                       SUBPARTITIONS
                       (RealUlongNumber IntegerLiteral))
                     (PartitionDefinitions
-                      OPEN_PAR
+                      "("
                       (PartitionDefinition
                         PARTITION
                         (Identifier IdentifierContextGuard IdentifierWordToken)
@@ -217,43 +217,43 @@
                           LESS
                           THAN
                           (PartitionValueItemListParen
-                            OPEN_PAR
+                            "("
                             (PartitionValueItem
                               (BitExpression
                                 (Expression
                                   (Literal
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral))))))
-                            CLOSE_PAR))
-                        OPEN_PAR
+                            ")"))
+                        "("
                         (SubpartitionDefinition
                           SUBPARTITION
                           (TextOrIdentifier
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        ((COMMA SubpartitionDefinition)*
-                          COMMA
+                        (("," SubpartitionDefinition)*
+                          ","
                           (SubpartitionDefinition
                             SUBPARTITION
                             (TextOrIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken))))
-                        CLOSE_PAR)
-                      ((COMMA PartitionDefinition)*
-                        COMMA
+                        ")")
+                      (("," PartitionDefinition)*
+                        ","
                         (PartitionDefinition
                           PARTITION
                           (Identifier IdentifierContextGuard IdentifierWordToken)
                           (GroupPartitionDefinition1 VALUES LESS THAN MAXVALUE)
-                          OPEN_PAR
+                          "("
                           (SubpartitionDefinition
                             SUBPARTITION
                             (TextOrIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          ((COMMA SubpartitionDefinition)*
-                            COMMA
+                          (("," SubpartitionDefinition)*
+                            ","
                             (SubpartitionDefinition
                               SUBPARTITION
                               (TextOrIdentifier
                                 (Identifier IdentifierContextGuard IdentifierWordToken))))
-                          CLOSE_PAR))
-                      CLOSE_PAR))))))))
-      SEMICOLON)))
+                          ")"))
+                      ")"))))))))
+      ";")))

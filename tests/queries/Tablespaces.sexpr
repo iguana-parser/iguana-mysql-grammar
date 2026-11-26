@@ -19,11 +19,11 @@
               (TablespaceOption
                 (TsOptionEngine
                   ENGINE
-                  EQUAL
+                  "="
                   (EngineRef
                     (TextOrIdentifier
                       (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -37,7 +37,7 @@
                 RENAME
                 TO
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -46,7 +46,7 @@
             TABLESPACE
             (TablespaceRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -62,7 +62,7 @@
               (TextLiteral
                 (TextLiteralHead
                   (TextStringLiteral SingleQuotedText)))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -75,7 +75,7 @@
                 (Identifier IdentifierContextGuard IdentifierWordToken))
               SET
               INACTIVE))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -85,4 +85,4 @@
             TABLESPACE
             (TablespaceRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)))
+      ";")))

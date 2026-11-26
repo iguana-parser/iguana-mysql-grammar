@@ -6,7 +6,7 @@
           (SavepointStatement
             SAVEPOINT
             (Identifier IdentifierContextGuard IdentifierWordToken))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -15,7 +15,7 @@
             (GroupSavepointStatement1
               TO
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -26,7 +26,7 @@
               TO
               SAVEPOINT
               (Identifier IdentifierContextGuard IdentifierWordToken)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (TransactionOrLockingStatement
@@ -34,4 +34,4 @@
             RELEASE
             SAVEPOINT
             (Identifier IdentifierContextGuard IdentifierWordToken))))
-      SEMICOLON)))
+      ";")))

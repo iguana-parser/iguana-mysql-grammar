@@ -14,7 +14,7 @@
             (LibraryString
               (RoutineString
                 (TextStringLiteral SingleQuotedText))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -37,7 +37,7 @@
             AS
             (LibraryString
               (RoutineString DollarQuotedText)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -51,7 +51,7 @@
             AS
             (LibraryString
               (HexLiteral UnquotedHexLiteral)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -66,7 +66,7 @@
             (LibraryString
               CharsetIntroducer
               (HexLiteral QuotedHexLiteral)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -91,7 +91,7 @@
             (LibraryString
               (RoutineString
                 (TextStringLiteral SingleQuotedText))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -102,7 +102,7 @@
               (Identifier IdentifierContextGuard IdentifierWordToken))
             COMMENT
             (TextStringLiteral SingleQuotedText))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -114,7 +114,7 @@
               (QualifiedPair
                 (Identifier IdentifierContextGuard IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ShowCreateLibraryStatement
@@ -123,7 +123,7 @@
           LIBRARY
           (QualifiedIdentifier
             (Identifier IdentifierContextGuard IdentifierWordToken))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ShowLibraryStatusStatement
@@ -134,7 +134,7 @@
             (LikeClause
               LIKE
               (TextStringLiteral SingleQuotedText)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AccountManagementStatement
@@ -157,4 +157,4 @@
                     (UserIdentifierOrText
                       (TextOrIdentifier
                         (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
-      SEMICOLON)))
+      ";")))

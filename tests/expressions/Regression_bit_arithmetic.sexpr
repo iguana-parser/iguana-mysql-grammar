@@ -2,27 +2,27 @@
   (Expression
     (ExpressionColumnRef
       (Identifier IdentifierContextGuard IdentifierWordToken)))
-  BITWISE_OR
+  "|"
   (Expression
     (Expression
       (ExpressionColumnRef
         (Identifier IdentifierContextGuard IdentifierWordToken)))
-    BITWISE_AND
+    "&"
     (Expression
       (Expression
         (ExpressionColumnRef
           (Identifier IdentifierContextGuard IdentifierWordToken)))
-      PLUS
+      "+"
       (Expression
         (Expression
           (ExpressionColumnRef
             (Identifier IdentifierContextGuard IdentifierWordToken)))
-        MULT
+        "*"
         (Expression
           (Expression
             (ExpressionColumnRef
               (Identifier IdentifierContextGuard IdentifierWordToken)))
-          BITWISE_XOR
+          "^"
           (Expression
             (ExpressionColumnRef
               (Identifier IdentifierContextGuard IdentifierWordToken))))))))

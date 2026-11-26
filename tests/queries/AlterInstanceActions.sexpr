@@ -12,7 +12,7 @@
                 (InnodbName InnodbNameWord))
               MASTER
               KEY))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -25,14 +25,14 @@
                 (BinlogName BinlogNameWord))
               MASTER
               KEY))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
           ALTER
           (GroupAlterStatement1
             (AlterInstanceStatement INSTANCE RELOAD KEYRING))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -43,7 +43,7 @@
               ENABLE
               (InnodbName InnodbNameWord)
               (RedoLogName RedoLogNameWord)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -54,4 +54,4 @@
               DISABLE
               (InnodbName InnodbNameWord)
               (RedoLogName RedoLogNameWord)))))
-      SEMICOLON)))
+      ";")))

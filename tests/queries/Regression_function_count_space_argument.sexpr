@@ -13,11 +13,11 @@
                       (Expression
                         (FunctionCall
                           (UnqualifiedFunctionName ContextualFunctionName)
-                          OPEN_PAR
+                          "("
                           (UdfExprList
                             (UdfExpr
                               (Expression
                                 (ExpressionColumnRef
                                   (Identifier IdentifierContextGuard IdentifierWordToken)))))
-                          CLOSE_PAR))))))))))
-      SEMICOLON)))
+                          ")"))))))))))
+      ";")))

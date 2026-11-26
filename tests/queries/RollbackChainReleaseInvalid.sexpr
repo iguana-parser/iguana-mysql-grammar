@@ -1,3 +1,3 @@
-Parse error at line 1, column 25: Expected one of SEMICOLON, EOF
+Parse error at line 1, column 25: Expected one of ";", EOF
 ROLLBACK WORK AND CHAIN RELEASE;
                         ^^^^^^^

@@ -8,7 +8,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -23,27 +23,27 @@
                                 (IndexHint
                                   USE
                                   (KeyOrIndex KW_INDEX)
-                                  OPEN_PAR
+                                  "("
                                   (IndexList
                                     (IndexListElement
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                                  CLOSE_PAR)
+                                  ")")
                                 (IndexHint
                                   (IndexHintType IGNORE)
                                   (KeyOrIndex KEY)
                                   (IndexHintClause
                                     FOR
                                     (GroupIndexHintClause1 ORDER BY))
-                                  OPEN_PAR
+                                  "("
                                   (IndexList
                                     (IndexListElement
                                       (Identifier IdentifierContextGuard IdentifierWordToken))
-                                    ((COMMA IndexListElement)*
-                                      COMMA
+                                    (("," IndexListElement)*
+                                      ","
                                       (IndexListElement
                                         (Identifier IdentifierContextGuard IdentifierWordToken))))
-                                  CLOSE_PAR))))))))))))))
-      SEMICOLON)
+                                  ")"))))))))))))))
+      ";")
     (Query
       (SimpleStatement
         (SelectStatement
@@ -52,7 +52,7 @@
               (QueryPrimary
                 (QuerySpecification
                   SELECT
-                  (SelectItemList MULT)
+                  (SelectItemList "*")
                   (FromClause
                     FROM
                     (TableReferenceList
@@ -67,21 +67,21 @@
                                 (IndexHint
                                   (IndexHintType FORCE)
                                   (KeyOrIndex KW_INDEX)
-                                  OPEN_PAR
+                                  "("
                                   (IndexList
                                     (IndexListElement
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                                  CLOSE_PAR)
+                                  ")")
                                 (IndexHint
                                   (IndexHintType IGNORE)
                                   (KeyOrIndex KW_INDEX)
-                                  OPEN_PAR
+                                  "("
                                   (IndexList
                                     (IndexListElement
                                       (Identifier IdentifierContextGuard IdentifierWordToken)))
-                                  CLOSE_PAR))))))
-                      ((COMMA TableReference)*
-                        COMMA
+                                  ")"))))))
+                      (("," TableReference)*
+                        ","
                         (TableReference
                           (TableFactor
                             (SingleTable
@@ -93,9 +93,9 @@
                                   (IndexHint
                                     USE
                                     (KeyOrIndex KW_INDEX)
-                                    OPEN_PAR
+                                    "("
                                     (IndexList
                                       (IndexListElement
                                         (Identifier IdentifierContextGuard IdentifierWordToken)))
-                                    CLOSE_PAR)))))))))))))))
-      SEMICOLON)))
+                                    ")")))))))))))))))
+      ";")))

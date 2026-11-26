@@ -13,4 +13,4 @@
                       (Expression
                         (Literal
                           (NumLiteral DecimalLiteral)))))))))))
-      SEMICOLON)))
+      ";")))

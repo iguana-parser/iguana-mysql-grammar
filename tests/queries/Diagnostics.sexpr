@@ -8,15 +8,15 @@
           (GroupGetDiagnosticsStatement1
             (StatementInformationItem
               (UserVariable AtTextSuffix)
-              EQUAL
+              "="
               NUMBER)
-            ((COMMA StatementInformationItem)*
-              COMMA
+            (("," StatementInformationItem)*
+              ","
               (StatementInformationItem
                 (UserVariable AtTextSuffix)
-                EQUAL
+                "="
                 ROW_COUNT)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (GetDiagnosticsStatement
@@ -30,9 +30,9 @@
                   (Int64Literal IntegerLiteral))))
             (ConditionInformationItem
               (UserVariable AtTextSuffix)
-              EQUAL
+              "="
               (SignalInformationItemName MESSAGE_TEXT)))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (SignalStatement
@@ -45,13 +45,13 @@
           SET
           (SignalInformationItem
             (SignalInformationItemName MESSAGE_TEXT)
-            EQUAL
+            "="
             (SignalAllowedExpr
               (Literal
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (ResignalStatement
@@ -64,10 +64,10 @@
           SET
           (SignalInformationItem
             (SignalInformationItemName MESSAGE_TEXT)
-            EQUAL
+            "="
             (SignalAllowedExpr
               (Literal
                 (TextLiteral
                   (TextLiteralHead
                     (TextStringLiteral SingleQuotedText))))))))
-      SEMICOLON)))
+      ";")))

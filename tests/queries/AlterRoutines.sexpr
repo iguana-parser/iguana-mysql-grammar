@@ -16,7 +16,7 @@
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText)))))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -29,7 +29,7 @@
             (RoutineAlterOptions
               (RoutineOption+
                 (RoutineOption SQL SECURITY INVOKER))))))
-      SEMICOLON)
+      ";")
     (Query
       (SimpleStatement
         (AlterStatement
@@ -53,4 +53,4 @@
                     (Interval
                       (IntervalTimeStamp DAY))))
                 (GroupAlterEvent1 DISABLE))))))
-      SEMICOLON)))
+      ";")))

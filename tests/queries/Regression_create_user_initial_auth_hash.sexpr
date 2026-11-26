@@ -30,4 +30,4 @@
                       (TextStringHash
                         (TextStringLiteral SingleQuotedText)))))))
             CreateUserTail)))
-      SEMICOLON)))
+      ";")))

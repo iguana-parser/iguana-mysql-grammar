@@ -10,7 +10,7 @@
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken)))
             (GroupCreateTable1
-              OPEN_PAR
+              "("
               (TableElementList
                 (TableElement
                   (ColumnDefinition
@@ -19,8 +19,8 @@
                     (FieldDefinition
                       (DataType INT)
                       GroupFieldDefinition1)))
-                ((COMMA TableElement)*
-                  COMMA
+                (("," TableElement)*
+                  ","
                   (TableElement
                     (ColumnDefinition
                       (ColumnName
@@ -28,18 +28,18 @@
                       (FieldDefinition
                         (DataType INT)
                         GroupFieldDefinition1)))
-                  COMMA
+                  ","
                   (TableElement
                     (TableConstraintDef
                       (GroupTableConstraintDef2
                         (GroupTableConstraintDef1 PRIMARY KEY)
                         (KeyListWithExpression
-                          OPEN_PAR
+                          "("
                           (KeyPartOrExpression
                             (KeyPart
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          CLOSE_PAR))))
-                  COMMA
+                          ")"))))
+                  ","
                   (TableElement
                     (TableConstraintDef
                       (GroupTableConstraintDef2
@@ -50,12 +50,12 @@
                           (IndexName
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
                         (KeyListWithExpression
-                          OPEN_PAR
+                          "("
                           (KeyPartOrExpression
                             (KeyPart
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
-                          CLOSE_PAR))))
-                  COMMA
+                          ")"))))
+                  ","
                   (TableElement
                     (TableConstraintDef
                       (ConstraintName
@@ -65,25 +65,25 @@
                         FOREIGN
                         KEY
                         (KeyList
-                          OPEN_PAR
+                          "("
                           (KeyPart
                             (Identifier IdentifierContextGuard IdentifierWordToken))
-                          CLOSE_PAR)
+                          ")")
                         (References
                           REFERENCES
                           (TableRef
                             (QualifiedIdentifier
                               (Identifier IdentifierContextGuard IdentifierWordToken)))
                           (IdentifierListWithParentheses
-                            OPEN_PAR
+                            "("
                             (IdentifierList
                               (Identifier IdentifierContextGuard IdentifierWordToken))
-                            CLOSE_PAR)
+                            ")")
                           (GroupReferences1
                             ON
                             DELETE
                             (DeleteOption CASCADE))))))
-                  COMMA
+                  ","
                   (TableElement
                     (TableConstraintDef
                       (ConstraintName
@@ -93,22 +93,22 @@
                         (CheckConstraint
                           CHECK
                           (ExprWithParentheses
-                            OPEN_PAR
+                            "("
                             (Expression
                               (BooleanPrimary
                                 (Expression
                                   (ExpressionColumnRef
                                     (Identifier IdentifierContextGuard IdentifierWordToken))))
-                              (CompOp GREATER_THAN)
+                              (CompOp ">")
                               (Predicate
                                 (Expression
                                   (Literal
                                     (NumLiteral
                                       (Int64Literal IntegerLiteral))))))
-                            CLOSE_PAR))
+                            ")"))
                         (ConstraintEnforcement ENFORCED))))))
-              CLOSE_PAR))))
-      SEMICOLON)
+              ")"))))
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -124,13 +124,13 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (KeyListWithExpression
-                  OPEN_PAR
+                  "("
                   (KeyPartOrExpression
                     (KeyPart
                       (Identifier IdentifierContextGuard IdentifierWordToken)
                       (Direction DESC)))
-                  CLOSE_PAR))))))
-      SEMICOLON)
+                  ")"))))))
+      ";")
     (Query
       (SimpleStatement
         (CreateStatement
@@ -146,22 +146,22 @@
                   (QualifiedIdentifier
                     (Identifier IdentifierContextGuard IdentifierWordToken)))
                 (KeyListWithExpression
-                  OPEN_PAR
+                  "("
                   (KeyPartOrExpression
                     (ExprWithParentheses
-                      OPEN_PAR
+                      "("
                       (Expression
                         (Expression
                           (ExpressionColumnRef
                             (Identifier IdentifierContextGuard IdentifierWordToken)))
-                        PLUS
+                        "+"
                         (Expression
                           (Literal
                             (NumLiteral
                               (Int64Literal IntegerLiteral)))))
-                      CLOSE_PAR))
-                  CLOSE_PAR))))))
-      SEMICOLON)
+                      ")"))
+                  ")"))))))
+      ";")
     (Query
       (SimpleStatement
         (DropStatement
@@ -175,4 +175,4 @@
             (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierContextGuard IdentifierWordToken))))))
-      SEMICOLON)))
+      ";")))
