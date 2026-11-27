@@ -6,8 +6,7 @@
           i"create"
           (CreateDatabase
             Database
-            (SchemaName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (CreateDatabaseOption*
               (CreateDatabaseOption
                 (DefaultEncryption
@@ -22,8 +21,7 @@
           i"alter"
           (AlterDatabase
             Database
-            (SchemaRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (AlterDatabaseOption+
               (AlterDatabaseOption
                 (CreateDatabaseOption

@@ -93,9 +93,8 @@
                   (Identifier IdentifierWordToken)
                   (ColumnInternalRefList
                     "("
-                    ({ColumnInternalRef ","}+
-                      (ColumnInternalRef
-                        (Identifier IdentifierWordToken)))
+                    ({Identifier ","}+
+                      (Identifier IdentifierWordToken))
                     ")")
                   i"as"
                   (Subquery

@@ -6,8 +6,7 @@
           i"create"
           (CreateTablespace
             i"tablespace"
-            (TablespaceName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (TsDataFileName
               i"add"
               (TsDataFile
@@ -37,8 +36,7 @@
           i"alter"
           (AlterTablespace
             i"tablespace"
-            (TablespaceRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (AlterTablespaceAction
               (AlterTablespaceOptions
                 ({AlterTablespaceOption ","?}+
@@ -56,8 +54,7 @@
           i"alter"
           (AlterTablespace
             i"tablespace"
-            (TablespaceRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (AlterTablespaceAction
               (AlterTablespaceOptions
                 ({AlterTablespaceOption ","?}+
@@ -74,8 +71,7 @@
           i"alter"
           (AlterTablespace
             i"tablespace"
-            (TablespaceRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (AlterTablespaceAction
               (AlterTablespaceOptions
                 ({AlterTablespaceOption ","?}+

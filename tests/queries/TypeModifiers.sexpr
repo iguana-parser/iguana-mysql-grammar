@@ -14,8 +14,7 @@
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         Char
@@ -28,8 +27,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         VarChar
@@ -46,8 +44,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         Char
@@ -60,8 +57,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         i"national"
@@ -73,8 +69,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         (Nchar i"nchar")
@@ -85,29 +80,25 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType i"long" VarChar))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType i"long" i"varbinary"))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Double i"precision"))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         Int
@@ -116,8 +107,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         VarChar

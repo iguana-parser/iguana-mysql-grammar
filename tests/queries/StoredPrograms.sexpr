@@ -14,16 +14,14 @@
               (ProcedureParameter
                 i"in"
                 (FunctionParameter
-                  (ParameterName
-                    (Identifier IdentifierWordToken))
+                  (Identifier IdentifierWordToken)
                   (TypeWithOptCollate
                     (DataType Int))))
               ","
               (ProcedureParameter
                 i"out"
                 (FunctionParameter
-                  (ParameterName
-                    (Identifier IdentifierWordToken))
+                  (Identifier IdentifierWordToken)
                   (TypeWithOptCollate
                     (DataType Int)))))
             ")"
@@ -84,8 +82,7 @@
             "("
             ({FunctionParameter ","}*
               (FunctionParameter
-                (ParameterName
-                  (Identifier IdentifierWordToken))
+                (Identifier IdentifierWordToken)
                 (TypeWithOptCollate
                   (DataType Int))))
             ")"

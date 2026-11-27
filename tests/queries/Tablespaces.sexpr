@@ -6,8 +6,7 @@
           i"create"
           (CreateTablespace
             i"tablespace"
-            (TablespaceName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (TsDataFileName
               i"add"
               (TsDataFile
@@ -31,8 +30,7 @@
           i"alter"
           (AlterTablespace
             i"tablespace"
-            (TablespaceRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (AlterTablespaceAction
               i"rename"
               i"to"
@@ -44,8 +42,7 @@
           i"drop"
           (DropTableSpace
             i"tablespace"
-            (TablespaceRef
-              (Identifier IdentifierWordToken)))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -54,8 +51,7 @@
           (CreateUndoTablespace
             i"undo"
             i"tablespace"
-            (TablespaceName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             i"add"
             (TsDataFile
               i"datafile"
@@ -70,8 +66,7 @@
           (AlterUndoTablespace
             i"undo"
             i"tablespace"
-            (TablespaceRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             i"set"
             i"inactive")))
       ";")
@@ -82,6 +77,5 @@
           (DropUndoTablespace
             i"undo"
             i"tablespace"
-            (TablespaceRef
-              (Identifier IdentifierWordToken)))))
+            (Identifier IdentifierWordToken))))
       ";")))

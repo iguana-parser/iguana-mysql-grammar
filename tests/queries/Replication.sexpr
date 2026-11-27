@@ -55,9 +55,8 @@
                 "="
                 "("
                 (FilterDbList
-                  ({SchemaRef ","}+
-                    (SchemaRef
-                      (Identifier IdentifierWordToken))))
+                  ({Identifier ","}+
+                    (Identifier IdentifierWordToken)))
                 ")")
               ","
               (FilterDefinition

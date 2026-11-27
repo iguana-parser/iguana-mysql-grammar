@@ -23,8 +23,7 @@
                     (AlterListItem
                       i"modify"
                       i"column"
-                      (ColumnInternalRef
-                        (Identifier IdentifierWordToken))
+                      (Identifier IdentifierWordToken)
                       (FieldDefinition
                         (DataType
                           VarChar
@@ -36,8 +35,7 @@
                     (AlterListItem
                       i"drop"
                       i"column"
-                      (ColumnInternalRef
-                        (Identifier IdentifierWordToken))))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -54,8 +52,7 @@
                   (AlterListItem
                     i"rename"
                     i"column"
-                    (ColumnInternalRef
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     i"to"
                     (Identifier IdentifierWordToken))))))))
       ";")
@@ -76,8 +73,7 @@
                     (TableConstraintDef
                       i"index"
                       (IndexNameAndType
-                        (IndexName
-                          (Identifier IdentifierWordToken)))
+                        (Identifier IdentifierWordToken))
                       (KeyListWithExpression
                         "("
                         ({KeyPartOrExpression ","}+

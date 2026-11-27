@@ -26,9 +26,8 @@
             (ViewTail
               (ColumnInternalRefList
                 "("
-                ({ColumnInternalRef ","}+
-                  (ColumnInternalRef
-                    (Identifier IdentifierWordToken)))
+                ({Identifier ","}+
+                  (Identifier IdentifierWordToken))
                 ")")
               i"as"
               (ViewQueryBlock

@@ -6,8 +6,7 @@
           i"create"
           (CreateTablespace
             i"tablespace"
-            (TablespaceName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (TsDataFileName
               i"add"
               (TsDataFile

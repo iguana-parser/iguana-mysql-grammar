@@ -14,22 +14,19 @@
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Int))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Int))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Int))))))
             ")")))

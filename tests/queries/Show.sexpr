@@ -234,8 +234,7 @@
           i"show"
           i"create"
           Database
-          (SchemaRef
-            (Identifier IdentifierWordToken))))
+          (Identifier IdentifierWordToken)))
       ";")
     (Query
       (SimpleStatement

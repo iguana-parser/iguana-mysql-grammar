@@ -14,8 +14,7 @@
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         VarChar

@@ -6,8 +6,7 @@
           i"create"
           (CreateUdf
             i"function"
-            (UdfName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             i"returns"
             i"string"
             i"soname"
@@ -22,8 +21,7 @@
           (CreateUdf
             i"aggregate"
             i"function"
-            (UdfName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             i"returns"
             i"real"
             i"soname"

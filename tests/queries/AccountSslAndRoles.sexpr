@@ -59,8 +59,7 @@
             i"on"
             (AclType i"table")
             (GrantIdentifier
-              (SchemaRef
-                (Identifier IdentifierWordToken))
+              (Identifier IdentifierWordToken)
               "."
               "*")
             i"to"

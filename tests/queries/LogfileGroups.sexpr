@@ -7,8 +7,7 @@
           (CreateLogfileGroup
             i"logfile"
             i"group"
-            (LogfileGroupName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             i"add"
             i"undofile"
             (TextLiteral
@@ -36,8 +35,7 @@
           (AlterLogfileGroup
             i"logfile"
             i"group"
-            (LogfileGroupRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             i"add"
             i"undofile"
             (TextLiteral
@@ -60,8 +58,7 @@
           (DropLogfileGroup
             i"logfile"
             i"group"
-            (LogfileGroupRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             ({DropLogfileGroupOption ","?}*
               (DropLogfileGroupOption
                 (TsOptionEngine

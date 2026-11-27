@@ -14,8 +14,7 @@
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         TinyInt
@@ -24,15 +23,13 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType BigInt))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         Decimal
@@ -41,15 +38,13 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Double))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         Char
@@ -60,8 +55,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         VarChar
@@ -72,8 +66,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         i"varbinary"
@@ -84,29 +77,25 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType i"blob"))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType i"text"))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType i"date"))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         i"time"
@@ -114,8 +103,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         i"timestamp"
@@ -123,15 +111,13 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType i"json"))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         i"enum"
@@ -147,8 +133,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         i"set"
@@ -164,8 +149,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType i"point")
                       (ColumnAttribute*

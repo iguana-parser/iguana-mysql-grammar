@@ -76,8 +76,7 @@
         (UtilityStatement
           (UseCommand
             i"use"
-            (SchemaRef
-              (Identifier IdentifierWordToken)))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement

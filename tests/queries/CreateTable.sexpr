@@ -16,8 +16,7 @@
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Int)
                       (ColumnAttribute*
@@ -26,8 +25,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType
                         VarChar
@@ -49,8 +47,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Int)
                       i"generated"

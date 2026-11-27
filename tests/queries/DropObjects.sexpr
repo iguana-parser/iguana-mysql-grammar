@@ -37,8 +37,7 @@
           (DropDatabase
             Database
             (IfExists i"if" i"exists")
-            (SchemaRef
-              (Identifier IdentifierWordToken)))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement

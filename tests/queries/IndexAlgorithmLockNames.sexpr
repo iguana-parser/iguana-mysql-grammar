@@ -6,8 +6,7 @@
           i"create"
           (CreateIndex
             i"index"
-            (IndexName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (CreateIndexTarget
               i"on"
               (TableRef
@@ -37,8 +36,7 @@
           (CreateIndex
             i"fulltext"
             i"index"
-            (IndexName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (CreateIndexTarget
               i"on"
               (TableRef
@@ -68,8 +66,7 @@
           (CreateIndex
             i"spatial"
             i"index"
-            (IndexName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (CreateIndexTarget
               i"on"
               (TableRef
@@ -118,8 +115,7 @@
           i"create"
           (CreateIndex
             i"index"
-            (IndexName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (CreateIndexTarget
               i"on"
               (TableRef

@@ -14,8 +14,7 @@
         (UninstallStatement
           i"uninstall"
           i"plugin"
-          (PluginRef
-            (Identifier IdentifierWordToken))))
+          (Identifier IdentifierWordToken)))
       ";")
     (Query
       (SimpleStatement

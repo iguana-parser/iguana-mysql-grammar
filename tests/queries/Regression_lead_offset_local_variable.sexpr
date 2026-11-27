@@ -13,8 +13,7 @@
             ({ProcedureParameter ","}*
               (ProcedureParameter
                 (FunctionParameter
-                  (ParameterName
-                    (Identifier IdentifierWordToken))
+                  (Identifier IdentifierWordToken)
                   (TypeWithOptCollate
                     (DataType Int)))))
             ")"

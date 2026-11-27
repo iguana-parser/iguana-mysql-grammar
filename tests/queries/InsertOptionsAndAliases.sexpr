@@ -57,12 +57,10 @@
               (Identifier IdentifierWordToken)
               (ColumnInternalRefList
                 "("
-                ({ColumnInternalRef ","}+
-                  (ColumnInternalRef
-                    (Identifier IdentifierWordToken))
+                ({Identifier ","}+
+                  (Identifier IdentifierWordToken)
                   ","
-                  (ColumnInternalRef
-                    (Identifier IdentifierWordToken)))
+                  (Identifier IdentifierWordToken))
                 ")")))
           (InsertUpdateList
             i"on"

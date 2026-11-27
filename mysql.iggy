@@ -110,7 +110,7 @@ AlterStatement
   | "alter" "library" QualifiedIdentifier "comment" TextStringLiteral
 
 AlterDatabase
-  = Database SchemaRef? AlterDatabaseOption+
+  = Database Identifier? AlterDatabaseOption+
 
 AlterDatabaseOption
   = CreateDatabaseOption
@@ -133,7 +133,7 @@ AlterEventSchedule
   | "on" "completion" "not"? "preserve"
 
 AlterLogfileGroup
-  = "logfile" "group" LogfileGroupRef "add" "undofile" TextLiteral AlterLogfileGroupOptions?
+  = "logfile" "group" Identifier "add" "undofile" TextLiteral AlterLogfileGroupOptions?
 
 AlterLogfileGroupOptions
   = { AlterLogfileGroupOption ","? }+
@@ -196,23 +196,23 @@ AlterListItem
   = "add" "column"? Identifier FieldDefinition CheckOrReferences? Place?
   | "add" "column"? "(" TableElementList ")"
   | "add" TableConstraintDef
-  | "change" "column"? ColumnInternalRef Identifier FieldDefinition Place?
-  | "modify" "column"? ColumnInternalRef FieldDefinition Place?
-  | "drop" "column"? ColumnInternalRef Restrict?
-  | "drop" "foreign" Key ColumnInternalRef
+  | "change" "column"? Identifier Identifier FieldDefinition Place?
+  | "modify" "column"? Identifier FieldDefinition Place?
+  | "drop" "column"? Identifier Restrict?
+  | "drop" "foreign" Key Identifier
   | "drop" "primary" Key
   | "drop" KeyOrIndex IndexRef
   | "drop" "check" Identifier
   | "drop" "constraint" Identifier
   | "disable" "keys"
   | "enable" "keys"
-  | "alter" "column"? ColumnInternalRef AlterColumnAction
+  | "alter" "column"? Identifier AlterColumnAction
   | "alter" "index" IndexRef Visibility
   | "alter" "check" Identifier ConstraintEnforcement
   | "alter" "constraint" Identifier ConstraintEnforcement
-  | "rename" "column" ColumnInternalRef "to" Identifier
+  | "rename" "column" Identifier "to" Identifier
   | "rename" ("to" | "as")? TableName
-  | "rename" KeyOrIndex IndexRef "to" IndexName
+  | "rename" KeyOrIndex IndexRef "to" Identifier
   | "convert" "to" Charset ("default" | CharsetName) Collate?
   | "force"
   | "order" "by" AlterOrderList
@@ -250,7 +250,7 @@ AllOrPartitionNameList
   | IdentifierList
 
 AlterTablespace
-  = "tablespace" TablespaceRef AlterTablespaceAction
+  = "tablespace" Identifier AlterTablespaceAction
 
 AlterTablespaceAction
   = ("add" | "drop") "datafile" TextLiteral AlterTablespaceOptions?
@@ -258,7 +258,7 @@ AlterTablespaceAction
   | AlterTablespaceOptions
 
 AlterUndoTablespace
-  = "undo" "tablespace" TablespaceRef "set" ("active" | "inactive") UndoTableSpaceOptions?
+  = "undo" "tablespace" Identifier "set" ("active" | "inactive") UndoTableSpaceOptions?
 
 UndoTableSpaceOptions
   = { UndoTableSpaceOption ","? }+
@@ -298,7 +298,7 @@ CreateStatement
   = "create" (CreateDatabase | CreateTable | CreateFunction | CreateProcedure | CreateUdf | CreateLogfileGroup | CreateView | CreateTrigger | CreateIndex | CreateServer | CreateTablespace | CreateEvent | CreateRole | CreateSpatialReference | CreateUndoTablespace | CreateLibrary | CreateMaskingPolicy)
 
 CreateDatabase
-  = Database IfNotExists? SchemaName CreateDatabaseOption*
+  = Database IfNotExists? Identifier CreateDatabaseOption*
 
 CreateDatabaseOption
   = DefaultCharset
@@ -362,7 +362,7 @@ CreateFunction
   = DefinerClause? "function" IfNotExists? FunctionName "(" { FunctionParameter "," }* ")" "returns" TypeWithOptCollate RoutineCreateOptions StoredRoutineBody
 
 CreateUdf
-  = "aggregate"? "function" IfNotExists? UdfName "returns" ("string" | Int | "real" | Decimal) "soname" TextLiteral
+  = "aggregate"? "function" IfNotExists? Identifier "returns" ("string" | Int | "real" | Decimal) "soname" TextLiteral
 
 RoutineCreateOption
   = RoutineOption
@@ -387,20 +387,20 @@ RoutineOption
   | "sql" "security" ("definer" | "invoker")
 
 CreateIndex
-  = "unique"? "index" IndexName IndexTypeClause? CreateIndexTarget IndexOption* IndexLockAndAlgorithm?
-  | "fulltext" "index" IndexName CreateIndexTarget FulltextIndexOption* IndexLockAndAlgorithm?
-  | "spatial" "index" IndexName CreateIndexTarget SpatialIndexOption* IndexLockAndAlgorithm?
+  = "unique"? "index" Identifier IndexTypeClause? CreateIndexTarget IndexOption* IndexLockAndAlgorithm?
+  | "fulltext" "index" Identifier CreateIndexTarget FulltextIndexOption* IndexLockAndAlgorithm?
+  | "spatial" "index" Identifier CreateIndexTarget SpatialIndexOption* IndexLockAndAlgorithm?
 
 IndexNameAndType
-  = IndexName
-  | IndexName? "using" IndexType
-  | IndexName "type" IndexType
+  = Identifier
+  | Identifier? "using" IndexType
+  | Identifier "type" IndexType
 
 CreateIndexTarget
   = "on" TableRef KeyListWithExpression
 
 CreateLogfileGroup
-  = "logfile" "group" LogfileGroupName "add" "undofile" TextLiteral LogfileGroupOptions?
+  = "logfile" "group" Identifier "add" "undofile" TextLiteral LogfileGroupOptions?
 
 LogfileGroupOptions
   = { LogfileGroupOption ","? }+
@@ -429,10 +429,10 @@ ServerOption
   | "port" UlongNumber
 
 CreateTablespace
-  = "tablespace" TablespaceName TsDataFileName ("use" "logfile" "group" LogfileGroupRef)? TablespaceOptions?
+  = "tablespace" Identifier TsDataFileName ("use" "logfile" "group" Identifier)? TablespaceOptions?
 
 CreateUndoTablespace
-  = "undo" "tablespace" TablespaceName "add" TsDataFile UndoTableSpaceOptions?
+  = "undo" "tablespace" Identifier "add" TsDataFile UndoTableSpaceOptions?
 
 TsDataFile
   = "datafile" TextLiteral
@@ -537,7 +537,7 @@ DropStatement
   = "drop" (DropDatabase | DropEvent | DropFunction | DropProcedure | DropIndex | DropLogfileGroup | DropServer | DropTable | DropTableSpace | DropTrigger | DropView | DropRole | DropSpatialReference | DropUndoTablespace | DropLibrary | DropMaskingPolicy)
 
 DropDatabase
-  = Database IfExists? SchemaRef
+  = Database IfExists? Identifier
 
 DropEvent
   = "event" IfExists? EventRef
@@ -558,7 +558,7 @@ DropIndex
   = "index" IndexRef "on" TableRef IndexLockAndAlgorithm?
 
 DropLogfileGroup
-  = "logfile" "group" LogfileGroupRef { DropLogfileGroupOption ","? }*
+  = "logfile" "group" Identifier { DropLogfileGroupOption ","? }*
 
 DropLogfileGroupOption
   = TsOptionWait
@@ -571,7 +571,7 @@ DropTable
   = "temporary"? ("table" | "tables") IfExists? TableRefList ("restrict" | "cascade")?
 
 DropTableSpace
-  = "tablespace" TablespaceRef { DropLogfileGroupOption ","? }*
+  = "tablespace" Identifier { DropLogfileGroupOption ","? }*
 
 DropTrigger
   = "trigger" IfExists? TriggerRef
@@ -586,7 +586,7 @@ DropSpatialReference
   = "spatial" "reference" "system" IfExists? RealUlonglongNumber
 
 DropUndoTablespace
-  = "undo" "tablespace" TablespaceRef UndoTableSpaceOptions?
+  = "undo" "tablespace" Identifier UndoTableSpaceOptions?
 
 RenameTableStatement
   = "rename" ("table" | "tables") { RenamePair "," }+
@@ -1112,7 +1112,7 @@ FilterDefinition
   | "replicate_rewrite_db" "=" "(" FilterDbPairList? ")"
 
 FilterDbList
-  = { SchemaRef "," }+
+  = { Identifier "," }+
 
 FilterTableList
   = { FilterTableRef "," }+
@@ -1384,7 +1384,7 @@ RepairType
   | "use_frm"
 
 UninstallStatement
-  = "uninstall" "plugin" PluginRef
+  = "uninstall" "plugin" Identifier
   | "uninstall" "component" { ComponentRef "," }+
 
 InstallStatement
@@ -1547,7 +1547,7 @@ ShowGrantsStatement
   = "show" "grants" ("for" User ("using" UserList)?)?
 
 ShowCreateDatabaseStatement
-  = "show" "create" Database IfNotExists? SchemaRef
+  = "show" "create" Database IfNotExists? Identifier
 
 ShowCreateTableStatement
   = "show" "create" "table" TableRef
@@ -1705,7 +1705,7 @@ ResourceGroupEnableDisable
   | "disable"
 
 AlterResourceGroup
-  = "alter" "resource" "group" ResourceGroupRef ResourceGroupVcpuList? ResourceGroupPriority? ResourceGroupEnableDisable? "force"?
+  = "alter" "resource" "group" Identifier ResourceGroupVcpuList? ResourceGroupPriority? ResourceGroupEnableDisable? "force"?
 
 SetResourceGroup
   = "set" "resource" "group" Identifier ("for" ThreadIdList)?
@@ -1714,7 +1714,7 @@ ThreadIdList
   = { RealUlongNumber ","? }+
 
 DropResourceGroup
-  = "drop" "resource" "group" ResourceGroupRef "force"?
+  = "drop" "resource" "group" Identifier "force"?
 
 UtilityStatement
   = DescribeStatement
@@ -1733,7 +1733,7 @@ HelpCommand
   = "help" TextOrIdentifier
 
 UseCommand
-  = "use" SchemaRef
+  = "use" Identifier
 
 RestartServer
   = "restart"
@@ -2179,7 +2179,7 @@ Schedule
   | "every" Expression Interval ("starts" Expression)? ("ends" Expression)?
 
 ColumnDefinition
-  = ColumnName FieldDefinition CheckOrReferences?
+  = Identifier FieldDefinition CheckOrReferences?
 
 CheckOrReferences
   = References
@@ -2192,11 +2192,11 @@ ConstraintEnforcement
 
 TableConstraintDef
   = (Key | "index") IndexNameAndType? KeyListWithExpression IndexOption*
-  | "fulltext" KeyOrIndex? IndexName? KeyListWithExpression FulltextIndexOption*
-  | "spatial" KeyOrIndex? IndexName? KeyListWithExpression SpatialIndexOption*
+  | "fulltext" KeyOrIndex? Identifier? KeyListWithExpression FulltextIndexOption*
+  | "spatial" KeyOrIndex? Identifier? KeyListWithExpression SpatialIndexOption*
   | ConstraintName? "primary" Key IndexNameAndType? KeyListWithExpression IndexOption*
   | ConstraintName? "unique" KeyOrIndex? IndexNameAndType? KeyListWithExpression IndexOption*
-  | ConstraintName? "foreign" Key IndexName? KeyList References
+  | ConstraintName? "foreign" Key Identifier? KeyList References
   | ConstraintName? CheckConstraint ConstraintEnforcement?
 
 ConstraintName
@@ -2521,7 +2521,7 @@ ProcedureParameter
   = ("in" | "out" | "inout")? FunctionParameter
 
 FunctionParameter
-  = ParameterName TypeWithOptCollate
+  = Identifier TypeWithOptCollate
 
 Collate
   = "collate" CollationName
@@ -2530,7 +2530,7 @@ TypeWithOptCollate
   = DataType Collate?
 
 SchemaIdentifierPair
-  = "(" SchemaRef "," SchemaRef ")"
+  = "(" Identifier "," Identifier ")"
 
 ViewRefList
   = { ViewRef "," }+
@@ -2654,14 +2654,8 @@ NoWriteToBinLog
 UsePartition
   = "partition" IdentifierListWithParentheses
 
-ColumnName
-  = Identifier
-
-ColumnInternalRef
-  = Identifier
-
 ColumnInternalRefList
-  = "(" { ColumnInternalRef "," }+ ")"
+  = "(" { Identifier "," }+ ")"
 
 ColumnRef
   = FieldIdentifier
@@ -2670,17 +2664,8 @@ InsertIdentifier
   = ColumnRef
   | TableWild
 
-IndexName
-  = Identifier
-
 IndexRef
   = FieldIdentifier
-
-SchemaName
-  = Identifier
-
-SchemaRef
-  = Identifier
 
 ProcedureName
   = QualifiedIdentifier
@@ -2706,26 +2691,11 @@ ViewName
 ViewRef
   = QualifiedIdentifier
 
-TablespaceName
-  = Identifier
-
-TablespaceRef
-  = Identifier
-
-LogfileGroupName
-  = Identifier
-
-LogfileGroupRef
-  = Identifier
-
 EventName
   = QualifiedIdentifier
 
 EventRef
   = QualifiedIdentifier
-
-UdfName
-  = Identifier
 
 ServerName
   = TextOrIdentifier
@@ -2750,9 +2720,6 @@ TableRefList
 TableAliasRefList
   = { TableRefWithWildcard "," }+
 
-ParameterName
-  = Identifier
-
 @NoLayout
 LabelIdentifier
   = LabelIdentifierWordToken
@@ -2766,14 +2733,8 @@ RoleIdentifier
   = RoleIdentifierWordToken
   | BacktickIdentifier
 
-PluginRef
-  = Identifier
-
 ComponentRef
   = TextStringLiteral
-
-ResourceGroupRef
-  = Identifier
 
 WindowName
   = Identifier
@@ -3272,7 +3233,7 @@ LeadLagInfo
 GrantIdentifier
   = "*"
   | "*" "." "*"
-  | SchemaRef "." "*"
+  | Identifier "." "*"
   | Identifier
   | QualifiedPair
 

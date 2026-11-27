@@ -7,8 +7,7 @@
           (CreateDatabase
             Database
             (IfNotExists i"if" i"not" i"exists")
-            (SchemaName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (CreateDatabaseOption*
               (CreateDatabaseOption
                 (DefaultCharset
@@ -23,8 +22,7 @@
           i"alter"
           (AlterDatabase
             Database
-            (SchemaRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (AlterDatabaseOption+
               (AlterDatabaseOption
                 (CreateDatabaseOption

@@ -10,8 +10,7 @@
                 (RoleOrPrivilege i"select")))
             i"on"
             (GrantIdentifier
-              (SchemaRef
-                (Identifier IdentifierWordToken))
+              (Identifier IdentifierWordToken)
               "."
               "*")
             i"to"

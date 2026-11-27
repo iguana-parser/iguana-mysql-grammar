@@ -38,8 +38,7 @@
                     (AlterListItem
                       i"modify"
                       i"column"
-                      (ColumnInternalRef
-                        (Identifier IdentifierWordToken))
+                      (Identifier IdentifierWordToken)
                       (FieldDefinition
                         (DataType
                           VarChar
@@ -66,8 +65,7 @@
                   (AlterListItem
                     i"alter"
                     i"column"
-                    (ColumnInternalRef
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (AlterColumnAction
                       i"set"
                       i"default"
@@ -84,8 +82,7 @@
                     (AlterListItem
                       i"alter"
                       i"column"
-                      (ColumnInternalRef
-                        (Identifier IdentifierWordToken))
+                      (Identifier IdentifierWordToken)
                       (AlterColumnAction i"drop" i"default")))))))))
       ";")
     (Query
@@ -126,7 +123,6 @@
                   (AlterListItem
                     i"drop"
                     i"column"
-                    (ColumnInternalRef
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (Restrict i"restrict"))))))))
       ";")))

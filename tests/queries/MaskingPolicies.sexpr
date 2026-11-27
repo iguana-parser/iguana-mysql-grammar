@@ -14,8 +14,7 @@
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType i"date")
                       (ColumnAttribute*
@@ -25,8 +24,7 @@
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Int)
                       (ColumnAttribute*
@@ -51,8 +49,7 @@
                   (AlterListItem
                     i"alter"
                     i"column"
-                    (ColumnInternalRef
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (AlterColumnAction
                       i"set"
                       i"masking"
@@ -73,8 +70,7 @@
                 (AlterList
                   (AlterListItem
                     i"alter"
-                    (ColumnInternalRef
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (AlterColumnAction i"drop" i"masking" i"policy"))))))))
       ";")
     (Query

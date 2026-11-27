@@ -14,15 +14,13 @@
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Int))))
                 ","
                 (TableElement
                   (ColumnDefinition
-                    (ColumnName
-                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Int))))
                 ","
@@ -43,8 +41,7 @@
                     i"unique"
                     (KeyOrIndex Key)
                     (IndexNameAndType
-                      (IndexName
-                        (Identifier IdentifierWordToken)))
+                      (Identifier IdentifierWordToken))
                     (KeyListWithExpression
                       "("
                       ({KeyPartOrExpression ","}+
@@ -112,8 +109,7 @@
           i"create"
           (CreateIndex
             i"index"
-            (IndexName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (CreateIndexTarget
               i"on"
               (TableRef
@@ -134,8 +130,7 @@
           i"create"
           (CreateIndex
             i"index"
-            (IndexName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (CreateIndexTarget
               i"on"
               (TableRef

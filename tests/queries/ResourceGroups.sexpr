@@ -29,8 +29,7 @@
             i"alter"
             i"resource"
             i"group"
-            (ResourceGroupRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (ResourceGroupEnableDisable i"disable")
             i"force")))
       ";")
@@ -56,7 +55,6 @@
             i"drop"
             i"resource"
             i"group"
-            (ResourceGroupRef
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             i"force")))
       ";")))

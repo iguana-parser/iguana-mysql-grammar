@@ -41,8 +41,7 @@
           i"create"
           (CreateIndex
             i"index"
-            (IndexName
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             (CreateIndexTarget
               i"on"
               (TableRef
