@@ -216,9 +216,7 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            (UserFunction
-                              i"user"
-                              (Parentheses "(" ")")))))
+                            (UserFunction i"user" "(" ")"))))
                       ","
                       (SelectItem
                         (Expression

@@ -72,9 +72,7 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (UserFunction
-              i"user"
-              (Parentheses "(" ")"))
+            (UserFunction i"user" "(" ")")
             (UserRegistration
               (Factor
                 (NumLiteral

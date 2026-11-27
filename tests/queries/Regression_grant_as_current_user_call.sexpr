@@ -20,7 +20,5 @@
                         (Identifier IdentifierWordToken)))))))
             (GrantAs
               i"as"
-              (User
-                i"current_user"
-                (Parentheses "(" ")"))))))
+              (User i"current_user" "(" ")")))))
       ";")))

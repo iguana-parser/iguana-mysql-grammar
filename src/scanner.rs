@@ -11,7 +11,7 @@ use iguana_runtime::{
     utils::bit_set::BitSet,
 };
 const MATCH_MEMO_WORDS: usize = 15;
-static MATCH_ANY_FIRST_CHARS: [CharSet; 666] = [
+static MATCH_ANY_FIRST_CHARS: [CharSet; 665] = [
     CharSet::new(0xa00900003600, &[]),
     CharSet::new(0x1fd9bfe01fd9bfe0000a10900003600, &[]),
     CharSet::new(0x800a00900003600, &[]),
@@ -556,13 +556,6 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 666] = [
     ),
     CharSet::new(
         0x37ffffffc7ffffff7fffffff00003600,
-        &[CharRange {
-            start: '\u{80}',
-            end: '\u{ffff}',
-        }],
-    ),
-    CharSet::new(
-        0x37ffffffc7fffffe7ffffeff00003600,
         &[CharRange {
             start: '\u{80}',
             end: '\u{ffff}',
@@ -1471,7 +1464,7 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 666] = [
     CharSet::new(0x80112000801120000000000000000, &[]),
     CharSet::new(0x200240002002400000000000000000, &[]),
 ];
-static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 666] = [
+static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 665] = [
     BitSet::from_members(&[31, 32, 33, 34, 904]),
     BitSet::from_members(&[
         31, 32, 33, 34, 149, 158, 160, 172, 175, 185, 187, 188, 189, 190, 192, 195, 197, 199, 214,
@@ -2307,17 +2300,6 @@ static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 666] = [
         808, 809, 810, 811, 812, 813, 817, 818, 819, 820, 821, 822, 823, 824, 825, 829, 838, 839,
         845, 855, 858, 868, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887,
         888, 891, 892, 904,
-    ]),
-    BitSet::from_members(&[
-        31, 32, 33, 34, 52, 53, 54, 70, 71, 72, 73, 75, 97, 105, 111, 113, 115, 117, 118, 119, 120,
-        121, 125, 126, 133, 148, 150, 151, 153, 156, 157, 158, 159, 160, 161, 164, 167, 168, 170,
-        173, 179, 183, 185, 189, 195, 198, 200, 202, 203, 204, 206, 208, 210, 212, 214, 215, 217,
-        218, 223, 230, 238, 240, 248, 249, 258, 266, 277, 283, 284, 287, 288, 292, 297, 308, 311,
-        321, 322, 323, 324, 336, 338, 339, 340, 345, 351, 352, 353, 354, 355, 360, 361, 371, 372,
-        376, 382, 383, 384, 385, 386, 387, 388, 390, 399, 412, 490, 491, 497, 499, 505, 506, 511,
-        514, 598, 604, 624, 638, 673, 674, 694, 695, 696, 699, 700, 701, 702, 703, 704, 705, 706,
-        707, 708, 709, 710, 748, 751, 758, 759, 760, 761, 762, 763, 775, 776, 817, 829, 855, 858,
-        868, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 892, 904,
     ]),
     BitSet::from_members(&[
         2, 31, 32, 33, 34, 43, 46, 52, 53, 54, 57, 58, 60, 62, 64, 65, 67, 68, 70, 71, 72, 73, 75,
@@ -70293,7 +70275,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     #[inline(never)]
     pub fn match_any(&mut self, set: &TerminalSet, input_index: u32) -> bool {
         debug_assert!(
-            set.id < 666,
+            set.id < 665,
             "terminal set {} does not have a match_any id",
             set.id,
         );

@@ -6,9 +6,7 @@
           (AlterUserStatement
             i"alter"
             i"user"
-            (UserFunction
-              i"user"
-              (Parentheses "(" ")"))
+            (UserFunction i"user" "(" ")")
             (IdentifiedByPassword
               i"identified"
               i"by"

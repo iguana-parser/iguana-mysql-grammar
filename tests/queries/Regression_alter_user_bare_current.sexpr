@@ -9,8 +9,6 @@
             (AlterUserList
               ({AlterUser ","}+
                 (AlterUser
-                  (User
-                    i"current_user"
-                    (Parentheses "(" ")")))))
+                  (User i"current_user" "(" ")"))))
             CreateUserTail)))
       ";")))

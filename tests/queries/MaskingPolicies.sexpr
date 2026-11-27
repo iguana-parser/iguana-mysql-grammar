@@ -115,9 +115,7 @@
                   (Expression
                     (BooleanPrimary
                       (Expression
-                        (RuntimeFunctionCall
-                          i"current_user"
-                          (Parentheses "(" ")"))))
+                        (RuntimeFunctionCall i"current_user" "(" ")")))
                     (CompOp "=")
                     (Predicate
                       (Expression

@@ -13,7 +13,8 @@
                       (Expression
                         (WindowFunctionCall
                           i"row_number"
-                          (Parentheses "(" ")")
+                          "("
+                          ")"
                           (WindowingClause
                             i"over"
                             (WindowSpec

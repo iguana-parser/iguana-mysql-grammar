@@ -16,9 +16,7 @@
                       ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall
-                            i"current_date"
-                            (Parentheses "(" ")"))))
+                          (RuntimeFunctionCall i"current_date" "(" ")")))
                       ","
                       (SelectItem
                         (Expression

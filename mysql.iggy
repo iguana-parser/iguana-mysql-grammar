@@ -1239,7 +1239,7 @@ AlterUser
   | User "drop" Factor ("drop" Factor)?
 
 UserFunction
-  = "user" Parentheses
+  = "user" "(" ")"
   | ("session_user(" | "system_user(") ")"
 
 CreateUserStatement
@@ -1778,7 +1778,7 @@ GroupingOperation
   = "grouping" "(" ExprList ")"
 
 WindowFunctionCall
-  = ("row_number" | "rank" | "dense_rank" | "cume_dist" | "percent_rank") Parentheses WindowingClause
+  = ("row_number" | "rank" | "dense_rank" | "cume_dist" | "percent_rank") "(" ")" WindowingClause
   | "ntile" "(" StableInteger ")" WindowingClause
   | ("lead" | "lag") "(" Expression LeadLagInfo? ")" NullTreatment? WindowingClause
   | ("first_value" | "last_value") ExprWithParentheses NullTreatment? WindowingClause
@@ -1832,7 +1832,7 @@ FulltextOptions
 
 RuntimeFunctionCall
   = CHAR "(" ExprList ("using" CharsetName)? ")"
-  | "current_user" Parentheses?
+  | "current_user" ("(" ")")?
   | "date" ExprWithParentheses
   | DAY ExprWithParentheses
   | HOUR ExprWithParentheses
@@ -1852,7 +1852,7 @@ RuntimeFunctionCall
   | "adddate(" Expression "," (Expression | "interval" Expression Interval) ")"
   | "subdate(" Expression "," (Expression | "interval" Expression Interval) ")"
   | "curdate(" ")"
-  | "current_date" Parentheses?
+  | "current_date" ("(" ")")?
   | "curtime(" FractionalPrecision? ")"
   | "current_time" TimeFunctionParameters?
   | "date_add(" Expression "," "interval" Expression Interval ")"
@@ -1867,14 +1867,14 @@ RuntimeFunctionCall
   | "sysdate(" FractionalPrecision? ")"
   | ("timestampadd" | "timestampdiff") "(" IntervalTimeStamp "," Expression "," Expression ")"
   | "json_duality_object(" JdvTableTags? { JdvNameValue "," }+ ")"
-  | "utc_date" Parentheses?
+  | "utc_date" ("(" ")")?
   | "utc_time" TimeFunctionParameters?
   | "utc_timestamp" TimeFunctionParameters?
   | "ascii" ExprWithParentheses
   | "charset" ExprWithParentheses
   | "coalesce" ExprListWithParentheses
   | "collation" ExprWithParentheses
-  | DATABASE Parentheses
+  | DATABASE "(" ")"
   | "if" "(" Expression "," Expression "," Expression ")"
   | "format" "(" Expression "," Expression ("," Expression)? ")"
   | "microsecond" ExprWithParentheses
@@ -1883,7 +1883,7 @@ RuntimeFunctionCall
   | "repeat" "(" Expression "," Expression ")"
   | "replace" "(" Expression "," Expression "," Expression ")"
   | "reverse" ExprWithParentheses
-  | "row_count" Parentheses
+  | "row_count" "(" ")"
   | "truncate" "(" Expression "," Expression ")"
   | WEEK "(" Expression ("," Expression)? ")"
   | "weight_string" "(" Expression ("as" CHAR WsNumCodepoints)? ")"
@@ -2371,7 +2371,7 @@ TypeDatetimePrecision
 
 FunctionDatetimePrecision
   = ()
-  | Parentheses
+  | "(" ")"
   | "(" IntegerLiteral ")"
 
 CharsetName
@@ -2641,7 +2641,7 @@ UserIdentifierOrText
 
 User
   = UserIdentifierOrText
-  | "current_user" Parentheses?
+  | "current_user" ("(" ")")?
 
 LikeClause
   = "like" TextStringLiteral
@@ -2896,9 +2896,6 @@ LValueIdentifier
 RoleIdentifierOrText
   = RoleIdentifier
   | TextStringLiteral
-
-Parentheses
-  = "(" ")"
 
 Equal
   = "="
