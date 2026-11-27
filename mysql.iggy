@@ -6,6 +6,7 @@
 //   https://github.com/antlr/grammars-v4/tree/8c7680c4d28a2c84c8a1077a8b3dad4b37b300df/sql/mysql/Oracle
 //   Copyright © 2025, Oracle and/or its affiliates. Author: Mike Lischke.
 
+@IgnoreCase
 grammar MySQL
 
 Queries
@@ -95,44 +96,44 @@ SimpleStatement
   | ResignalStatement
 
 AlterStatement
-  = i"alter" AlterTable
-  | i"alter" AlterDatabase
-  | i"alter" i"procedure" ProcedureRef RoutineAlterOptions?
-  | i"alter" i"function" FunctionRef RoutineAlterOptions?
-  | i"alter" AlterView
-  | i"alter" AlterEvent
-  | i"alter" AlterTablespace
-  | i"alter" AlterUndoTablespace
-  | i"alter" AlterLogfileGroup
-  | i"alter" AlterServer
-  | i"alter" AlterInstanceStatement
-  | i"alter" i"library" QualifiedIdentifier i"comment" TextStringLiteral
+  = "alter" AlterTable
+  | "alter" AlterDatabase
+  | "alter" "procedure" ProcedureRef RoutineAlterOptions?
+  | "alter" "function" FunctionRef RoutineAlterOptions?
+  | "alter" AlterView
+  | "alter" AlterEvent
+  | "alter" AlterTablespace
+  | "alter" AlterUndoTablespace
+  | "alter" AlterLogfileGroup
+  | "alter" AlterServer
+  | "alter" AlterInstanceStatement
+  | "alter" "library" QualifiedIdentifier "comment" TextStringLiteral
 
 AlterDatabase
   = DATABASE SchemaRef? AlterDatabaseOption+
 
 AlterDatabaseOption
   = CreateDatabaseOption
-  | i"read" i"only" "="? TernaryOption
+  | "read" "only" "="? TernaryOption
 
 // MySQL 9.7.4 sql_yacc.yy:8369 raises a syntax error unless at least one of
 // the five clauses is present.
 AlterEvent
-  = DefinerClause? i"event" EventRef AlterEventChanges
+  = DefinerClause? "event" EventRef AlterEventChanges
 
 AlterEventChanges
-  = AlterEventSchedule (i"rename" i"to" QualifiedIdentifier)? EventStatus? (i"comment" TextLiteral)? (i"do" CompoundStatement)?
-  | i"rename" i"to" QualifiedIdentifier EventStatus? (i"comment" TextLiteral)? (i"do" CompoundStatement)?
-  | EventStatus (i"comment" TextLiteral)? (i"do" CompoundStatement)?
-  | i"comment" TextLiteral (i"do" CompoundStatement)?
-  | i"do" CompoundStatement
+  = AlterEventSchedule ("rename" "to" QualifiedIdentifier)? EventStatus? ("comment" TextLiteral)? ("do" CompoundStatement)?
+  | "rename" "to" QualifiedIdentifier EventStatus? ("comment" TextLiteral)? ("do" CompoundStatement)?
+  | EventStatus ("comment" TextLiteral)? ("do" CompoundStatement)?
+  | "comment" TextLiteral ("do" CompoundStatement)?
+  | "do" CompoundStatement
 
 AlterEventSchedule
-  = i"on" i"schedule" Schedule (i"on" i"completion" i"not"? i"preserve")?
-  | i"on" i"completion" i"not"? i"preserve"
+  = "on" "schedule" Schedule ("on" "completion" "not"? "preserve")?
+  | "on" "completion" "not"? "preserve"
 
 AlterLogfileGroup
-  = i"logfile" i"group" LogfileGroupRef i"add" i"undofile" TextLiteral AlterLogfileGroupOptions?
+  = "logfile" "group" LogfileGroupRef "add" "undofile" TextLiteral AlterLogfileGroupOptions?
 
 AlterLogfileGroupOptions
   = { AlterLogfileGroupOption ","? }+
@@ -143,10 +144,10 @@ AlterLogfileGroupOption
   | TsOptionWait
 
 AlterServer
-  = i"server" ServerRef ServerOptions
+  = "server" ServerRef ServerOptions
 
 AlterTable
-  = i"table" TableRef AlterTableActions?
+  = "table" TableRef AlterTableActions?
 
 AlterTableActions
   = AlterCommandList ((PartitionClause | RemovePartitioning))?
@@ -162,26 +163,26 @@ AlterCommandsModifierList
   = { AlterCommandsModifier "," }+
 
 StandaloneAlterCommands
-  = i"discard" i"tablespace"
-  | i"import" i"tablespace"
+  = "discard" "tablespace"
+  | "import" "tablespace"
   | AlterPartition
-  | i"secondary_load" UsePartition? (i"validate" ((i"all" | Int64Literal) i"rows")? i"only")? (i"guided" (i"on" | i"off"))?
-  | i"secondary_unload" UsePartition?
+  | "secondary_load" UsePartition? ("validate" (("all" | Int64Literal) "rows")? "only")? ("guided" ("on" | "off"))?
+  | "secondary_unload" UsePartition?
 
 AlterPartition
-  = i"add" i"partition" NoWriteToBinLog? (PartitionDefinitions | i"partitions" RealUlongNumber)
-  | i"drop" i"partition" IdentifierList
-  | i"rebuild" i"partition" NoWriteToBinLog? AllOrPartitionNameList
-  | i"optimize" i"partition" NoWriteToBinLog? AllOrPartitionNameList NoWriteToBinLog?
-  | i"analyze" i"partition" NoWriteToBinLog? AllOrPartitionNameList
-  | i"check" i"partition" AllOrPartitionNameList CheckOption*
-  | i"repair" i"partition" NoWriteToBinLog? AllOrPartitionNameList RepairType*
-  | i"coalesce" i"partition" NoWriteToBinLog? RealUlongNumber
-  | i"truncate" i"partition" AllOrPartitionNameList
-  | i"reorganize" i"partition" NoWriteToBinLog? (IdentifierList INTO PartitionDefinitions)?
-  | i"exchange" i"partition" Identifier i"with" i"table" TableRef WithValidation?
-  | i"discard" i"partition" AllOrPartitionNameList i"tablespace"
-  | i"import" i"partition" AllOrPartitionNameList i"tablespace"
+  = "add" "partition" NoWriteToBinLog? (PartitionDefinitions | "partitions" RealUlongNumber)
+  | "drop" "partition" IdentifierList
+  | "rebuild" "partition" NoWriteToBinLog? AllOrPartitionNameList
+  | "optimize" "partition" NoWriteToBinLog? AllOrPartitionNameList NoWriteToBinLog?
+  | "analyze" "partition" NoWriteToBinLog? AllOrPartitionNameList
+  | "check" "partition" AllOrPartitionNameList CheckOption*
+  | "repair" "partition" NoWriteToBinLog? AllOrPartitionNameList RepairType*
+  | "coalesce" "partition" NoWriteToBinLog? RealUlongNumber
+  | "truncate" "partition" AllOrPartitionNameList
+  | "reorganize" "partition" NoWriteToBinLog? (IdentifierList INTO PartitionDefinitions)?
+  | "exchange" "partition" Identifier "with" "table" TableRef WithValidation?
+  | "discard" "partition" AllOrPartitionNameList "tablespace"
+  | "import" "partition" AllOrPartitionNameList "tablespace"
 
 AlterList
   = (AlterListItem | CreateTableOptionsSpaceSeparated) ("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
@@ -192,44 +193,44 @@ AlterCommandsModifier
   | WithValidation
 
 AlterListItem
-  = i"add" i"column"? Identifier FieldDefinition CheckOrReferences? Place?
-  | i"add" i"column"? "(" TableElementList ")"
-  | i"add" TableConstraintDef
-  | i"change" i"column"? ColumnInternalRef Identifier FieldDefinition Place?
-  | i"modify" i"column"? ColumnInternalRef FieldDefinition Place?
-  | i"drop" i"column"? ColumnInternalRef Restrict?
-  | i"drop" i"foreign" KEY ColumnInternalRef
-  | i"drop" i"primary" KEY
-  | i"drop" KeyOrIndex IndexRef
-  | i"drop" i"check" Identifier
-  | i"drop" i"constraint" Identifier
-  | i"disable" i"keys"
-  | i"enable" i"keys"
-  | i"alter" i"column"? ColumnInternalRef AlterColumnAction
-  | i"alter" i"index" IndexRef Visibility
-  | i"alter" i"check" Identifier ConstraintEnforcement
-  | i"alter" i"constraint" Identifier ConstraintEnforcement
-  | i"rename" i"column" ColumnInternalRef i"to" Identifier
-  | i"rename" (i"to" | i"as")? TableName
-  | i"rename" KeyOrIndex IndexRef i"to" IndexName
-  | i"convert" i"to" Charset (i"default" | CharsetName) Collate?
-  | i"force"
-  | i"order" i"by" AlterOrderList
+  = "add" "column"? Identifier FieldDefinition CheckOrReferences? Place?
+  | "add" "column"? "(" TableElementList ")"
+  | "add" TableConstraintDef
+  | "change" "column"? ColumnInternalRef Identifier FieldDefinition Place?
+  | "modify" "column"? ColumnInternalRef FieldDefinition Place?
+  | "drop" "column"? ColumnInternalRef Restrict?
+  | "drop" "foreign" KEY ColumnInternalRef
+  | "drop" "primary" KEY
+  | "drop" KeyOrIndex IndexRef
+  | "drop" "check" Identifier
+  | "drop" "constraint" Identifier
+  | "disable" "keys"
+  | "enable" "keys"
+  | "alter" "column"? ColumnInternalRef AlterColumnAction
+  | "alter" "index" IndexRef Visibility
+  | "alter" "check" Identifier ConstraintEnforcement
+  | "alter" "constraint" Identifier ConstraintEnforcement
+  | "rename" "column" ColumnInternalRef "to" Identifier
+  | "rename" ("to" | "as")? TableName
+  | "rename" KeyOrIndex IndexRef "to" IndexName
+  | "convert" "to" Charset ("default" | CharsetName) Collate?
+  | "force"
+  | "order" "by" AlterOrderList
 
 AlterColumnAction
-  = i"set" i"default" (ExprWithParentheses | SignedLiteralOrNull)
-  | i"drop" i"default"
-  | i"set" Visibility
-  | i"set" i"masking" i"policy" Identifier
-  | i"drop" i"masking" i"policy"
+  = "set" "default" (ExprWithParentheses | SignedLiteralOrNull)
+  | "drop" "default"
+  | "set" Visibility
+  | "set" "masking" "policy" Identifier
+  | "drop" "masking" "policy"
 
 Place
-  = i"after" Identifier
-  | i"first"
+  = "after" Identifier
+  | "first"
 
 Restrict
-  = i"restrict"
-  | i"cascade"
+  = "restrict"
+  | "cascade"
 
 AlterOrderList
   = { (Identifier Direction?) "," }+
@@ -239,25 +240,25 @@ IndexLockAndAlgorithm
   | AlterLockOption AlterAlgorithmOption?
 
 WithValidation
-  = (i"with" | i"without") i"validation"
+  = ("with" | "without") "validation"
 
 RemovePartitioning
-  = i"remove" i"partitioning"
+  = "remove" "partitioning"
 
 AllOrPartitionNameList
-  = i"all"
+  = "all"
   | IdentifierList
 
 AlterTablespace
-  = i"tablespace" TablespaceRef AlterTablespaceAction
+  = "tablespace" TablespaceRef AlterTablespaceAction
 
 AlterTablespaceAction
-  = (i"add" | i"drop") i"datafile" TextLiteral AlterTablespaceOptions?
-  | i"rename" i"to" Identifier
+  = ("add" | "drop") "datafile" TextLiteral AlterTablespaceOptions?
+  | "rename" "to" Identifier
   | AlterTablespaceOptions
 
 AlterUndoTablespace
-  = i"undo" i"tablespace" TablespaceRef i"set" (i"active" | i"inactive") UndoTableSpaceOptions?
+  = "undo" "tablespace" TablespaceRef "set" ("active" | "inactive") UndoTableSpaceOptions?
 
 UndoTableSpaceOptions
   = { UndoTableSpaceOption ","? }+
@@ -269,7 +270,7 @@ AlterTablespaceOptions
   = { AlterTablespaceOption ","? }+
 
 AlterTablespaceOption
-  = i"initial_size" "="? SizeNumber
+  = "initial_size" "="? SizeNumber
   | TsOptionAutoextendSize
   | TsOptionMaxSize
   | TsOptionEngine
@@ -278,23 +279,23 @@ AlterTablespaceOption
   | TsOptionEngineAttribute
 
 AlterView
-  = ViewAlgorithmOrMaterialization? DefinerClause? ViewSuid? JsonDuality? i"view" ViewRef ViewTail
+  = ViewAlgorithmOrMaterialization? DefinerClause? ViewSuid? JsonDuality? "view" ViewRef ViewTail
 
 ViewAlgorithmOrMaterialization
-  = ViewAlgorithm i"materialized"?
-  | i"materialized"
+  = ViewAlgorithm "materialized"?
+  | "materialized"
 
 ViewTail
-  = ColumnInternalRefList? i"as" ViewQueryBlock
+  = ColumnInternalRefList? "as" ViewQueryBlock
 
 ViewQueryBlock
   = QueryExpressionWithOptLockingClauses ViewCheckOption?
 
 ViewCheckOption
-  = i"with" (i"cascaded" | i"local")? i"check" i"option"
+  = "with" ("cascaded" | "local")? "check" "option"
 
 CreateStatement
-  = i"create" (CreateDatabase | CreateTable | CreateFunction | CreateProcedure | CreateUdf | CreateLogfileGroup | CreateView | CreateTrigger | CreateIndex | CreateServer | CreateTablespace | CreateEvent | CreateRole | CreateSpatialReference | CreateUndoTablespace | CreateLibrary | CreateMaskingPolicy)
+  = "create" (CreateDatabase | CreateTable | CreateFunction | CreateProcedure | CreateUdf | CreateLogfileGroup | CreateView | CreateTrigger | CreateIndex | CreateServer | CreateTablespace | CreateEvent | CreateRole | CreateSpatialReference | CreateUndoTablespace | CreateLibrary | CreateMaskingPolicy)
 
 CreateDatabase
   = DATABASE IfNotExists? SchemaName CreateDatabaseOption*
@@ -305,9 +306,9 @@ CreateDatabaseOption
   | DefaultEncryption
 
 CreateTable
-  = (i"temporary" | i"external")? i"table" IfNotExists? TableName ("(" TableElementList ")")? CreateTableOptionsEtc?
-  | (i"temporary" | i"external")? i"table" IfNotExists? TableName i"like" TableRef
-  | (i"temporary" | i"external")? i"table" IfNotExists? TableName "(" i"like" TableRef ")"
+  = ("temporary" | "external")? "table" IfNotExists? TableName ("(" TableElementList ")")? CreateTableOptionsEtc?
+  | ("temporary" | "external")? "table" IfNotExists? TableName "like" TableRef
+  | ("temporary" | "external")? "table" IfNotExists? TableName "(" "like" TableRef ")"
 
 TableElementList
   = { TableElement "," }+
@@ -317,16 +318,16 @@ TableElement
   | TableConstraintDef
 
 DuplicateAsQe
-  = (i"replace" | i"ignore")? AsCreateQueryExpression
+  = ("replace" | "ignore")? AsCreateQueryExpression
 
 AsCreateQueryExpression
-  = i"as"? QueryExpressionWithOptLockingClauses
+  = "as"? QueryExpressionWithOptLockingClauses
 
 QueryExpressionWithOptLockingClauses
   = QueryExpression LockingClauseList?
 
 CreateProcedure
-  = DefinerClause? i"procedure" IfNotExists? ProcedureName "(" { ProcedureParameter "," }* ")" RoutineCreateOptions StoredRoutineBody
+  = DefinerClause? "procedure" IfNotExists? ProcedureName "(" { ProcedureParameter "," }* ")" RoutineCreateOptions StoredRoutineBody
 
 RoutineString
   = TextStringLiteral
@@ -334,11 +335,11 @@ RoutineString
 
 // create_library_stmt raises a syntax error unless a LANGUAGE is given.
 CreateLibrary
-  = i"library" IfNotExists? QualifiedIdentifier (i"comment" TextStringLiteral)* i"language" Identifier LibraryOption* i"as" LibraryString
+  = "library" IfNotExists? QualifiedIdentifier ("comment" TextStringLiteral)* "language" Identifier LibraryOption* "as" LibraryString
 
 LibraryOption
-  = i"comment" TextStringLiteral
-  | i"language" Identifier
+  = "comment" TextStringLiteral
+  | "language" Identifier
 
 LibraryString
   = CharsetIntroducer? (HexLiteral | BinaryLiteral)
@@ -348,58 +349,58 @@ LibraryList
   = { LibraryName "," }+
 
 LibraryName
-  = QualifiedIdentifier (i"as"? Identifier)?
+  = QualifiedIdentifier ("as"? Identifier)?
 
 CreateMaskingPolicy
-  = i"masking" i"policy" IfNotExists? Identifier "(" Identifier ")" Expression
+  = "masking" "policy" IfNotExists? Identifier "(" Identifier ")" Expression
 
 StoredRoutineBody
   = CompoundStatement
-  | i"as" RoutineString
+  | "as" RoutineString
 
 CreateFunction
-  = DefinerClause? i"function" IfNotExists? FunctionName "(" { FunctionParameter "," }* ")" i"returns" TypeWithOptCollate RoutineCreateOptions StoredRoutineBody
+  = DefinerClause? "function" IfNotExists? FunctionName "(" { FunctionParameter "," }* ")" "returns" TypeWithOptCollate RoutineCreateOptions StoredRoutineBody
 
 CreateUdf
-  = i"aggregate"? i"function" IfNotExists? UdfName i"returns" (i"string" | INT | i"real" | DECIMAL) i"soname" TextLiteral
+  = "aggregate"? "function" IfNotExists? UdfName "returns" ("string" | INT | "real" | DECIMAL) "soname" TextLiteral
 
 RoutineCreateOption
   = RoutineOption
-  | i"not"? i"deterministic"
+  | "not"? "deterministic"
 
 // The sp_chistic and sp_a_chistic actions reject a second USING clause.
 RoutineCreateOptions
-  = RoutineCreateOption* (i"using" "(" LibraryList ")" RoutineCreateOption*)?
+  = RoutineCreateOption* ("using" "(" LibraryList ")" RoutineCreateOption*)?
 
 // sp_a_chistic: no DETERMINISTIC, and USING may be empty.
 RoutineAlterOptions
   = RoutineOption+
-  | RoutineOption* i"using" "(" LibraryList? ")" RoutineOption*
+  | RoutineOption* "using" "(" LibraryList? ")" RoutineOption*
 
 RoutineOption
-  = i"comment" TextLiteral
-  | i"language" (i"sql" | Identifier)
-  | i"no" i"sql"
-  | i"contains" i"sql"
-  | i"reads" i"sql" i"data"
-  | i"modifies" i"sql" i"data"
-  | i"sql" i"security" (i"definer" | i"invoker")
+  = "comment" TextLiteral
+  | "language" ("sql" | Identifier)
+  | "no" "sql"
+  | "contains" "sql"
+  | "reads" "sql" "data"
+  | "modifies" "sql" "data"
+  | "sql" "security" ("definer" | "invoker")
 
 CreateIndex
-  = i"unique"? i"index" IndexName IndexTypeClause? CreateIndexTarget IndexOption* IndexLockAndAlgorithm?
-  | i"fulltext" i"index" IndexName CreateIndexTarget FulltextIndexOption* IndexLockAndAlgorithm?
-  | i"spatial" i"index" IndexName CreateIndexTarget SpatialIndexOption* IndexLockAndAlgorithm?
+  = "unique"? "index" IndexName IndexTypeClause? CreateIndexTarget IndexOption* IndexLockAndAlgorithm?
+  | "fulltext" "index" IndexName CreateIndexTarget FulltextIndexOption* IndexLockAndAlgorithm?
+  | "spatial" "index" IndexName CreateIndexTarget SpatialIndexOption* IndexLockAndAlgorithm?
 
 IndexNameAndType
   = IndexName
-  | IndexName? i"using" IndexType
-  | IndexName i"type" IndexType
+  | IndexName? "using" IndexType
+  | IndexName "type" IndexType
 
 CreateIndexTarget
-  = i"on" TableRef KeyListWithExpression
+  = "on" TableRef KeyListWithExpression
 
 CreateLogfileGroup
-  = i"logfile" i"group" LogfileGroupName i"add" i"undofile" TextLiteral LogfileGroupOptions?
+  = "logfile" "group" LogfileGroupName "add" "undofile" TextLiteral LogfileGroupOptions?
 
 LogfileGroupOptions
   = { LogfileGroupOption ","? }+
@@ -413,28 +414,28 @@ LogfileGroupOption
   | TsOptionComment
 
 CreateServer
-  = i"server" ServerName i"foreign" i"data" i"wrapper" TextOrIdentifier ServerOptions
+  = "server" ServerName "foreign" "data" "wrapper" TextOrIdentifier ServerOptions
 
 ServerOptions
-  = i"options" "(" { ServerOption "," }+ ")"
+  = "options" "(" { ServerOption "," }+ ")"
 
 ServerOption
-  = i"host" TextLiteral
+  = "host" TextLiteral
   | DATABASE TextLiteral
-  | i"user" TextLiteral
-  | i"password" TextLiteral
-  | i"socket" TextLiteral
-  | i"owner" TextLiteral
-  | i"port" UlongNumber
+  | "user" TextLiteral
+  | "password" TextLiteral
+  | "socket" TextLiteral
+  | "owner" TextLiteral
+  | "port" UlongNumber
 
 CreateTablespace
-  = i"tablespace" TablespaceName TsDataFileName (i"use" i"logfile" i"group" LogfileGroupRef)? TablespaceOptions?
+  = "tablespace" TablespaceName TsDataFileName ("use" "logfile" "group" LogfileGroupRef)? TablespaceOptions?
 
 CreateUndoTablespace
-  = i"undo" i"tablespace" TablespaceName i"add" TsDataFile UndoTableSpaceOptions?
+  = "undo" "tablespace" TablespaceName "add" TsDataFile UndoTableSpaceOptions?
 
 TsDataFile
-  = i"datafile" TextLiteral
+  = "datafile" TextLiteral
 
 TablespaceOptions
   = { TablespaceOption ","? }+
@@ -453,193 +454,193 @@ TablespaceOption
   | TsOptionEngineAttribute
 
 TsOptionInitialSize
-  = i"initial_size" "="? SizeNumber
+  = "initial_size" "="? SizeNumber
 
 TsOptionUndoRedoBufferSize
-  = (i"undo_buffer_size" | i"redo_buffer_size") "="? SizeNumber
+  = ("undo_buffer_size" | "redo_buffer_size") "="? SizeNumber
 
 TsOptionAutoextendSize
-  = i"autoextend_size" "="? SizeNumber
+  = "autoextend_size" "="? SizeNumber
 
 TsOptionMaxSize
-  = i"max_size" "="? SizeNumber
+  = "max_size" "="? SizeNumber
 
 TsOptionExtentSize
-  = i"extent_size" "="? SizeNumber
+  = "extent_size" "="? SizeNumber
 
 TsOptionNodegroup
-  = i"nodegroup" "="? RealUlongNumber
+  = "nodegroup" "="? RealUlongNumber
 
 TsOptionEngine
-  = i"storage"? i"engine" "="? EngineRef
+  = "storage"? "engine" "="? EngineRef
 
 TsOptionWait
-  = (i"wait" | i"no_wait")
+  = ("wait" | "no_wait")
 
 TsOptionComment
-  = i"comment" "="? TextLiteral
+  = "comment" "="? TextLiteral
 
 TsOptionFileblockSize
-  = i"file_block_size" "="? SizeNumber
+  = "file_block_size" "="? SizeNumber
 
 TsOptionEncryption
-  = i"encryption" "="? TextStringLiteral
+  = "encryption" "="? TextStringLiteral
 
 TsOptionEngineAttribute
-  = i"engine_attribute" "="? JsonAttribute
+  = "engine_attribute" "="? JsonAttribute
 
 // view_tail raises a syntax error for IF NOT EXISTS with OR REPLACE or ALTER.
 CreateView
-  = ViewPrefix? DefinerClause? ViewSuid? JsonDuality? i"view" ViewName ViewTail
-  | ViewAlgorithmOrMaterialization? DefinerClause? ViewSuid? JsonDuality? i"view" IfNotExists ViewName ViewTail
+  = ViewPrefix? DefinerClause? ViewSuid? JsonDuality? "view" ViewName ViewTail
+  | ViewAlgorithmOrMaterialization? DefinerClause? ViewSuid? JsonDuality? "view" IfNotExists ViewName ViewTail
 
 ViewPrefix
-  = i"materialized"
-  | ViewReplaceOrAlgorithm i"materialized"?
+  = "materialized"
+  | ViewReplaceOrAlgorithm "materialized"?
 
 JsonDuality
-  = i"json" i"relational"? i"duality"
+  = "json" "relational"? "duality"
 
 ViewReplaceOrAlgorithm
-  = i"or" i"replace" ViewAlgorithm?
+  = "or" "replace" ViewAlgorithm?
   | ViewAlgorithm
 
 ViewAlgorithm
-  = i"algorithm" "=" (i"undefined" | i"merge" | i"temptable")
+  = "algorithm" "=" ("undefined" | "merge" | "temptable")
 
 ViewSuid
-  = i"sql" i"security" (i"definer" | i"invoker")
+  = "sql" "security" ("definer" | "invoker")
 
 CreateTrigger
-  = DefinerClause? i"trigger" IfNotExists? TriggerName (i"before" | i"after") (i"insert" | i"update" | i"delete") i"on" TableRef i"for" i"each" i"row" TriggerFollowsPrecedesClause? CompoundStatement
+  = DefinerClause? "trigger" IfNotExists? TriggerName ("before" | "after") ("insert" | "update" | "delete") "on" TableRef "for" "each" "row" TriggerFollowsPrecedesClause? CompoundStatement
 
 TriggerFollowsPrecedesClause
-  = (i"follows" | i"precedes") TextOrIdentifier
+  = ("follows" | "precedes") TextOrIdentifier
 
 CreateEvent
-  = DefinerClause? i"event" IfNotExists? EventName i"on" i"schedule" Schedule (i"on" i"completion" i"not"? i"preserve")? EventStatus? (i"comment" TextLiteral)? i"do" CompoundStatement
+  = DefinerClause? "event" IfNotExists? EventName "on" "schedule" Schedule ("on" "completion" "not"? "preserve")? EventStatus? ("comment" TextLiteral)? "do" CompoundStatement
 
 CreateRole
-  = i"role" IfNotExists? RoleList
+  = "role" IfNotExists? RoleList
 
 CreateSpatialReference
-  = i"or" i"replace" i"spatial" i"reference" i"system" RealUlonglongNumber SrsAttribute*
-  | i"spatial" i"reference" i"system" IfNotExists? RealUlonglongNumber SrsAttribute*
+  = "or" "replace" "spatial" "reference" "system" RealUlonglongNumber SrsAttribute*
+  | "spatial" "reference" "system" IfNotExists? RealUlonglongNumber SrsAttribute*
 
 SrsAttribute
-  = i"name" TextStringNoLinebreak
-  | i"definition" TextStringNoLinebreak
-  | i"organization" TextStringNoLinebreak i"identified" i"by" RealUlonglongNumber
-  | i"description" TextStringNoLinebreak
+  = "name" TextStringNoLinebreak
+  | "definition" TextStringNoLinebreak
+  | "organization" TextStringNoLinebreak "identified" "by" RealUlonglongNumber
+  | "description" TextStringNoLinebreak
 
 DropStatement
-  = i"drop" (DropDatabase | DropEvent | DropFunction | DropProcedure | DropIndex | DropLogfileGroup | DropServer | DropTable | DropTableSpace | DropTrigger | DropView | DropRole | DropSpatialReference | DropUndoTablespace | DropLibrary | DropMaskingPolicy)
+  = "drop" (DropDatabase | DropEvent | DropFunction | DropProcedure | DropIndex | DropLogfileGroup | DropServer | DropTable | DropTableSpace | DropTrigger | DropView | DropRole | DropSpatialReference | DropUndoTablespace | DropLibrary | DropMaskingPolicy)
 
 DropDatabase
   = DATABASE IfExists? SchemaRef
 
 DropEvent
-  = i"event" IfExists? EventRef
+  = "event" IfExists? EventRef
 
 DropFunction
-  = i"function" IfExists? FunctionRef
+  = "function" IfExists? FunctionRef
 
 DropProcedure
-  = i"procedure" IfExists? ProcedureRef
+  = "procedure" IfExists? ProcedureRef
 
 DropLibrary
-  = i"library" IfExists? QualifiedIdentifier
+  = "library" IfExists? QualifiedIdentifier
 
 DropMaskingPolicy
-  = i"masking" i"policy" IfExists? Identifier
+  = "masking" "policy" IfExists? Identifier
 
 DropIndex
-  = i"index" IndexRef i"on" TableRef IndexLockAndAlgorithm?
+  = "index" IndexRef "on" TableRef IndexLockAndAlgorithm?
 
 DropLogfileGroup
-  = i"logfile" i"group" LogfileGroupRef { DropLogfileGroupOption ","? }*
+  = "logfile" "group" LogfileGroupRef { DropLogfileGroupOption ","? }*
 
 DropLogfileGroupOption
   = TsOptionWait
   | TsOptionEngine
 
 DropServer
-  = i"server" IfExists? ServerRef
+  = "server" IfExists? ServerRef
 
 DropTable
-  = i"temporary"? (i"table" | i"tables") IfExists? TableRefList (i"restrict" | i"cascade")?
+  = "temporary"? ("table" | "tables") IfExists? TableRefList ("restrict" | "cascade")?
 
 DropTableSpace
-  = i"tablespace" TablespaceRef { DropLogfileGroupOption ","? }*
+  = "tablespace" TablespaceRef { DropLogfileGroupOption ","? }*
 
 DropTrigger
-  = i"trigger" IfExists? TriggerRef
+  = "trigger" IfExists? TriggerRef
 
 DropView
-  = i"view" IfExists? ViewRefList (i"restrict" | i"cascade")?
+  = "view" IfExists? ViewRefList ("restrict" | "cascade")?
 
 DropRole
-  = i"role" IfExists? RoleList
+  = "role" IfExists? RoleList
 
 DropSpatialReference
-  = i"spatial" i"reference" i"system" IfExists? RealUlonglongNumber
+  = "spatial" "reference" "system" IfExists? RealUlonglongNumber
 
 DropUndoTablespace
-  = i"undo" i"tablespace" TablespaceRef UndoTableSpaceOptions?
+  = "undo" "tablespace" TablespaceRef UndoTableSpaceOptions?
 
 RenameTableStatement
-  = i"rename" (i"table" | i"tables") { RenamePair "," }+
+  = "rename" ("table" | "tables") { RenamePair "," }+
 
 RenamePair
-  = TableRef i"to" TableName
+  = TableRef "to" TableName
 
 TruncateTableStatement
-  = i"truncate" i"table"? TableRef
+  = "truncate" "table"? TableRef
 
 ImportStatement
-  = i"import" i"table" i"from" TextStringLiteralList
+  = "import" "table" "from" TextStringLiteralList
 
 CallStatement
-  = i"call" ProcedureRef ("(" ExprList? ")")?
+  = "call" ProcedureRef ("(" ExprList? ")")?
 
 DeleteStatement
-  = WithClause? i"delete" DeleteStatementOption* i"from" TableRef TableAlias? PartitionDelete? WhereClause? OrderClause? SimpleLimitClause?
-  | WithClause? i"delete" DeleteStatementOption* TableAliasRefList i"from" TableReferenceList WhereClause?
-  | WithClause? i"delete" DeleteStatementOption* i"from" TableAliasRefList i"using" TableReferenceList WhereClause?
+  = WithClause? "delete" DeleteStatementOption* "from" TableRef TableAlias? PartitionDelete? WhereClause? OrderClause? SimpleLimitClause?
+  | WithClause? "delete" DeleteStatementOption* TableAliasRefList "from" TableReferenceList WhereClause?
+  | WithClause? "delete" DeleteStatementOption* "from" TableAliasRefList "using" TableReferenceList WhereClause?
 
 PartitionDelete
-  = i"partition" "(" IdentifierList ")"
+  = "partition" "(" IdentifierList ")"
 
 DeleteStatementOption
-  = i"quick"
-  | i"low_priority"
-  | i"ignore"
+  = "quick"
+  | "low_priority"
+  | "ignore"
 
 DoStatement
-  = i"do" SelectItemList
+  = "do" SelectItemList
 
 HandlerStatement
-  = i"handler" TableRef i"open" TableAlias?
-  | i"handler" Identifier i"close"
-  | i"handler" Identifier i"read" HandlerReadOrScan WhereClause? LimitClause?
+  = "handler" TableRef "open" TableAlias?
+  | "handler" Identifier "close"
+  | "handler" Identifier "read" HandlerReadOrScan WhereClause? LimitClause?
 
 HandlerReadOrScan
-  = (i"first" | i"next")
-  | Identifier (i"first" | i"next" | i"prev" | i"last")
+  = ("first" | "next")
+  | Identifier ("first" | "next" | "prev" | "last")
   | Identifier ("=" | "<" | ">" | "<=" | ">=") "(" Values ")"
 
 InsertStatement
-  = i"insert" InsertLockOption? i"ignore"? INTO? TableRef UsePartition? InsertSource InsertUpdateList?
+  = "insert" InsertLockOption? "ignore"? INTO? TableRef UsePartition? InsertSource InsertUpdateList?
 
 InsertSource
   = InsertFromConstructor ValuesReference?
-  | i"set" UpdateList ValuesReference?
+  | "set" UpdateList ValuesReference?
   | InsertQueryExpression
 
 InsertLockOption
-  = i"low_priority"
-  | i"delayed"
-  | i"high_priority"
+  = "low_priority"
+  | "delayed"
+  | "high_priority"
 
 InsertFromConstructor
   = ("(" Fields? ")")? InsertValues
@@ -648,62 +649,62 @@ Fields
   = { InsertIdentifier "," }+
 
 InsertValues
-  = (i"values" | i"value") ValueList
+  = ("values" | "value") ValueList
 
 ValueList
   = { ("(" Values? ")") "," }+
 
 Values
-  = (Expression | i"default") ("," (Expression | i"default"))*
+  = (Expression | "default") ("," (Expression | "default"))*
 
 ValuesReference
-  = i"as" Identifier ColumnInternalRefList?
+  = "as" Identifier ColumnInternalRefList?
 
 InsertUpdateList
-  = i"on" i"duplicate" KEY i"update" UpdateList
+  = "on" "duplicate" KEY "update" UpdateList
 
 DataOrXml
-  = i"data"
-  | i"xml"
+  = "data"
+  | "xml"
 
 LoadDataLock
-  = i"low_priority"
-  | i"concurrent"
+  = "low_priority"
+  | "concurrent"
 
 LoadFrom
-  = i"from"
+  = "from"
 
 LoadSourceType
-  = i"infile"
-  | (i"url" | i"uri" | i"s3")
+  = "infile"
+  | ("url" | "uri" | "s3")
 
 SourceOrder
-  = i"in" i"primary" KEY i"order"
+  = "in" "primary" KEY "order"
 
 XmlRowsIdentifiedBy
-  = i"rows" i"identified" i"by" TextString
+  = "rows" "identified" "by" TextString
 
 LoadDataFileTail
-  = IgnoreLines? LoadDataFileTargetList? (i"set" UpdateList)?
+  = IgnoreLines? LoadDataFileTargetList? ("set" UpdateList)?
 
 LoadDataFileTargetList
   = "(" FieldOrVariableList? ")"
 
 LoadAlgorithm
-  = i"algorithm" "=" i"bulk"
+  = "algorithm" "=" "bulk"
 
 LoadParallel
-  = i"parallel" "=" IntegerLiteral
+  = "parallel" "=" IntegerLiteral
 
 LoadMemory
-  = i"memory" "=" SizeNumber
+  = "memory" "=" SizeNumber
 
 ReplaceStatement
-  = i"replace" (i"low_priority" | i"delayed")? INTO? TableRef UsePartition? ReplaceSource
+  = "replace" ("low_priority" | "delayed")? INTO? TableRef UsePartition? ReplaceSource
 
 ReplaceSource
   = InsertFromConstructor
-  | i"set" UpdateList
+  | "set" UpdateList
   | InsertQueryExpression
 
 SelectStatement
@@ -724,23 +725,23 @@ QueryPrimary
   | ExplicitTable
 
 QuerySpecOption
-  = i"all"
+  = "all"
   | DISTINCT
-  | i"straight_join"
-  | i"high_priority"
-  | i"sql_small_result"
-  | i"sql_big_result"
-  | i"sql_buffer_result"
-  | i"sql_calc_found_rows"
+  | "straight_join"
+  | "high_priority"
+  | "sql_small_result"
+  | "sql_big_result"
+  | "sql_buffer_result"
+  | "sql_calc_found_rows"
 
 LimitClause
-  = i"limit" LimitOptions
+  = "limit" LimitOptions
 
 SimpleLimitClause
-  = i"limit" LimitOption
+  = "limit" LimitOption
 
 LimitOptions
-  = LimitOption (("," | i"offset") LimitOption)?
+  = LimitOption (("," | "offset") LimitOption)?
 
 LimitOption
   = Identifier
@@ -750,123 +751,123 @@ IntoClause
   = INTO IntoDestination
 
 IntoDestination
-  = i"outfile" (TextStringLiteral | (i"uri" | i"url") TextString) OutfileFileInfo* FieldsClause? LinesClause?
-  | i"outfile" i"with" i"parameters" JsonAttribute
-  | i"dumpfile" TextStringLiteral
+  = "outfile" (TextStringLiteral | ("uri" | "url") TextString) OutfileFileInfo* FieldsClause? LinesClause?
+  | "outfile" "with" "parameters" JsonAttribute
+  | "dumpfile" TextStringLiteral
   | { (TextOrIdentifier | UserVariable) "," }+
 
 HavingClause
-  = i"having" Expression
+  = "having" Expression
 
 QualifyClause
-  = i"qualify" Expression
+  = "qualify" Expression
 
 WindowClause
-  = i"window" { WindowDefinition "," }+
+  = "window" { WindowDefinition "," }+
 
 WindowDefinition
-  = WindowName i"as" WindowSpec
+  = WindowName "as" WindowSpec
 
 WindowSpec
   = "(" WindowSpecDetails ")"
 
 WindowSpecDetails
-  = WindowName? (i"partition" i"by" OrderList)? OrderClause? WindowFrameClause?
+  = WindowName? ("partition" "by" OrderList)? OrderClause? WindowFrameClause?
 
 WindowFrameClause
   = WindowFrameUnits WindowFrameExtent WindowFrameExclusion?
 
 WindowFrameUnits
-  = i"rows"
-  | i"range"
-  | i"groups"
+  = "rows"
+  | "range"
+  | "groups"
 
 WindowFrameExtent
   = WindowFrameStart
   | WindowFrameBetween
 
 WindowFrameStart
-  = i"unbounded" i"preceding"
-  | UlonglongNumber i"preceding"
-  | "?" i"preceding"
-  | i"interval" Expression Interval i"preceding"
-  | i"current" i"row"
+  = "unbounded" "preceding"
+  | UlonglongNumber "preceding"
+  | "?" "preceding"
+  | "interval" Expression Interval "preceding"
+  | "current" "row"
 
 WindowFrameBetween
-  = i"between" WindowFrameBound i"and" WindowFrameBound
+  = "between" WindowFrameBound "and" WindowFrameBound
 
 WindowFrameBound
   = WindowFrameStart
-  | i"unbounded" i"following"
-  | UlonglongNumber i"following"
-  | "?" i"following"
-  | i"interval" Expression Interval i"following"
+  | "unbounded" "following"
+  | UlonglongNumber "following"
+  | "?" "following"
+  | "interval" Expression Interval "following"
 
 WindowFrameExclusion
-  = i"exclude" i"current" i"row"
-  | i"exclude" i"group"
-  | i"exclude" i"ties"
-  | i"exclude" i"no" i"others"
+  = "exclude" "current" "row"
+  | "exclude" "group"
+  | "exclude" "ties"
+  | "exclude" "no" "others"
 
 WithClause
-  = i"with" i"recursive"? { CommonTableExpression "," }+
+  = "with" "recursive"? { CommonTableExpression "," }+
 
 CommonTableExpression
-  = Identifier ColumnInternalRefList? i"as" Subquery
+  = Identifier ColumnInternalRefList? "as" Subquery
 
 // MySQL 9.7.4 sql_yacc.yy:12881: grouping items take no ASC or DESC.
 GroupByClause
-  = i"group" i"by" GroupList OlapOption?
-  | i"group" i"by" (i"rollup" | i"cube") "(" GroupList ")"
-  | i"group" i"by" i"grouping" i"sets" "(" { GroupingSet "," }+ ")"
+  = "group" "by" GroupList OlapOption?
+  | "group" "by" ("rollup" | "cube") "(" GroupList ")"
+  | "group" "by" "grouping" "sets" "(" { GroupingSet "," }+ ")"
 
 // grouping_set_list: '(' group_list ')' or the empty set '(' ')'.
 GroupingSet
   = "(" GroupList? ")"
 
 OlapOption
-  = i"with" i"rollup"
+  = "with" "rollup"
 
 OrderClause
-  = i"order" i"by" OrderList
+  = "order" "by" OrderList
 
 Direction
-  = i"asc"
-  | i"desc"
+  = "asc"
+  | "desc"
 
 FromClause
-  = i"from" (i"dual" | TableReferenceList)
+  = "from" ("dual" | TableReferenceList)
 
 TableReferenceList
   = { TableReference "," }+
 
 TableValueConstructor
-  = i"values" { RowValueExplicit "," }+
+  = "values" { RowValueExplicit "," }+
 
 ExplicitTable
-  = i"table" TableRef
+  = "table" TableRef
 
 RowValueExplicit
-  = i"row" "(" Values? ")"
+  = "row" "(" Values? ")"
 
 SelectOption
   = QuerySpecOption
-  | i"sql_no_cache"
+  | "sql_no_cache"
 
 LockingClauseList
   = LockingClause+
 
 LockingClause
-  = i"for" LockStrengh (i"of" TableAliasRefList)? LockedRowAction?
-  | i"lock" i"in" i"share" i"mode"
+  = "for" LockStrengh ("of" TableAliasRefList)? LockedRowAction?
+  | "lock" "in" "share" "mode"
 
 LockStrengh
-  = i"update"
-  | i"share"
+  = "update"
+  | "share"
 
 LockedRowAction
-  = i"skip" i"locked"
-  | i"nowait"
+  = "skip" "locked"
+  | "nowait"
 
 SelectItemList
   = (SelectItem | "*") ("," SelectItem)*
@@ -876,21 +877,21 @@ SelectItem
   | Expression SelectAlias?
 
 SelectAlias
-  = i"as"? (Identifier | TextStringLiteral)
+  = "as"? (Identifier | TextStringLiteral)
 
 WhereClause
-  = i"where" Expression
+  = "where" Expression
 
 NaturalJoinType
-  = i"natural" i"inner"? i"join"
-  | i"natural" (i"left" | i"right") i"outer"? i"join"
+  = "natural" "inner"? "join"
+  | "natural" ("left" | "right") "outer"? "join"
 
 InnerJoinType
-  = (i"inner" | i"cross")? i"join"
-  | i"straight_join"
+  = ("inner" | "cross")? "join"
+  | "straight_join"
 
 OuterJoinType
-  = (i"left" | i"right") i"outer"? i"join"
+  = ("left" | "right") "outer"? "join"
 
 SingleTable
   = TableRef UsePartition? TableAlias? IndexHintList? TablesampleClause?
@@ -900,18 +901,18 @@ SingleTableParens
 
 DerivedTable
   = Subquery TableAlias? ColumnInternalRefList?
-  | i"lateral" Subquery TableAlias? ColumnInternalRefList?
+  | "lateral" Subquery TableAlias? ColumnInternalRefList?
 
 TableFunction
-  = i"json_table" "(" Expression "," TextStringLiteral ColumnsClause ")" TableAlias?
+  = "json_table" "(" Expression "," TextStringLiteral ColumnsClause ")" TableAlias?
 
 ColumnsClause
   = COLUMNS "(" { JtColumn "," }+ ")"
 
 JtColumn
-  = Identifier i"for" i"ordinality"
-  | Identifier DataType Collate? i"exists"? i"path" TextStringLiteral OnEmptyOrErrorJsonTable?
-  | i"nested" i"path" TextStringLiteral ColumnsClause
+  = Identifier "for" "ordinality"
+  | Identifier DataType Collate? "exists"? "path" TextStringLiteral OnEmptyOrErrorJsonTable?
+  | "nested" "path" TextStringLiteral ColumnsClause
 
 OnEmptyOrError
   = OnEmpty OnError?
@@ -922,49 +923,49 @@ OnEmptyOrErrorJsonTable
   | OnError OnEmpty
 
 OnEmpty
-  = JsonOnResponse i"on" i"empty"
+  = JsonOnResponse "on" "empty"
 
 OnError
-  = JsonOnResponse i"on" i"error"
+  = JsonOnResponse "on" "error"
 
 JsonOnResponse
-  = i"error"
-  | i"null"
-  | i"default" TextStringLiteral
+  = "error"
+  | "null"
+  | "default" TextStringLiteral
 
 UnionOption
   = DISTINCT
-  | i"all"
+  | "all"
 
 TableAlias
-  = (i"as" | "=")? Identifier
+  = ("as" | "=")? Identifier
 
 IndexHint
   = IndexHintType KeyOrIndex IndexHintClause? "(" IndexList ")"
-  | i"use" KeyOrIndex IndexHintClause? "(" IndexList? ")"
+  | "use" KeyOrIndex IndexHintClause? "(" IndexList? ")"
 
 IndexHintType
-  = i"force"
-  | i"ignore"
+  = "force"
+  | "ignore"
 
 KeyOrIndex
   = KEY
-  | i"index"
+  | "index"
 
 IndexHintClause
-  = i"for" i"join"
-  | i"for" i"order" i"by"
-  | i"for" i"group" i"by"
+  = "for" "join"
+  | "for" "order" "by"
+  | "for" "group" "by"
 
 IndexList
   = { IndexListElement "," }+
 
 IndexListElement
   = Identifier
-  | i"primary"
+  | "primary"
 
 UpdateStatement
-  = WithClause? i"update" i"low_priority"? i"ignore"? TableReferenceList i"set" UpdateList WhereClause? OrderClause? SimpleLimitClause?
+  = WithClause? "update" "low_priority"? "ignore"? TableReferenceList "set" UpdateList WhereClause? OrderClause? SimpleLimitClause?
 
 TransactionOrLockingStatement
   = TransactionStatement
@@ -973,142 +974,142 @@ TransactionOrLockingStatement
   | XaStatement
 
 BeginWork
-  = i"begin" i"work"?
+  = "begin" "work"?
 
 SavepointStatement
-  = i"savepoint" Identifier
-  | i"rollback" i"work"? i"to" i"savepoint"? Identifier
-  | i"rollback" i"work"? TransactionCompletion
-  | i"release" i"savepoint" Identifier
+  = "savepoint" Identifier
+  | "rollback" "work"? "to" "savepoint"? Identifier
+  | "rollback" "work"? TransactionCompletion
+  | "release" "savepoint" Identifier
 
 LockStatement
-  = i"lock" (i"tables" | i"table") { LockItem "," }+
-  | i"lock" i"instance" i"for" i"backup"
-  | i"unlock" (i"tables" | i"table" | i"instance")
+  = "lock" ("tables" | "table") { LockItem "," }+
+  | "lock" "instance" "for" "backup"
+  | "unlock" ("tables" | "table" | "instance")
 
 LockItem
   = TableRef TableAlias? LockOption
 
 LockOption
-  = i"read" i"local"?
-  | i"write"
+  = "read" "local"?
+  | "write"
 
 XaStatement
-  = i"xa" (i"start" | i"begin") Xid (i"join" | i"resume")?
-  | i"xa" i"end" Xid (i"suspend" (i"for" i"migrate")?)?
-  | i"xa" i"prepare" Xid
-  | i"xa" i"commit" Xid (i"one" i"phase")?
-  | i"xa" i"rollback" Xid
-  | i"xa" i"recover" XaConvert?
+  = "xa" ("start" | "begin") Xid ("join" | "resume")?
+  | "xa" "end" Xid ("suspend" ("for" "migrate")?)?
+  | "xa" "prepare" Xid
+  | "xa" "commit" Xid ("one" "phase")?
+  | "xa" "rollback" Xid
+  | "xa" "recover" XaConvert?
 
 XaConvert
-  = i"convert" i"xid"
+  = "convert" "xid"
 
 Xid
   = TextString ("," TextString ("," UlongNumber)?)?
 
 ReplicationStatement
-  = i"purge" PurgeOptions
+  = "purge" PurgeOptions
   | ChangeSource
-  | i"reset" { ResetOption "," }+
-  | i"reset" i"persist" IfExistsIdentifier?
+  | "reset" { ResetOption "," }+
+  | "reset" "persist" IfExistsIdentifier?
   | StartReplicaStatement
   | StopReplicaStatement
   | ChangeReplication
   | GroupReplication
 
 PurgeOptions
-  = i"binary" i"logs" i"to" TextLiteral
-  | i"binary" i"logs" i"before" Expression
+  = "binary" "logs" "to" TextLiteral
+  | "binary" "logs" "before" Expression
 
 ResetOption
-  = i"binary" i"logs" i"and" i"gtids" SourceResetOptions?
-  | i"replica" i"all"? Channel?
+  = "binary" "logs" "and" "gtids" SourceResetOptions?
+  | "replica" "all"? Channel?
 
 SourceResetOptions
-  = i"to" RealUlonglongNumber
+  = "to" RealUlonglongNumber
 
 ChangeSource
-  = i"change" i"replication" i"source" i"to" SourceDefinitions Channel?
+  = "change" "replication" "source" "to" SourceDefinitions Channel?
 
 SourceDefinitions
   = { SourceDefinition "," }+
 
 SourceDefinition
-  = i"source_host" "=" TextStringNoLinebreak
-  | i"network_namespace" "=" TextStringNoLinebreak
-  | i"source_bind" "=" TextStringNoLinebreak
-  | i"source_user" "=" TextStringNoLinebreak
-  | i"source_password" "=" TextStringNoLinebreak
-  | i"source_port" "=" UlongNumber
-  | i"source_connect_retry" "=" UlongNumber
-  | i"source_retry_count" "=" UlongNumber
-  | i"source_delay" "=" UlongNumber
-  | i"source_ssl" "=" UlongNumber
-  | i"source_ssl_ca" "=" TextStringNoLinebreak
-  | i"source_ssl_capath" "=" TextStringNoLinebreak
-  | i"source_tls_version" "=" TextStringNoLinebreak
-  | i"source_ssl_cert" "=" TextStringNoLinebreak
-  | i"source_tls_ciphersuites" "=" SourceTlsCiphersuitesDef
-  | i"source_ssl_cipher" "=" TextStringNoLinebreak
-  | i"source_ssl_key" "=" TextStringNoLinebreak
-  | i"source_ssl_verify_server_cert" "=" UlongNumber
-  | i"source_ssl_crl" "=" TextLiteral
-  | i"source_ssl_crlpath" "=" TextStringNoLinebreak
-  | i"source_public_key_path" "=" TextStringNoLinebreak
-  | i"get_source_public_key" "=" UlongNumber
-  | i"source_heartbeat_period" "=" UlongNumber
-  | i"ignore_server_ids" "=" ServerIdList
-  | i"source_compression_algorithms" "=" TextStringLiteral
-  | i"source_zstd_compression_level" "=" UlongNumber
-  | i"source_auto_position" "=" UlongNumber
-  | i"privilege_checks_user" "=" PrivilegeCheckDef
-  | i"require_row_format" "=" UlongNumber
-  | i"require_table_primary_key_check" "=" TablePrimaryKeyCheckDef
-  | i"source_connection_auto_failover" "=" RealUlongNumber
-  | i"assign_gtids_to_anonymous_transactions" "=" AssignGtidsToAnonymousTransactionsDefinition
-  | i"gtid_only" "=" RealUlongNumber
+  = "source_host" "=" TextStringNoLinebreak
+  | "network_namespace" "=" TextStringNoLinebreak
+  | "source_bind" "=" TextStringNoLinebreak
+  | "source_user" "=" TextStringNoLinebreak
+  | "source_password" "=" TextStringNoLinebreak
+  | "source_port" "=" UlongNumber
+  | "source_connect_retry" "=" UlongNumber
+  | "source_retry_count" "=" UlongNumber
+  | "source_delay" "=" UlongNumber
+  | "source_ssl" "=" UlongNumber
+  | "source_ssl_ca" "=" TextStringNoLinebreak
+  | "source_ssl_capath" "=" TextStringNoLinebreak
+  | "source_tls_version" "=" TextStringNoLinebreak
+  | "source_ssl_cert" "=" TextStringNoLinebreak
+  | "source_tls_ciphersuites" "=" SourceTlsCiphersuitesDef
+  | "source_ssl_cipher" "=" TextStringNoLinebreak
+  | "source_ssl_key" "=" TextStringNoLinebreak
+  | "source_ssl_verify_server_cert" "=" UlongNumber
+  | "source_ssl_crl" "=" TextLiteral
+  | "source_ssl_crlpath" "=" TextStringNoLinebreak
+  | "source_public_key_path" "=" TextStringNoLinebreak
+  | "get_source_public_key" "=" UlongNumber
+  | "source_heartbeat_period" "=" UlongNumber
+  | "ignore_server_ids" "=" ServerIdList
+  | "source_compression_algorithms" "=" TextStringLiteral
+  | "source_zstd_compression_level" "=" UlongNumber
+  | "source_auto_position" "=" UlongNumber
+  | "privilege_checks_user" "=" PrivilegeCheckDef
+  | "require_row_format" "=" UlongNumber
+  | "require_table_primary_key_check" "=" TablePrimaryKeyCheckDef
+  | "source_connection_auto_failover" "=" RealUlongNumber
+  | "assign_gtids_to_anonymous_transactions" "=" AssignGtidsToAnonymousTransactionsDefinition
+  | "gtid_only" "=" RealUlongNumber
   | SourceFileDef
 
 PrivilegeCheckDef
   = UserIdentifierOrText
-  | i"null"
+  | "null"
 
 TablePrimaryKeyCheckDef
-  = i"stream"
-  | i"on"
-  | i"off"
-  | i"generate"
+  = "stream"
+  | "on"
+  | "off"
+  | "generate"
 
 AssignGtidsToAnonymousTransactionsDefinition
-  = i"off"
-  | i"local"
+  = "off"
+  | "local"
   | TextStringLiteral
 
 SourceTlsCiphersuitesDef
   = TextStringNoLinebreak
-  | i"null"
+  | "null"
 
 SourceFileDef
-  = i"source_log_file" "=" TextStringNoLinebreak
-  | i"source_log_pos" "=" UlonglongNumber
-  | i"relay_log_file" "=" TextStringNoLinebreak
-  | i"relay_log_pos" "=" UlongNumber
+  = "source_log_file" "=" TextStringNoLinebreak
+  | "source_log_pos" "=" UlonglongNumber
+  | "relay_log_file" "=" TextStringNoLinebreak
+  | "relay_log_pos" "=" UlongNumber
 
 ServerIdList
   = "(" { UlongNumber "," }* ")"
 
 ChangeReplication
-  = i"change" i"replication" i"filter" { FilterDefinition "," }+ Channel?
+  = "change" "replication" "filter" { FilterDefinition "," }+ Channel?
 
 FilterDefinition
-  = i"replicate_do_db" "=" "(" FilterDbList? ")"
-  | i"replicate_ignore_db" "=" "(" FilterDbList? ")"
-  | i"replicate_do_table" "=" "(" FilterTableList? ")"
-  | i"replicate_ignore_table" "=" "(" FilterTableList? ")"
-  | i"replicate_wild_do_table" "=" "(" FilterStringList? ")"
-  | i"replicate_wild_ignore_table" "=" "(" FilterStringList? ")"
-  | i"replicate_rewrite_db" "=" "(" FilterDbPairList? ")"
+  = "replicate_do_db" "=" "(" FilterDbList? ")"
+  | "replicate_ignore_db" "=" "(" FilterDbList? ")"
+  | "replicate_do_table" "=" "(" FilterTableList? ")"
+  | "replicate_ignore_table" "=" "(" FilterTableList? ")"
+  | "replicate_wild_do_table" "=" "(" FilterStringList? ")"
+  | "replicate_wild_ignore_table" "=" "(" FilterStringList? ")"
+  | "replicate_rewrite_db" "=" "(" FilterDbPairList? ")"
 
 FilterDbList
   = { SchemaRef "," }+
@@ -1126,33 +1127,33 @@ FilterDbPairList
   = { SchemaIdentifierPair "," }+
 
 StartReplicaStatement
-  = i"start" i"replica" ReplicaThreadOptions? (i"until" ReplicaUntil)? UserOption? PasswordOption? DefaultAuthOption? PluginDirOption? Channel?
+  = "start" "replica" ReplicaThreadOptions? ("until" ReplicaUntil)? UserOption? PasswordOption? DefaultAuthOption? PluginDirOption? Channel?
 
 StopReplicaStatement
-  = i"stop" i"replica" ReplicaThreadOptions? Channel?
+  = "stop" "replica" ReplicaThreadOptions? Channel?
 
 ReplicaUntil
   = { SourceFileDef "," }+
-  | (i"sql_before_gtids" | i"sql_after_gtids") "=" TextString ("," SourceFileDef)*
-  | i"sql_after_mts_gaps" ("," SourceFileDef)*
+  | ("sql_before_gtids" | "sql_after_gtids") "=" TextString ("," SourceFileDef)*
+  | "sql_after_mts_gaps" ("," SourceFileDef)*
 
 UserOption
-  = i"user" "=" TextString
+  = "user" "=" TextString
 
 PasswordOption
-  = i"password" "=" TextString
+  = "password" "=" TextString
 
 DefaultAuthOption
-  = i"default_auth" "=" TextString
+  = "default_auth" "=" TextString
 
 PluginDirOption
-  = i"plugin_dir" "=" TextString
+  = "plugin_dir" "=" TextString
 
 ReplicaThreadOptions
   = { ReplicaThreadOption "," }+
 
 ReplicaThreadOption
-  = i"sql_thread"
+  = "sql_thread"
   | RELAY_THREAD
 
 GroupReplicationStartOptions
@@ -1164,39 +1165,39 @@ GroupReplicationStartOption
   | GroupReplicationPluginAuth
 
 GroupReplicationUser
-  = i"user" "=" TextStringNoLinebreak
+  = "user" "=" TextStringNoLinebreak
 
 GroupReplicationPassword
-  = i"password" "=" TextStringNoLinebreak
+  = "password" "=" TextStringNoLinebreak
 
 GroupReplicationPluginAuth
-  = i"default_auth" "=" TextStringNoLinebreak
+  = "default_auth" "=" TextStringNoLinebreak
 
 Replica
-  = i"slave"
-  | i"replica"
+  = "slave"
+  | "replica"
 
 PreparedStatement
-  = i"prepare" Identifier i"from" (TextLiteral | UserVariable)
+  = "prepare" Identifier "from" (TextLiteral | UserVariable)
   | ExecuteStatement
-  | (i"deallocate" | i"drop") i"prepare" Identifier
+  | ("deallocate" | "drop") "prepare" Identifier
 
 ExecuteStatement
-  = i"execute" Identifier (i"using" ExecuteVarList)?
+  = "execute" Identifier ("using" ExecuteVarList)?
 
 ExecuteVarList
   = { UserVariable "," }+
 
 CloneStatement
-  = i"clone" i"local" i"data" i"directory" Equal? TextStringLiteral
-  | i"clone" i"instance" i"from" User ":" UlongNumber i"identified" i"by" TextStringLiteral DataDirSSL?
+  = "clone" "local" "data" "directory" Equal? TextStringLiteral
+  | "clone" "instance" "from" User ":" UlongNumber "identified" "by" TextStringLiteral DataDirSSL?
 
 DataDirSSL
   = Ssl
-  | i"data" i"directory" Equal? TextStringLiteral Ssl?
+  | "data" "directory" Equal? TextStringLiteral Ssl?
 
 Ssl
-  = i"require" i"no"? i"ssl"
+  = "require" "no"? "ssl"
 
 AccountManagementStatement
   = AlterUserStatement
@@ -1215,100 +1216,100 @@ AccountManagementStatement
 // Require the operation on both registration branches. Bare named users keep
 // the ordinary AlterUserList path; bare USER() has no valid MySQL alternative.
 AlterUserStatement
-  = i"alter" i"user" IfExists? AlterUserList CreateUserTail
-  | i"alter" i"user" IfExists? UserFunction (IdentifiedByRandomPassword | IdentifiedByPassword) ReplacePassword? RetainCurrentPassword?
-  | i"alter" i"user" IfExists? UserFunction i"discard" i"old" i"password"
-  | i"alter" i"user" IfExists? UserFunction UserRegistration
-  | i"alter" i"user" IfExists? User i"default" i"role" (i"all" | i"none" | RoleList)
-  | i"alter" i"user" IfExists? User UserRegistration
+  = "alter" "user" IfExists? AlterUserList CreateUserTail
+  | "alter" "user" IfExists? UserFunction (IdentifiedByRandomPassword | IdentifiedByPassword) ReplacePassword? RetainCurrentPassword?
+  | "alter" "user" IfExists? UserFunction "discard" "old" "password"
+  | "alter" "user" IfExists? UserFunction UserRegistration
+  | "alter" "user" IfExists? User "default" "role" ("all" | "none" | RoleList)
+  | "alter" "user" IfExists? User UserRegistration
 
 AlterUserList
   = { AlterUser "," }+
 
 AlterUser
-  = User IdentifiedByPassword (i"replace" TextStringLiteral)? RetainCurrentPassword?
-  | User IdentifiedByRandomPassword (i"replace" TextStringLiteral)? RetainCurrentPassword?
+  = User IdentifiedByPassword ("replace" TextStringLiteral)? RetainCurrentPassword?
+  | User IdentifiedByRandomPassword ("replace" TextStringLiteral)? RetainCurrentPassword?
   | User IdentifiedWithPlugin
   | User IdentifiedWithPluginAsAuth RetainCurrentPassword?
-  | User IdentifiedWithPluginByPassword (i"replace" TextStringLiteral)? RetainCurrentPassword?
+  | User IdentifiedWithPluginByPassword ("replace" TextStringLiteral)? RetainCurrentPassword?
   | User IdentifiedWithPluginByRandomPassword RetainCurrentPassword?
   | User DiscardOldPassword?
-  | User i"add" Factor Identification (i"add" Factor Identification)?
-  | User i"modify" Factor Identification (i"modify" Factor Identification)?
-  | User i"drop" Factor (i"drop" Factor)?
+  | User "add" Factor Identification ("add" Factor Identification)?
+  | User "modify" Factor Identification ("modify" Factor Identification)?
+  | User "drop" Factor ("drop" Factor)?
 
 UserFunction
-  = i"user" Parentheses
-  | (i"session_user(" | i"system_user(") ")"
+  = "user" Parentheses
+  | ("session_user(" | "system_user(") ")"
 
 CreateUserStatement
-  = i"create" i"user" IfNotExists? CreateUserList DefaultRoleClause? CreateUserTail
+  = "create" "user" IfNotExists? CreateUserList DefaultRoleClause? CreateUserTail
 
 CreateUserTail
   = RequireClause? ConnectOptions? AccountLockPasswordExpireOptions* UserAttributes?
 
 UserAttributes
-  = i"attribute" TextStringLiteral
-  | i"comment" TextStringLiteral
+  = "attribute" TextStringLiteral
+  | "comment" TextStringLiteral
 
 DefaultRoleClause
-  = i"default" i"role" RoleList
+  = "default" "role" RoleList
 
 RequireClause
-  = i"require" RequireList
-  | i"require" (i"ssl" | i"x509" | i"none")
+  = "require" RequireList
+  | "require" ("ssl" | "x509" | "none")
 
 ConnectOptions
-  = i"with" ConnectOption+
+  = "with" ConnectOption+
 
 AccountLockPasswordExpireOptions
-  = i"account" (i"lock" | i"unlock")
-  | i"password" i"expire" (i"interval" RealUlongNumber DAY | i"never" | i"default")?
-  | i"password" i"history" (RealUlongNumber | i"default")
-  | i"password" i"reuse" i"interval" (RealUlongNumber DAY | i"default")
-  | i"password" i"require" i"current" (i"default" | i"optional")?
-  | i"failed_login_attempts" RealUlongNumber
-  | i"password_lock_time" (RealUlongNumber | i"unbounded")
+  = "account" ("lock" | "unlock")
+  | "password" "expire" ("interval" RealUlongNumber DAY | "never" | "default")?
+  | "password" "history" (RealUlongNumber | "default")
+  | "password" "reuse" "interval" (RealUlongNumber DAY | "default")
+  | "password" "require" "current" ("default" | "optional")?
+  | "failed_login_attempts" RealUlongNumber
+  | "password_lock_time" (RealUlongNumber | "unbounded")
 
 DropUserStatement
-  = i"drop" i"user" IfExists? UserList
+  = "drop" "user" IfExists? UserList
 
 GrantStatement
-  = i"grant" RoleOrPrivilegesList i"to" UserList (i"with" i"admin" i"option")?
-  | i"grant" RoleOrPrivilegesList i"on" AclType? GrantIdentifier i"to" GrantTargetList GrantOptions? GrantAs?
-  | i"grant" i"all" i"privileges"? i"on" AclType? GrantIdentifier i"to" GrantTargetList GrantOptions? GrantAs?
-  | i"grant" i"proxy" i"on" User i"to" GrantTargetList (i"with" i"grant" i"option")?
+  = "grant" RoleOrPrivilegesList "to" UserList ("with" "admin" "option")?
+  | "grant" RoleOrPrivilegesList "on" AclType? GrantIdentifier "to" GrantTargetList GrantOptions? GrantAs?
+  | "grant" "all" "privileges"? "on" AclType? GrantIdentifier "to" GrantTargetList GrantOptions? GrantAs?
+  | "grant" "proxy" "on" User "to" GrantTargetList ("with" "grant" "option")?
 
 GrantTargetList
   = UserList
 
 GrantOptions
-  = i"with" GrantOption
+  = "with" GrantOption
 
 ExceptRoleList
-  = i"except" RoleList
+  = "except" RoleList
 
 WithRoles
-  = i"with" i"role" RoleList
-  | i"with" i"role" i"all" ExceptRoleList?
-  | i"with" i"role" i"none"
-  | i"with" i"role" i"default"
+  = "with" "role" RoleList
+  | "with" "role" "all" ExceptRoleList?
+  | "with" "role" "none"
+  | "with" "role" "default"
 
 RenameUserStatement
-  = i"rename" i"user" { (User i"to" User) "," }+
+  = "rename" "user" { (User "to" User) "," }+
 
 RevokeStatement
-  = i"revoke" IfExists? RoleOrPrivilegesList i"from" UserList IgnoreUnknownUser?
-  | i"revoke" IfExists? RoleOrPrivilegesList i"on" AclType? GrantIdentifier i"from" UserList IgnoreUnknownUser?
-  | i"revoke" IfExists? i"all" i"privileges"? i"on" AclType? GrantIdentifier i"from" UserList IgnoreUnknownUser?
-  | i"revoke" IfExists? i"all" i"privileges"? "," i"grant" i"option" i"from" UserList IgnoreUnknownUser?
-  | i"revoke" IfExists? i"proxy" i"on" User i"from" UserList IgnoreUnknownUser?
+  = "revoke" IfExists? RoleOrPrivilegesList "from" UserList IgnoreUnknownUser?
+  | "revoke" IfExists? RoleOrPrivilegesList "on" AclType? GrantIdentifier "from" UserList IgnoreUnknownUser?
+  | "revoke" IfExists? "all" "privileges"? "on" AclType? GrantIdentifier "from" UserList IgnoreUnknownUser?
+  | "revoke" IfExists? "all" "privileges"? "," "grant" "option" "from" UserList IgnoreUnknownUser?
+  | "revoke" IfExists? "proxy" "on" User "from" UserList IgnoreUnknownUser?
 
 AclType
-  = i"table"
-  | i"function"
-  | i"procedure"
-  | i"library"
+  = "table"
+  | "function"
+  | "procedure"
+  | "library"
 
 RoleOrPrivilegesList
   = { RoleOrPrivilege "," }+
@@ -1318,33 +1319,33 @@ RoleOrPrivilegesList
 RoleOrPrivilege
   = RoleIdentifierOrText ColumnInternalRefList?
   | RoleIdentifierOrText UserVariable
-  | (i"select" | i"insert" | i"update" | i"references") ColumnInternalRefList?
-  | (i"delete" | i"usage" | i"index" | i"drop" | i"execute" | i"reload" | i"shutdown" | i"process" | i"file" | i"proxy" | i"super" | i"event" | i"trigger")
-  | i"grant" i"option"
-  | i"show" DATABASES
-  | i"create" (i"temporary" i"tables" | (i"routine" | i"tablespace" | i"user" | i"view"))?
-  | i"lock" i"tables"
-  | i"replication" (i"client" | i"slave")
-  | i"show" i"view"
-  | i"alter" i"routine"?
-  | (i"create" | i"drop") i"role"
+  | ("select" | "insert" | "update" | "references") ColumnInternalRefList?
+  | ("delete" | "usage" | "index" | "drop" | "execute" | "reload" | "shutdown" | "process" | "file" | "proxy" | "super" | "event" | "trigger")
+  | "grant" "option"
+  | "show" DATABASES
+  | "create" ("temporary" "tables" | ("routine" | "tablespace" | "user" | "view"))?
+  | "lock" "tables"
+  | "replication" ("client" | "slave")
+  | "show" "view"
+  | "alter" "routine"?
+  | ("create" | "drop") "role"
 
 RequireList
-  = { RequireListElement i"and"? }+
+  = { RequireListElement "and"? }+
 
 RequireListElement
-  = i"cipher" TextString
-  | i"issuer" TextString
-  | i"subject" TextString
+  = "cipher" TextString
+  | "issuer" TextString
+  | "subject" TextString
 
 GrantOption
-  = i"grant" i"option"
+  = "grant" "option"
 
 SetRoleStatement
-  = i"set" i"role" RoleList
-  | i"set" i"role" (i"none" | i"default")
-  | i"set" i"default" i"role" (RoleList | i"none" | i"all") i"to" RoleList
-  | i"set" i"role" i"all" (i"except" RoleList)?
+  = "set" "role" RoleList
+  | "set" "role" ("none" | "default")
+  | "set" "default" "role" (RoleList | "none" | "all") "to" RoleList
+  | "set" "role" "all" ("except" RoleList)?
 
 RoleList
   = { Role "," }+
@@ -1353,78 +1354,78 @@ Role
   = RoleIdentifierOrText UserVariable?
 
 TableAdministrationStatement
-  = i"analyze" NoWriteToBinLog? i"table" TableRefList Histogram?
-  | i"check" i"table" TableRefList CheckOption*
-  | i"checksum" i"table" TableRefList (i"quick" | i"extended")?
-  | i"optimize" NoWriteToBinLog? (i"table" | i"tables") TableRefList
-  | i"repair" NoWriteToBinLog? i"table" TableRefList RepairType*
+  = "analyze" NoWriteToBinLog? "table" TableRefList Histogram?
+  | "check" "table" TableRefList CheckOption*
+  | "checksum" "table" TableRefList ("quick" | "extended")?
+  | "optimize" NoWriteToBinLog? ("table" | "tables") TableRefList
+  | "repair" NoWriteToBinLog? "table" TableRefList RepairType*
 
 HistogramAutoUpdate
-  = (i"manual" | i"auto") i"update"
+  = ("manual" | "auto") "update"
 
 HistogramUpdateParam
   = HistogramNumBuckets? HistogramAutoUpdate?
-  | i"using" i"data" TextStringLiteral
+  | "using" "data" TextStringLiteral
 
 HistogramNumBuckets
-  = i"with" IntegerLiteral i"buckets"
+  = "with" IntegerLiteral "buckets"
 
 Histogram
-  = i"update" i"histogram" i"on" IdentifierList HistogramUpdateParam
-  | i"drop" i"histogram" i"on" IdentifierList
+  = "update" "histogram" "on" IdentifierList HistogramUpdateParam
+  | "drop" "histogram" "on" IdentifierList
 
 CheckOption
-  = i"for" i"upgrade"
-  | (i"quick" | i"fast" | i"medium" | i"extended" | i"changed")
+  = "for" "upgrade"
+  | ("quick" | "fast" | "medium" | "extended" | "changed")
 
 RepairType
-  = i"quick"
-  | i"extended"
-  | i"use_frm"
+  = "quick"
+  | "extended"
+  | "use_frm"
 
 UninstallStatement
-  = i"uninstall" i"plugin" PluginRef
-  | i"uninstall" i"component" { ComponentRef "," }+
+  = "uninstall" "plugin" PluginRef
+  | "uninstall" "component" { ComponentRef "," }+
 
 InstallStatement
-  = i"install" i"plugin" Identifier i"soname" TextStringLiteral
-  | i"install" i"component" TextStringLiteralList InstallSetValueList?
+  = "install" "plugin" Identifier "soname" TextStringLiteral
+  | "install" "component" TextStringLiteralList InstallSetValueList?
 
 InstallOptionType
-  = i"global"
-  | i"persist"
+  = "global"
+  | "persist"
 
 InstallSetRvalue
   = Expression
-  | i"on"
+  | "on"
 
 InstallSetValue
   = InstallOptionType? InstallLvalueVariable Equal InstallSetRvalue
 
 InstallSetValueList
-  = i"set" { InstallSetValue "," }+
+  = "set" { InstallSetValue "," }+
 
 SetStatement
-  = i"set" StartOptionValueList
+  = "set" StartOptionValueList
 
 StartOptionValueList
   = OptionValueNoOptionType OptionValueListContinued
-  | i"transaction" TransactionCharacteristics
+  | "transaction" TransactionCharacteristics
   | OptionType StartOptionValueListFollowingOptionType
-  | i"password" (i"for" User)? Equal TextString ReplacePassword? RetainCurrentPassword?
-  | i"password" (i"for" User)? i"to" i"random" ReplacePassword? RetainCurrentPassword?
+  | "password" ("for" User)? Equal TextString ReplacePassword? RetainCurrentPassword?
+  | "password" ("for" User)? "to" "random" ReplacePassword? RetainCurrentPassword?
 
 TransactionCharacteristics
   = TransactionAccessMode ("," IsolationLevel)?
   | IsolationLevel ("," TransactionAccessMode)?
 
 TransactionAccessMode
-  = i"read" (i"write" | i"only")
+  = "read" ("write" | "only")
 
 IsolationLevel
-  = i"isolation" i"level" i"repeatable" i"read"
-  | i"isolation" i"level" i"read" (i"committed" | i"uncommitted")
-  | i"isolation" i"level" i"serializable"
+  = "isolation" "level" "repeatable" "read"
+  | "isolation" "level" "read" ("committed" | "uncommitted")
+  | "isolation" "level" "serializable"
 
 OptionValueListContinued
   = ("," OptionValue)*
@@ -1435,175 +1436,175 @@ OptionValue
 
 StartOptionValueListFollowingOptionType
   = OptionValueFollowingOptionType OptionValueListContinued
-  | i"transaction" TransactionCharacteristics
+  | "transaction" TransactionCharacteristics
 
 OptionValueFollowingOptionType
   = LvalueVariable Equal SetExprOrDefault
 
 SetExprOrDefault
   = Expression
-  | i"default"
-  | i"on"
-  | i"all"
-  | i"binary"
-  | i"row"
-  | i"system"
+  | "default"
+  | "on"
+  | "all"
+  | "binary"
+  | "row"
+  | "system"
 
 ShowDatabasesStatement
-  = i"show" DATABASES LikeOrWhere?
+  = "show" DATABASES LikeOrWhere?
 
 ShowTablesStatement
-  = i"show" ShowCommandType? i"tables" InDb? LikeOrWhere?
+  = "show" ShowCommandType? "tables" InDb? LikeOrWhere?
 
 ShowTriggersStatement
-  = i"show" i"full"? i"triggers" InDb? LikeOrWhere?
+  = "show" "full"? "triggers" InDb? LikeOrWhere?
 
 ShowEventsStatement
-  = i"show" i"events" InDb? LikeOrWhere?
+  = "show" "events" InDb? LikeOrWhere?
 
 ShowTableStatusStatement
-  = i"show" i"table" i"status" InDb? LikeOrWhere?
+  = "show" "table" "status" InDb? LikeOrWhere?
 
 ShowOpenTablesStatement
-  = i"show" i"open" i"tables" InDb? LikeOrWhere?
+  = "show" "open" "tables" InDb? LikeOrWhere?
 
 ShowParseTreeStatement
-  = i"show" i"parse_tree" SimpleStatement
+  = "show" "parse_tree" SimpleStatement
 
 ShowPluginsStatement
-  = i"show" i"plugins"
+  = "show" "plugins"
 
 ShowEngineLogsStatement
-  = i"show" i"engine" EngineOrAll i"logs"
+  = "show" "engine" EngineOrAll "logs"
 
 ShowEngineMutexStatement
-  = i"show" i"engine" EngineOrAll i"mutex"
+  = "show" "engine" EngineOrAll "mutex"
 
 ShowEngineStatusStatement
-  = i"show" i"engine" EngineOrAll i"status"
+  = "show" "engine" EngineOrAll "status"
 
 ShowColumnsStatement
-  = i"show" ShowCommandType? COLUMNS (i"from" | i"in") TableRef InDb? LikeOrWhere?
+  = "show" ShowCommandType? COLUMNS ("from" | "in") TableRef InDb? LikeOrWhere?
 
 ShowBinaryLogsStatement
-  = i"show" i"binary" i"logs"
+  = "show" "binary" "logs"
 
 ShowBinaryLogStatusStatement
-  = i"show" i"binary" i"log" i"status"
+  = "show" "binary" "log" "status"
 
 ShowReplicasStatement
-  = i"show" i"replicas"
+  = "show" "replicas"
 
 ShowBinlogEventsStatement
-  = i"show" i"binlog" i"events" (i"in" TextString)? (i"from" UlonglongNumber)? LimitClause? Channel?
+  = "show" "binlog" "events" ("in" TextString)? ("from" UlonglongNumber)? LimitClause? Channel?
 
 ShowRelaylogEventsStatement
-  = i"show" i"relaylog" i"events" (i"in" TextString)? (i"from" UlonglongNumber)? LimitClause? Channel?
+  = "show" "relaylog" "events" ("in" TextString)? ("from" UlonglongNumber)? LimitClause? Channel?
 
 ShowKeysStatement
-  = i"show" i"extended"? (i"index" | i"indexes" | i"keys") FromOrIn TableRef InDb? WhereClause?
+  = "show" "extended"? ("index" | "indexes" | "keys") FromOrIn TableRef InDb? WhereClause?
 
 ShowEnginesStatement
-  = i"show" i"storage"? i"engines"
+  = "show" "storage"? "engines"
 
 ShowCountWarningsStatement
-  = i"show" i"count(" "*" ")" i"warnings"
+  = "show" "count(" "*" ")" "warnings"
 
 ShowCountErrorsStatement
-  = i"show" i"count(" "*" ")" i"errors"
+  = "show" "count(" "*" ")" "errors"
 
 ShowWarningsStatement
-  = i"show" i"warnings" LimitClause?
+  = "show" "warnings" LimitClause?
 
 ShowErrorsStatement
-  = i"show" i"errors" LimitClause?
+  = "show" "errors" LimitClause?
 
 ShowProfilesStatement
-  = i"show" i"profiles"
+  = "show" "profiles"
 
 ShowProfileStatement
-  = i"show" i"profile" ProfileDefinitions? (i"for" i"query" IntegerLiteral)? LimitClause?
+  = "show" "profile" ProfileDefinitions? ("for" "query" IntegerLiteral)? LimitClause?
 
 ShowStatusStatement
-  = i"show" OptionType? i"status" LikeOrWhere?
+  = "show" OptionType? "status" LikeOrWhere?
 
 ShowProcessListStatement
-  = i"show" i"full"? i"processlist"
+  = "show" "full"? "processlist"
 
 ShowVariablesStatement
-  = i"show" OptionType? i"variables" LikeOrWhere?
+  = "show" OptionType? "variables" LikeOrWhere?
 
 ShowCharacterSetStatement
-  = i"show" Charset LikeOrWhere?
+  = "show" Charset LikeOrWhere?
 
 ShowCollationStatement
-  = i"show" i"collation" LikeOrWhere?
+  = "show" "collation" LikeOrWhere?
 
 ShowPrivilegesStatement
-  = i"show" i"privileges"
+  = "show" "privileges"
 
 ShowGrantsStatement
-  = i"show" i"grants" (i"for" User (i"using" UserList)?)?
+  = "show" "grants" ("for" User ("using" UserList)?)?
 
 ShowCreateDatabaseStatement
-  = i"show" i"create" DATABASE IfNotExists? SchemaRef
+  = "show" "create" DATABASE IfNotExists? SchemaRef
 
 ShowCreateTableStatement
-  = i"show" i"create" i"table" TableRef
+  = "show" "create" "table" TableRef
 
 ShowCreateViewStatement
-  = i"show" i"create" i"view" ViewRef
+  = "show" "create" "view" ViewRef
 
 ShowReplicaStatusStatement
-  = i"show" i"replica" i"status" Channel?
+  = "show" "replica" "status" Channel?
 
 ShowCreateProcedureStatement
-  = i"show" i"create" i"procedure" ProcedureRef
+  = "show" "create" "procedure" ProcedureRef
 
 ShowCreateFunctionStatement
-  = i"show" i"create" i"function" FunctionRef
+  = "show" "create" "function" FunctionRef
 
 ShowCreateTriggerStatement
-  = i"show" i"create" i"trigger" TriggerRef
+  = "show" "create" "trigger" TriggerRef
 
 ShowProcedureStatusStatement
-  = i"show" i"procedure" i"status" LikeOrWhere?
+  = "show" "procedure" "status" LikeOrWhere?
 
 ShowCreateLibraryStatement
-  = i"show" i"create" i"library" QualifiedIdentifier
+  = "show" "create" "library" QualifiedIdentifier
 
 ShowLibraryStatusStatement
-  = i"show" i"library" i"status" LikeOrWhere?
+  = "show" "library" "status" LikeOrWhere?
 
 ShowCreateMaskingPolicyStatement
-  = i"show" i"create" i"masking" i"policy" Identifier
+  = "show" "create" "masking" "policy" Identifier
 
 ShowFunctionStatusStatement
-  = i"show" i"function" i"status" LikeOrWhere?
+  = "show" "function" "status" LikeOrWhere?
 
 ShowProcedureCodeStatement
-  = i"show" i"procedure" i"code" ProcedureRef
+  = "show" "procedure" "code" ProcedureRef
 
 ShowFunctionCodeStatement
-  = i"show" i"function" i"code" FunctionRef
+  = "show" "function" "code" FunctionRef
 
 ShowCreateEventStatement
-  = i"show" i"create" i"event" EventRef
+  = "show" "create" "event" EventRef
 
 ShowCreateUserStatement
-  = i"show" i"create" i"user" User
+  = "show" "create" "user" User
 
 ShowCommandType
-  = i"full"
-  | i"extended" i"full"?
+  = "full"
+  | "extended" "full"?
 
 EngineOrAll
   = EngineRef
-  | i"all"
+  | "all"
 
 FromOrIn
-  = i"from"
-  | i"in"
+  = "from"
+  | "in"
 
 InDb
   = FromOrIn Identifier
@@ -1612,18 +1613,18 @@ ProfileDefinitions
   = { ProfileDefinition "," }+
 
 ProfileDefinition
-  = i"block" i"io"
-  | i"context" i"switches"
-  | i"page" i"faults"
-  | (i"all" | i"cpu" | i"ipc" | i"memory" | i"source" | i"swaps")
+  = "block" "io"
+  | "context" "switches"
+  | "page" "faults"
+  | ("all" | "cpu" | "ipc" | "memory" | "source" | "swaps")
 
 OtherAdministrativeStatement
-  = i"binlog" TextLiteral
-  | i"cache" i"index" KeyCacheListOrParts i"in" (Identifier | i"default")
-  | i"flush" NoWriteToBinLog? (FlushTables | { FlushOption "," }+)
-  | i"kill" (i"connection" | i"query")? Expression
-  | i"load" i"index" INTO i"cache" PreloadTail
-  | i"shutdown"
+  = "binlog" TextLiteral
+  | "cache" "index" KeyCacheListOrParts "in" (Identifier | "default")
+  | "flush" NoWriteToBinLog? (FlushTables | { FlushOption "," }+)
+  | "kill" ("connection" | "query")? Expression
+  | "load" "index" INTO "cache" PreloadTail
+  | "shutdown"
 
 KeyCacheListOrParts
   = KeyCacheList
@@ -1636,50 +1637,50 @@ AssignToKeycache
   = TableRef CacheKeyList?
 
 AssignToKeycachePartition
-  = TableRef i"partition" "(" AllOrPartitionNameList ")" CacheKeyList?
+  = TableRef "partition" "(" AllOrPartitionNameList ")" CacheKeyList?
 
 CacheKeyList
   = KeyOrIndex "(" KeyUsageList? ")"
 
 KeyUsageElement
   = Identifier
-  | i"primary"
+  | "primary"
 
 KeyUsageList
   = { KeyUsageElement "," }+
 
 FlushOption
-  = (i"privileges" | i"status" | i"user_resources")
-  | LogType? i"logs"
-  | i"relay" i"logs" Channel?
-  | i"optimizer_costs"
+  = ("privileges" | "status" | "user_resources")
+  | LogType? "logs"
+  | "relay" "logs" Channel?
+  | "optimizer_costs"
 
 LogType
-  = i"binary"
-  | i"engine"
-  | i"error"
-  | i"general"
-  | i"slow"
+  = "binary"
+  | "engine"
+  | "error"
+  | "general"
+  | "slow"
 
 FlushTables
-  = (i"tables" | i"table") (i"with" i"read" i"lock" | FlushTableList FlushTablesOptions?)?
+  = ("tables" | "table") ("with" "read" "lock" | FlushTableList FlushTablesOptions?)?
 
 FlushTablesOptions
-  = i"for" i"export"
-  | i"with" i"read" i"lock"
+  = "for" "export"
+  | "with" "read" "lock"
 
 PreloadTail
-  = TableRef AdminPartition CacheKeyList? (i"ignore" i"leaves")?
+  = TableRef AdminPartition CacheKeyList? ("ignore" "leaves")?
   | PreloadList
 
 PreloadList
   = { PreloadKeys "," }+
 
 PreloadKeys
-  = TableRef CacheKeyList? (i"ignore" i"leaves")?
+  = TableRef CacheKeyList? ("ignore" "leaves")?
 
 AdminPartition
-  = i"partition" "(" AllOrPartitionNameList ")"
+  = "partition" "(" AllOrPartitionNameList ")"
 
 ResourceGroupManagement
   = CreateResourceGroup
@@ -1688,32 +1689,32 @@ ResourceGroupManagement
   | DropResourceGroup
 
 CreateResourceGroup
-  = i"create" i"resource" i"group" Identifier i"type" Equal? (i"user" | i"system") ResourceGroupVcpuList? ResourceGroupPriority? ResourceGroupEnableDisable?
+  = "create" "resource" "group" Identifier "type" Equal? ("user" | "system") ResourceGroupVcpuList? ResourceGroupPriority? ResourceGroupEnableDisable?
 
 ResourceGroupVcpuList
-  = i"vcpu" Equal? { VcpuNumOrRange ","? }+
+  = "vcpu" Equal? { VcpuNumOrRange ","? }+
 
 VcpuNumOrRange
   = IntegerLiteral ("-" IntegerLiteral)?
 
 ResourceGroupPriority
-  = i"thread_priority" Equal? IntegerLiteral
+  = "thread_priority" Equal? IntegerLiteral
 
 ResourceGroupEnableDisable
-  = i"enable"
-  | i"disable"
+  = "enable"
+  | "disable"
 
 AlterResourceGroup
-  = i"alter" i"resource" i"group" ResourceGroupRef ResourceGroupVcpuList? ResourceGroupPriority? ResourceGroupEnableDisable? i"force"?
+  = "alter" "resource" "group" ResourceGroupRef ResourceGroupVcpuList? ResourceGroupPriority? ResourceGroupEnableDisable? "force"?
 
 SetResourceGroup
-  = i"set" i"resource" i"group" Identifier (i"for" ThreadIdList)?
+  = "set" "resource" "group" Identifier ("for" ThreadIdList)?
 
 ThreadIdList
   = { RealUlongNumber ","? }+
 
 DropResourceGroup
-  = i"drop" i"resource" i"group" ResourceGroupRef i"force"?
+  = "drop" "resource" "group" ResourceGroupRef "force"?
 
 UtilityStatement
   = DescribeStatement
@@ -1723,19 +1724,19 @@ UtilityStatement
   | RestartServer
 
 DescribeStatement
-  = (i"explain" | i"describe" | i"desc") TableRef ((TextString | ColumnRef))?
+  = ("explain" | "describe" | "desc") TableRef ((TextString | ColumnRef))?
 
 ExplainInto
   = INTO UserVariable
 
 HelpCommand
-  = i"help" TextOrIdentifier
+  = "help" TextOrIdentifier
 
 UseCommand
-  = i"use" SchemaRef
+  = "use" SchemaRef
 
 RestartServer
-  = i"restart"
+  = "restart"
 
 CompOp
   = "="
@@ -1747,45 +1748,45 @@ CompOp
   | NOT_EQUAL
 
 ArrayCast
-  = i"array"
+  = "array"
 
 JsonOperator
   = "->" TextStringLiteral
   | "->>" TextStringLiteral
 
 SumExpr
-  = i"avg" "(" DISTINCT? InSumExpr ")" WindowingClause?
-  | i"bit_and(" InSumExpr ")" WindowingClause?
-  | i"bit_or(" InSumExpr ")" WindowingClause?
-  | i"bit_xor(" InSumExpr ")" WindowingClause?
+  = "avg" "(" DISTINCT? InSumExpr ")" WindowingClause?
+  | "bit_and(" InSumExpr ")" WindowingClause?
+  | "bit_or(" InSumExpr ")" WindowingClause?
+  | "bit_xor(" InSumExpr ")" WindowingClause?
   | JsonFunction
-  | i"st_collect(" DISTINCT? InSumExpr ")" WindowingClause?
-  | i"count(" i"all"? "*" ")" WindowingClause?
-  | i"count(" InSumExpr ")" WindowingClause?
-  | i"count(" DISTINCT ExprList ")" WindowingClause?
-  | i"min(" DISTINCT? InSumExpr ")" WindowingClause?
-  | i"max(" DISTINCT? InSumExpr ")" WindowingClause?
-  | (i"stddev(" | i"stddev_pop(" | i"std(") InSumExpr ")" WindowingClause?
-  | (i"variance(" | i"var_pop(") InSumExpr ")" WindowingClause?
-  | i"stddev_samp(" InSumExpr ")" WindowingClause?
-  | i"var_samp(" InSumExpr ")" WindowingClause?
-  | i"sum(" InSumExpr ")" WindowingClause?
-  | i"sum(" DISTINCT InSumExpr ")" WindowingClause?
-  | i"group_concat(" DISTINCT? ExprList OrderClause? (i"separator" TextString)? ")" WindowingClause?
+  | "st_collect(" DISTINCT? InSumExpr ")" WindowingClause?
+  | "count(" "all"? "*" ")" WindowingClause?
+  | "count(" InSumExpr ")" WindowingClause?
+  | "count(" DISTINCT ExprList ")" WindowingClause?
+  | "min(" DISTINCT? InSumExpr ")" WindowingClause?
+  | "max(" DISTINCT? InSumExpr ")" WindowingClause?
+  | ("stddev(" | "stddev_pop(" | "std(") InSumExpr ")" WindowingClause?
+  | ("variance(" | "var_pop(") InSumExpr ")" WindowingClause?
+  | "stddev_samp(" InSumExpr ")" WindowingClause?
+  | "var_samp(" InSumExpr ")" WindowingClause?
+  | "sum(" InSumExpr ")" WindowingClause?
+  | "sum(" DISTINCT InSumExpr ")" WindowingClause?
+  | "group_concat(" DISTINCT? ExprList OrderClause? ("separator" TextString)? ")" WindowingClause?
 
 GroupingOperation
-  = i"grouping" "(" ExprList ")"
+  = "grouping" "(" ExprList ")"
 
 WindowFunctionCall
-  = (i"row_number" | i"rank" | i"dense_rank" | i"cume_dist" | i"percent_rank") Parentheses WindowingClause
-  | i"ntile" "(" StableInteger ")" WindowingClause
-  | (i"lead" | i"lag") "(" Expression LeadLagInfo? ")" NullTreatment? WindowingClause
-  | (i"first_value" | i"last_value") ExprWithParentheses NullTreatment? WindowingClause
-  | i"nth_value" "(" Expression "," SimpleExpression ")" (i"from" (i"first" | i"last"))? NullTreatment? WindowingClause
+  = ("row_number" | "rank" | "dense_rank" | "cume_dist" | "percent_rank") Parentheses WindowingClause
+  | "ntile" "(" StableInteger ")" WindowingClause
+  | ("lead" | "lag") "(" Expression LeadLagInfo? ")" NullTreatment? WindowingClause
+  | ("first_value" | "last_value") ExprWithParentheses NullTreatment? WindowingClause
+  | "nth_value" "(" Expression "," SimpleExpression ")" ("from" ("first" | "last"))? NullTreatment? WindowingClause
 
 SamplingMethod
-  = i"system"
-  | i"bernoulli"
+  = "system"
+  | "bernoulli"
 
 SamplingPercentage
   = UlonglongNumber
@@ -1793,10 +1794,10 @@ SamplingPercentage
   | "?"
 
 TablesampleClause
-  = i"tablesample" SamplingMethod "(" SamplingPercentage ")"
+  = "tablesample" SamplingMethod "(" SamplingPercentage ")"
 
 WindowingClause
-  = i"over" (WindowName | WindowSpec)
+  = "over" (WindowName | WindowSpec)
 
 StableInteger
   = Int64Literal
@@ -1808,14 +1809,14 @@ ParamOrVar
   | UserVariable
 
 NullTreatment
-  = (i"respect" | i"ignore") i"nulls"
+  = ("respect" | "ignore") "nulls"
 
 JsonFunction
-  = i"json_arrayagg(" InSumExpr JsonConstructorNullClause? ")" WindowingClause?
-  | i"json_objectagg(" InSumExpr "," InSumExpr ")" WindowingClause?
+  = "json_arrayagg(" InSumExpr JsonConstructorNullClause? ")" WindowingClause?
+  | "json_objectagg(" InSumExpr "," InSumExpr ")" WindowingClause?
 
 InSumExpr
-  = i"all"? Expression
+  = "all"? Expression
 
 IdentListArg
   = IdentList
@@ -1825,82 +1826,82 @@ IdentList
   = { SimpleIdentifier "," }+
 
 FulltextOptions
-  = i"in" i"boolean" i"mode"
-  | i"in" i"natural" i"language" i"mode" (i"with" i"query" i"expansion")?
-  | i"with" i"query" i"expansion"
+  = "in" "boolean" "mode"
+  | "in" "natural" "language" "mode" ("with" "query" "expansion")?
+  | "with" "query" "expansion"
 
 RuntimeFunctionCall
-  = CHAR "(" ExprList (i"using" CharsetName)? ")"
-  | i"current_user" Parentheses?
-  | i"date" ExprWithParentheses
+  = CHAR "(" ExprList ("using" CharsetName)? ")"
+  | "current_user" Parentheses?
+  | "date" ExprWithParentheses
   | DAY ExprWithParentheses
   | HOUR ExprWithParentheses
-  | i"insert" "(" Expression "," Expression "," Expression "," Expression ")"
-  | i"interval" "(" Expression ("," Expression)+ ")"
-  | i"json_value" "(" SimpleExpression "," TextLiteral ReturningType? OnEmptyOrError? ")"
-  | i"left" "(" Expression "," Expression ")"
+  | "insert" "(" Expression "," Expression "," Expression "," Expression ")"
+  | "interval" "(" Expression ("," Expression)+ ")"
+  | "json_value" "(" SimpleExpression "," TextLiteral ReturningType? OnEmptyOrError? ")"
+  | "left" "(" Expression "," Expression ")"
   | MINUTE ExprWithParentheses
   | MONTH ExprWithParentheses
-  | i"right" "(" Expression "," Expression ")"
+  | "right" "(" Expression "," Expression ")"
   | SECOND ExprWithParentheses
-  | i"time" ExprWithParentheses
-  | i"timestamp" "(" Expression ("," Expression)? ")"
+  | "time" ExprWithParentheses
+  | "timestamp" "(" Expression ("," Expression)? ")"
   | TrimFunction
   | UserFunction
   | YEAR ExprWithParentheses
-  | i"adddate(" Expression "," (Expression | i"interval" Expression Interval) ")"
-  | i"subdate(" Expression "," (Expression | i"interval" Expression Interval) ")"
-  | i"curdate(" ")"
-  | i"current_date" Parentheses?
-  | i"curtime(" FractionalPrecision? ")"
-  | i"current_time" TimeFunctionParameters?
-  | i"date_add(" Expression "," i"interval" Expression Interval ")"
-  | i"date_sub(" Expression "," i"interval" Expression Interval ")"
-  | i"extract(" Interval i"from" Expression ")"
-  | i"get_format" "(" DateTimeTtype "," Expression ")"
-  | i"log" "(" Expression ("," Expression)? ")"
+  | "adddate(" Expression "," (Expression | "interval" Expression Interval) ")"
+  | "subdate(" Expression "," (Expression | "interval" Expression Interval) ")"
+  | "curdate(" ")"
+  | "current_date" Parentheses?
+  | "curtime(" FractionalPrecision? ")"
+  | "current_time" TimeFunctionParameters?
+  | "date_add(" Expression "," "interval" Expression Interval ")"
+  | "date_sub(" Expression "," "interval" Expression Interval ")"
+  | "extract(" Interval "from" Expression ")"
+  | "get_format" "(" DateTimeTtype "," Expression ")"
+  | "log" "(" Expression ("," Expression)? ")"
   | NOW TimeFunctionParameters?
-  | i"now(" FractionalPrecision? ")"
-  | i"position(" BitExpression i"in" Expression ")"
+  | "now(" FractionalPrecision? ")"
+  | "position(" BitExpression "in" Expression ")"
   | SubstringFunction
-  | i"sysdate(" FractionalPrecision? ")"
-  | (i"timestampadd" | i"timestampdiff") "(" IntervalTimeStamp "," Expression "," Expression ")"
-  | i"json_duality_object(" JdvTableTags? { JdvNameValue "," }+ ")"
-  | i"utc_date" Parentheses?
-  | i"utc_time" TimeFunctionParameters?
-  | i"utc_timestamp" TimeFunctionParameters?
-  | i"ascii" ExprWithParentheses
-  | i"charset" ExprWithParentheses
-  | i"coalesce" ExprListWithParentheses
-  | i"collation" ExprWithParentheses
+  | "sysdate(" FractionalPrecision? ")"
+  | ("timestampadd" | "timestampdiff") "(" IntervalTimeStamp "," Expression "," Expression ")"
+  | "json_duality_object(" JdvTableTags? { JdvNameValue "," }+ ")"
+  | "utc_date" Parentheses?
+  | "utc_time" TimeFunctionParameters?
+  | "utc_timestamp" TimeFunctionParameters?
+  | "ascii" ExprWithParentheses
+  | "charset" ExprWithParentheses
+  | "coalesce" ExprListWithParentheses
+  | "collation" ExprWithParentheses
   | DATABASE Parentheses
-  | i"if" "(" Expression "," Expression "," Expression ")"
-  | i"format" "(" Expression "," Expression ("," Expression)? ")"
-  | i"microsecond" ExprWithParentheses
-  | i"mod" "(" Expression "," Expression ")"
+  | "if" "(" Expression "," Expression "," Expression ")"
+  | "format" "(" Expression "," Expression ("," Expression)? ")"
+  | "microsecond" ExprWithParentheses
+  | "mod" "(" Expression "," Expression ")"
   | QUARTER ExprWithParentheses
-  | i"repeat" "(" Expression "," Expression ")"
-  | i"replace" "(" Expression "," Expression "," Expression ")"
-  | i"reverse" ExprWithParentheses
-  | i"row_count" Parentheses
-  | i"truncate" "(" Expression "," Expression ")"
+  | "repeat" "(" Expression "," Expression ")"
+  | "replace" "(" Expression "," Expression "," Expression ")"
+  | "reverse" ExprWithParentheses
+  | "row_count" Parentheses
+  | "truncate" "(" Expression "," Expression ")"
   | WEEK "(" Expression ("," Expression)? ")"
-  | i"weight_string" "(" Expression (i"as" CHAR WsNumCodepoints)? ")"
-  | i"weight_string" "(" Expression i"as" i"binary" WsNumCodepoints ")"
-  | i"weight_string" "(" Expression "," UlongNumber "," UlongNumber "," UlongNumber ")"
+  | "weight_string" "(" Expression ("as" CHAR WsNumCodepoints)? ")"
+  | "weight_string" "(" Expression "as" "binary" WsNumCodepoints ")"
+  | "weight_string" "(" Expression "," UlongNumber "," UlongNumber "," UlongNumber ")"
   | GeometryFunction
 
 ReturningType
-  = i"returning" CastType
+  = "returning" CastType
 
 GeometryFunction
   = GEOMETRYCOLLECTION "(" ExprList? ")"
-  | i"linestring" ExprListWithParentheses
-  | i"multilinestring" ExprListWithParentheses
-  | i"multipoint" ExprListWithParentheses
-  | i"multipolygon" ExprListWithParentheses
-  | i"point" "(" Expression "," Expression ")"
-  | i"polygon" ExprListWithParentheses
+  | "linestring" ExprListWithParentheses
+  | "multilinestring" ExprListWithParentheses
+  | "multipoint" ExprListWithParentheses
+  | "multipolygon" ExprListWithParentheses
+  | "point" "(" Expression "," Expression ")"
+  | "polygon" ExprListWithParentheses
 
 TimeFunctionParameters
   = "(" FractionalPrecision? ")"
@@ -1909,23 +1910,23 @@ FractionalPrecision
   = IntegerLiteral
 
 DateTimeTtype
-  = i"date"
-  | i"time"
-  | i"datetime"
-  | i"timestamp"
+  = "date"
+  | "time"
+  | "datetime"
+  | "timestamp"
 
 TrimFunction
-  = i"trim(" Expression (i"from" Expression)? ")"
-  | i"trim(" i"leading" Expression? i"from" Expression ")"
-  | i"trim(" i"trailing" Expression? i"from" Expression ")"
-  | i"trim(" i"both" Expression? i"from" Expression ")"
+  = "trim(" Expression ("from" Expression)? ")"
+  | "trim(" "leading" Expression? "from" Expression ")"
+  | "trim(" "trailing" Expression? "from" Expression ")"
+  | "trim(" "both" Expression? "from" Expression ")"
 
 SubstringFunction
-  = (i"mid(" | i"substr(" | i"substring(") Expression SubstringArguments ")"
+  = ("mid(" | "substr(" | "substring(") Expression SubstringArguments ")"
 
 SubstringArguments
   = "," Expression ("," Expression)?
-  | i"from" Expression (i"for" Expression)?
+  | "from" Expression ("for" Expression)?
 
 UdfExprList
   = { UdfExpr "," }+
@@ -1934,46 +1935,46 @@ UdfExpr
   = Expression SelectAlias?
 
 WhenExpression
-  = i"when" Expression
+  = "when" Expression
 
 ThenExpression
-  = i"then" Expression
+  = "then" Expression
 
 ElseExpression
-  = i"else" Expression
+  = "else" Expression
 
 CastType
-  = i"binary" FieldLength?
+  = "binary" FieldLength?
   | CHAR FieldLength? CharsetWithOptBinary?
   | Nchar FieldLength?
-  | i"signed" INT?
-  | i"unsigned" INT?
-  | i"date"
+  | "signed" INT?
+  | "unsigned" INT?
+  | "date"
   | YEAR
-  | i"time" TypeDatetimePrecision?
-  | i"datetime" TypeDatetimePrecision?
+  | "time" TypeDatetimePrecision?
+  | "datetime" TypeDatetimePrecision?
   | DECIMAL FloatOptions?
-  | i"json"
+  | "json"
   | RealType
   | FLOAT StandardFloatOptions?
-  | (i"point" | i"linestring" | i"polygon" | i"multipoint" | i"multilinestring" | i"multipolygon" | GEOMETRYCOLLECTION)
+  | ("point" | "linestring" | "polygon" | "multipoint" | "multilinestring" | "multipolygon" | GEOMETRYCOLLECTION)
 
 ExprList
   = { Expression "," }+
 
 Charset
-  = CHAR i"set"
-  | i"charset"
+  = CHAR "set"
+  | "charset"
 
 NotRule
-  = i"not"
+  = "not"
 
 Interval
   = IntervalTimeStamp
-  | (i"second_microsecond" | i"minute_microsecond" | i"minute_second" | i"hour_microsecond" | i"hour_second" | i"hour_minute" | i"day_microsecond" | i"day_second" | i"day_minute" | i"day_hour" | i"year_month")
+  | ("second_microsecond" | "minute_microsecond" | "minute_second" | "hour_microsecond" | "hour_second" | "hour_minute" | "day_microsecond" | "day_second" | "day_minute" | "day_hour" | "year_month")
 
 IntervalTimeStamp
-  = i"microsecond"
+  = "microsecond"
   | SECOND
   | MINUTE
   | HOUR
@@ -1990,14 +1991,14 @@ ExprWithParentheses
   = "(" Expression ")"
 
 JsonConstructorNullClause
-  = (i"null" | i"absent") i"on" i"null"
+  = ("null" | "absent") "on" "null"
 
 JdvTableTags
-  = i"with" "(" { JdvTableTag "," }+ ")"
-  | i"with" JdvTableTag
+  = "with" "(" { JdvTableTag "," }+ ")"
+  | "with" JdvTableTag
 
 JdvTableTag
-  = i"no"? (i"insert" | i"update" | i"delete")
+  = "no"? ("insert" | "update" | "delete")
 
 JdvNameValue
   = TextStringLiteral ":" Expression
@@ -2018,7 +2019,7 @@ GroupingExpression
   = Expression
 
 Channel
-  = i"for" i"channel" TextStringNoLinebreak
+  = "for" "channel" TextStringNoLinebreak
 
 CompoundStatement
   = SimpleStatement
@@ -2036,25 +2037,25 @@ CompoundStatement
   | CursorClose
 
 ReturnStatement
-  = i"return" Expression
+  = "return" Expression
 
 IfStatement
-  = i"if" IfBody i"end" i"if"
+  = "if" IfBody "end" "if"
 
 IfBody
-  = Expression ThenStatement (i"elseif" IfBody | i"else" CompoundStatementList)?
+  = Expression ThenStatement ("elseif" IfBody | "else" CompoundStatementList)?
 
 ThenStatement
-  = i"then" CompoundStatementList
+  = "then" CompoundStatementList
 
 CompoundStatementList
   = (CompoundStatement ";")+
 
 CaseStatement
-  = i"case" Expression? (WhenExpression ThenStatement)+ ElseStatement? i"end" i"case"
+  = "case" Expression? (WhenExpression ThenStatement)+ ElseStatement? "end" "case"
 
 ElseStatement
-  = i"else" CompoundStatementList
+  = "else" CompoundStatementList
 
 LabeledBlock
   = Label BeginEndBlock LabelRef?
@@ -2066,7 +2067,7 @@ Label
   = LabelIdentifier ":"
 
 BeginEndBlock
-  = i"begin" SpDeclarations? CompoundStatementList? i"end"
+  = "begin" SpDeclarations? CompoundStatementList? "end"
 
 LabeledControl
   = Label UnlabeledControl LabelRef?
@@ -2077,13 +2078,13 @@ UnlabeledControl
   | RepeatUntilBlock
 
 LoopBlock
-  = i"loop" CompoundStatementList i"end" i"loop"
+  = "loop" CompoundStatementList "end" "loop"
 
 WhileDoBlock
-  = i"while" Expression i"do" CompoundStatementList i"end" i"while"
+  = "while" Expression "do" CompoundStatementList "end" "while"
 
 RepeatUntilBlock
-  = i"repeat" CompoundStatementList i"until" Expression i"end" i"repeat"
+  = "repeat" CompoundStatementList "until" Expression "end" "repeat"
 
 SpDeclarations
   = (SpDeclaration ";")+
@@ -2095,43 +2096,43 @@ SpDeclaration
   | CursorDeclaration
 
 VariableDeclaration
-  = i"declare" IdentifierList DataType Collate? (i"default" Expression)?
+  = "declare" IdentifierList DataType Collate? ("default" Expression)?
 
 ConditionDeclaration
-  = i"declare" Identifier i"condition" i"for" SpCondition
+  = "declare" Identifier "condition" "for" SpCondition
 
 SpCondition
   = UlongNumber
   | Sqlstate
 
 Sqlstate
-  = i"sqlstate" i"value"? TextLiteral
+  = "sqlstate" "value"? TextLiteral
 
 HandlerDeclaration
-  = i"declare" (i"continue" | i"exit") i"handler" i"for" { HandlerCondition "," }+ CompoundStatement
+  = "declare" ("continue" | "exit") "handler" "for" { HandlerCondition "," }+ CompoundStatement
 
 HandlerCondition
   = SpCondition
   | Identifier
-  | i"sqlwarning"
-  | NotRule i"found"
-  | i"sqlexception"
+  | "sqlwarning"
+  | NotRule "found"
+  | "sqlexception"
 
 CursorDeclaration
-  = i"declare" Identifier i"cursor" i"for" SelectStatement
+  = "declare" Identifier "cursor" "for" SelectStatement
 
 IterateStatement
-  = i"iterate" LabelRef
+  = "iterate" LabelRef
 
 LeaveStatement
-  = i"leave" LabelRef
+  = "leave" LabelRef
 
 GetDiagnosticsStatement
-  = i"get" (i"current" | i"stacked")? i"diagnostics" DiagnosticsInformation
+  = "get" ("current" | "stacked")? "diagnostics" DiagnosticsInformation
 
 DiagnosticsInformation
   = { StatementInformationItem "," }+
-  | i"condition" SignalAllowedExpr { ConditionInformationItem "," }+
+  | "condition" SignalAllowedExpr { ConditionInformationItem "," }+
 
 SignalAllowedExpr
   = Literal
@@ -2139,46 +2140,46 @@ SignalAllowedExpr
   | QualifiedIdentifier
 
 StatementInformationItem
-  = (UserVariable | Identifier) "=" (i"number" | i"row_count")
+  = (UserVariable | Identifier) "=" ("number" | "row_count")
 
 ConditionInformationItem
-  = (UserVariable | Identifier) "=" (SignalInformationItemName | i"returned_sqlstate")
+  = (UserVariable | Identifier) "=" (SignalInformationItemName | "returned_sqlstate")
 
 SignalInformationItemName
-  = i"class_origin"
-  | i"subclass_origin"
-  | i"constraint_catalog"
-  | i"constraint_schema"
-  | i"constraint_name"
-  | i"catalog_name"
-  | i"schema_name"
-  | i"table_name"
-  | i"column_name"
-  | i"cursor_name"
-  | i"message_text"
-  | i"mysql_errno"
+  = "class_origin"
+  | "subclass_origin"
+  | "constraint_catalog"
+  | "constraint_schema"
+  | "constraint_name"
+  | "catalog_name"
+  | "schema_name"
+  | "table_name"
+  | "column_name"
+  | "cursor_name"
+  | "message_text"
+  | "mysql_errno"
 
 SignalStatement
-  = i"signal" (Identifier | Sqlstate) (i"set" { SignalInformationItem "," }+)?
+  = "signal" (Identifier | Sqlstate) ("set" { SignalInformationItem "," }+)?
 
 ResignalStatement
-  = i"resignal" ((Identifier | Sqlstate))? (i"set" { SignalInformationItem "," }+)?
+  = "resignal" ((Identifier | Sqlstate))? ("set" { SignalInformationItem "," }+)?
 
 SignalInformationItem
   = SignalInformationItemName "=" SignalAllowedExpr
 
 CursorOpen
-  = i"open" Identifier
+  = "open" Identifier
 
 CursorClose
-  = i"close" Identifier
+  = "close" Identifier
 
 CursorFetch
-  = i"fetch" (i"next"? i"from")? Identifier INTO IdentifierList
+  = "fetch" ("next"? "from")? Identifier INTO IdentifierList
 
 Schedule
-  = i"at" Expression
-  | i"every" Expression Interval (i"starts" Expression)? (i"ends" Expression)?
+  = "at" Expression
+  | "every" Expression Interval ("starts" Expression)? ("ends" Expression)?
 
 ColumnDefinition
   = ColumnName FieldDefinition CheckOrReferences?
@@ -2187,77 +2188,77 @@ CheckOrReferences
   = References
 
 CheckConstraint
-  = i"check" ExprWithParentheses
+  = "check" ExprWithParentheses
 
 ConstraintEnforcement
-  = i"not"? i"enforced"
+  = "not"? "enforced"
 
 TableConstraintDef
-  = (KEY | i"index") IndexNameAndType? KeyListWithExpression IndexOption*
-  | i"fulltext" KeyOrIndex? IndexName? KeyListWithExpression FulltextIndexOption*
-  | i"spatial" KeyOrIndex? IndexName? KeyListWithExpression SpatialIndexOption*
-  | ConstraintName? i"primary" KEY IndexNameAndType? KeyListWithExpression IndexOption*
-  | ConstraintName? i"unique" KeyOrIndex? IndexNameAndType? KeyListWithExpression IndexOption*
-  | ConstraintName? i"foreign" KEY IndexName? KeyList References
+  = (KEY | "index") IndexNameAndType? KeyListWithExpression IndexOption*
+  | "fulltext" KeyOrIndex? IndexName? KeyListWithExpression FulltextIndexOption*
+  | "spatial" KeyOrIndex? IndexName? KeyListWithExpression SpatialIndexOption*
+  | ConstraintName? "primary" KEY IndexNameAndType? KeyListWithExpression IndexOption*
+  | ConstraintName? "unique" KeyOrIndex? IndexNameAndType? KeyListWithExpression IndexOption*
+  | ConstraintName? "foreign" KEY IndexName? KeyList References
   | ConstraintName? CheckConstraint ConstraintEnforcement?
 
 ConstraintName
-  = i"constraint" Identifier?
+  = "constraint" Identifier?
 
 FieldDefinition
   = DataType ColumnAttribute*
-  | DataType Collate? (i"generated" i"always")? i"as" ExprWithParentheses (i"virtual" | i"stored")? ColumnAttribute*
+  | DataType Collate? ("generated" "always")? "as" ExprWithParentheses ("virtual" | "stored")? ColumnAttribute*
 
 ColumnAttribute
-  = i"not"? NullLiteral
-  | i"not" i"secondary"
-  | i"default" (NowOrSignedLiteral | ExprWithParentheses)
-  | i"on" i"update" NOW TimeFunctionParameters?
-  | i"on" i"update" i"now(" FractionalPrecision? ")"
-  | i"auto_increment"
-  | i"serial" i"default" i"value"
-  | i"primary"? KEY
-  | i"unique" KEY
-  | i"unique" !>>> KEY
-  | i"comment" TextLiteral
+  = "not"? NullLiteral
+  | "not" "secondary"
+  | "default" (NowOrSignedLiteral | ExprWithParentheses)
+  | "on" "update" NOW TimeFunctionParameters?
+  | "on" "update" "now(" FractionalPrecision? ")"
+  | "auto_increment"
+  | "serial" "default" "value"
+  | "primary"? KEY
+  | "unique" KEY
+  | "unique" !>>> KEY
+  | "comment" TextLiteral
   | Collate
-  | i"column_format" ColumnFormat
-  | i"storage" StorageMedia
-  | i"srid" RealUlonglongNumber
+  | "column_format" ColumnFormat
+  | "storage" StorageMedia
+  | "srid" RealUlonglongNumber
   | ConstraintName? CheckConstraint ConstraintEnforcement*
-  | i"engine_attribute" "="? JsonAttribute
-  | i"secondary_engine_attribute" "="? JsonAttribute
+  | "engine_attribute" "="? JsonAttribute
+  | "secondary_engine_attribute" "="? JsonAttribute
   | Visibility
-  | i"external_format" TextStringLiteral
-  | i"masking" i"policy" Identifier
+  | "external_format" TextStringLiteral
+  | "masking" "policy" Identifier
 
 ColumnFormat
-  = i"fixed"
-  | i"dynamic"
-  | i"default"
+  = "fixed"
+  | "dynamic"
+  | "default"
 
 StorageMedia
-  = i"disk"
-  | i"memory"
-  | i"default"
+  = "disk"
+  | "memory"
+  | "default"
 
 Now
   = NOW FunctionDatetimePrecision
-  | i"now(" ")"
-  | i"now(" IntegerLiteral ")"
+  | "now(" ")"
+  | "now(" IntegerLiteral ")"
 
 NowOrSignedLiteral
   = Now
   | SignedLiteralOrNull
 
 References
-  = i"references" TableRef IdentifierListWithParentheses? (i"match" (i"full" | i"partial" | i"simple"))? OnUpdateDelete?
+  = "references" TableRef IdentifierListWithParentheses? ("match" ("full" | "partial" | "simple"))? OnUpdateDelete?
 
 DeleteOption
-  = (i"restrict" | i"cascade")
-  | i"set" NullLiteral
-  | i"set" i"default"
-  | i"no" i"action"
+  = ("restrict" | "cascade")
+  | "set" NullLiteral
+  | "set" "default"
+  | "no" "action"
 
 KeyList
   = "(" { KeyPart "," }+ ")"
@@ -2273,97 +2274,97 @@ KeyPartOrExpression
   | ExprWithParentheses Direction?
 
 IndexType
-  = (i"btree" | i"rtree" | i"hash")
+  = ("btree" | "rtree" | "hash")
 
 IndexOption
   = CommonIndexOption
   | IndexTypeClause
 
 CommonIndexOption
-  = i"key_block_size" "="? UlongNumber
-  | i"comment" TextLiteral
+  = "key_block_size" "="? UlongNumber
+  | "comment" TextLiteral
   | Visibility
-  | i"engine_attribute" "="? JsonAttribute
-  | i"secondary_engine_attribute" "="? JsonAttribute
+  | "engine_attribute" "="? JsonAttribute
+  | "secondary_engine_attribute" "="? JsonAttribute
 
 Visibility
-  = i"visible"
-  | i"invisible"
+  = "visible"
+  | "invisible"
 
 IndexTypeClause
-  = (i"using" | i"type") IndexType
+  = ("using" | "type") IndexType
 
 FulltextIndexOption
   = CommonIndexOption
-  | i"with" i"parser" Identifier
+  | "with" "parser" Identifier
 
 SpatialIndexOption
   = CommonIndexOption
 
 DataType
   = (INT | TINYINT | SMALLINT | MEDIUMINT | BIGINT) FieldLength? FieldOptions?
-  | i"real" Precision? FieldOptions?
-  | DOUBLE i"precision"? Precision? FieldOptions?
-  | (FLOAT | DECIMAL | i"numeric" | i"fixed") FloatOptions? FieldOptions?
-  | i"bit" FieldLength?
-  | (i"bool" | i"boolean")
+  | "real" Precision? FieldOptions?
+  | DOUBLE "precision"? Precision? FieldOptions?
+  | (FLOAT | DECIMAL | "numeric" | "fixed") FloatOptions? FieldOptions?
+  | "bit" FieldLength?
+  | ("bool" | "boolean")
   | CHAR FieldLength? CharsetWithOptBinary?
-  | Nchar FieldLength? i"binary"?
-  | i"binary" FieldLength?
-  | CHAR i"varying" FieldLength CharsetWithOptBinary?
+  | Nchar FieldLength? "binary"?
+  | "binary" FieldLength?
+  | CHAR "varying" FieldLength CharsetWithOptBinary?
   | VARCHAR FieldLength CharsetWithOptBinary?
-  | i"national" VARCHAR FieldLength i"binary"?
-  | i"nvarchar" FieldLength i"binary"?
-  | i"nchar" VARCHAR FieldLength i"binary"?
-  | i"national" CHAR i"varying" FieldLength i"binary"?
-  | i"nchar" i"varying" FieldLength i"binary"?
-  | i"varbinary" FieldLength
+  | "national" VARCHAR FieldLength "binary"?
+  | "nvarchar" FieldLength "binary"?
+  | "nchar" VARCHAR FieldLength "binary"?
+  | "national" CHAR "varying" FieldLength "binary"?
+  | "nchar" "varying" FieldLength "binary"?
+  | "varbinary" FieldLength
   | YEAR YearFieldLength? FieldOptions?
-  | i"date"
-  | i"time" TypeDatetimePrecision?
-  | i"timestamp" TypeDatetimePrecision?
-  | i"datetime" TypeDatetimePrecision?
-  | i"tinyblob"
-  | i"blob" FieldLength?
-  | (i"mediumblob" | i"longblob")
-  | i"long" i"varbinary"
-  | i"long" (CHAR i"varying" | VARCHAR)? CharsetWithOptBinary?
-  | i"tinytext" CharsetWithOptBinary?
-  | i"text" FieldLength? CharsetWithOptBinary?
-  | i"mediumtext" CharsetWithOptBinary?
-  | i"longtext" CharsetWithOptBinary?
-  | i"enum" StringList CharsetWithOptBinary?
-  | i"set" StringList CharsetWithOptBinary?
-  | i"serial"
-  | i"json"
-  | i"vector" FieldLength?
-  | (i"geometry" | GEOMETRYCOLLECTION | i"point" | i"multipoint" | i"linestring" | i"multilinestring" | i"polygon" | i"multipolygon")
+  | "date"
+  | "time" TypeDatetimePrecision?
+  | "timestamp" TypeDatetimePrecision?
+  | "datetime" TypeDatetimePrecision?
+  | "tinyblob"
+  | "blob" FieldLength?
+  | ("mediumblob" | "longblob")
+  | "long" "varbinary"
+  | "long" (CHAR "varying" | VARCHAR)? CharsetWithOptBinary?
+  | "tinytext" CharsetWithOptBinary?
+  | "text" FieldLength? CharsetWithOptBinary?
+  | "mediumtext" CharsetWithOptBinary?
+  | "longtext" CharsetWithOptBinary?
+  | "enum" StringList CharsetWithOptBinary?
+  | "set" StringList CharsetWithOptBinary?
+  | "serial"
+  | "json"
+  | "vector" FieldLength?
+  | ("geometry" | GEOMETRYCOLLECTION | "point" | "multipoint" | "linestring" | "multilinestring" | "polygon" | "multipolygon")
 
 Nchar
-  = i"nchar"
-  | i"national" CHAR
+  = "nchar"
+  | "national" CHAR
 
 RealType
-  = i"real"
-  | DOUBLE i"precision"?
+  = "real"
+  | DOUBLE "precision"?
 
 FieldOptions
-  = (i"signed" | i"unsigned" | i"zerofill")+
+  = ("signed" | "unsigned" | "zerofill")+
 
 CharsetWithOptBinary
   = Ascii
   | Unicode
-  | i"byte"
-  | Charset CharsetName i"binary"?
-  | i"binary" (Charset CharsetName)?
+  | "byte"
+  | Charset CharsetName "binary"?
+  | "binary" (Charset CharsetName)?
 
 Ascii
-  = i"ascii" i"binary"?
-  | i"binary" i"ascii"
+  = "ascii" "binary"?
+  | "binary" "ascii"
 
 Unicode
-  = i"unicode" i"binary"?
-  | i"binary" i"unicode"
+  = "unicode" "binary"?
+  | "binary" "unicode"
 
 TypeDatetimePrecision
   = "(" IntegerLiteral ")"
@@ -2375,11 +2376,11 @@ FunctionDatetimePrecision
 
 CharsetName
   = TextOrIdentifier
-  | i"binary"
+  | "binary"
 
 CollationName
   = TextOrIdentifier
-  | i"binary"
+  | "binary"
 
 CreateTableOptions
   = { CreateTableOption ","? }+
@@ -2396,44 +2397,44 @@ CreateTableOptionsSpaceSeparated
   = CreateTableOption+
 
 CreateTableOption
-  = i"engine" "="? EngineRef
-  | i"secondary_engine" Equal? (i"null" | TextOrIdentifier)
-  | i"max_rows" "="? UlonglongNumber
-  | i"min_rows" "="? UlonglongNumber
-  | i"avg_row_length" "="? UlonglongNumber
-  | i"password" "="? TextStringLiteral
-  | i"comment" "="? TextStringLiteral
-  | i"compression" "="? TextString
-  | i"encryption" "="? TextString
-  | i"auto_increment" "="? UlonglongNumber
-  | i"pack_keys" "="? TernaryOption
-  | (i"stats_auto_recalc" | i"stats_persistent") "="? TernaryOption
-  | i"stats_sample_pages" "="? (UlongNumber | i"default")
-  | (i"checksum" | i"table_checksum") "="? UlongNumber
-  | i"delay_key_write" "="? UlongNumber
-  | i"row_format" "="? (i"default" | i"dynamic" | i"fixed" | i"compressed" | i"redundant" | i"compact")
-  | i"union" "="? "(" TableRefList ")"
+  = "engine" "="? EngineRef
+  | "secondary_engine" Equal? ("null" | TextOrIdentifier)
+  | "max_rows" "="? UlonglongNumber
+  | "min_rows" "="? UlonglongNumber
+  | "avg_row_length" "="? UlonglongNumber
+  | "password" "="? TextStringLiteral
+  | "comment" "="? TextStringLiteral
+  | "compression" "="? TextString
+  | "encryption" "="? TextString
+  | "auto_increment" "="? UlonglongNumber
+  | "pack_keys" "="? TernaryOption
+  | ("stats_auto_recalc" | "stats_persistent") "="? TernaryOption
+  | "stats_sample_pages" "="? (UlongNumber | "default")
+  | ("checksum" | "table_checksum") "="? UlongNumber
+  | "delay_key_write" "="? UlongNumber
+  | "row_format" "="? ("default" | "dynamic" | "fixed" | "compressed" | "redundant" | "compact")
+  | "union" "="? "(" TableRefList ")"
   | DefaultCharset
   | DefaultCollation
-  | i"insert_method" "="? (i"no" | i"first" | i"last")
-  | i"data" i"directory" "="? TextString
-  | i"index" i"directory" "="? TextString
-  | i"tablespace" "="? Identifier
-  | i"storage" (i"disk" | i"memory")
-  | i"connection" "="? TextString
-  | i"key_block_size" "="? UlonglongNumber
-  | i"start" i"transaction"
-  | i"engine_attribute" "="? JsonAttribute
-  | i"secondary_engine_attribute" "="? JsonAttribute
+  | "insert_method" "="? ("no" | "first" | "last")
+  | "data" "directory" "="? TextString
+  | "index" "directory" "="? TextString
+  | "tablespace" "="? Identifier
+  | "storage" ("disk" | "memory")
+  | "connection" "="? TextString
+  | "key_block_size" "="? UlonglongNumber
+  | "start" "transaction"
+  | "engine_attribute" "="? JsonAttribute
+  | "secondary_engine_attribute" "="? JsonAttribute
   | TsOptionAutoextendSize
-  | (i"allow_missing_files" | i"auto_refresh" | i"strict_load" | i"verify_key_constraints") Equal? TernaryOption
-  | i"auto_refresh_source" Equal? (i"none" | TextStringLiteral)
-  | i"files" Equal? "(" { FileAttribute+ "," }+ ")"
-  | i"file_format" Equal? "(" OutfileFileInfo* FieldsClause? LinesClause? IgnoreLines? ")"
+  | ("allow_missing_files" | "auto_refresh" | "strict_load" | "verify_key_constraints") Equal? TernaryOption
+  | "auto_refresh_source" Equal? ("none" | TextStringLiteral)
+  | "files" Equal? "(" { FileAttribute+ "," }+ ")"
+  | "file_format" Equal? "(" OutfileFileInfo* FieldsClause? LinesClause? IgnoreLines? ")"
 
 FileAttribute
-  = (i"allow_missing_files" | i"strict_load") Equal? TernaryOption
-  | (i"file_name" | i"file_pattern" | i"file_prefix" | i"uri" | i"url") Equal? TextString
+  = ("allow_missing_files" | "strict_load") Equal? TernaryOption
+  | ("file_name" | "file_pattern" | "file_prefix" | "uri" | "url") Equal? TextString
 
 // MySQL 9.7.4 sql_yacc.yy:6962-6977 converts the ulong_num to a number and
 // raises a syntax error unless it is 0 or 1. Decimal tokens convert their
@@ -2441,7 +2442,7 @@ FileAttribute
 // tokens convert all digits. NonTernaryNumber excludes the other spellings.
 TernaryOption
   = UlongNumber \ NonTernaryNumber
-  | i"default"
+  | "default"
 
 // Numeric spellings whose ternary_option value is neither 0 nor 1.
 // Unrestricted, so it can serve as an except operand.
@@ -2449,84 +2450,84 @@ TernaryOption
 NonTernaryNumber
   = [0]* [2-9] [0-9.eE+\-]*
   | [0]* "1" [0-9] [0-9.eE+\-]*
-  | "0x" [0]* ([2-9a-fA-F] | "1" [0-9a-fA-F]) [0-9a-fA-F]*
-  | [xX] "'" [0]* ([2-9a-fA-F] | "1" [0-9a-fA-F]) [0-9a-fA-F]* "'"
+  | s"0x" [0]* ([2-9a-fA-F] | "1" [0-9a-fA-F]) [0-9a-fA-F]*
+  | "x'" [0]* ([2-9a-fA-F] | "1" [0-9a-fA-F]) [0-9a-fA-F]* "'"
 
 DefaultCollation
-  = i"default"? i"collate" "="? CollationName
+  = "default"? "collate" "="? CollationName
 
 DefaultEncryption
-  = i"default"? i"encryption" "="? TextStringLiteral
+  = "default"? "encryption" "="? TextStringLiteral
 
 DefaultCharset
-  = i"default"? Charset "="? CharsetName
+  = "default"? Charset "="? CharsetName
 
 PartitionClause
-  = i"partition" i"by" PartitionTypeDef (i"partitions" RealUlongNumber)? SubPartitions? PartitionDefinitions?
+  = "partition" "by" PartitionTypeDef ("partitions" RealUlongNumber)? SubPartitions? PartitionDefinitions?
 
 PartitionTypeDef
-  = i"linear"? KEY PartitionKeyAlgorithm? "(" IdentifierList? ")"
-  | i"linear"? i"hash" "(" BitExpression ")"
-  | (i"range" | i"list") ("(" BitExpression ")" | COLUMNS "(" IdentifierList? ")")
+  = "linear"? KEY PartitionKeyAlgorithm? "(" IdentifierList? ")"
+  | "linear"? "hash" "(" BitExpression ")"
+  | ("range" | "list") ("(" BitExpression ")" | COLUMNS "(" IdentifierList? ")")
 
 SubPartitions
-  = i"subpartition" i"by" i"linear"? i"hash" "(" BitExpression ")" (i"subpartitions" RealUlongNumber)?
-  | i"subpartition" i"by" i"linear"? KEY PartitionKeyAlgorithm? IdentifierListWithParentheses (i"subpartitions" RealUlongNumber)?
+  = "subpartition" "by" "linear"? "hash" "(" BitExpression ")" ("subpartitions" RealUlongNumber)?
+  | "subpartition" "by" "linear"? KEY PartitionKeyAlgorithm? IdentifierListWithParentheses ("subpartitions" RealUlongNumber)?
 
 PartitionKeyAlgorithm
-  = i"algorithm" "=" RealUlongNumber
+  = "algorithm" "=" RealUlongNumber
 
 PartitionDefinitions
   = "(" { PartitionDefinition "," }+ ")"
 
 PartitionDefinition
-  = i"partition" Identifier PartitionValues? PartitionOption* ("(" { SubpartitionDefinition "," }+ ")")?
+  = "partition" Identifier PartitionValues? PartitionOption* ("(" { SubpartitionDefinition "," }+ ")")?
 
 PartitionValuesIn
   = PartitionValueItemListParen
   | "(" { PartitionValueItemListParen "," }+ ")"
 
 PartitionOption
-  = i"tablespace" "="? Identifier
-  | i"storage"? i"engine" "="? EngineRef
-  | i"nodegroup" "="? RealUlongNumber
-  | (i"max_rows" | i"min_rows") "="? RealUlongNumber
-  | (i"data" | i"index") i"directory" "="? TextLiteral
-  | i"comment" "="? TextLiteral
+  = "tablespace" "="? Identifier
+  | "storage"? "engine" "="? EngineRef
+  | "nodegroup" "="? RealUlongNumber
+  | ("max_rows" | "min_rows") "="? RealUlongNumber
+  | ("data" | "index") "directory" "="? TextLiteral
+  | "comment" "="? TextLiteral
 
 SubpartitionDefinition
-  = i"subpartition" TextOrIdentifier PartitionOption*
+  = "subpartition" TextOrIdentifier PartitionOption*
 
 PartitionValueItemListParen
   = "(" { PartitionValueItem "," }+ ")"
 
 PartitionValueItem
   = BitExpression
-  | i"maxvalue"
+  | "maxvalue"
 
 DefinerClause
-  = i"definer" "=" User
+  = "definer" "=" User
 
 IfExists
-  = i"if" i"exists"
+  = "if" "exists"
 
 IfExistsIdentifier
   = IfExists? PersistedVariableIdentifier
 
 IfNotExists
-  = i"if" NotRule i"exists"
+  = "if" NotRule "exists"
 
 IgnoreUnknownUser
-  = i"ignore" i"unknown" i"user"
+  = "ignore" "unknown" "user"
 
 ProcedureParameter
-  = (i"in" | i"out" | i"inout")? FunctionParameter
+  = ("in" | "out" | "inout")? FunctionParameter
 
 FunctionParameter
   = ParameterName TypeWithOptCollate
 
 Collate
-  = i"collate" CollationName
+  = "collate" CollationName
 
 TypeWithOptCollate
   = DataType Collate?
@@ -2541,7 +2542,7 @@ UpdateList
   = { UpdateElement "," }+
 
 UpdateElement
-  = ColumnRef "=" (Expression | i"default")
+  = ColumnRef "=" (Expression | "default")
 
 CharsetClause
   = Charset CharsetName
@@ -2549,29 +2550,29 @@ CharsetClause
 // outfile_file_info_elem
 OutfileFileInfo
   = CharsetClause
-  | (i"compression" | i"format") TextOrIdentifier
-  | i"header" (i"on" | i"off")
+  | ("compression" | "format") TextOrIdentifier
+  | "header" ("on" | "off")
 
 IgnoreLines
-  = i"ignore" IntegerLiteral (i"lines" | i"rows")
+  = "ignore" IntegerLiteral ("lines" | "rows")
 
 FieldsClause
   = COLUMNS FieldTerm+
 
 FieldTerm
-  = i"terminated" i"by" TextString
-  | i"optionally"? i"enclosed" i"by" TextString
-  | i"escaped" i"by" TextString
-  | i"not" i"enclosed"
-  | (i"date" | i"time" | i"datetime") i"format" TextString
-  | i"empty" i"value" TextString
-  | i"null" i"as" TextString
+  = "terminated" "by" TextString
+  | "optionally"? "enclosed" "by" TextString
+  | "escaped" "by" TextString
+  | "not" "enclosed"
+  | ("date" | "time" | "datetime") "format" TextString
+  | "empty" "value" TextString
+  | "null" "as" TextString
 
 LinesClause
-  = i"lines" LineTerm+
+  = "lines" LineTerm+
 
 LineTerm
-  = (i"terminated" | i"starting") i"by" TextString
+  = ("terminated" | "starting") "by" TextString
 
 UserList
   = { User "," }+
@@ -2587,7 +2588,7 @@ CreateUser
   | User CreateUserWithMfa?
 
 CreateUserWithMfa
-  = i"and" Identification (i"and" Identification)?
+  = "and" Identification ("and" Identification)?
 
 Identification
   = IdentifiedByPassword
@@ -2598,63 +2599,63 @@ Identification
   | IdentifiedWithPluginByRandomPassword
 
 IdentifiedByPassword
-  = i"identified" i"by" TextStringLiteral
+  = "identified" "by" TextStringLiteral
 
 IdentifiedByRandomPassword
-  = i"identified" i"by" i"random" i"password"
+  = "identified" "by" "random" "password"
 
 IdentifiedWithPlugin
-  = i"identified" i"with" TextOrIdentifier
+  = "identified" "with" TextOrIdentifier
 
 IdentifiedWithPluginAsAuth
-  = i"identified" i"with" TextOrIdentifier i"as" TextStringHash
+  = "identified" "with" TextOrIdentifier "as" TextStringHash
 
 IdentifiedWithPluginByPassword
-  = i"identified" i"with" TextOrIdentifier i"by" TextStringLiteral
+  = "identified" "with" TextOrIdentifier "by" TextStringLiteral
 
 IdentifiedWithPluginByRandomPassword
-  = i"identified" i"with" TextOrIdentifier i"by" i"random" i"password"
+  = "identified" "with" TextOrIdentifier "by" "random" "password"
 
 InitialAuth
-  = i"initial" i"authentication" (IdentifiedByRandomPassword | IdentifiedWithPluginAsAuth | IdentifiedByPassword)
+  = "initial" "authentication" (IdentifiedByRandomPassword | IdentifiedWithPluginAsAuth | IdentifiedByPassword)
 
 RetainCurrentPassword
-  = i"retain" i"current" i"password"
+  = "retain" "current" "password"
 
 DiscardOldPassword
-  = i"discard" i"old" i"password"
+  = "discard" "old" "password"
 
 UserRegistration
-  = Factor i"initiate" i"registration"
-  | Factor i"unregister"
-  | Factor i"finish" i"registration" i"set" i"challenge_response" i"as" TextStringHash
+  = Factor "initiate" "registration"
+  | Factor "unregister"
+  | Factor "finish" "registration" "set" "challenge_response" "as" TextStringHash
 
 Factor
-  = NumLiteral i"factor"
+  = NumLiteral "factor"
 
 ReplacePassword
-  = i"replace" TextString
+  = "replace" TextString
 
 UserIdentifierOrText
   = TextOrIdentifier UserVariable?
 
 User
   = UserIdentifierOrText
-  | i"current_user" Parentheses?
+  | "current_user" Parentheses?
 
 LikeClause
-  = i"like" TextStringLiteral
+  = "like" TextStringLiteral
 
 LikeOrWhere
   = LikeClause
   | WhereClause
 
 NoWriteToBinLog
-  = i"local"
-  | i"no_write_to_binlog"
+  = "local"
+  | "no_write_to_binlog"
 
 UsePartition
-  = i"partition" IdentifierListWithParentheses
+  = "partition" IdentifierListWithParentheses
 
 ColumnName
   = Identifier
@@ -2862,11 +2863,11 @@ NumLiteral
   | FloatLiteral
 
 BoolLiteral
-  = i"true"
-  | i"false"
+  = "true"
+  | "false"
 
 NullLiteral
-  = i"null"
+  = "null"
 
 Int64Literal
   = IntegerLiteral
@@ -2904,11 +2905,11 @@ Equal
   | ":="
 
 OptionType
-  = i"persist"
-  | i"persist_only"
-  | i"global"
-  | i"local"
-  | i"session"
+  = "persist"
+  | "persist_only"
+  | "global"
+  | "local"
+  | "session"
 
 JsonAttribute
   = TextStringLiteral
@@ -2921,22 +2922,22 @@ FlushTableList
   = { QualifiedIdentifier "," }+
 
 EventStatus
-  = i"enable"
-  | i"disable" (i"on" Replica)?
+  = "enable"
+  | "disable" ("on" Replica)?
 
 ConnectOption
-  = i"max_queries_per_hour" UlongNumber
-  | i"max_updates_per_hour" UlongNumber
-  | i"max_connections_per_hour" UlongNumber
-  | i"max_user_connections" UlongNumber
+  = "max_queries_per_hour" UlongNumber
+  | "max_updates_per_hour" UlongNumber
+  | "max_connections_per_hour" UlongNumber
+  | "max_user_connections" UlongNumber
 
 OnUpdateDelete
-  = i"on" i"update" DeleteOption (i"on" i"delete" DeleteOption)?
-  | i"on" i"delete" DeleteOption (i"on" i"update" DeleteOption)?
+  = "on" "update" DeleteOption ("on" "delete" DeleteOption)?
+  | "on" "delete" DeleteOption ("on" "update" DeleteOption)?
 
 PartitionValues
-  = i"values" i"less" i"than" (PartitionValueItemListParen | i"maxvalue")
-  | i"values" i"in" PartitionValuesIn
+  = "values" "less" "than" (PartitionValueItemListParen | "maxvalue")
+  | "values" "in" PartitionValuesIn
 
 // Expressions are deliberately recursive, as in the Java Iggy grammar.
 // > orders recursive alternatives; left/right select associativity.
@@ -2955,46 +2956,46 @@ Expression
   | WindowFunctionCall
   | "(" Expression!Subquery ")"                                     #Parenthesized
   | "(" Expression "," ExprList ")"
-  | i"row" "(" ExprList ")"
+  | "row" "(" ExprList ")"
   | Subquery                                                                   #Subquery
-  | i"exists" Subquery
+  | "exists" Subquery
   | "{" Identifier Expression "}"
-  | i"match" IdentListArg i"against" "(" BitExpression FulltextOptions? ")"
-  | i"cast(" Expression (i"at" i"local")? i"as" CastType ArrayCast? ")"
-  | i"cast(" Expression i"at" i"time" i"zone" i"interval"? TextStringLiteral i"as" i"datetime" TypeDatetimePrecision ")"
-  | i"case" Expression? (WhenExpression ThenExpression)+ ElseExpression? i"end"
-  | i"convert" "(" Expression "," CastType ")"
-  | i"convert" "(" Expression i"using" CharsetName ")"
-  | i"default" "(" SimpleIdentifier ")"
-  | i"values" "(" SimpleIdentifier ")"
-  > left Expression i"collate" TextOrIdentifier
-  | i"binary" Expression
+  | "match" IdentListArg "against" "(" BitExpression FulltextOptions? ")"
+  | "cast(" Expression ("at" "local")? "as" CastType ArrayCast? ")"
+  | "cast(" Expression "at" "time" "zone" "interval"? TextStringLiteral "as" "datetime" TypeDatetimePrecision ")"
+  | "case" Expression? (WhenExpression ThenExpression)+ ElseExpression? "end"
+  | "convert" "(" Expression "," CastType ")"
+  | "convert" "(" Expression "using" CharsetName ")"
+  | "default" "(" SimpleIdentifier ")"
+  | "values" "(" SimpleIdentifier ")"
+  > left Expression "collate" TextOrIdentifier
+  | "binary" Expression
   > "!" Expression                                                     #Bang
   > ("+" | "-" | "~") Expression                                     #Unary
   > left Expression "^" Expression                                     #BitXor
-  > left Expression ("*" | "/" | "%" | i"div" | i"mod") Expression #Multiply
+  > left Expression ("*" | "/" | "%" | "div" | "mod") Expression #Multiply
   > left Expression ("+" | "-") Expression                                   #Add
-  | Expression ("+" | "-") i"interval" Expression Interval                      #DateArithmetic
-  | i"interval" Expression Interval "+" Expression
+  | Expression ("+" | "-") "interval" Expression Interval                      #DateArithmetic
+  | "interval" Expression Interval "+" Expression
   > left Expression ("<<" | ">>") Expression                       #Shift
   > left Expression "&" Expression                                     #BitAnd
   > left Expression "|" Expression                                      #BitOr
-  > left BitExpression NotRule? i"in" Subquery                                     #InQuery
-  | BitExpression NotRule? i"in" "(" InListExpressions ")"              #InList
-  | BitExpression i"member" i"of"? SimpleExprWithParentheses                          #Member
-  | BitExpression i"sounds" i"like" BitExpression                                    #SoundsLike
-  | BitExpression NotRule? i"like" SimpleExpression                               #Like
-  | BitExpression NotRule? i"like" SimpleExpression i"escape" SimpleExpression        #LikeEscape
+  > left BitExpression NotRule? "in" Subquery                                     #InQuery
+  | BitExpression NotRule? "in" "(" InListExpressions ")"              #InList
+  | BitExpression "member" "of"? SimpleExprWithParentheses                          #Member
+  | BitExpression "sounds" "like" BitExpression                                    #SoundsLike
+  | BitExpression NotRule? "like" SimpleExpression                               #Like
+  | BitExpression NotRule? "like" SimpleExpression "escape" SimpleExpression        #LikeEscape
   | BitExpression NotRule? REGEXP BitExpression                                 #Regexp
-  | BitExpression NotRule? i"between" BitExpression i"and" Predicate                  #Between
+  | BitExpression NotRule? "between" BitExpression "and" Predicate                  #Between
   > left BooleanPrimary CompOp Predicate                                       #Compare
-  | BooleanPrimary CompOp (i"all" | ANY) Subquery                                  #QuantifiedCompare
-  | BooleanPrimary i"is" NotRule? i"null"                                            #IsNull
-  > BooleanPrimary i"is" NotRule? (i"true" | i"false" | i"unknown")                          #IsTruth
-  > i"not" Expression                                                             #Not
-  > left Expression (i"and" | "&&") Expression                              #And
-  > left Expression i"xor" Expression                                             #Xor
-  > left Expression (i"or" | "||") Expression                                #Or
+  | BooleanPrimary CompOp ("all" | ANY) Subquery                                  #QuantifiedCompare
+  | BooleanPrimary "is" NotRule? "null"                                            #IsNull
+  > BooleanPrimary "is" NotRule? ("true" | "false" | "unknown")                          #IsTruth
+  > "not" Expression                                                             #Not
+  > left Expression ("and" | "&&") Expression                              #And
+  > left Expression "xor" Expression                                             #Xor
+  > left Expression ("or" | "||") Expression                                #Or
   > right UserVariable ":=" Expression                                       #Assign
 
 // These are nonrecursive operand views, not precedence levels. Their exclusions
@@ -3072,7 +3073,7 @@ QualifiedIdentifier
 // the explicit DEFAULT path for other spacing/quoting, avoiding two parses.
 PersistedVariableIdentifier
   = QualifiedIdentifier
-  | i"default" !>> AdjacentQualificationStart DotIdentifier
+  | "default" !>> AdjacentQualificationStart DotIdentifier
 
 // MySQL ws_num_codepoints explicitly raises a syntax error for zero.
 // Restrict this argument locally; zero remains valid in other number positions.
@@ -3080,7 +3081,7 @@ WsNumCodepoints
   = "(" (RealUlongNumber \ ZeroIntegerValue) ")"
 
 @Regex
-ZeroIntegerValue = [0]+ | "0x" [0]+ | [xX] "'" [0]* "'"
+ZeroIntegerValue = [0]+ | s"0x" [0]+ | "x'" [0]* "'"
 
 SimpleIdentifier
   = Identifier
@@ -3116,14 +3117,14 @@ ExpressionColumnRef
 TemporalKeyword = TemporalKeywordWord
 
 @Regex
-TemporalKeywordWord = i"date" | i"time" | i"timestamp"
+TemporalKeywordWord = "date" | "time" | "timestamp"
 
 // MySQL temporal_literal:15010 uses TEXT_STRING. Under default SQL quoting,
 // this includes single- and double-quoted strings (not national/charset forms).
 TemporalLiteral
-  = i"date" TextStringLiteral
-  | i"time" TextStringLiteral
-  | i"timestamp" TextStringLiteral
+  = "date" TextStringLiteral
+  | "time" TextStringLiteral
+  | "timestamp" TextStringLiteral
 
 // After layout following a dot, retain ordinary identifier classification,
 // including the existing charset-name allowance. The adjacent spelling below
@@ -3150,18 +3151,18 @@ LvalueVariable
   | (Identifier \ SetScopeWord \ ForbiddenLvaluePrefix) DotIdentifier
   | PersistQualifiedPair
   | KeywordQualifiedPair
-  | i"default" !>> AdjacentQualificationStart DotIdentifier
+  | "default" !>> AdjacentQualificationStart DotIdentifier
 
 InstallLvalueVariable = LvalueVariable
 
 OptionValueNoOptionType
   = LvalueVariable Equal SetExprOrDefault
-  | Charset (CharsetName | i"default")
+  | Charset (CharsetName | "default")
   | UserVariable Equal Expression
   | SetSystemVariable Equal SetExprOrDefault
-  | i"names" Equal Expression
-  | i"names" CharsetName Collate?
-  | i"names" i"default"
+  | "names" Equal Expression
+  | "names" CharsetName Collate?
+  | "names" "default"
 
 // The first word after @@ always undergoes keyword lookup (sql_lex.cc:2151).
 // After an explicit scope dot, an adjacent word is an identifier instead.
@@ -3176,7 +3177,7 @@ ScopedSetVariable
   | (ScopedLvalueIdentifier \ ForbiddenLvaluePrefix) DotIdentifier
   | DotCharacter !<< KeywordQualifiedPair
   | DotCharacter !<< PersistQualifiedPair
-  | DotCharacter !<< i"default" !>> AdjacentQualificationStart DotIdentifier
+  | DotCharacter !<< "default" !>> AdjacentQualificationStart DotIdentifier
 
 ScopedLvalueIdentifier
   = DotCharacter !<< (Identifier \ SetScopeWord)
@@ -3187,7 +3188,7 @@ ScopedLvalueIdentifier
 UnscopedSetVariable
   = SystemVariableIdentifier \ SetScopeWord
   | (SystemVariableIdentifier \ SetScopeWord \ ForbiddenLvaluePrefix) DotIdentifier
-  | i"default" DotIdentifier
+  | "default" DotIdentifier
 
 // MY_LEX_IDENT_OR_KEYWORD scans ident_map+ directly after @@. Numeric,
 // exponent-like and charset-looking names are identifiers in this position.
@@ -3199,8 +3200,8 @@ SystemVariableIdentifier
 
 // IGUANA-009 workaround: check the one-character context at the dot,
 // rather than a two-character lookbehind at the following numeric name.
-SetVarIdentType = (i"persist" | i"persist_only" | i"global" | i"local" | i"session") SystemScopeDot
-RvalueSystemVariableType = (i"global" | i"local" | i"session") SystemScopeDot
+SetVarIdentType = ("persist" | "persist_only" | "global" | "local" | "session") SystemScopeDot
+RvalueSystemVariableType = ("global" | "local" | "session") SystemScopeDot
 SystemScopeDot = "." !>> DigitCharacter | DigitScopeDot
 
 // MySQL 9.7.4 sql_lex.cc:2119-2141: after @, an adjacent quote or backtick
@@ -3256,7 +3257,7 @@ ScopedRvalueName
 // MySQL 9.7.4 sql_yacc.yy:5870: empty or ADD ts_datafile, once each.
 // The imported mandatory alternative was already covered by this optional.
 TsDataFileName
-  = (i"add" TsDataFile)?
+  = ("add" TsDataFile)?
 
 // MySQL 9.7.4 sql_yacc.yy:13776: query with absent, empty or populated columns.
 // QueryExpression includes QueryExpressionParens; the locking wrapper covers
@@ -3284,7 +3285,7 @@ GrantIdentifier
 // MySQL 9.7.4 sql_yacc.yy:17934 expects an account through the user rule.
 // Oracle's USER_SYMBOL here incorrectly restricts AS to the literal USER.
 GrantAs
-  = i"as" User WithRoles?
+  = "as" User WithRoles?
 
 // MySQL 9.7.4 sql_yacc.yy:9996-10029,10168-10220 prefers shifting INTO after
 // the select list over reducing an empty FROM clause. Like dangling else,
@@ -3296,8 +3297,8 @@ GrantAs
 // natural and leave these restrictions to a later validation step (not yet
 // implemented here); successful parsing alone does not establish MySQL validity.
 QuerySpecification
-  = i"select" SelectOption* !>>> SelectOptionBoundaryKeyword SelectItemList IntoClause FromClause? WhereClause? GroupByClause? HavingClause? WindowClause? QualifyClause?
-  | i"select" SelectOption* !>>> SelectOptionBoundaryKeyword SelectItemList !>>> INTO FromClause? WhereClause? GroupByClause? HavingClause? WindowClause? QualifyClause?
+  = "select" SelectOption* !>>> SelectOptionBoundaryKeyword SelectItemList IntoClause FromClause? WhereClause? GroupByClause? HavingClause? WindowClause? QualifyClause?
+  | "select" SelectOption* !>>> SelectOptionBoundaryKeyword SelectItemList !>>> INTO FromClause? WhereClause? GroupByClause? HavingClause? WindowClause? QualifyClause?
 
 // MySQL 9.7.4 shifts these nonreserved keywords into the SELECT option list,
 // rather than ending that list and treating the word as a column. Restrict
@@ -3308,7 +3309,7 @@ QuerySpecification
 SelectOptionBoundaryKeyword = SelectOptionBoundaryWord !>> IdentifierPart !>> AdjacentQualificationStart
 
 @Regex
-SelectOptionBoundaryWord = i"sql_no_cache" | i"sql_buffer_result"
+SelectOptionBoundaryWord = "sql_no_cache" | "sql_buffer_result"
 
 @Regex
 AdjacentQualificationStart = "." IdentifierPart
@@ -3319,9 +3320,9 @@ AdjacentQualificationStart = "." IdentifierPart
 QueryExpressionBody
   = QueryPrimary
   | QueryExpressionParens
-  > left QueryExpressionBody i"intersect" UnionOption? QueryExpressionBody #Intersect
-  > left QueryExpressionBody i"union" UnionOption? QueryExpressionBody #Union
-  | QueryExpressionBody i"except" UnionOption? QueryExpressionBody #Except
+  > left QueryExpressionBody "intersect" UnionOption? QueryExpressionBody #Intersect
+  > left QueryExpressionBody "union" UnionOption? QueryExpressionBody #Union
+  | QueryExpressionBody "except" UnionOption? QueryExpressionBody #Except
 
 // MySQL 9.7.4 sql_yacc.yy:12189-12319: natural binary joins. The lower,
 // right-associative conditionless alternative models CONDITIONLESS_JOIN's
@@ -3332,15 +3333,15 @@ QueryExpressionBody
 // bug on upstream 52e2a6d (feedback/indirect-join-associativity.iggy).
 TableReference
   = TableFactor #Factor
-  | "{" i"oj" EscapedTableReference "}" #Escaped
+  | "{" "oj" EscapedTableReference "}" #Escaped
   > left TableReference InnerJoinType TableReference JoinSpecification #Inner
   | TableReference OuterJoinType TableReference JoinSpecification #Outer
   | TableReference NaturalJoinType TableFactor #Natural
   > right TableReference InnerJoinType TableReference !>>> JoinSpecificationStart #Conditionless
 
 JoinSpecification
-  = i"on" Expression
-  | i"using" IdentifierListWithParentheses
+  = "on" Expression
+  | "using" IdentifierListWithParentheses
 
 // As in MySQL esc_table_reference: a factor or a join, not another standalone
 // escape. Escaped operands within joins remain available through TableReference.
@@ -3371,7 +3372,7 @@ JoinedTableParens
   | "(" TableReference!Factor!Escaped ")"
 
 @Regex
-JoinSpecificationStart = (i"on" | i"using") !>> IdentifierPart
+JoinSpecificationStart = ("on" | "using") !>> IdentifierPart
 
 // MySQL 9.7.4 sql_yacc.yy:12607 repeats hints without a comma between them.
 // Commas separate index names inside each hint, not successive hints. Mixed
@@ -3381,7 +3382,7 @@ IndexHintList = IndexHint+
 // MySQL 9.7.4 sql_yacc.yy:14979 requires INFILE, URL, URI or S3 even when FROM
 // is present. Oracle's optional LoadSourceType overaccepts a bare filename.
 LoadStatement
-  = i"load" DataOrXml LoadDataLock? LoadFrom? i"local"? LoadSourceType TextStringLiteral SourceCount? SourceOrder? (i"replace" | i"ignore")? INTO i"table" TableRef UsePartition? CharsetClause? (i"compression" "=" TextStringLiteral)? XmlRowsIdentifiedBy? FieldsClause? LinesClause? LoadDataFileTail LoadParallel? LoadMemory? LoadAlgorithm?
+  = "load" DataOrXml LoadDataLock? LoadFrom? "local"? LoadSourceType TextStringLiteral SourceCount? SourceOrder? ("replace" | "ignore")? INTO "table" TableRef UsePartition? CharsetClause? ("compression" "=" TextStringLiteral)? XmlRowsIdentifiedBy? FieldsClause? LinesClause? LoadDataFileTail LoadParallel? LoadMemory? LoadAlgorithm?
 
 // MySQL 9.7.4 sql_yacc.yy:15060 explicitly raises a syntax error unless the
 // identifier spells COUNT, or when the count is zero. A quoted COUNT remains an
@@ -3394,10 +3395,10 @@ ZeroCount = [0]+
 SourceCountName = SourceCountWord | QuotedSourceCountWord
 
 @Regex
-SourceCountWord = i"count"
+SourceCountWord = "count"
 
 @Regex
-QuotedSourceCountWord = "`" i"count" "`"
+QuotedSourceCountWord = "`" "count" "`"
 
 // MySQL 9.7.4 sql_yacc.yy:7494 permits decimal numeric tokens in field lengths
 // but no hexadecimal token. Hex remains legal in other RealUlonglongNumber
@@ -3435,18 +3436,18 @@ BinaryLiteral = UnquotedBinaryLiteral | QuotedBinaryLiteral
 // Oracle's ANTLR rule places them between START and GROUP_REPLICATION.
 // STOP has no options. Credential contents remain a separate server check.
 GroupReplication
-  = i"start" i"group_replication" GroupReplicationStartOptions?
-  | i"stop" i"group_replication"
+  = "start" "group_replication" GroupReplicationStartOptions?
+  | "stop" "group_replication"
 
 // MySQL 9.7.4 sql_yacc.yy:16932 requires INSTANCE for every action. RELOAD TLS
 // permits neither, either, or both optional clauses, with FOR CHANNEL before
 // NO. The imported Oracle alternatives omit INSTANCE and require a TLS option.
 AlterInstanceStatement
-  = i"instance" i"rotate" RotationEngine i"master" KEY
-  | i"instance" i"reload" i"tls" (i"no" i"rollback" i"on" i"error")?
-  | i"instance" i"reload" i"tls" i"for" i"channel" Identifier (i"no" i"rollback" i"on" i"error")?
-  | i"instance" (i"enable" | i"disable") InnodbName RedoLogName
-  | i"instance" i"reload" i"keyring"
+  = "instance" "rotate" RotationEngine "master" KEY
+  | "instance" "reload" "tls" ("no" "rollback" "on" "error")?
+  | "instance" "reload" "tls" "for" "channel" Identifier ("no" "rollback" "on" "error")?
+  | "instance" ("enable" | "disable") InnodbName RedoLogName
+  | "instance" "reload" "keyring"
 
 // MySQL checks these names during parsing using its Unicode case table.
 // String-valued ROTATE names remain permissive pending a readable grammar
@@ -3461,22 +3462,22 @@ BinlogName = BinlogNameWord | QuotedBinlogName
 RedoLogName = RedoLogNameWord | QuotedRedoLogName
 
 @Regex
-InnodbNameWord = [iIİ] [nN] [nN] [oO] [dD] [bB] !>> IdentifierPart
+InnodbNameWord = [iIİ] "nnodb" !>> IdentifierPart
 
 @Regex
-QuotedInnodbName = "`" [iIİ] [nN] [nN] [oO] [dD] [bB] "`" !>> BacktickCharacter
+QuotedInnodbName = "`" [iIİ] "nnodb" "`" !>> BacktickCharacter
 
 @Regex
-BinlogNameWord = [bB] [iIİ] [nN] [lL] [oO] [gG] !>> IdentifierPart
+BinlogNameWord = "b" [iIİ] "nlog" !>> IdentifierPart
 
 @Regex
-QuotedBinlogName = "`" [bB] [iIİ] [nN] [lL] [oO] [gG] "`" !>> BacktickCharacter
+QuotedBinlogName = "`" "b" [iIİ] "nlog" "`" !>> BacktickCharacter
 
 @Regex
-RedoLogNameWord = i"redo_log"
+RedoLogNameWord = "redo_log"
 
 @Regex
-QuotedRedoLogName = "`" i"redo_log" "`" !>> BacktickCharacter
+QuotedRedoLogName = "`" "redo_log" "`" !>> BacktickCharacter
 
 // Adjacent backticks belong to one quoted identifier as an escaped backtick;
 // they cannot split into two name tokens at this boundary.
@@ -3487,8 +3488,8 @@ BacktickCharacter = "`"
 // statements. Exclude the connection alternative when that schema clause is
 // present.
 ExplainStatement
-  = (i"explain" | i"describe" | i"desc") ExplainOptions? ExplainableStatement
-  | (i"explain" | i"describe" | i"desc") ExplainOptions? i"for" DATABASE TextOrIdentifier ExplainableStatement!Connection
+  = ("explain" | "describe" | "desc") ExplainOptions? ExplainableStatement
+  | ("explain" | "describe" | "desc") ExplainOptions? "for" DATABASE TextOrIdentifier ExplainableStatement!Connection
 
 ExplainableStatement
   = SelectStatement
@@ -3496,20 +3497,20 @@ ExplainableStatement
   | InsertStatement
   | ReplaceStatement
   | UpdateStatement
-  | i"for" i"connection" RealUlongNumber #Connection
+  | "for" "connection" RealUlongNumber #Connection
 
 // MySQL checks format names and nonempty INTO targets during parsing.
 // Empty quoted targets bypass the length guard, even without FORMAT.
 // Quoted format strings remain permissive pending the decoded-string/NUL
 // notation decision; identifier-valued formats enforce the exact names.
 ExplainOptions
-  = i"analyze" ExplainFormatOptions?
+  = "analyze" ExplainFormatOptions?
   | ExplainFormatOptions
 
 ExplainFormatOptions
-  = i"format" "=" JsonExplainFormat ExplainInto?
-  | i"format" "=" OtherExplainFormat EmptyExplainInto?
-  | i"format" "=" TextStringLiteral ExplainInto?
+  = "format" "=" JsonExplainFormat ExplainInto?
+  | "format" "=" OtherExplainFormat EmptyExplainInto?
+  | "format" "=" TextStringLiteral ExplainInto?
   | EmptyExplainInto
 
 JsonExplainFormat = JsonFormatWord | QuotedJsonFormat
@@ -3522,13 +3523,13 @@ EmptyExplainInto = INTO EmptyExplainTarget
 EmptyExplainTarget = EmptyAtName | "@" EmptyQuotedExplainTarget
 
 @Regex
-JsonFormatWord = i"json"
+JsonFormatWord = "json"
 
 @Regex
-QuotedJsonFormat = "`" i"json" "`" !>> BacktickCharacter
+QuotedJsonFormat = "`" "json" "`" !>> BacktickCharacter
 
 @Regex
-OtherFormatPattern = i"tree" | [tT] [rR] [aA] [dD] [iIİ] [tT] [iIİ] [oO] [nN] [aA] [lL]
+OtherFormatPattern = "tree" | "trad" [iIİ] "t" [iIİ] "onal"
 
 @Regex
 OtherFormatWord = OtherFormatPattern !>> IdentifierPart
@@ -3544,16 +3545,16 @@ EmptyQuotedExplainTarget = "''" | "\"\"" | "``"
 // the second completion alternative excludes the positive Chain choice.
 // AND NO CHAIN RELEASE and AND CHAIN NO RELEASE remain valid.
 TransactionStatement
-  = i"start" i"transaction" StartTransactionOptions?
-  | i"commit" i"work"? TransactionCompletion
+  = "start" "transaction" StartTransactionOptions?
+  | "commit" "work"? TransactionCompletion
 
 TransactionCompletion
-  = TransactionChain? (i"no" i"release")?
-  | (TransactionChain!Chain)? i"release"
+  = TransactionChain? ("no" "release")?
+  | (TransactionChain!Chain)? "release"
 
 TransactionChain
-  = i"and" i"chain" #Chain
-  | i"and" i"no" i"chain"
+  = "and" "chain" #Chain
+  | "and" "no" "chain"
 
 // MySQL 9.7.4 sql_yacc.yy:9489 rejects lists containing both access modes.
 // The first READ option selects the branch; preceding options can only be
@@ -3562,26 +3563,26 @@ TransactionChain
 // This is a parse-time language restriction, not an ambiguity preference.
 StartTransactionOptions
   = { StartTransactionSnapshot "," }+ #Snapshots
-  | (StartTransactionSnapshot ",")* i"read" i"only" ("," StartTransactionOptionList!ReadWrite)* #ReadOnly
-  | (StartTransactionSnapshot ",")* i"read" i"write" ("," StartTransactionOptionList!ReadOnly)* #ReadWrite
+  | (StartTransactionSnapshot ",")* "read" "only" ("," StartTransactionOptionList!ReadWrite)* #ReadOnly
+  | (StartTransactionSnapshot ",")* "read" "write" ("," StartTransactionOptionList!ReadOnly)* #ReadWrite
 
 StartTransactionSnapshot
-  = i"with" i"consistent" i"snapshot"
+  = "with" "consistent" "snapshot"
 
 StartTransactionOptionList
   = StartTransactionSnapshot
-  | i"read" i"only" #ReadOnly
-  | i"read" i"write" #ReadWrite
+  | "read" "only" #ReadOnly
+  | "read" "write" #ReadWrite
 
 // MySQL 9.7.4 sql_yacc.yy:9299-9346 validates these identifier values during
 // parsing. DEFAULT is a keyword alternative, so quoted DEFAULT is invalid.
 // The same rules govern CREATE/DROP INDEX options. Keep MySQL case folding
 // (including U+0130 for i), identifier boundaries and doubled-backtick rules.
 AlterAlgorithmOption
-  = i"algorithm" "="? (i"default" | AlterAlgorithmName)
+  = "algorithm" "="? ("default" | AlterAlgorithmName)
 
 AlterLockOption
-  = i"lock" "="? (i"default" | AlterLockName)
+  = "lock" "="? ("default" | AlterLockName)
 
 AlterAlgorithmName
   = AlgorithmNameWord | QuotedAlgorithmName
@@ -3591,9 +3592,9 @@ AlterLockName
 
 @Regex
 AlgorithmNamePattern
-  = [iIİ] [nN] [pP] [lL] [aA] [cC] [eE]
-  | [iIİ] [nN] [sS] [tT] [aA] [nN] [tT]
-  | i"copy"
+  = [iIİ] "nplace"
+  | [iIİ] "nstant"
+  | "copy"
 
 @Regex
 AlgorithmNameWord = AlgorithmNamePattern !>> IdentifierPart
@@ -3603,9 +3604,9 @@ QuotedAlgorithmName = "`" AlgorithmNamePattern "`" !>> BacktickCharacter
 
 @Regex
 LockNamePattern
-  = i"none"
-  | i"shared"
-  | [eE] [xX] [cC] [lL] [uU] [sS] [iIİ] [vV] [eE]
+  = "none"
+  | "shared"
+  | "exclus" [iIİ] "ve"
 
 @Regex
 LockNameWord = LockNamePattern !>> IdentifierPart
@@ -3684,14 +3685,14 @@ UnquotedIdentifier
   = UnquotedIdentifierWordToken
 
 @Regex
-ExponentIdentifierWord = [0-9]+ [eE]
+ExponentIdentifierWord = [0-9]+ "e"
 
 @Regex
 SignedExponent = [+\-] [0-9]
 
 // Built-in function names followed by layout use this token. A built-in
 // call has the '(' directly after the name, in the same literal, as in
-// `i"sysdate("`. Both paths enforce word boundaries.
+// `"sysdate("`. Both paths enforce word boundaries.
 @Regex
 ContextualFunctionName = ContextualFunctionWord !>> IdentifierPart !>> OpenParen
 
@@ -3729,7 +3730,7 @@ QuotedText = SingleQuotedText | DoubleQuotedText
 AnyCharacter = ![\n] | [\n]
 
 @Regex
-NationalText = [nN] SingleQuotedText
+NationalText = "n" SingleQuotedText
 
 @Regex
 // CharsetIntroducerWord is generated from the fixed MySQL charset registry.
@@ -3755,22 +3756,22 @@ EmptyAtName = "@" !>> EmptyAtNameFollow
 EmptyAtNameFollow = AtNameCharacter | ['"`@]
 
 @Regex
-UnquotedHexLiteral = "0x" [0-9a-fA-F]+ !>> IdentifierPart
+UnquotedHexLiteral = s"0x" [0-9a-fA-F]+ !>> IdentifierPart
 
 @Regex
-QuotedHexLiteral = [xX] HexTail
+QuotedHexLiteral = "x" HexTail
 
 @Regex
-HexPattern = "0x" [0-9a-fA-F]+ | [xX] HexTail
+HexPattern = s"0x" [0-9a-fA-F]+ | "x" HexTail
 
 @Regex
-UnquotedBinaryLiteral = "0b" [01]+ !>> IdentifierPart
+UnquotedBinaryLiteral = s"0b" [01]+ !>> IdentifierPart
 
 @Regex
-QuotedBinaryLiteral = [bB] BinaryTail
+QuotedBinaryLiteral = "b" BinaryTail
 
 @Regex
-BinaryPattern = "0b" [01]+ | [bB] BinaryTail
+BinaryPattern = s"0b" [01]+ | "b" BinaryTail
 
 @Regex
 IntegerLiteral = [0]* ([0-9] | ("1" [0-9] | "9" [0-9] | [2-8] [0-9]) | ("1" [0-9] [0-9] | "9" [0-9] [0-9] | [2-8] [0-9] [0-9]) | ("1" [0-9] [0-9] [0-9] | "9" [0-9] [0-9] [0-9] | [2-8] [0-9] [0-9] [0-9]) | ("1" [0-9] [0-9] [0-9] [0-9] | "9" [0-9] [0-9] [0-9] [0-9] | [2-8] [0-9] [0-9] [0-9] [0-9]) | ("1" [0-9] [0-9] [0-9] [0-9] [0-9] | "9" [0-9] [0-9] [0-9] [0-9] [0-9] | [2-8] [0-9] [0-9] [0-9] [0-9] [0-9]) | ("1" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [2-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | ("1" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [2-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | ("1" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | "9" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | [2-8] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | ("1" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | "2" ("0" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | "1" ("0" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | "4" ("0" [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] | "7" ("0" [0-9] [0-9] [0-9] [0-9] [0-9] | "4" ("0" [0-9] [0-9] [0-9] [0-9] | "8" ("0" [0-9] [0-9] [0-9] | "3" ("0" [0-9] [0-9] | "6" ("0" [0-9] | "4" ("0" | "7" | [1-6]) | [1-3] [0-9]) | [1-5] [0-9] [0-9]) | [1-2] [0-9] [0-9] [0-9]) | [1-7] [0-9] [0-9] [0-9] [0-9]) | [1-3] [0-9] [0-9] [0-9] [0-9] [0-9]) | [1-6] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9]) | [1-3] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9] [0-9])))) !>> IdentifierPart
@@ -3793,15 +3794,15 @@ DecimalPattern = [0-9]+ "." [0-9]* | "." [0-9]+
 FloatLiteral = FloatPattern !>> IdentifierPart
 
 @Regex
-FloatPattern = ([0-9]+ | DecimalPattern) [eE] [+\-]? [0-9]+
+FloatPattern = ([0-9]+ | DecimalPattern) "e" [+\-]? [0-9]+
 
 @Regex
-SystemScopeWord = i"global" | i"local" | i"session"
+SystemScopeWord = "global" | "local" | "session"
 
 // Assignment scopes additionally include PERSIST and PERSIST_ONLY. This raw
 // pattern is used by except and intentionally has no lexical restrictions.
 @Regex
-SetScopeWord = SystemScopeWord | i"persist" | i"persist_only"
+SetScopeWord = SystemScopeWord | "persist" | "persist_only"
 
 // MLE dollar-quoted bodies need a separate delimiter policy; see doc feedback.
 @Regex
@@ -3815,7 +3816,7 @@ DollarQuotedText = "$$" (![$] | "$" ![$])* "$$"
 ForbiddenLvaluePrefix = ReservedVariablePrefixWord | "`" ReservedVariablePrefixWord "`"
 
 @Regex
-PersistScopeWord = i"persist" | i"persist_only"
+PersistScopeWord = "persist" | "persist_only"
 
 @Regex
 PersistQualifiedPair = PersistScopeWord "." IdentifierPart+
@@ -3835,16 +3836,16 @@ SystemVariableWord = IdentifierPart+ \ ReservedWord
 // the only non-ASCII character whose lowercase maps into these three words.
 // This is a decoded-name check, not an expansion of SQL's keyword spellings.
 @Regex
-ReservedVariablePrefixWord = i"global" | i"local" | [sS] [eE] [sS] [sS] [iIİ] [oO] [nN]
+ReservedVariablePrefixWord = "global" | "local" | "sess" [iIİ] "on"
 
 // get_text drops unknown backslash escapes. Lowercase \b and \n produce
 // control characters; uppercase \B and \N preserve the letter. A decoded
 // \0 terminates the C-string comparison, even when the literal has a suffix.
 @Regex
 EscapedVariablePrefixWord
-  = "\\"? [gG] "\\"? [lL] "\\"? [oO] ([bB] | "\\B") "\\"? [aA] "\\"? [lL]
+  = "\\"? [gG] "\\"? [lL] "\\"? [oO] ([bB] | s"\\B") "\\"? [aA] "\\"? [lL]
   | "\\"? [lL] "\\"? [oO] "\\"? [cC] "\\"? [aA] "\\"? [lL]
-  | "\\"? [sS] "\\"? [eE] "\\"? [sS] "\\"? [sS] "\\"? [iIİ] "\\"? [oO] ([nN] | "\\N")
+  | "\\"? [sS] "\\"? [eE] "\\"? [sS] "\\"? [sS] "\\"? [iIİ] "\\"? [oO] ([nN] | s"\\N")
 
 @Regex
 ForbiddenRvaluePrefix
@@ -3887,91 +3888,91 @@ DigitScopeDot = NonIdentifierPart !<< "." !>> NonDigitCharacter
 NOT_EQUAL = "!=" | "<>"
 
 @Regex
-ANY = i"any" | i"some"
+ANY = "any" | "some"
 
 @Regex
-BIGINT = i"bigint" | i"int8"
+BIGINT = "bigint" | "int8"
 
 @Regex
-CHAR = i"character" | i"char"
+CHAR = "character" | "char"
 
 @Regex
-COLUMNS = i"columns" | i"fields"
+COLUMNS = "columns" | "fields"
 
 @Regex
-NOW = i"current_timestamp" | i"localtime" | i"localtimestamp"
+NOW = "current_timestamp" | "localtime" | "localtimestamp"
 
 @Regex
-DATABASE = i"database" | i"schema"
+DATABASE = "database" | "schema"
 
 @Regex
-DATABASES = i"databases" | i"schemas"
+DATABASES = "databases" | "schemas"
 
 @Regex
-DAY = i"day" | i"sql_tsi_day"
+DAY = "day" | "sql_tsi_day"
 
 @Regex
-DECIMAL = i"dec" | i"decimal"
+DECIMAL = "dec" | "decimal"
 
 @Regex
-DISTINCT = i"distinct" | i"distinctrow"
+DISTINCT = "distinct" | "distinctrow"
 
 @Regex
-DOUBLE = i"double" | i"float8"
+DOUBLE = "double" | "float8"
 
 @Regex
-FLOAT = i"float4" | i"float"
+FLOAT = "float4" | "float"
 
 @Regex
-GEOMETRYCOLLECTION = i"geometrycollection" | i"geomcollection"
+GEOMETRYCOLLECTION = "geometrycollection" | "geomcollection"
 
 @Regex
-HOUR = i"hour" | i"sql_tsi_hour"
+HOUR = "hour" | "sql_tsi_hour"
 
 @Regex
-INT = i"integer" | i"int" | i"int4"
+INT = "integer" | "int" | "int4"
 
 @Regex
-INTO = i"into" !>> IdentifierPart
+INTO = "into" !>> IdentifierPart
 
 @Regex
-RELAY_THREAD = i"io_thread" | i"relay_thread"
+RELAY_THREAD = "io_thread" | "relay_thread"
 
 @Regex
-KEY = i"key" !>> IdentifierPart
+KEY = "key" !>> IdentifierPart
 
 @Regex
-MEDIUMINT = i"mediumint" | i"middleint" | i"int3"
+MEDIUMINT = "mediumint" | "middleint" | "int3"
 
 @Regex
-MINUTE = i"minute" | i"sql_tsi_minute"
+MINUTE = "minute" | "sql_tsi_minute"
 
 @Regex
-MONTH = i"month" | i"sql_tsi_month"
+MONTH = "month" | "sql_tsi_month"
 
 @Regex
-QUARTER = i"quarter" | i"sql_tsi_quarter"
+QUARTER = "quarter" | "sql_tsi_quarter"
 
 @Regex
-REGEXP = i"regexp" | i"rlike"
+REGEXP = "regexp" | "rlike"
 
 @Regex
-SECOND = i"second" | i"sql_tsi_second"
+SECOND = "second" | "sql_tsi_second"
 
 @Regex
-SMALLINT = i"smallint" | i"int2"
+SMALLINT = "smallint" | "int2"
 
 @Regex
-TINYINT = i"tinyint" | i"int1"
+TINYINT = "tinyint" | "int1"
 
 @Regex
-VARCHAR = i"varchar" | i"varcharacter"
+VARCHAR = "varchar" | "varcharacter"
 
 @Regex
-WEEK = i"week" | i"sql_tsi_week"
+WEEK = "week" | "sql_tsi_week"
 
 @Regex
-YEAR = i"year" | i"sql_tsi_year"
+YEAR = "year" | "sql_tsi_year"
 
 @Regex
 ContextualFunctionWord = FunctionOnlyWord | ContextualKeywordWord
@@ -3979,55 +3980,55 @@ ContextualFunctionWord = FunctionOnlyWord | ContextualKeywordWord
 // Function spellings admitted as identifiers even before an adjacent '('.
 @Regex
 ContextualKeywordWord
-  = i"adddate"
-  | i"session_user"
-  | i"st_collect"
-  | i"subdate"
-  | i"system_user"
+  = "adddate"
+  | "session_user"
+  | "st_collect"
+  | "subdate"
+  | "system_user"
 
 @Regex
-CharsetIntroducerWord = i"_armscii8"
-  | i"_ascii"
-  | i"_big5"
-  | i"_binary"
-  | i"_cp1250"
-  | i"_cp1251"
-  | i"_cp1256"
-  | i"_cp1257"
-  | i"_cp850"
-  | i"_cp852"
-  | i"_cp866"
-  | i"_cp932"
-  | i"_dec8"
-  | i"_eucjpms"
-  | i"_euckr"
-  | i"_gb18030"
-  | i"_gb2312"
-  | i"_gbk"
-  | i"_geostd8"
-  | i"_greek"
-  | i"_hebrew"
-  | i"_hp8"
-  | i"_keybcs2"
-  | i"_koi8r"
-  | i"_koi8u"
-  | i"_latin1"
-  | i"_latin2"
-  | i"_latin5"
-  | i"_latin7"
-  | i"_macce"
-  | i"_macroman"
-  | i"_sjis"
-  | i"_swe7"
-  | i"_tis620"
-  | i"_ucs2"
-  | i"_ujis"
-  | i"_utf16"
-  | i"_utf16le"
-  | i"_utf32"
-  | i"_utf8mb3"
-  | i"_utf8mb4"
-  | i"_utf8"
+CharsetIntroducerWord = "_armscii8"
+  | "_ascii"
+  | "_big5"
+  | "_binary"
+  | "_cp1250"
+  | "_cp1251"
+  | "_cp1256"
+  | "_cp1257"
+  | "_cp850"
+  | "_cp852"
+  | "_cp866"
+  | "_cp932"
+  | "_dec8"
+  | "_eucjpms"
+  | "_euckr"
+  | "_gb18030"
+  | "_gb2312"
+  | "_gbk"
+  | "_geostd8"
+  | "_greek"
+  | "_hebrew"
+  | "_hp8"
+  | "_keybcs2"
+  | "_koi8r"
+  | "_koi8u"
+  | "_latin1"
+  | "_latin2"
+  | "_latin5"
+  | "_latin7"
+  | "_macce"
+  | "_macroman"
+  | "_sjis"
+  | "_swe7"
+  | "_tis620"
+  | "_ucs2"
+  | "_ujis"
+  | "_utf16"
+  | "_utf16le"
+  | "_utf32"
+  | "_utf8mb3"
+  | "_utf8mb4"
+  | "_utf8"
 
 // Derive identifier exclusions from the shared classes, rather than keeping
 // an independently copied keyword list for each context.
@@ -4069,820 +4070,820 @@ LValueIdentifierWordToken = IdentifierWord \ LValueIdentifierRejectedKeywords \ 
 // Reserved in every unquoted identifier context.
 @Regex
 ReservedWord
-  = i"accessible"
-  | i"add"
-  | i"all"
-  | i"alter"
-  | i"analyze"
-  | i"and"
-  | i"as"
-  | i"asc"
-  | i"asensitive"
-  | i"before"
-  | i"between"
-  | i"bigint"
-  | i"binary"
-  | i"blob"
-  | i"both"
-  | i"by"
-  | i"call"
-  | i"cascade"
-  | i"case"
-  | i"change"
-  | i"char"
-  | i"character"
-  | i"check"
-  | i"collate"
-  | i"column"
-  | i"condition"
-  | i"constraint"
-  | i"continue"
-  | i"convert"
-  | i"create"
-  | i"cross"
-  | i"cube"
-  | i"cume_dist"
-  | i"current_date"
-  | i"current_time"
-  | i"current_timestamp"
-  | i"current_user"
-  | i"cursor"
-  | i"database"
-  | i"databases"
-  | i"day_hour"
-  | i"day_microsecond"
-  | i"day_minute"
-  | i"day_second"
-  | i"dec"
-  | i"decimal"
-  | i"declare"
-  | i"default"
-  | i"delayed"
-  | i"delete"
-  | i"dense_rank"
-  | i"desc"
-  | i"describe"
-  | i"deterministic"
-  | i"distinct"
-  | i"distinctrow"
-  | i"div"
-  | i"double"
-  | i"drop"
-  | i"dual"
-  | i"each"
-  | i"else"
-  | i"elseif"
-  | i"empty"
-  | i"enclosed"
-  | i"escaped"
-  | i"except"
-  | i"exists"
-  | i"exit"
-  | i"explain"
-  | i"external"
-  | i"false"
-  | i"fetch"
-  | i"first_value"
-  | i"float"
-  | i"float4"
-  | i"float8"
-  | i"for"
-  | i"force"
-  | i"foreign"
-  | i"from"
-  | i"fulltext"
-  | i"function"
-  | i"generated"
-  | i"get"
-  | i"grant"
-  | i"group"
-  | i"grouping"
-  | i"groups"
-  | i"having"
-  | i"high_priority"
-  | i"hour_microsecond"
-  | i"hour_minute"
-  | i"hour_second"
-  | i"if"
-  | i"ignore"
-  | i"in"
-  | i"index"
-  | i"infile"
-  | i"inner"
-  | i"inout"
-  | i"insensitive"
-  | i"insert"
-  | i"int"
-  | i"int1"
-  | i"int2"
-  | i"int3"
-  | i"int4"
-  | i"int8"
-  | i"integer"
-  | i"intersect"
-  | i"interval"
-  | i"into"
-  | i"io_after_gtids"
-  | i"io_before_gtids"
-  | i"is"
-  | i"iterate"
-  | i"join"
-  | i"json_table"
-  | i"key"
-  | i"keys"
-  | i"kill"
-  | i"lag"
-  | i"last_value"
-  | i"lateral"
-  | i"lead"
-  | i"leading"
-  | i"leave"
-  | i"left"
-  | i"library"
-  | i"like"
-  | i"limit"
-  | i"linear"
-  | i"lines"
-  | i"load"
-  | i"localtime"
-  | i"localtimestamp"
-  | i"lock"
-  | i"long"
-  | i"longblob"
-  | i"longtext"
-  | i"loop"
-  | i"low_priority"
-  | i"match"
-  | i"maxvalue"
-  | i"mediumblob"
-  | i"mediumint"
-  | i"mediumtext"
-  | i"middleint"
-  | i"minute_microsecond"
-  | i"minute_second"
-  | i"mod"
-  | i"modifies"
-  | i"natural"
-  | i"no_write_to_binlog"
-  | i"not"
-  | i"nth_value"
-  | i"ntile"
-  | i"null"
-  | i"numeric"
-  | i"of"
-  | i"on"
-  | i"optimize"
-  | i"optimizer_costs"
-  | i"option"
-  | i"optionally"
-  | i"or"
-  | i"order"
-  | i"out"
-  | i"outer"
-  | i"outfile"
-  | i"over"
-  | i"partition"
-  | i"percent_rank"
-  | i"precision"
-  | i"primary"
-  | i"procedure"
-  | i"purge"
-  | i"qualify"
-  | i"range"
-  | i"rank"
-  | i"read"
-  | i"read_write"
-  | i"reads"
-  | i"real"
-  | i"recursive"
-  | i"references"
-  | i"regexp"
-  | i"release"
-  | i"rename"
-  | i"repeat"
-  | i"replace"
-  | i"require"
-  | i"resignal"
-  | i"restrict"
-  | i"return"
-  | i"revoke"
-  | i"right"
-  | i"rlike"
-  | i"row"
-  | i"row_number"
-  | i"rows"
-  | i"schema"
-  | i"schemas"
-  | i"second_microsecond"
-  | i"select"
-  | i"sensitive"
-  | i"separator"
-  | i"set"
-  | i"show"
-  | i"signal"
-  | i"smallint"
-  | i"spatial"
-  | i"specific"
-  | i"sql"
-  | i"sql_big_result"
-  | i"sql_calc_found_rows"
-  | i"sql_small_result"
-  | i"sqlexception"
-  | i"sqlstate"
-  | i"sqlwarning"
-  | i"ssl"
-  | i"starting"
-  | i"stored"
-  | i"straight_join"
-  | i"system"
-  | i"table"
-  | i"tablesample"
-  | i"terminated"
-  | i"then"
-  | i"tinyblob"
-  | i"tinyint"
-  | i"tinytext"
-  | i"to"
-  | i"trailing"
-  | i"trigger"
-  | i"true"
-  | i"undo"
-  | i"union"
-  | i"unique"
-  | i"unlock"
-  | i"unsigned"
-  | i"update"
-  | i"usage"
-  | i"use"
-  | i"using"
-  | i"utc_date"
-  | i"utc_time"
-  | i"utc_timestamp"
-  | i"values"
-  | i"varbinary"
-  | i"varchar"
-  | i"varcharacter"
-  | i"varying"
-  | i"virtual"
-  | i"when"
-  | i"where"
-  | i"while"
-  | i"window"
-  | i"with"
-  | i"write"
-  | i"xor"
-  | i"year_month"
-  | i"zerofill"
+  = "accessible"
+  | "add"
+  | "all"
+  | "alter"
+  | "analyze"
+  | "and"
+  | "as"
+  | "asc"
+  | "asensitive"
+  | "before"
+  | "between"
+  | "bigint"
+  | "binary"
+  | "blob"
+  | "both"
+  | "by"
+  | "call"
+  | "cascade"
+  | "case"
+  | "change"
+  | "char"
+  | "character"
+  | "check"
+  | "collate"
+  | "column"
+  | "condition"
+  | "constraint"
+  | "continue"
+  | "convert"
+  | "create"
+  | "cross"
+  | "cube"
+  | "cume_dist"
+  | "current_date"
+  | "current_time"
+  | "current_timestamp"
+  | "current_user"
+  | "cursor"
+  | "database"
+  | "databases"
+  | "day_hour"
+  | "day_microsecond"
+  | "day_minute"
+  | "day_second"
+  | "dec"
+  | "decimal"
+  | "declare"
+  | "default"
+  | "delayed"
+  | "delete"
+  | "dense_rank"
+  | "desc"
+  | "describe"
+  | "deterministic"
+  | "distinct"
+  | "distinctrow"
+  | "div"
+  | "double"
+  | "drop"
+  | "dual"
+  | "each"
+  | "else"
+  | "elseif"
+  | "empty"
+  | "enclosed"
+  | "escaped"
+  | "except"
+  | "exists"
+  | "exit"
+  | "explain"
+  | "external"
+  | "false"
+  | "fetch"
+  | "first_value"
+  | "float"
+  | "float4"
+  | "float8"
+  | "for"
+  | "force"
+  | "foreign"
+  | "from"
+  | "fulltext"
+  | "function"
+  | "generated"
+  | "get"
+  | "grant"
+  | "group"
+  | "grouping"
+  | "groups"
+  | "having"
+  | "high_priority"
+  | "hour_microsecond"
+  | "hour_minute"
+  | "hour_second"
+  | "if"
+  | "ignore"
+  | "in"
+  | "index"
+  | "infile"
+  | "inner"
+  | "inout"
+  | "insensitive"
+  | "insert"
+  | "int"
+  | "int1"
+  | "int2"
+  | "int3"
+  | "int4"
+  | "int8"
+  | "integer"
+  | "intersect"
+  | "interval"
+  | "into"
+  | "io_after_gtids"
+  | "io_before_gtids"
+  | "is"
+  | "iterate"
+  | "join"
+  | "json_table"
+  | "key"
+  | "keys"
+  | "kill"
+  | "lag"
+  | "last_value"
+  | "lateral"
+  | "lead"
+  | "leading"
+  | "leave"
+  | "left"
+  | "library"
+  | "like"
+  | "limit"
+  | "linear"
+  | "lines"
+  | "load"
+  | "localtime"
+  | "localtimestamp"
+  | "lock"
+  | "long"
+  | "longblob"
+  | "longtext"
+  | "loop"
+  | "low_priority"
+  | "match"
+  | "maxvalue"
+  | "mediumblob"
+  | "mediumint"
+  | "mediumtext"
+  | "middleint"
+  | "minute_microsecond"
+  | "minute_second"
+  | "mod"
+  | "modifies"
+  | "natural"
+  | "no_write_to_binlog"
+  | "not"
+  | "nth_value"
+  | "ntile"
+  | "null"
+  | "numeric"
+  | "of"
+  | "on"
+  | "optimize"
+  | "optimizer_costs"
+  | "option"
+  | "optionally"
+  | "or"
+  | "order"
+  | "out"
+  | "outer"
+  | "outfile"
+  | "over"
+  | "partition"
+  | "percent_rank"
+  | "precision"
+  | "primary"
+  | "procedure"
+  | "purge"
+  | "qualify"
+  | "range"
+  | "rank"
+  | "read"
+  | "read_write"
+  | "reads"
+  | "real"
+  | "recursive"
+  | "references"
+  | "regexp"
+  | "release"
+  | "rename"
+  | "repeat"
+  | "replace"
+  | "require"
+  | "resignal"
+  | "restrict"
+  | "return"
+  | "revoke"
+  | "right"
+  | "rlike"
+  | "row"
+  | "row_number"
+  | "rows"
+  | "schema"
+  | "schemas"
+  | "second_microsecond"
+  | "select"
+  | "sensitive"
+  | "separator"
+  | "set"
+  | "show"
+  | "signal"
+  | "smallint"
+  | "spatial"
+  | "specific"
+  | "sql"
+  | "sql_big_result"
+  | "sql_calc_found_rows"
+  | "sql_small_result"
+  | "sqlexception"
+  | "sqlstate"
+  | "sqlwarning"
+  | "ssl"
+  | "starting"
+  | "stored"
+  | "straight_join"
+  | "system"
+  | "table"
+  | "tablesample"
+  | "terminated"
+  | "then"
+  | "tinyblob"
+  | "tinyint"
+  | "tinytext"
+  | "to"
+  | "trailing"
+  | "trigger"
+  | "true"
+  | "undo"
+  | "union"
+  | "unique"
+  | "unlock"
+  | "unsigned"
+  | "update"
+  | "usage"
+  | "use"
+  | "using"
+  | "utc_date"
+  | "utc_time"
+  | "utc_timestamp"
+  | "values"
+  | "varbinary"
+  | "varchar"
+  | "varcharacter"
+  | "varying"
+  | "virtual"
+  | "when"
+  | "where"
+  | "while"
+  | "window"
+  | "with"
+  | "write"
+  | "xor"
+  | "year_month"
+  | "zerofill"
 
 // Admitted in every identifier context except unquoted function names.
 @Regex
 UnambiguousKeywordWord
-  = i"absent"
-  | i"account"
-  | i"action"
-  | i"active"
-  | i"admin"
-  | i"after"
-  | i"against"
-  | i"aggregate"
-  | i"algorithm"
-  | i"allow_missing_files"
-  | i"always"
-  | i"any"
-  | i"array"
-  | i"assign_gtids_to_anonymous_transactions"
-  | i"at"
-  | i"attribute"
-  | i"authentication"
-  | i"auto"
-  | i"auto_increment"
-  | i"auto_refresh"
-  | i"auto_refresh_source"
-  | i"autoextend_size"
-  | i"avg"
-  | i"avg_row_length"
-  | i"backup"
-  | i"bernoulli"
-  | i"bit"
-  | i"block"
-  | i"bool"
-  | i"boolean"
-  | i"btree"
-  | i"buckets"
-  | i"bulk"
-  | i"cascaded"
-  | i"catalog_name"
-  | i"chain"
-  | i"challenge_response"
-  | i"changed"
-  | i"channel"
-  | i"cipher"
-  | i"class_origin"
-  | i"client"
-  | i"close"
-  | i"coalesce"
-  | i"code"
-  | i"collation"
-  | i"column_format"
-  | i"column_name"
-  | i"columns"
-  | i"committed"
-  | i"compact"
-  | i"completion"
-  | i"component"
-  | i"compressed"
-  | i"compression"
-  | i"concurrent"
-  | i"connection"
-  | i"consistent"
-  | i"constraint_catalog"
-  | i"constraint_name"
-  | i"constraint_schema"
-  | i"context"
-  | i"cpu"
-  | i"current"
-  | i"cursor_name"
-  | i"data"
-  | i"datafile"
-  | i"date"
-  | i"datetime"
-  | i"day"
-  | i"default_auth"
-  | i"definer"
-  | i"definition"
-  | i"delay_key_write"
-  | i"description"
-  | i"diagnostics"
-  | i"directory"
-  | i"disable"
-  | i"discard"
-  | i"disk"
-  | i"duality"
-  | i"dumpfile"
-  | i"duplicate"
-  | i"dynamic"
-  | i"enable"
-  | i"encryption"
-  | i"ends"
-  | i"enforced"
-  | i"engine"
-  | i"engine_attribute"
-  | i"engines"
-  | i"enum"
-  | i"error"
-  | i"errors"
-  | i"escape"
-  | i"events"
-  | i"every"
-  | i"exchange"
-  | i"exclude"
-  | i"expansion"
-  | i"expire"
-  | i"export"
-  | i"extended"
-  | i"extent_size"
-  | i"external_format"
-  | i"factor"
-  | i"failed_login_attempts"
-  | i"fast"
-  | i"faults"
-  | i"fields"
-  | i"file_block_size"
-  | i"file_format"
-  | i"file_name"
-  | i"file_pattern"
-  | i"file_prefix"
-  | i"files"
-  | i"filter"
-  | i"finish"
-  | i"first"
-  | i"fixed"
-  | i"following"
-  | i"format"
-  | i"found"
-  | i"full"
-  | i"general"
-  | i"generate"
-  | i"geomcollection"
-  | i"geometry"
-  | i"geometrycollection"
-  | i"get_format"
-  | i"get_source_public_key"
-  | i"grants"
-  | i"group_replication"
-  | i"gtid_only"
-  | i"gtids"
-  | i"guided"
-  | i"hash"
-  | i"header"
-  | i"histogram"
-  | i"history"
-  | i"host"
-  | i"hosts"
-  | i"hour"
-  | i"identified"
-  | i"ignore_server_ids"
-  | i"inactive"
-  | i"indexes"
-  | i"initial"
-  | i"initial_size"
-  | i"initiate"
-  | i"insert_method"
-  | i"instance"
-  | i"invisible"
-  | i"invoker"
-  | i"io"
-  | i"io_thread"
-  | i"ipc"
-  | i"isolation"
-  | i"issuer"
-  | i"json"
-  | i"json_value"
-  | i"key_block_size"
-  | i"keyring"
-  | i"last"
-  | i"leaves"
-  | i"less"
-  | i"level"
-  | i"linestring"
-  | i"list"
-  | i"locked"
-  | i"locks"
-  | i"log"
-  | i"logfile"
-  | i"logs"
-  | i"manual"
-  | i"masking"
-  | i"master"
-  | i"materialized"
-  | i"max_connections_per_hour"
-  | i"max_queries_per_hour"
-  | i"max_rows"
-  | i"max_size"
-  | i"max_updates_per_hour"
-  | i"max_user_connections"
-  | i"medium"
-  | i"member"
-  | i"memory"
-  | i"merge"
-  | i"message_text"
-  | i"microsecond"
-  | i"migrate"
-  | i"min_rows"
-  | i"minute"
-  | i"mode"
-  | i"modify"
-  | i"month"
-  | i"multilinestring"
-  | i"multipoint"
-  | i"multipolygon"
-  | i"mutex"
-  | i"mysql_errno"
-  | i"name"
-  | i"names"
-  | i"national"
-  | i"nchar"
-  | i"ndb"
-  | i"ndbcluster"
-  | i"nested"
-  | i"network_namespace"
-  | i"never"
-  | i"new"
-  | i"next"
-  | i"no_wait"
-  | i"nodegroup"
-  | i"nowait"
-  | i"nulls"
-  | i"number"
-  | i"nvarchar"
-  | i"off"
-  | i"offset"
-  | i"oj"
-  | i"old"
-  | i"one"
-  | i"only"
-  | i"open"
-  | i"optional"
-  | i"options"
-  | i"ordinality"
-  | i"organization"
-  | i"others"
-  | i"owner"
-  | i"pack_keys"
-  | i"page"
-  | i"parallel"
-  | i"parameters"
-  | i"parse_tree"
-  | i"parser"
-  | i"partial"
-  | i"partitioning"
-  | i"partitions"
-  | i"password"
-  | i"password_lock_time"
-  | i"path"
-  | i"phase"
-  | i"plugin"
-  | i"plugin_dir"
-  | i"plugins"
-  | i"point"
-  | i"policy"
-  | i"polygon"
-  | i"port"
-  | i"preceding"
-  | i"preserve"
-  | i"prev"
-  | i"privilege_checks_user"
-  | i"privileges"
-  | i"processlist"
-  | i"profile"
-  | i"profiles"
-  | i"quarter"
-  | i"query"
-  | i"quick"
-  | i"random"
-  | i"read_only"
-  | i"rebuild"
-  | i"recover"
-  | i"redo_buffer_size"
-  | i"redundant"
-  | i"reference"
-  | i"registration"
-  | i"relational"
-  | i"relay"
-  | i"relay_log_file"
-  | i"relay_log_pos"
-  | i"relay_thread"
-  | i"relaylog"
-  | i"remove"
-  | i"reorganize"
-  | i"repeatable"
-  | i"replica"
-  | i"replicas"
-  | i"replicate_do_db"
-  | i"replicate_do_table"
-  | i"replicate_ignore_db"
-  | i"replicate_ignore_table"
-  | i"replicate_rewrite_db"
-  | i"replicate_wild_do_table"
-  | i"replicate_wild_ignore_table"
-  | i"require_row_format"
-  | i"require_table_primary_key_check"
-  | i"respect"
-  | i"restore"
-  | i"resume"
-  | i"retain"
-  | i"returned_sqlstate"
-  | i"returning"
-  | i"returns"
-  | i"reuse"
-  | i"reverse"
-  | i"role"
-  | i"rollup"
-  | i"rotate"
-  | i"routine"
-  | i"row_count"
-  | i"row_format"
-  | i"rtree"
-  | i"s3"
-  | i"schedule"
-  | i"schema_name"
-  | i"second"
-  | i"secondary"
-  | i"secondary_engine"
-  | i"secondary_engine_attribute"
-  | i"secondary_load"
-  | i"secondary_unload"
-  | i"security"
-  | i"serial"
-  | i"serializable"
-  | i"server"
-  | i"sets"
-  | i"share"
-  | i"simple"
-  | i"skip"
-  | i"slow"
-  | i"snapshot"
-  | i"socket"
-  | i"some"
-  | i"soname"
-  | i"sounds"
-  | i"source"
-  | i"source_auto_position"
-  | i"source_bind"
-  | i"source_compression_algorithms"
-  | i"source_connect_retry"
-  | i"source_connection_auto_failover"
-  | i"source_delay"
-  | i"source_heartbeat_period"
-  | i"source_host"
-  | i"source_log_file"
-  | i"source_log_pos"
-  | i"source_password"
-  | i"source_port"
-  | i"source_public_key_path"
-  | i"source_retry_count"
-  | i"source_ssl"
-  | i"source_ssl_ca"
-  | i"source_ssl_capath"
-  | i"source_ssl_cert"
-  | i"source_ssl_cipher"
-  | i"source_ssl_crl"
-  | i"source_ssl_crlpath"
-  | i"source_ssl_key"
-  | i"source_ssl_verify_server_cert"
-  | i"source_tls_ciphersuites"
-  | i"source_tls_version"
-  | i"source_user"
-  | i"source_zstd_compression_level"
-  | i"sql_after_gtids"
-  | i"sql_after_mts_gaps"
-  | i"sql_before_gtids"
-  | i"sql_buffer_result"
-  | i"sql_no_cache"
-  | i"sql_thread"
-  | i"sql_tsi_day"
-  | i"sql_tsi_hour"
-  | i"sql_tsi_minute"
-  | i"sql_tsi_month"
-  | i"sql_tsi_quarter"
-  | i"sql_tsi_second"
-  | i"sql_tsi_week"
-  | i"sql_tsi_year"
-  | i"srid"
-  | i"stacked"
-  | i"starts"
-  | i"stats_auto_recalc"
-  | i"stats_persistent"
-  | i"stats_sample_pages"
-  | i"status"
-  | i"storage"
-  | i"stream"
-  | i"strict_load"
-  | i"string"
-  | i"subclass_origin"
-  | i"subject"
-  | i"subpartition"
-  | i"subpartitions"
-  | i"suspend"
-  | i"swaps"
-  | i"switches"
-  | i"table_checksum"
-  | i"table_name"
-  | i"tables"
-  | i"tablespace"
-  | i"temporary"
-  | i"temptable"
-  | i"text"
-  | i"than"
-  | i"thread_priority"
-  | i"ties"
-  | i"time"
-  | i"timestamp"
-  | i"timestampadd"
-  | i"timestampdiff"
-  | i"tls"
-  | i"transaction"
-  | i"triggers"
-  | i"type"
-  | i"types"
-  | i"unbounded"
-  | i"uncommitted"
-  | i"undefined"
-  | i"undo_buffer_size"
-  | i"undofile"
-  | i"unknown"
-  | i"unregister"
-  | i"until"
-  | i"upgrade"
-  | i"uri"
-  | i"url"
-  | i"use_frm"
-  | i"user"
-  | i"user_resources"
-  | i"validate"
-  | i"validation"
-  | i"value"
-  | i"variables"
-  | i"vcpu"
-  | i"vector"
-  | i"verify_key_constraints"
-  | i"view"
-  | i"visible"
-  | i"wait"
-  | i"warnings"
-  | i"week"
-  | i"weight_string"
-  | i"without"
-  | i"work"
-  | i"wrapper"
-  | i"x509"
-  | i"xid"
-  | i"xml"
-  | i"year"
-  | i"zone"
+  = "absent"
+  | "account"
+  | "action"
+  | "active"
+  | "admin"
+  | "after"
+  | "against"
+  | "aggregate"
+  | "algorithm"
+  | "allow_missing_files"
+  | "always"
+  | "any"
+  | "array"
+  | "assign_gtids_to_anonymous_transactions"
+  | "at"
+  | "attribute"
+  | "authentication"
+  | "auto"
+  | "auto_increment"
+  | "auto_refresh"
+  | "auto_refresh_source"
+  | "autoextend_size"
+  | "avg"
+  | "avg_row_length"
+  | "backup"
+  | "bernoulli"
+  | "bit"
+  | "block"
+  | "bool"
+  | "boolean"
+  | "btree"
+  | "buckets"
+  | "bulk"
+  | "cascaded"
+  | "catalog_name"
+  | "chain"
+  | "challenge_response"
+  | "changed"
+  | "channel"
+  | "cipher"
+  | "class_origin"
+  | "client"
+  | "close"
+  | "coalesce"
+  | "code"
+  | "collation"
+  | "column_format"
+  | "column_name"
+  | "columns"
+  | "committed"
+  | "compact"
+  | "completion"
+  | "component"
+  | "compressed"
+  | "compression"
+  | "concurrent"
+  | "connection"
+  | "consistent"
+  | "constraint_catalog"
+  | "constraint_name"
+  | "constraint_schema"
+  | "context"
+  | "cpu"
+  | "current"
+  | "cursor_name"
+  | "data"
+  | "datafile"
+  | "date"
+  | "datetime"
+  | "day"
+  | "default_auth"
+  | "definer"
+  | "definition"
+  | "delay_key_write"
+  | "description"
+  | "diagnostics"
+  | "directory"
+  | "disable"
+  | "discard"
+  | "disk"
+  | "duality"
+  | "dumpfile"
+  | "duplicate"
+  | "dynamic"
+  | "enable"
+  | "encryption"
+  | "ends"
+  | "enforced"
+  | "engine"
+  | "engine_attribute"
+  | "engines"
+  | "enum"
+  | "error"
+  | "errors"
+  | "escape"
+  | "events"
+  | "every"
+  | "exchange"
+  | "exclude"
+  | "expansion"
+  | "expire"
+  | "export"
+  | "extended"
+  | "extent_size"
+  | "external_format"
+  | "factor"
+  | "failed_login_attempts"
+  | "fast"
+  | "faults"
+  | "fields"
+  | "file_block_size"
+  | "file_format"
+  | "file_name"
+  | "file_pattern"
+  | "file_prefix"
+  | "files"
+  | "filter"
+  | "finish"
+  | "first"
+  | "fixed"
+  | "following"
+  | "format"
+  | "found"
+  | "full"
+  | "general"
+  | "generate"
+  | "geomcollection"
+  | "geometry"
+  | "geometrycollection"
+  | "get_format"
+  | "get_source_public_key"
+  | "grants"
+  | "group_replication"
+  | "gtid_only"
+  | "gtids"
+  | "guided"
+  | "hash"
+  | "header"
+  | "histogram"
+  | "history"
+  | "host"
+  | "hosts"
+  | "hour"
+  | "identified"
+  | "ignore_server_ids"
+  | "inactive"
+  | "indexes"
+  | "initial"
+  | "initial_size"
+  | "initiate"
+  | "insert_method"
+  | "instance"
+  | "invisible"
+  | "invoker"
+  | "io"
+  | "io_thread"
+  | "ipc"
+  | "isolation"
+  | "issuer"
+  | "json"
+  | "json_value"
+  | "key_block_size"
+  | "keyring"
+  | "last"
+  | "leaves"
+  | "less"
+  | "level"
+  | "linestring"
+  | "list"
+  | "locked"
+  | "locks"
+  | "log"
+  | "logfile"
+  | "logs"
+  | "manual"
+  | "masking"
+  | "master"
+  | "materialized"
+  | "max_connections_per_hour"
+  | "max_queries_per_hour"
+  | "max_rows"
+  | "max_size"
+  | "max_updates_per_hour"
+  | "max_user_connections"
+  | "medium"
+  | "member"
+  | "memory"
+  | "merge"
+  | "message_text"
+  | "microsecond"
+  | "migrate"
+  | "min_rows"
+  | "minute"
+  | "mode"
+  | "modify"
+  | "month"
+  | "multilinestring"
+  | "multipoint"
+  | "multipolygon"
+  | "mutex"
+  | "mysql_errno"
+  | "name"
+  | "names"
+  | "national"
+  | "nchar"
+  | "ndb"
+  | "ndbcluster"
+  | "nested"
+  | "network_namespace"
+  | "never"
+  | "new"
+  | "next"
+  | "no_wait"
+  | "nodegroup"
+  | "nowait"
+  | "nulls"
+  | "number"
+  | "nvarchar"
+  | "off"
+  | "offset"
+  | "oj"
+  | "old"
+  | "one"
+  | "only"
+  | "open"
+  | "optional"
+  | "options"
+  | "ordinality"
+  | "organization"
+  | "others"
+  | "owner"
+  | "pack_keys"
+  | "page"
+  | "parallel"
+  | "parameters"
+  | "parse_tree"
+  | "parser"
+  | "partial"
+  | "partitioning"
+  | "partitions"
+  | "password"
+  | "password_lock_time"
+  | "path"
+  | "phase"
+  | "plugin"
+  | "plugin_dir"
+  | "plugins"
+  | "point"
+  | "policy"
+  | "polygon"
+  | "port"
+  | "preceding"
+  | "preserve"
+  | "prev"
+  | "privilege_checks_user"
+  | "privileges"
+  | "processlist"
+  | "profile"
+  | "profiles"
+  | "quarter"
+  | "query"
+  | "quick"
+  | "random"
+  | "read_only"
+  | "rebuild"
+  | "recover"
+  | "redo_buffer_size"
+  | "redundant"
+  | "reference"
+  | "registration"
+  | "relational"
+  | "relay"
+  | "relay_log_file"
+  | "relay_log_pos"
+  | "relay_thread"
+  | "relaylog"
+  | "remove"
+  | "reorganize"
+  | "repeatable"
+  | "replica"
+  | "replicas"
+  | "replicate_do_db"
+  | "replicate_do_table"
+  | "replicate_ignore_db"
+  | "replicate_ignore_table"
+  | "replicate_rewrite_db"
+  | "replicate_wild_do_table"
+  | "replicate_wild_ignore_table"
+  | "require_row_format"
+  | "require_table_primary_key_check"
+  | "respect"
+  | "restore"
+  | "resume"
+  | "retain"
+  | "returned_sqlstate"
+  | "returning"
+  | "returns"
+  | "reuse"
+  | "reverse"
+  | "role"
+  | "rollup"
+  | "rotate"
+  | "routine"
+  | "row_count"
+  | "row_format"
+  | "rtree"
+  | "s3"
+  | "schedule"
+  | "schema_name"
+  | "second"
+  | "secondary"
+  | "secondary_engine"
+  | "secondary_engine_attribute"
+  | "secondary_load"
+  | "secondary_unload"
+  | "security"
+  | "serial"
+  | "serializable"
+  | "server"
+  | "sets"
+  | "share"
+  | "simple"
+  | "skip"
+  | "slow"
+  | "snapshot"
+  | "socket"
+  | "some"
+  | "soname"
+  | "sounds"
+  | "source"
+  | "source_auto_position"
+  | "source_bind"
+  | "source_compression_algorithms"
+  | "source_connect_retry"
+  | "source_connection_auto_failover"
+  | "source_delay"
+  | "source_heartbeat_period"
+  | "source_host"
+  | "source_log_file"
+  | "source_log_pos"
+  | "source_password"
+  | "source_port"
+  | "source_public_key_path"
+  | "source_retry_count"
+  | "source_ssl"
+  | "source_ssl_ca"
+  | "source_ssl_capath"
+  | "source_ssl_cert"
+  | "source_ssl_cipher"
+  | "source_ssl_crl"
+  | "source_ssl_crlpath"
+  | "source_ssl_key"
+  | "source_ssl_verify_server_cert"
+  | "source_tls_ciphersuites"
+  | "source_tls_version"
+  | "source_user"
+  | "source_zstd_compression_level"
+  | "sql_after_gtids"
+  | "sql_after_mts_gaps"
+  | "sql_before_gtids"
+  | "sql_buffer_result"
+  | "sql_no_cache"
+  | "sql_thread"
+  | "sql_tsi_day"
+  | "sql_tsi_hour"
+  | "sql_tsi_minute"
+  | "sql_tsi_month"
+  | "sql_tsi_quarter"
+  | "sql_tsi_second"
+  | "sql_tsi_week"
+  | "sql_tsi_year"
+  | "srid"
+  | "stacked"
+  | "starts"
+  | "stats_auto_recalc"
+  | "stats_persistent"
+  | "stats_sample_pages"
+  | "status"
+  | "storage"
+  | "stream"
+  | "strict_load"
+  | "string"
+  | "subclass_origin"
+  | "subject"
+  | "subpartition"
+  | "subpartitions"
+  | "suspend"
+  | "swaps"
+  | "switches"
+  | "table_checksum"
+  | "table_name"
+  | "tables"
+  | "tablespace"
+  | "temporary"
+  | "temptable"
+  | "text"
+  | "than"
+  | "thread_priority"
+  | "ties"
+  | "time"
+  | "timestamp"
+  | "timestampadd"
+  | "timestampdiff"
+  | "tls"
+  | "transaction"
+  | "triggers"
+  | "type"
+  | "types"
+  | "unbounded"
+  | "uncommitted"
+  | "undefined"
+  | "undo_buffer_size"
+  | "undofile"
+  | "unknown"
+  | "unregister"
+  | "until"
+  | "upgrade"
+  | "uri"
+  | "url"
+  | "use_frm"
+  | "user"
+  | "user_resources"
+  | "validate"
+  | "validation"
+  | "value"
+  | "variables"
+  | "vcpu"
+  | "vector"
+  | "verify_key_constraints"
+  | "view"
+  | "visible"
+  | "wait"
+  | "warnings"
+  | "week"
+  | "weight_string"
+  | "without"
+  | "work"
+  | "wrapper"
+  | "x509"
+  | "xid"
+  | "xml"
+  | "year"
+  | "zone"
 
 // Admitted as an identifier or SET variable, but not a role or label.
 @Regex
 Ambiguous1Word
-  = i"execute"
-  | i"restart"
-  | i"shutdown"
+  = "execute"
+  | "restart"
+  | "shutdown"
 
 // Admitted as an identifier, role or SET variable, but not a label.
 @Regex
 Ambiguous2Word
-  = i"ascii"
-  | i"begin"
-  | i"binlog"
-  | i"byte"
-  | i"cache"
-  | i"charset"
-  | i"checksum"
-  | i"clone"
-  | i"comment"
-  | i"commit"
-  | i"contains"
-  | i"deallocate"
-  | i"do"
-  | i"end"
-  | i"flush"
-  | i"follows"
-  | i"handler"
-  | i"help"
-  | i"import"
-  | i"install"
-  | i"language"
-  | i"no"
-  | i"precedes"
-  | i"prepare"
-  | i"repair"
-  | i"reset"
-  | i"rollback"
-  | i"savepoint"
-  | i"signed"
-  | i"slave"
-  | i"start"
-  | i"stop"
-  | i"truncate"
-  | i"unicode"
-  | i"uninstall"
-  | i"xa"
+  = "ascii"
+  | "begin"
+  | "binlog"
+  | "byte"
+  | "cache"
+  | "charset"
+  | "checksum"
+  | "clone"
+  | "comment"
+  | "commit"
+  | "contains"
+  | "deallocate"
+  | "do"
+  | "end"
+  | "flush"
+  | "follows"
+  | "handler"
+  | "help"
+  | "import"
+  | "install"
+  | "language"
+  | "no"
+  | "precedes"
+  | "prepare"
+  | "repair"
+  | "reset"
+  | "rollback"
+  | "savepoint"
+  | "signed"
+  | "slave"
+  | "start"
+  | "stop"
+  | "truncate"
+  | "unicode"
+  | "uninstall"
+  | "xa"
 
 // Admitted as an identifier, label or SET variable, but not a role.
 @Regex
 Ambiguous3Word
-  = i"event"
-  | i"file"
-  | i"none"
-  | i"process"
-  | i"proxy"
-  | i"reload"
-  | i"replication"
-  | i"resource"
-  | i"super"
+  = "event"
+  | "file"
+  | "none"
+  | "process"
+  | "proxy"
+  | "reload"
+  | "replication"
+  | "resource"
+  | "super"
 
 // Scope keywords: admitted as identifiers, roles and labels, but not SET variables.
 @Regex
 Ambiguous4Word
-  = i"global"
-  | i"local"
-  | i"persist"
-  | i"persist_only"
-  | i"session"
+  = "global"
+  | "local"
+  | "persist"
+  | "persist_only"
+  | "session"
 
 @Regex
 FunctionOnlyWord
-  = i"bit_and"
-  | i"bit_or"
-  | i"bit_xor"
-  | i"cast"
-  | i"count"
-  | i"curdate"
-  | i"curtime"
-  | i"date_add"
-  | i"date_sub"
-  | i"extract"
-  | i"group_concat"
-  | i"json_arrayagg"
-  | i"json_duality_object"
-  | i"json_objectagg"
-  | i"max"
-  | i"mid"
-  | i"min"
-  | i"now"
-  | i"position"
-  | i"std"
-  | i"stddev"
-  | i"stddev_pop"
-  | i"stddev_samp"
-  | i"substr"
-  | i"substring"
-  | i"sum"
-  | i"sysdate"
-  | i"trim"
-  | i"var_pop"
-  | i"var_samp"
-  | i"variance"
+  = "bit_and"
+  | "bit_or"
+  | "bit_xor"
+  | "cast"
+  | "count"
+  | "curdate"
+  | "curtime"
+  | "date_add"
+  | "date_sub"
+  | "extract"
+  | "group_concat"
+  | "json_arrayagg"
+  | "json_duality_object"
+  | "json_objectagg"
+  | "max"
+  | "mid"
+  | "min"
+  | "now"
+  | "position"
+  | "std"
+  | "stddev"
+  | "stddev_pop"
+  | "stddev_samp"
+  | "substr"
+  | "substring"
+  | "sum"
+  | "sysdate"
+  | "trim"
+  | "var_pop"
+  | "var_samp"
+  | "variance"
 
 // All unquoted identifier tokens exclude the same literal shapes.
 @Regex

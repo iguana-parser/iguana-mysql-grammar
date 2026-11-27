@@ -14646,12 +14646,12 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         Self { input, memo }
     }
     // NonTernaryNumber = ([0]*[2-9][0-9 . e E + -]*|[0]*1[0-9][0-9 . e E + -]*|0x[0]*([2-9 a-f
-    // A-F]|1[0-9 a-f A-F])[0-9 a-f A-F]*|[x X]\'[0]*([2-9 a-f A-F]|1[0-9 a-f A-F])[0-9 a-f
+    // A-F]|1[0-9 a-f A-F])[0-9 a-f A-F]*|[X x]\'[0]*([2-9 a-f A-F]|1[0-9 a-f A-F])[0-9 a-f
     // A-F]*\')
     pub fn match_terminal_0(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_0(input_index, self.input.len())
     }
-    // ZeroIntegerValue = ([0]+|0x[0]+|[x X]\'[0]*\')
+    // ZeroIntegerValue = ([0]+|0x[0]+|[X x]\'[0]*\')
     pub fn match_terminal_1(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_1(input_index, self.input.len())
     }
@@ -14722,7 +14722,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     pub fn match_terminal_11(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_9(input_index, self.input.len())
     }
-    // InnodbNameWord = [i I İ][n N][n N][o O][d D][b B] !>> IdentifierPart
+    // InnodbNameWord = [i I İ][N n][N n][O o][D d][B b] !>> IdentifierPart
     pub fn match_terminal_12(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_10(input_index, self.input.len())?;
         if self.match_terminal_40(end).is_some() {
@@ -14730,7 +14730,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // QuotedInnodbName = `[i I İ][n N][n N][o O][d D][b B]` !>> BacktickCharacter
+    // QuotedInnodbName = `[i I İ][N n][N n][O o][D d][B b]` !>> BacktickCharacter
     pub fn match_terminal_13(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_11(input_index, self.input.len())?;
         if self.match_terminal_18(end).is_some() {
@@ -14738,7 +14738,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // BinlogNameWord = [b B][i I İ][n N][l L][o O][g G] !>> IdentifierPart
+    // BinlogNameWord = [B b][i I İ][N n][L l][O o][G g] !>> IdentifierPart
     pub fn match_terminal_14(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_12(input_index, self.input.len())?;
         if self.match_terminal_40(end).is_some() {
@@ -14746,7 +14746,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // QuotedBinlogName = `[b B][i I İ][n N][l L][o O][g G]` !>> BacktickCharacter
+    // QuotedBinlogName = `[B b][i I İ][N n][L l][O o][G g]` !>> BacktickCharacter
     pub fn match_terminal_15(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_13(input_index, self.input.len())?;
         if self.match_terminal_18(end).is_some() {
@@ -14788,13 +14788,13 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // OtherFormatPattern = ([T t][R r][E e][E e]|[t T][r R][a A][d D][i I İ][t T][i I İ][o
-    // O][n N][a A][l L])
+    // OtherFormatPattern = ([T t][R r][E e][E e]|[T t][R r][A a][D d][i I İ][T t][i I İ][O
+    // o][N n][A a][L l])
     pub fn match_terminal_21(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_19(input_index, self.input.len())
     }
-    // OtherFormatWord = ([T t][R r][E e][E e]|[t T][r R][a A][d D][i I İ][t T][i I İ][o O][n
-    // N][a A][l L]) !>> IdentifierPart
+    // OtherFormatWord = ([T t][R r][E e][E e]|[T t][R r][A a][D d][i I İ][T t][i I İ][O o][N
+    // n][A a][L l]) !>> IdentifierPart
     pub fn match_terminal_22(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_19(input_index, self.input.len())?;
         if self.match_terminal_40(end).is_some() {
@@ -14802,8 +14802,8 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // QuotedOtherFormat = `([T t][R r][E e][E e]|[t T][r R][a A][d D][i I İ][t T][i I İ][o
-    // O][n N][a A][l L])` !>> BacktickCharacter
+    // QuotedOtherFormat = `([T t][R r][E e][E e]|[T t][R r][A a][D d][i I İ][T t][i I İ][O
+    // o][N n][A a][L l])` !>> BacktickCharacter
     pub fn match_terminal_23(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_20(input_index, self.input.len())?;
         if self.match_terminal_18(end).is_some() {
@@ -14815,13 +14815,13 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     pub fn match_terminal_24(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match(self.input, input_index, &LITERAL_SET_21)
     }
-    // AlgorithmNamePattern = ([i I İ][n N][p P][l L][a A][c C][e E]|[i I İ][n N][s S][t T][a
-    // A][n N][t T]|[C c][O o][P p][Y y])
+    // AlgorithmNamePattern = ([i I İ][N n][P p][L l][A a][C c][E e]|[i I İ][N n][S s][T t][A
+    // a][N n][T t]|[C c][O o][P p][Y y])
     pub fn match_terminal_25(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_22(input_index, self.input.len())
     }
-    // AlgorithmNameWord = ([i I İ][n N][p P][l L][a A][c C][e E]|[i I İ][n N][s S][t T][a A][n
-    // N][t T]|[C c][O o][P p][Y y]) !>> IdentifierPart
+    // AlgorithmNameWord = ([i I İ][N n][P p][L l][A a][C c][E e]|[i I İ][N n][S s][T t][A a][N
+    // n][T t]|[C c][O o][P p][Y y]) !>> IdentifierPart
     pub fn match_terminal_26(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_22(input_index, self.input.len())?;
         if self.match_terminal_40(end).is_some() {
@@ -14829,8 +14829,8 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // QuotedAlgorithmName = `([i I İ][n N][p P][l L][a A][c C][e E]|[i I İ][n N][s S][t T][a
-    // A][n N][t T]|[C c][O o][P p][Y y])` !>> BacktickCharacter
+    // QuotedAlgorithmName = `([i I İ][N n][P p][L l][A a][C c][E e]|[i I İ][N n][S s][T t][A
+    // a][N n][T t]|[C c][O o][P p][Y y])` !>> BacktickCharacter
     pub fn match_terminal_27(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_23(input_index, self.input.len())?;
         if self.match_terminal_18(end).is_some() {
@@ -14838,13 +14838,13 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // LockNamePattern = ([N n][O o][N n][E e]|[S s][H h][A a][R r][E e][D d]|[e E][x X][c C][l
-    // L][u U][s S][i I İ][v V][e E])
+    // LockNamePattern = ([N n][O o][N n][E e]|[S s][H h][A a][R r][E e][D d]|[E e][X x][C c][L
+    // l][U u][S s][i I İ][V v][E e])
     pub fn match_terminal_28(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_24(input_index, self.input.len())
     }
-    // LockNameWord = ([N n][O o][N n][E e]|[S s][H h][A a][R r][E e][D d]|[e E][x X][c C][l L][u
-    // U][s S][i I İ][v V][e E]) !>> IdentifierPart
+    // LockNameWord = ([N n][O o][N n][E e]|[S s][H h][A a][R r][E e][D d]|[E e][X x][C c][L l][U
+    // u][S s][i I İ][V v][E e]) !>> IdentifierPart
     pub fn match_terminal_29(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_24(input_index, self.input.len())?;
         if self.match_terminal_40(end).is_some() {
@@ -14852,8 +14852,8 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // QuotedLockName = `([N n][O o][N n][E e]|[S s][H h][A a][R r][E e][D d]|[e E][x X][c C][l
-    // L][u U][s S][i I İ][v V][e E])` !>> BacktickCharacter
+    // QuotedLockName = `([N n][O o][N n][E e]|[S s][H h][A a][R r][E e][D d]|[E e][X x][C c][L
+    // l][U u][S s][i I İ][V v][E e])` !>> BacktickCharacter
     pub fn match_terminal_30(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_25(input_index, self.input.len())?;
         if self.match_terminal_18(end).is_some() {
@@ -15032,7 +15032,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     pub fn match_terminal_43(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_38(input_index, self.input.len())
     }
-    // ExponentIdentifierWord = [0-9]+[e E]
+    // ExponentIdentifierWord = [0-9]+[E e]
     pub fn match_terminal_44(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_39(input_index, self.input.len())
     }
@@ -15110,7 +15110,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     pub fn match_terminal_56(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_51(input_index, self.input.len())
     }
-    // NationalText = [n N]\'(\'\'|\\(![\n]|[\n])|![\' \\])*\'
+    // NationalText = [N n]\'(\'\'|\\(![\n]|[\n])|![\' \\])*\'
     pub fn match_terminal_57(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_52(input_index, self.input.len())
     }
@@ -15172,11 +15172,11 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // QuotedHexLiteral = [x X]\'([0-9 a-f A-F][0-9 a-f A-F])*\'
+    // QuotedHexLiteral = [X x]\'([0-9 a-f A-F][0-9 a-f A-F])*\'
     pub fn match_terminal_65(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_59(input_index, self.input.len())
     }
-    // HexPattern = (0x[0-9 a-f A-F]+|[x X]\'([0-9 a-f A-F][0-9 a-f A-F])*\')
+    // HexPattern = (0x[0-9 a-f A-F]+|[X x]\'([0-9 a-f A-F][0-9 a-f A-F])*\')
     pub fn match_terminal_66(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_60(input_index, self.input.len())
     }
@@ -15188,11 +15188,11 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // QuotedBinaryLiteral = [b B]\'[0 1]*\'
+    // QuotedBinaryLiteral = [B b]\'[0 1]*\'
     pub fn match_terminal_68(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_62(input_index, self.input.len())
     }
-    // BinaryPattern = (0b[0 1]+|[b B]\'[0 1]*\')
+    // BinaryPattern = (0b[0 1]+|[B b]\'[0 1]*\')
     pub fn match_terminal_69(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_63(input_index, self.input.len())
     }
@@ -15240,7 +15240,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     pub fn match_terminal_74(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_67(input_index, self.input.len())
     }
-    // FloatLiteral = ([0-9]+|([0-9]+.[0-9]*|.[0-9]+))[e E][+ -]?[0-9]+ !>> IdentifierPart
+    // FloatLiteral = ([0-9]+|([0-9]+.[0-9]*|.[0-9]+))[E e][+ -]?[0-9]+ !>> IdentifierPart
     pub fn match_terminal_75(&self, input_index: u32) -> Option<u32> {
         let end = self.scan_dfa_68(input_index, self.input.len())?;
         if self.match_terminal_40(end).is_some() {
@@ -15248,7 +15248,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // FloatPattern = ([0-9]+|([0-9]+.[0-9]*|.[0-9]+))[e E][+ -]?[0-9]+
+    // FloatPattern = ([0-9]+|([0-9]+.[0-9]*|.[0-9]+))[E e][+ -]?[0-9]+
     pub fn match_terminal_76(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_68(input_index, self.input.len())
     }
@@ -15267,9 +15267,9 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     pub fn match_terminal_79(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_71(input_index, self.input.len())
     }
-    // ForbiddenLvaluePrefix = (([G g][L l][O o][B b][A a][L l]|[L l][O o][C c][A a][L l]|[s S][e
-    // E][s S][s S][i I İ][o O][n N])|`([G g][L l][O o][B b][A a][L l]|[L l][O o][C c][A a][L
-    // l]|[s S][e E][s S][s S][i I İ][o O][n N])`)
+    // ForbiddenLvaluePrefix = (([G g][L l][O o][B b][A a][L l]|[L l][O o][C c][A a][L l]|[S s][E
+    // e][S s][S s][i I İ][O o][N n])|`([G g][L l][O o][B b][A a][L l]|[L l][O o][C c][A a][L
+    // l]|[S s][E e][S s][S s][i I İ][O o][N n])`)
     pub fn match_terminal_80(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_72(input_index, self.input.len())
     }
@@ -15314,8 +15314,8 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // ReservedVariablePrefixWord = ([G g][L l][O o][B b][A a][L l]|[L l][O o][C c][A a][L l]|[s
-    // S][e E][s S][s S][i I İ][o O][n N])
+    // ReservedVariablePrefixWord = ([G g][L l][O o][B b][A a][L l]|[L l][O o][C c][A a][L l]|[S
+    // s][E e][S s][S s][i I İ][O o][N n])
     pub fn match_terminal_86(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_78(input_index, self.input.len())
     }
@@ -15325,9 +15325,9 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     pub fn match_terminal_87(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_79(input_index, self.input.len())
     }
-    // ForbiddenRvaluePrefix = ((([G g][L l][O o][B b][A a][L l]|[L l][O o][C c][A a][L l]|[s
-    // S][e E][s S][s S][i I İ][o O][n N])|`([G g][L l][O o][B b][A a][L l]|[L l][O o][C c][A
-    // a][L l]|[s S][e E][s S][s S][i I İ][o O][n N])`)|\'(\\?[g G]\\?[l L]\\?[o O]([b
+    // ForbiddenRvaluePrefix = ((([G g][L l][O o][B b][A a][L l]|[L l][O o][C c][A a][L l]|[S
+    // s][E e][S s][S s][i I İ][O o][N n])|`([G g][L l][O o][B b][A a][L l]|[L l][O o][C c][A
+    // a][L l]|[S s][E e][S s][S s][i I İ][O o][N n])`)|\'(\\?[g G]\\?[l L]\\?[o O]([b
     // B]|\\B)\\?[a A]\\?[l L]|\\?[l L]\\?[o O]\\?[c C]\\?[a A]\\?[l L]|\\?[s S]\\?[e E]\\?[s
     // S]\\?[s S]\\?[i I İ]\\?[o O]([n N]|\\N))(\\0(\'\'|\\(![\n]|[\n])|![\' \\])*)?\'|\"(\\?[g
     // G]\\?[l L]\\?[o O]([b B]|\\B)\\?[a A]\\?[l L]|\\?[l L]\\?[o O]\\?[c C]\\?[a A]\\?[l
@@ -16842,8 +16842,8 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     pub fn match_terminal_146(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_129)
     }
-    // IdentifierLiteralShape = (([0-9]+|([0-9]+.[0-9]*|.[0-9]+))[e E][+ -]?[0-9]+|(0x[0-9 a-f
-    // A-F]+|[x X]\'([0-9 a-f A-F][0-9 a-f A-F])*\')|(0b[0 1]+|[b B]\'[0 1]*\')|(_[A a][R r][M
+    // IdentifierLiteralShape = (([0-9]+|([0-9]+.[0-9]*|.[0-9]+))[E e][+ -]?[0-9]+|(0x[0-9 a-f
+    // A-F]+|[X x]\'([0-9 a-f A-F][0-9 a-f A-F])*\')|(0b[0 1]+|[B b]\'[0 1]*\')|(_[A a][R r][M
     // m][S s][C c][I i][I i]8|_[A a][S s][C c][I i][I i]|_[B b][I i][G g]5|_[B b][I i][N n][A
     // a][R r][Y y]|_[C c][P p]1250|_[C c][P p]1251|_[C c][P p]1256|_[C c][P p]1257|_[C c][P
     // p]850|_[C c][P p]852|_[C c][P p]866|_[C c][P p]932|_[D d][E e][C c]8|_[E e][U u][C c][J

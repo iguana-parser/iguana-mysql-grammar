@@ -26,13 +26,15 @@ pub enum Group {
 /// Pushes the highlights of `token` from its terminal alone, for
 /// `lexical_highlight` and for each token in `rules`.
 ///
-/// A keyword is a case-insensitive literal of a syntax rule, such as
-/// `i"select"`. A keyword with several spellings is a lexical rule with a
-/// name in upper case, such as `ANY = i"any" | i"some"`. In the scan, a name
-/// that is also a keyword, such as `name` or `status`, is a keyword.
+/// A keyword is a literal of a syntax rule that contains a letter, such as
+/// `"select"`. Because the grammar has `@IgnoreCase`, such a literal is
+/// case-insensitive, and the name of its terminal is `i"select"`. A keyword
+/// with several spellings is a lexical rule with a name in upper case, such
+/// as `ANY = "any" | "some"`. In the scan, a name that is also a keyword, such
+/// as `name` or `status`, is a keyword.
 ///
 /// The start of a built-in function call is a literal with the name and the
-/// `(`, such as `i"count("`. The name is a function, and the `(` is an
+/// `(`, such as `"count("`. The name is a function, and the `(` is an
 /// operator, like the `)` that closes the call.
 pub fn token_rules(token: Token, input: &Input, highlights: &mut Vec<Highlight<Group>>) {
     let span = token.span();
@@ -145,7 +147,7 @@ mod tests {
 
     #[test]
     fn a_case_insensitive_literal_and_a_rule_of_literals_are_keywords() {
-        // `DISTINCT` is the rule `i"distinct" | i"distinctrow"`.
+        // `DISTINCT` is the rule `"distinct" | "distinctrow"`.
         assert_eq!(
             scanned("select Distinct a FROM t WHERE +", Group::Keyword),
             ["select", "Distinct", "FROM", "WHERE"]
