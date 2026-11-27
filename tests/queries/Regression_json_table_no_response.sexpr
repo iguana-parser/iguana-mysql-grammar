@@ -30,7 +30,7 @@
                                 "("
                                 ({JtColumn ","}+
                                   (JtColumn
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                                    (Identifier IdentifierWordToken)
                                     (DataType INT)
                                     i"path"
                                     (TextStringLiteral SingleQuotedText)))
@@ -38,5 +38,5 @@
                               ")"
                               (TableAlias
                                 i"as"
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                                (Identifier IdentifierWordToken))))))))))))))
       ";")))

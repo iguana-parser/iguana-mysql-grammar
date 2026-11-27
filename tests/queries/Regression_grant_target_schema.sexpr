@@ -11,7 +11,7 @@
             i"on"
             (GrantIdentifier
               (SchemaRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))
+                (Identifier IdentifierWordToken))
               "."
               "*")
             i"to"

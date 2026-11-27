@@ -14,7 +14,7 @@
                         i"cast("
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            (Identifier IdentifierWordToken)))
                         i"as"
                         (CastType CHAR)
                         ")"))
@@ -26,11 +26,11 @@
                           "("
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                              (Identifier IdentifierWordToken)))
                           i"using"
                           (CharsetName
                             (TextOrIdentifier
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                              (Identifier IdentifierWordToken)))
                           ")"))))
                   (FromClause
                     i"from"
@@ -41,5 +41,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

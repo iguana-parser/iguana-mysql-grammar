@@ -9,14 +9,14 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT))))))
             ")"
@@ -31,7 +31,7 @@
                       (OutfileFileInfo
                         i"format"
                         (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          (Identifier IdentifierWordToken))))
                     ")")))))))
       ";")
     (Query
@@ -43,14 +43,14 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT))))))
             ")"
@@ -92,14 +92,14 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT))))))
             ")"
@@ -114,7 +114,7 @@
                       (OutfileFileInfo
                         i"format"
                         (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          (Identifier IdentifierWordToken)))
                       (OutfileFileInfo i"header" i"on")
                       (OutfileFileInfo
                         i"compression"
@@ -125,7 +125,7 @@
                           (Charset CHAR i"set")
                           (CharsetName
                             (TextOrIdentifier
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                              (Identifier IdentifierWordToken))))))
                     (FieldsClause
                       COLUMNS
                       (FieldTerm+
@@ -171,14 +171,14 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT))))))
             ")"
@@ -198,14 +198,14 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT))))))
             ")"

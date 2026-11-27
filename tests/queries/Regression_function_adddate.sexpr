@@ -15,7 +15,7 @@
                           i"adddate("
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                              (Identifier IdentifierWordToken)))
                           ","
                           (Expression
                             (Literal
@@ -34,7 +34,7 @@
                                 (UdfExpr
                                   (Expression
                                     (ExpressionColumnRef
-                                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                      (Identifier IdentifierWordToken))))
                                 ","
                                 (UdfExpr
                                   (Expression
@@ -49,7 +49,7 @@
                             i"subdate("
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             ","
                             i"interval"
                             (Expression

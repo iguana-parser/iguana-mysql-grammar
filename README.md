@@ -33,11 +33,29 @@ change the parsing mode. Start symbols are `Queries` for scripts,
 `SimpleStatement` for a statement, and `Expression` for an expression.
 
 It follows MySQL syntax within this profile, but is not an exact conformance
-validator. Some context-dependent restrictions, including certain `INTO`
-placements and subqueries in `PURGE ... BEFORE`, remain permissive, as do a
-few quoted option values and NUL in backtick identifiers.
+validator. Some known differences are listed in
+[Differences from MySQL](#differences-from-mysql).
 Executable comments and client commands such as `DELIMITER` require separate
 handling. Server semantic validation is outside the grammar's scope.
+
+## Differences from MySQL
+
+The grammar differs from the reference manual and the MySQL 9.7.4 parser in
+several cases, including the following. In each case below, some inputs that are
+not valid in MySQL are valid in the grammar.
+
+- **`INTO` placements.** Some context-dependent restrictions on `INTO` are not
+  part of the grammar.
+- **Subqueries in `PURGE ... BEFORE`.** A subquery is valid there.
+- **Quoted option values.** A few options can have quoted values that are not
+  valid in MySQL.
+- **NUL in backtick identifiers.** A backtick identifier can contain a NUL
+  character.
+- **Function names followed directly by `(`.** A built-in function name such
+  as `count` is a valid identifier even when `(` directly follows it, as in
+  `CREATE TABLE count(i INT)`. MySQL's lexer reads `count(` as the function
+  keyword, which is not an identifier. With a space, as in
+  `CREATE TABLE count (i INT)`, the input is valid in both.
 
 ## Build and tests
 
@@ -74,7 +92,8 @@ directly against these rules, plus ordinary and backticked controls. Rejected
 inputs are separate files so one error cannot hide later cases. Query tests
 also cover the same classes in `SET ROLE` and `GRANT` statements (where
 privilege alternatives can accept words rejected as role identifiers), and the
-adjacent-parenthesis distinction for contextual function spellings.
+adjacent-parenthesis distinction between the built-in call `COUNT(a)` and the
+generic call `COUNT (a)`.
 
 The default corpus is listed in [`corpus/repos.txt`](corpus/repos.txt).
 See [`corpus/README.md`](corpus/README.md) for the current cached-file scope.

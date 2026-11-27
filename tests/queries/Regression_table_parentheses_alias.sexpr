@@ -24,10 +24,10 @@
                                   (SingleTable
                                     (TableRef
                                       (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                        (Identifier IdentifierWordToken)))
                                     (TableAlias
                                       i"as"
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                      (Identifier IdentifierWordToken)))
                                   ")")
                                 ")")
                               ")"))))))))))))

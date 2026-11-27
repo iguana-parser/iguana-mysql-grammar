@@ -7,7 +7,7 @@
           (CreateTablespace
             i"tablespace"
             (TablespaceName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (TsDataFileName
               i"add"
               (TsDataFile
@@ -23,7 +23,7 @@
                     "="
                     (EngineRef
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -32,11 +32,11 @@
           (AlterTablespace
             i"tablespace"
             (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (AlterTablespaceAction
               i"rename"
               i"to"
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -45,7 +45,7 @@
           (DropTableSpace
             i"tablespace"
             (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -55,7 +55,7 @@
             i"undo"
             i"tablespace"
             (TablespaceName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"add"
             (TsDataFile
               i"datafile"
@@ -71,7 +71,7 @@
             i"undo"
             i"tablespace"
             (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"set"
             i"inactive")))
       ";")
@@ -83,5 +83,5 @@
             i"undo"
             i"tablespace"
             (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")))

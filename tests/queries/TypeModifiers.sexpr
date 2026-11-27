@@ -8,14 +8,14 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
                         CHAR
@@ -29,7 +29,7 @@
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
                         VARCHAR
@@ -41,13 +41,13 @@
                           (Charset CHAR i"set")
                           (CharsetName
                             (TextOrIdentifier
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                              (Identifier IdentifierWordToken)))
                           i"binary")))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
                         CHAR
@@ -61,7 +61,7 @@
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
                         i"national"
@@ -74,7 +74,7 @@
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
                         (Nchar i"nchar")
@@ -86,28 +86,28 @@
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType i"long" VARCHAR))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType i"long" i"varbinary"))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType DOUBLE i"precision"))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
                         INT
@@ -117,7 +117,7 @@
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
                         VARCHAR

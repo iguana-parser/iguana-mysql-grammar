@@ -23,7 +23,7 @@
                   (FunctionCall
                     (UnqualifiedFunctionName
                       (PureIdentifier
-                        (UnquotedIdentifier IdentifierContextGuard UnquotedIdentifierWordToken)))
+                        (UnquotedIdentifier UnquotedIdentifierWordToken)))
                     "("
                     (UdfExprList
                       ({UdfExpr ","}+
@@ -44,7 +44,7 @@
                   i"table"
                   (TableRef
                     (QualifiedIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement

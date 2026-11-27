@@ -7,7 +7,7 @@
           (CreateTablespace
             i"tablespace"
             (TablespaceName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (TsDataFileName
               i"add"
               (TsDataFile
@@ -23,7 +23,7 @@
                     "="
                     (EngineRef
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                        (Identifier IdentifierWordToken)))))
                 (TablespaceOption
                   (TsOptionEngineAttribute
                     i"engine_attribute"
@@ -38,7 +38,7 @@
           (AlterTablespace
             i"tablespace"
             (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (AlterTablespaceAction
               (AlterTablespaceOptions
                 ({AlterTablespaceOption ","?}+
@@ -57,7 +57,7 @@
           (AlterTablespace
             i"tablespace"
             (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (AlterTablespaceAction
               (AlterTablespaceOptions
                 ({AlterTablespaceOption ","?}+
@@ -75,7 +75,7 @@
           (AlterTablespace
             i"tablespace"
             (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (AlterTablespaceAction
               (AlterTablespaceOptions
                 ({AlterTablespaceOption ","?}+

@@ -8,7 +8,7 @@
             i"procedure"
             (ProcedureName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             ")"
             RoutineCreateOptions
@@ -16,7 +16,7 @@
               (CompoundStatement
                 (LabeledBlock
                   (Label
-                    (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken)
+                    (LabelIdentifier LabelIdentifierWordToken)
                     ":")
                   (BeginEndBlock
                     i"begin"
@@ -25,7 +25,7 @@
                         (SpDeclaration
                           (ConditionDeclaration
                             i"declare"
-                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                            (Identifier IdentifierWordToken)
                             i"condition"
                             i"for"
                             (SpCondition
@@ -43,7 +43,7 @@
                             i"for"
                             ({HandlerCondition ","}+
                               (HandlerCondition
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             (CompoundStatement
                               (UnlabeledBlock
                                 (BeginEndBlock
@@ -80,9 +80,9 @@
                           (SimpleStatement
                             (SignalStatement
                               i"signal"
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))
+                              (Identifier IdentifierWordToken))))
                         ";"))
                     i"end")
                   (LabelRef
-                    (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken))))))))
+                    (LabelIdentifier LabelIdentifierWordToken))))))))
       ";")))

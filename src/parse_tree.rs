@@ -277,1548 +277,1546 @@ pub enum TokenKind {
     T131,
     // IdentifierRejectedKeywords
     T132,
-    // IdentifierInvalidStart
-    T133,
     // IdentifierWordToken
-    T134,
+    T133,
     // LabelIdentifierRejectedKeywords
-    T135,
+    T134,
     // LabelIdentifierWordToken
-    T136,
+    T135,
     // RoleIdentifierRejectedKeywords
-    T137,
+    T136,
     // RoleIdentifierWordToken
-    T138,
+    T137,
     // LValueIdentifierRejectedKeywords
-    T139,
+    T138,
     // LValueIdentifierWordToken
-    T140,
+    T139,
     // ReservedWord
-    T141,
+    T140,
     // UnambiguousKeywordWord
-    T142,
+    T141,
     // Ambiguous1Word
-    T143,
+    T142,
     // Ambiguous2Word
-    T144,
+    T143,
     // Ambiguous3Word
-    T145,
+    T144,
     // Ambiguous4Word
-    T146,
+    T145,
     // FunctionOnlyWord
-    T147,
+    T146,
     // IdentifierLiteralShape
-    T148,
+    T147,
     // ";"
-    T149,
+    T148,
     // i"alter"
-    T150,
+    T149,
     // i"procedure"
-    T151,
+    T150,
     // i"function"
-    T152,
+    T151,
     // i"library"
-    T153,
+    T152,
     // i"comment"
-    T154,
+    T153,
     // i"read"
-    T155,
+    T154,
     // i"only"
-    T156,
+    T155,
     // "="
-    T157,
+    T156,
     // i"event"
-    T158,
+    T157,
     // i"rename"
-    T159,
+    T158,
     // i"to"
-    T160,
+    T159,
     // i"do"
-    T161,
+    T160,
     // i"on"
-    T162,
+    T161,
     // i"schedule"
-    T163,
+    T162,
     // i"completion"
-    T164,
+    T163,
     // i"not"
-    T165,
+    T164,
     // i"preserve"
-    T166,
+    T165,
     // i"logfile"
-    T167,
+    T166,
     // i"group"
-    T168,
+    T167,
     // i"add"
-    T169,
+    T168,
     // i"undofile"
-    T170,
+    T169,
     // ","
-    T171,
+    T170,
     // i"server"
-    T172,
+    T171,
     // i"table"
-    T173,
+    T172,
     // i"discard"
-    T174,
+    T173,
     // i"tablespace"
-    T175,
+    T174,
     // i"import"
-    T176,
+    T175,
     // i"secondary_load"
-    T177,
+    T176,
     // i"validate"
-    T178,
+    T177,
     // i"all"
-    T179,
+    T178,
     // i"rows"
-    T180,
+    T179,
     // i"guided"
-    T181,
+    T180,
     // i"off"
-    T182,
+    T181,
     // i"secondary_unload"
-    T183,
+    T182,
     // i"partition"
-    T184,
+    T183,
     // i"partitions"
-    T185,
+    T184,
     // i"drop"
-    T186,
+    T185,
     // i"rebuild"
-    T187,
+    T186,
     // i"optimize"
-    T188,
+    T187,
     // i"analyze"
-    T189,
+    T188,
     // i"check"
-    T190,
+    T189,
     // i"repair"
-    T191,
+    T190,
     // i"coalesce"
-    T192,
+    T191,
     // i"truncate"
-    T193,
+    T192,
     // i"reorganize"
-    T194,
+    T193,
     // i"exchange"
-    T195,
+    T194,
     // i"with"
-    T196,
+    T195,
     // i"column"
-    T197,
+    T196,
     // "("
-    T198,
+    T197,
     // ")"
-    T199,
+    T198,
     // i"change"
-    T200,
+    T199,
     // i"modify"
-    T201,
+    T200,
     // i"foreign"
-    T202,
+    T201,
     // i"primary"
-    T203,
+    T202,
     // i"constraint"
-    T204,
+    T203,
     // i"disable"
-    T205,
+    T204,
     // i"keys"
-    T206,
+    T205,
     // i"enable"
-    T207,
+    T206,
     // i"index"
-    T208,
+    T207,
     // i"as"
-    T209,
+    T208,
     // i"convert"
-    T210,
+    T209,
     // i"default"
-    T211,
+    T210,
     // i"force"
-    T212,
+    T211,
     // i"order"
-    T213,
+    T212,
     // i"by"
-    T214,
+    T213,
     // i"set"
-    T215,
+    T214,
     // i"masking"
-    T216,
+    T215,
     // i"policy"
-    T217,
+    T216,
     // i"after"
-    T218,
+    T217,
     // i"first"
-    T219,
+    T218,
     // i"restrict"
-    T220,
+    T219,
     // i"cascade"
-    T221,
+    T220,
     // i"without"
-    T222,
+    T221,
     // i"validation"
-    T223,
+    T222,
     // i"remove"
-    T224,
+    T223,
     // i"partitioning"
-    T225,
+    T224,
     // i"datafile"
-    T226,
+    T225,
     // i"undo"
-    T227,
+    T226,
     // i"active"
-    T228,
+    T227,
     // i"inactive"
-    T229,
+    T228,
     // i"initial_size"
-    T230,
+    T229,
     // i"view"
-    T231,
+    T230,
     // i"materialized"
-    T232,
+    T231,
     // i"cascaded"
-    T233,
+    T232,
     // i"local"
-    T234,
+    T233,
     // i"option"
-    T235,
+    T234,
     // i"create"
-    T236,
+    T235,
     // i"temporary"
-    T237,
+    T236,
     // i"external"
-    T238,
+    T237,
     // i"like"
-    T239,
+    T238,
     // i"replace"
-    T240,
+    T239,
     // i"ignore"
-    T241,
+    T240,
     // i"language"
-    T242,
+    T241,
     // i"returns"
-    T243,
+    T242,
     // i"aggregate"
-    T244,
+    T243,
     // i"string"
-    T245,
+    T244,
     // i"real"
-    T246,
+    T245,
     // i"soname"
-    T247,
+    T246,
     // i"deterministic"
-    T248,
+    T247,
     // i"using"
-    T249,
+    T248,
     // i"sql"
-    T250,
+    T249,
     // i"no"
-    T251,
+    T250,
     // i"contains"
-    T252,
+    T251,
     // i"reads"
-    T253,
+    T252,
     // i"data"
-    T254,
+    T253,
     // i"modifies"
-    T255,
+    T254,
     // i"security"
-    T256,
+    T255,
     // i"definer"
-    T257,
+    T256,
     // i"invoker"
-    T258,
+    T257,
     // i"unique"
-    T259,
+    T258,
     // i"fulltext"
-    T260,
+    T259,
     // i"spatial"
-    T261,
+    T260,
     // i"type"
-    T262,
+    T261,
     // i"wrapper"
-    T263,
+    T262,
     // i"options"
-    T264,
+    T263,
     // i"host"
-    T265,
+    T264,
     // i"user"
-    T266,
+    T265,
     // i"password"
-    T267,
+    T266,
     // i"socket"
-    T268,
+    T267,
     // i"owner"
-    T269,
+    T268,
     // i"port"
-    T270,
+    T269,
     // i"use"
-    T271,
+    T270,
     // i"undo_buffer_size"
-    T272,
+    T271,
     // i"redo_buffer_size"
-    T273,
+    T272,
     // i"autoextend_size"
-    T274,
+    T273,
     // i"max_size"
-    T275,
+    T274,
     // i"extent_size"
-    T276,
+    T275,
     // i"nodegroup"
-    T277,
+    T276,
     // i"storage"
-    T278,
+    T277,
     // i"engine"
-    T279,
+    T278,
     // i"wait"
-    T280,
+    T279,
     // i"no_wait"
-    T281,
+    T280,
     // i"file_block_size"
-    T282,
+    T281,
     // i"encryption"
-    T283,
+    T282,
     // i"engine_attribute"
-    T284,
+    T283,
     // i"json"
-    T285,
+    T284,
     // i"relational"
-    T286,
+    T285,
     // i"duality"
-    T287,
+    T286,
     // i"or"
-    T288,
+    T287,
     // i"algorithm"
-    T289,
+    T288,
     // i"undefined"
-    T290,
+    T289,
     // i"merge"
-    T291,
+    T290,
     // i"temptable"
-    T292,
+    T291,
     // i"trigger"
-    T293,
+    T292,
     // i"before"
-    T294,
+    T293,
     // i"insert"
-    T295,
+    T294,
     // i"update"
-    T296,
+    T295,
     // i"delete"
-    T297,
+    T296,
     // i"for"
-    T298,
+    T297,
     // i"each"
-    T299,
+    T298,
     // i"row"
-    T300,
+    T299,
     // i"follows"
-    T301,
+    T300,
     // i"precedes"
-    T302,
+    T301,
     // i"role"
-    T303,
+    T302,
     // i"reference"
-    T304,
+    T303,
     // i"system"
-    T305,
+    T304,
     // i"name"
-    T306,
+    T305,
     // i"definition"
-    T307,
+    T306,
     // i"organization"
-    T308,
+    T307,
     // i"identified"
-    T309,
+    T308,
     // i"description"
-    T310,
+    T309,
     // i"tables"
-    T311,
+    T310,
     // i"from"
-    T312,
+    T311,
     // i"call"
-    T313,
+    T312,
     // i"quick"
-    T314,
+    T313,
     // i"low_priority"
-    T315,
+    T314,
     // i"handler"
-    T316,
+    T315,
     // i"open"
-    T317,
+    T316,
     // i"close"
-    T318,
+    T317,
     // i"next"
-    T319,
+    T318,
     // i"prev"
-    T320,
+    T319,
     // i"last"
-    T321,
+    T320,
     // "<"
-    T322,
+    T321,
     // ">"
-    T323,
+    T322,
     // "<="
-    T324,
+    T323,
     // ">="
-    T325,
+    T324,
     // i"delayed"
-    T326,
+    T325,
     // i"high_priority"
-    T327,
+    T326,
     // i"values"
-    T328,
+    T327,
     // i"value"
-    T329,
+    T328,
     // i"duplicate"
-    T330,
+    T329,
     // i"xml"
-    T331,
+    T330,
     // i"concurrent"
-    T332,
+    T331,
     // i"infile"
-    T333,
+    T332,
     // i"url"
-    T334,
+    T333,
     // i"uri"
-    T335,
+    T334,
     // i"s3"
-    T336,
+    T335,
     // i"in"
-    T337,
+    T336,
     // i"bulk"
-    T338,
+    T337,
     // i"parallel"
-    T339,
+    T338,
     // i"memory"
-    T340,
+    T339,
     // i"straight_join"
-    T341,
+    T340,
     // i"sql_small_result"
-    T342,
+    T341,
     // i"sql_big_result"
-    T343,
+    T342,
     // i"sql_buffer_result"
-    T344,
+    T343,
     // i"sql_calc_found_rows"
-    T345,
+    T344,
     // i"limit"
-    T346,
+    T345,
     // i"offset"
-    T347,
+    T346,
     // "?"
-    T348,
+    T347,
     // i"outfile"
-    T349,
+    T348,
     // i"parameters"
-    T350,
+    T349,
     // i"dumpfile"
-    T351,
+    T350,
     // i"having"
-    T352,
+    T351,
     // i"qualify"
-    T353,
+    T352,
     // i"window"
-    T354,
+    T353,
     // i"range"
-    T355,
+    T354,
     // i"groups"
-    T356,
+    T355,
     // i"unbounded"
-    T357,
+    T356,
     // i"preceding"
-    T358,
+    T357,
     // i"interval"
-    T359,
+    T358,
     // i"current"
-    T360,
+    T359,
     // i"between"
-    T361,
+    T360,
     // i"and"
-    T362,
+    T361,
     // i"following"
-    T363,
+    T362,
     // i"exclude"
-    T364,
+    T363,
     // i"ties"
-    T365,
+    T364,
     // i"others"
-    T366,
+    T365,
     // i"recursive"
-    T367,
+    T366,
     // i"rollup"
-    T368,
+    T367,
     // i"cube"
-    T369,
+    T368,
     // i"grouping"
-    T370,
+    T369,
     // i"sets"
-    T371,
+    T370,
     // i"asc"
-    T372,
+    T371,
     // i"desc"
-    T373,
+    T372,
     // i"dual"
-    T374,
+    T373,
     // i"sql_no_cache"
-    T375,
+    T374,
     // i"of"
-    T376,
+    T375,
     // i"lock"
-    T377,
+    T376,
     // i"share"
-    T378,
+    T377,
     // i"mode"
-    T379,
+    T378,
     // i"skip"
-    T380,
+    T379,
     // i"locked"
-    T381,
+    T380,
     // i"nowait"
-    T382,
+    T381,
     // "*"
-    T383,
+    T382,
     // i"where"
-    T384,
+    T383,
     // i"natural"
-    T385,
+    T384,
     // i"inner"
-    T386,
+    T385,
     // i"join"
-    T387,
+    T386,
     // i"left"
-    T388,
+    T387,
     // i"right"
-    T389,
+    T388,
     // i"outer"
-    T390,
+    T389,
     // i"cross"
-    T391,
+    T390,
     // i"lateral"
-    T392,
+    T391,
     // i"json_table"
-    T393,
+    T392,
     // i"ordinality"
-    T394,
+    T393,
     // i"exists"
-    T395,
+    T394,
     // i"path"
-    T396,
+    T395,
     // i"nested"
-    T397,
+    T396,
     // i"empty"
-    T398,
+    T397,
     // i"error"
-    T399,
+    T398,
     // i"null"
-    T400,
+    T399,
     // i"begin"
-    T401,
+    T400,
     // i"work"
-    T402,
+    T401,
     // i"savepoint"
-    T403,
+    T402,
     // i"rollback"
-    T404,
+    T403,
     // i"release"
-    T405,
+    T404,
     // i"instance"
-    T406,
+    T405,
     // i"backup"
-    T407,
+    T406,
     // i"unlock"
-    T408,
+    T407,
     // i"write"
-    T409,
+    T408,
     // i"xa"
-    T410,
+    T409,
     // i"start"
-    T411,
+    T410,
     // i"resume"
-    T412,
+    T411,
     // i"end"
-    T413,
+    T412,
     // i"suspend"
-    T414,
+    T413,
     // i"migrate"
-    T415,
+    T414,
     // i"prepare"
-    T416,
+    T415,
     // i"commit"
-    T417,
+    T416,
     // i"one"
-    T418,
+    T417,
     // i"phase"
-    T419,
+    T418,
     // i"recover"
-    T420,
+    T419,
     // i"xid"
-    T421,
+    T420,
     // i"purge"
-    T422,
+    T421,
     // i"reset"
-    T423,
+    T422,
     // i"persist"
-    T424,
+    T423,
     // i"binary"
-    T425,
+    T424,
     // i"logs"
-    T426,
+    T425,
     // i"gtids"
-    T427,
+    T426,
     // i"replica"
-    T428,
+    T427,
     // i"replication"
-    T429,
+    T428,
     // i"source"
-    T430,
+    T429,
     // i"source_host"
-    T431,
+    T430,
     // i"network_namespace"
-    T432,
+    T431,
     // i"source_bind"
-    T433,
+    T432,
     // i"source_user"
-    T434,
+    T433,
     // i"source_password"
-    T435,
+    T434,
     // i"source_port"
-    T436,
+    T435,
     // i"source_connect_retry"
-    T437,
+    T436,
     // i"source_retry_count"
-    T438,
+    T437,
     // i"source_delay"
-    T439,
+    T438,
     // i"source_ssl"
-    T440,
+    T439,
     // i"source_ssl_ca"
-    T441,
+    T440,
     // i"source_ssl_capath"
-    T442,
+    T441,
     // i"source_tls_version"
-    T443,
+    T442,
     // i"source_ssl_cert"
-    T444,
+    T443,
     // i"source_tls_ciphersuites"
-    T445,
+    T444,
     // i"source_ssl_cipher"
-    T446,
+    T445,
     // i"source_ssl_key"
-    T447,
+    T446,
     // i"source_ssl_verify_server_cert"
-    T448,
+    T447,
     // i"source_ssl_crl"
-    T449,
+    T448,
     // i"source_ssl_crlpath"
-    T450,
+    T449,
     // i"source_public_key_path"
-    T451,
+    T450,
     // i"get_source_public_key"
-    T452,
+    T451,
     // i"source_heartbeat_period"
-    T453,
+    T452,
     // i"ignore_server_ids"
-    T454,
+    T453,
     // i"source_compression_algorithms"
-    T455,
+    T454,
     // i"source_zstd_compression_level"
-    T456,
+    T455,
     // i"source_auto_position"
-    T457,
+    T456,
     // i"privilege_checks_user"
-    T458,
+    T457,
     // i"require_row_format"
-    T459,
+    T458,
     // i"require_table_primary_key_check"
-    T460,
+    T459,
     // i"source_connection_auto_failover"
-    T461,
+    T460,
     // i"assign_gtids_to_anonymous_transactions"
-    T462,
+    T461,
     // i"gtid_only"
-    T463,
+    T462,
     // i"stream"
-    T464,
+    T463,
     // i"generate"
-    T465,
+    T464,
     // i"source_log_file"
-    T466,
+    T465,
     // i"source_log_pos"
-    T467,
+    T466,
     // i"relay_log_file"
-    T468,
+    T467,
     // i"relay_log_pos"
-    T469,
+    T468,
     // i"filter"
-    T470,
+    T469,
     // i"replicate_do_db"
-    T471,
+    T470,
     // i"replicate_ignore_db"
-    T472,
+    T471,
     // i"replicate_do_table"
-    T473,
+    T472,
     // i"replicate_ignore_table"
-    T474,
+    T473,
     // i"replicate_wild_do_table"
-    T475,
+    T474,
     // i"replicate_wild_ignore_table"
-    T476,
+    T475,
     // i"replicate_rewrite_db"
-    T477,
+    T476,
     // i"until"
-    T478,
+    T477,
     // i"stop"
-    T479,
+    T478,
     // i"sql_before_gtids"
-    T480,
+    T479,
     // i"sql_after_gtids"
-    T481,
+    T480,
     // i"sql_after_mts_gaps"
-    T482,
+    T481,
     // i"default_auth"
-    T483,
+    T482,
     // i"plugin_dir"
-    T484,
+    T483,
     // i"sql_thread"
-    T485,
+    T484,
     // i"slave"
-    T486,
+    T485,
     // i"deallocate"
-    T487,
+    T486,
     // i"execute"
-    T488,
+    T487,
     // i"clone"
-    T489,
+    T488,
     // i"directory"
-    T490,
+    T489,
     // ":"
-    T491,
+    T490,
     // i"require"
-    T492,
+    T491,
     // i"ssl"
-    T493,
+    T492,
     // i"old"
-    T494,
+    T493,
     // i"none"
-    T495,
+    T494,
     // i"session_user("
-    T496,
+    T495,
     // i"system_user("
-    T497,
+    T496,
     // i"attribute"
-    T498,
+    T497,
     // i"x509"
-    T499,
+    T498,
     // i"account"
-    T500,
+    T499,
     // i"expire"
-    T501,
+    T500,
     // i"never"
-    T502,
+    T501,
     // i"history"
-    T503,
+    T502,
     // i"reuse"
-    T504,
+    T503,
     // i"optional"
-    T505,
+    T504,
     // i"failed_login_attempts"
-    T506,
+    T505,
     // i"password_lock_time"
-    T507,
+    T506,
     // i"grant"
-    T508,
+    T507,
     // i"admin"
-    T509,
+    T508,
     // i"privileges"
-    T510,
+    T509,
     // i"proxy"
-    T511,
+    T510,
     // i"except"
-    T512,
+    T511,
     // i"revoke"
-    T513,
+    T512,
     // i"select"
-    T514,
+    T513,
     // i"references"
-    T515,
+    T514,
     // i"usage"
-    T516,
+    T515,
     // i"reload"
-    T517,
+    T516,
     // i"shutdown"
-    T518,
+    T517,
     // i"process"
-    T519,
+    T518,
     // i"file"
-    T520,
+    T519,
     // i"super"
-    T521,
+    T520,
     // i"show"
-    T522,
+    T521,
     // i"routine"
-    T523,
+    T522,
     // i"client"
-    T524,
+    T523,
     // i"cipher"
-    T525,
+    T524,
     // i"issuer"
-    T526,
+    T525,
     // i"subject"
-    T527,
+    T526,
     // i"checksum"
-    T528,
+    T527,
     // i"extended"
-    T529,
+    T528,
     // i"manual"
-    T530,
+    T529,
     // i"auto"
-    T531,
+    T530,
     // i"buckets"
-    T532,
+    T531,
     // i"histogram"
-    T533,
+    T532,
     // i"upgrade"
-    T534,
+    T533,
     // i"fast"
-    T535,
+    T534,
     // i"medium"
-    T536,
+    T535,
     // i"changed"
-    T537,
+    T536,
     // i"use_frm"
-    T538,
+    T537,
     // i"uninstall"
-    T539,
+    T538,
     // i"plugin"
-    T540,
+    T539,
     // i"component"
-    T541,
+    T540,
     // i"install"
-    T542,
+    T541,
     // i"global"
-    T543,
+    T542,
     // i"transaction"
-    T544,
+    T543,
     // i"random"
-    T545,
+    T544,
     // i"isolation"
-    T546,
+    T545,
     // i"level"
-    T547,
+    T546,
     // i"repeatable"
-    T548,
+    T547,
     // i"committed"
-    T549,
+    T548,
     // i"uncommitted"
-    T550,
+    T549,
     // i"serializable"
-    T551,
+    T550,
     // i"full"
-    T552,
+    T551,
     // i"triggers"
-    T553,
+    T552,
     // i"events"
-    T554,
+    T553,
     // i"status"
-    T555,
+    T554,
     // i"parse_tree"
-    T556,
+    T555,
     // i"plugins"
-    T557,
+    T556,
     // i"mutex"
-    T558,
+    T557,
     // i"log"
-    T559,
+    T558,
     // i"replicas"
-    T560,
+    T559,
     // i"binlog"
-    T561,
+    T560,
     // i"relaylog"
-    T562,
+    T561,
     // i"indexes"
-    T563,
+    T562,
     // i"engines"
-    T564,
+    T563,
     // i"count("
-    T565,
+    T564,
     // i"warnings"
-    T566,
+    T565,
     // i"errors"
-    T567,
+    T566,
     // i"profiles"
-    T568,
+    T567,
     // i"profile"
-    T569,
+    T568,
     // i"query"
-    T570,
+    T569,
     // i"processlist"
-    T571,
+    T570,
     // i"variables"
-    T572,
+    T571,
     // i"collation"
-    T573,
+    T572,
     // i"grants"
-    T574,
+    T573,
     // i"code"
-    T575,
+    T574,
     // i"block"
-    T576,
+    T575,
     // i"io"
-    T577,
+    T576,
     // i"context"
-    T578,
+    T577,
     // i"switches"
-    T579,
+    T578,
     // i"page"
-    T580,
+    T579,
     // i"faults"
-    T581,
+    T580,
     // i"cpu"
-    T582,
+    T581,
     // i"ipc"
-    T583,
+    T582,
     // i"swaps"
-    T584,
+    T583,
     // i"cache"
-    T585,
+    T584,
     // i"flush"
-    T586,
+    T585,
     // i"kill"
-    T587,
+    T586,
     // i"connection"
-    T588,
+    T587,
     // i"load"
-    T589,
+    T588,
     // i"user_resources"
-    T590,
+    T589,
     // i"relay"
-    T591,
+    T590,
     // i"optimizer_costs"
-    T592,
+    T591,
     // i"general"
-    T593,
+    T592,
     // i"slow"
-    T594,
+    T593,
     // i"export"
-    T595,
+    T594,
     // i"leaves"
-    T596,
+    T595,
     // i"resource"
-    T597,
+    T596,
     // i"vcpu"
-    T598,
+    T597,
     // "-"
-    T599,
+    T598,
     // i"thread_priority"
-    T600,
+    T599,
     // i"explain"
-    T601,
+    T600,
     // i"describe"
-    T602,
+    T601,
     // i"help"
-    T603,
+    T602,
     // i"restart"
-    T604,
+    T603,
     // "<=>"
-    T605,
+    T604,
     // i"array"
-    T606,
+    T605,
     // "->"
-    T607,
+    T606,
     // "->>"
-    T608,
+    T607,
     // i"avg"
-    T609,
+    T608,
     // i"bit_and("
-    T610,
+    T609,
     // i"bit_or("
-    T611,
+    T610,
     // i"bit_xor("
-    T612,
+    T611,
     // i"st_collect("
-    T613,
+    T612,
     // i"min("
-    T614,
+    T613,
     // i"max("
-    T615,
+    T614,
     // i"stddev("
-    T616,
+    T615,
     // i"stddev_pop("
-    T617,
+    T616,
     // i"std("
-    T618,
+    T617,
     // i"variance("
-    T619,
+    T618,
     // i"var_pop("
-    T620,
+    T619,
     // i"stddev_samp("
-    T621,
+    T620,
     // i"var_samp("
-    T622,
+    T621,
     // i"sum("
-    T623,
+    T622,
     // i"group_concat("
-    T624,
+    T623,
     // i"separator"
-    T625,
+    T624,
     // i"row_number"
-    T626,
+    T625,
     // i"rank"
-    T627,
+    T626,
     // i"dense_rank"
-    T628,
+    T627,
     // i"cume_dist"
-    T629,
+    T628,
     // i"percent_rank"
-    T630,
+    T629,
     // i"ntile"
-    T631,
+    T630,
     // i"lead"
-    T632,
+    T631,
     // i"lag"
-    T633,
+    T632,
     // i"first_value"
-    T634,
+    T633,
     // i"last_value"
-    T635,
+    T634,
     // i"nth_value"
-    T636,
+    T635,
     // i"bernoulli"
-    T637,
+    T636,
     // i"tablesample"
-    T638,
+    T637,
     // i"over"
-    T639,
+    T638,
     // i"respect"
-    T640,
+    T639,
     // i"nulls"
-    T641,
+    T640,
     // i"json_arrayagg("
-    T642,
+    T641,
     // i"json_objectagg("
-    T643,
+    T642,
     // i"boolean"
-    T644,
+    T643,
     // i"expansion"
-    T645,
+    T644,
     // i"current_user"
-    T646,
+    T645,
     // i"date"
-    T647,
+    T646,
     // i"json_value"
-    T648,
+    T647,
     // i"time"
-    T649,
+    T648,
     // i"timestamp"
-    T650,
+    T649,
     // i"adddate("
-    T651,
+    T650,
     // i"subdate("
-    T652,
+    T651,
     // i"curdate("
-    T653,
+    T652,
     // i"current_date"
-    T654,
+    T653,
     // i"curtime("
-    T655,
+    T654,
     // i"current_time"
-    T656,
+    T655,
     // i"date_add("
-    T657,
+    T656,
     // i"date_sub("
-    T658,
+    T657,
     // i"extract("
-    T659,
+    T658,
     // i"get_format"
-    T660,
+    T659,
     // i"now("
-    T661,
+    T660,
     // i"position("
-    T662,
+    T661,
     // i"sysdate("
-    T663,
+    T662,
     // i"timestampadd"
-    T664,
+    T663,
     // i"timestampdiff"
-    T665,
+    T664,
     // i"json_duality_object("
-    T666,
+    T665,
     // i"utc_date"
-    T667,
+    T666,
     // i"utc_time"
-    T668,
+    T667,
     // i"utc_timestamp"
-    T669,
+    T668,
     // i"ascii"
-    T670,
+    T669,
     // i"charset"
-    T671,
+    T670,
     // i"if"
-    T672,
+    T671,
     // i"format"
-    T673,
+    T672,
     // i"microsecond"
-    T674,
+    T673,
     // i"mod"
-    T675,
+    T674,
     // i"repeat"
-    T676,
+    T675,
     // i"reverse"
-    T677,
+    T676,
     // i"row_count"
-    T678,
+    T677,
     // i"weight_string"
-    T679,
+    T678,
     // i"returning"
-    T680,
+    T679,
     // i"linestring"
-    T681,
+    T680,
     // i"multilinestring"
-    T682,
+    T681,
     // i"multipoint"
-    T683,
+    T682,
     // i"multipolygon"
-    T684,
+    T683,
     // i"point"
-    T685,
+    T684,
     // i"polygon"
-    T686,
+    T685,
     // i"datetime"
-    T687,
+    T686,
     // i"trim("
-    T688,
+    T687,
     // i"leading"
-    T689,
+    T688,
     // i"trailing"
-    T690,
+    T689,
     // i"both"
-    T691,
+    T690,
     // i"mid("
-    T692,
+    T691,
     // i"substr("
-    T693,
+    T692,
     // i"substring("
-    T694,
+    T693,
     // i"when"
-    T695,
+    T694,
     // i"then"
-    T696,
+    T695,
     // i"else"
-    T697,
+    T696,
     // i"signed"
-    T698,
+    T697,
     // i"unsigned"
-    T699,
+    T698,
     // i"second_microsecond"
-    T700,
+    T699,
     // i"minute_microsecond"
-    T701,
+    T700,
     // i"minute_second"
-    T702,
+    T701,
     // i"hour_microsecond"
-    T703,
+    T702,
     // i"hour_second"
-    T704,
+    T703,
     // i"hour_minute"
-    T705,
+    T704,
     // i"day_microsecond"
-    T706,
+    T705,
     // i"day_second"
-    T707,
+    T706,
     // i"day_minute"
-    T708,
+    T707,
     // i"day_hour"
-    T709,
+    T708,
     // i"year_month"
-    T710,
+    T709,
     // i"absent"
-    T711,
+    T710,
     // i"channel"
-    T712,
+    T711,
     // i"return"
-    T713,
+    T712,
     // i"elseif"
-    T714,
+    T713,
     // i"case"
-    T715,
+    T714,
     // i"loop"
-    T716,
+    T715,
     // i"while"
-    T717,
+    T716,
     // i"declare"
-    T718,
+    T717,
     // i"condition"
-    T719,
+    T718,
     // i"sqlstate"
-    T720,
+    T719,
     // i"continue"
-    T721,
+    T720,
     // i"exit"
-    T722,
+    T721,
     // i"sqlwarning"
-    T723,
+    T722,
     // i"found"
-    T724,
+    T723,
     // i"sqlexception"
-    T725,
+    T724,
     // i"cursor"
-    T726,
+    T725,
     // i"iterate"
-    T727,
+    T726,
     // i"leave"
-    T728,
+    T727,
     // i"get"
-    T729,
+    T728,
     // i"stacked"
-    T730,
+    T729,
     // i"diagnostics"
-    T731,
+    T730,
     // i"number"
-    T732,
+    T731,
     // i"returned_sqlstate"
-    T733,
+    T732,
     // i"class_origin"
-    T734,
+    T733,
     // i"subclass_origin"
-    T735,
+    T734,
     // i"constraint_catalog"
-    T736,
+    T735,
     // i"constraint_schema"
-    T737,
+    T736,
     // i"constraint_name"
-    T738,
+    T737,
     // i"catalog_name"
-    T739,
+    T738,
     // i"schema_name"
-    T740,
+    T739,
     // i"table_name"
-    T741,
+    T740,
     // i"column_name"
-    T742,
+    T741,
     // i"cursor_name"
-    T743,
+    T742,
     // i"message_text"
-    T744,
+    T743,
     // i"mysql_errno"
-    T745,
+    T744,
     // i"signal"
-    T746,
+    T745,
     // i"resignal"
-    T747,
+    T746,
     // i"fetch"
-    T748,
+    T747,
     // i"at"
-    T749,
+    T748,
     // i"every"
-    T750,
+    T749,
     // i"starts"
-    T751,
+    T750,
     // i"ends"
-    T752,
+    T751,
     // i"enforced"
-    T753,
+    T752,
     // i"generated"
-    T754,
+    T753,
     // i"always"
-    T755,
+    T754,
     // i"virtual"
-    T756,
+    T755,
     // i"stored"
-    T757,
+    T756,
     // i"secondary"
-    T758,
+    T757,
     // i"auto_increment"
-    T759,
+    T758,
     // i"serial"
-    T760,
+    T759,
     // i"column_format"
-    T761,
+    T760,
     // i"srid"
-    T762,
+    T761,
     // i"secondary_engine_attribute"
-    T763,
+    T762,
     // i"external_format"
-    T764,
+    T763,
     // i"fixed"
-    T765,
+    T764,
     // i"dynamic"
-    T766,
+    T765,
     // i"disk"
-    T767,
+    T766,
     // i"match"
-    T768,
+    T767,
     // i"partial"
-    T769,
+    T768,
     // i"simple"
-    T770,
+    T769,
     // i"action"
-    T771,
+    T770,
     // i"btree"
-    T772,
+    T771,
     // i"rtree"
-    T773,
+    T772,
     // i"hash"
-    T774,
+    T773,
     // i"key_block_size"
-    T775,
+    T774,
     // i"visible"
-    T776,
+    T775,
     // i"invisible"
-    T777,
+    T776,
     // i"parser"
-    T778,
+    T777,
     // i"precision"
-    T779,
+    T778,
     // i"numeric"
-    T780,
+    T779,
     // i"bit"
-    T781,
+    T780,
     // i"bool"
-    T782,
+    T781,
     // i"varying"
-    T783,
+    T782,
     // i"national"
-    T784,
+    T783,
     // i"nvarchar"
-    T785,
+    T784,
     // i"nchar"
-    T786,
+    T785,
     // i"varbinary"
-    T787,
+    T786,
     // i"tinyblob"
-    T788,
+    T787,
     // i"blob"
-    T789,
+    T788,
     // i"mediumblob"
-    T790,
+    T789,
     // i"longblob"
-    T791,
+    T790,
     // i"long"
-    T792,
+    T791,
     // i"tinytext"
-    T793,
+    T792,
     // i"text"
-    T794,
+    T793,
     // i"mediumtext"
-    T795,
+    T794,
     // i"longtext"
-    T796,
+    T795,
     // i"enum"
-    T797,
+    T796,
     // i"vector"
-    T798,
+    T797,
     // i"geometry"
-    T799,
+    T798,
     // i"zerofill"
-    T800,
+    T799,
     // i"byte"
-    T801,
+    T800,
     // i"unicode"
-    T802,
+    T801,
     // i"secondary_engine"
-    T803,
+    T802,
     // i"max_rows"
-    T804,
+    T803,
     // i"min_rows"
-    T805,
+    T804,
     // i"avg_row_length"
-    T806,
+    T805,
     // i"compression"
-    T807,
+    T806,
     // i"pack_keys"
-    T808,
+    T807,
     // i"stats_auto_recalc"
-    T809,
+    T808,
     // i"stats_persistent"
-    T810,
+    T809,
     // i"stats_sample_pages"
-    T811,
+    T810,
     // i"table_checksum"
-    T812,
+    T811,
     // i"delay_key_write"
-    T813,
+    T812,
     // i"row_format"
-    T814,
+    T813,
     // i"compressed"
-    T815,
+    T814,
     // i"redundant"
-    T816,
+    T815,
     // i"compact"
-    T817,
+    T816,
     // i"union"
-    T818,
+    T817,
     // i"insert_method"
-    T819,
+    T818,
     // i"allow_missing_files"
-    T820,
+    T819,
     // i"auto_refresh"
-    T821,
+    T820,
     // i"strict_load"
-    T822,
+    T821,
     // i"verify_key_constraints"
-    T823,
+    T822,
     // i"auto_refresh_source"
-    T824,
+    T823,
     // i"files"
-    T825,
+    T824,
     // i"file_format"
-    T826,
+    T825,
     // i"file_name"
-    T827,
+    T826,
     // i"file_pattern"
-    T828,
+    T827,
     // i"file_prefix"
-    T829,
+    T828,
     // i"collate"
-    T830,
+    T829,
     // i"linear"
-    T831,
+    T830,
     // i"list"
-    T832,
+    T831,
     // i"subpartition"
-    T833,
+    T832,
     // i"subpartitions"
-    T834,
+    T833,
     // i"maxvalue"
-    T835,
+    T834,
     // i"unknown"
-    T836,
+    T835,
     // i"out"
-    T837,
+    T836,
     // i"inout"
-    T838,
+    T837,
     // i"header"
-    T839,
+    T838,
     // i"lines"
-    T840,
+    T839,
     // i"terminated"
-    T841,
+    T840,
     // i"optionally"
-    T842,
+    T841,
     // i"enclosed"
-    T843,
+    T842,
     // i"escaped"
-    T844,
+    T843,
     // i"starting"
-    T845,
+    T844,
     // i"initial"
-    T846,
+    T845,
     // i"authentication"
-    T847,
+    T846,
     // i"retain"
-    T848,
+    T847,
     // i"initiate"
-    T849,
+    T848,
     // i"registration"
-    T850,
+    T849,
     // i"unregister"
-    T851,
+    T850,
     // i"finish"
-    T852,
+    T851,
     // i"challenge_response"
-    T853,
+    T852,
     // i"factor"
-    T854,
+    T853,
     // i"no_write_to_binlog"
-    T855,
+    T854,
     // "+"
-    T856,
+    T855,
     // i"true"
-    T857,
+    T856,
     // i"false"
-    T858,
+    T857,
     // ":="
-    T859,
+    T858,
     // i"persist_only"
-    T860,
+    T859,
     // i"session"
-    T861,
+    T860,
     // i"max_queries_per_hour"
-    T862,
+    T861,
     // i"max_updates_per_hour"
-    T863,
+    T862,
     // i"max_connections_per_hour"
-    T864,
+    T863,
     // i"max_user_connections"
-    T865,
+    T864,
     // i"less"
-    T866,
+    T865,
     // i"than"
-    T867,
+    T866,
     // "{"
-    T868,
+    T867,
     // "}"
-    T869,
+    T868,
     // i"against"
-    T870,
+    T869,
     // i"cast("
-    T871,
+    T870,
     // i"zone"
-    T872,
+    T871,
     // "!"
-    T873,
+    T872,
     // "~"
-    T874,
+    T873,
     // "^"
-    T875,
+    T874,
     // "/"
-    T876,
+    T875,
     // "%"
-    T877,
+    T876,
     // i"div"
-    T878,
+    T877,
     // "<<"
-    T879,
+    T878,
     // ">>"
-    T880,
+    T879,
     // "&"
-    T881,
+    T880,
     // "|"
-    T882,
+    T881,
     // i"member"
-    T883,
+    T882,
     // i"sounds"
-    T884,
+    T883,
     // i"escape"
-    T885,
+    T884,
     // i"is"
-    T886,
+    T885,
     // "&&"
-    T887,
+    T886,
     // i"xor"
-    T888,
+    T887,
     // "||"
-    T889,
+    T888,
     // "."
-    T890,
+    T889,
     // i"names"
-    T891,
+    T890,
     // "@"
-    T892,
+    T891,
     // i"intersect"
-    T893,
+    T892,
     // i"oj"
-    T894,
+    T893,
     // i"group_replication"
-    T895,
+    T894,
     // i"rotate"
-    T896,
+    T895,
     // i"master"
-    T897,
+    T896,
     // i"tls"
-    T898,
+    T897,
     // i"keyring"
-    T899,
+    T898,
     // i"chain"
-    T900,
+    T899,
     // i"consistent"
-    T901,
+    T900,
     // i"snapshot"
-    T902,
+    T901,
     // [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-    T903,
+    T902,
 }
 impl TokenKind {
     pub fn name(&self) -> &'static str {
@@ -1956,777 +1954,776 @@ impl TokenKind {
             TokenKind::T130 => "UnquotedIdentifierRejectedKeywords",
             TokenKind::T131 => "UnquotedIdentifierWordToken",
             TokenKind::T132 => "IdentifierRejectedKeywords",
-            TokenKind::T133 => "IdentifierInvalidStart",
-            TokenKind::T134 => "IdentifierWordToken",
-            TokenKind::T135 => "LabelIdentifierRejectedKeywords",
-            TokenKind::T136 => "LabelIdentifierWordToken",
-            TokenKind::T137 => "RoleIdentifierRejectedKeywords",
-            TokenKind::T138 => "RoleIdentifierWordToken",
-            TokenKind::T139 => "LValueIdentifierRejectedKeywords",
-            TokenKind::T140 => "LValueIdentifierWordToken",
-            TokenKind::T141 => "ReservedWord",
-            TokenKind::T142 => "UnambiguousKeywordWord",
-            TokenKind::T143 => "Ambiguous1Word",
-            TokenKind::T144 => "Ambiguous2Word",
-            TokenKind::T145 => "Ambiguous3Word",
-            TokenKind::T146 => "Ambiguous4Word",
-            TokenKind::T147 => "FunctionOnlyWord",
-            TokenKind::T148 => "IdentifierLiteralShape",
-            TokenKind::T149 => "\";\"",
-            TokenKind::T150 => "i\"alter\"",
-            TokenKind::T151 => "i\"procedure\"",
-            TokenKind::T152 => "i\"function\"",
-            TokenKind::T153 => "i\"library\"",
-            TokenKind::T154 => "i\"comment\"",
-            TokenKind::T155 => "i\"read\"",
-            TokenKind::T156 => "i\"only\"",
-            TokenKind::T157 => "\"=\"",
-            TokenKind::T158 => "i\"event\"",
-            TokenKind::T159 => "i\"rename\"",
-            TokenKind::T160 => "i\"to\"",
-            TokenKind::T161 => "i\"do\"",
-            TokenKind::T162 => "i\"on\"",
-            TokenKind::T163 => "i\"schedule\"",
-            TokenKind::T164 => "i\"completion\"",
-            TokenKind::T165 => "i\"not\"",
-            TokenKind::T166 => "i\"preserve\"",
-            TokenKind::T167 => "i\"logfile\"",
-            TokenKind::T168 => "i\"group\"",
-            TokenKind::T169 => "i\"add\"",
-            TokenKind::T170 => "i\"undofile\"",
-            TokenKind::T171 => "\",\"",
-            TokenKind::T172 => "i\"server\"",
-            TokenKind::T173 => "i\"table\"",
-            TokenKind::T174 => "i\"discard\"",
-            TokenKind::T175 => "i\"tablespace\"",
-            TokenKind::T176 => "i\"import\"",
-            TokenKind::T177 => "i\"secondary_load\"",
-            TokenKind::T178 => "i\"validate\"",
-            TokenKind::T179 => "i\"all\"",
-            TokenKind::T180 => "i\"rows\"",
-            TokenKind::T181 => "i\"guided\"",
-            TokenKind::T182 => "i\"off\"",
-            TokenKind::T183 => "i\"secondary_unload\"",
-            TokenKind::T184 => "i\"partition\"",
-            TokenKind::T185 => "i\"partitions\"",
-            TokenKind::T186 => "i\"drop\"",
-            TokenKind::T187 => "i\"rebuild\"",
-            TokenKind::T188 => "i\"optimize\"",
-            TokenKind::T189 => "i\"analyze\"",
-            TokenKind::T190 => "i\"check\"",
-            TokenKind::T191 => "i\"repair\"",
-            TokenKind::T192 => "i\"coalesce\"",
-            TokenKind::T193 => "i\"truncate\"",
-            TokenKind::T194 => "i\"reorganize\"",
-            TokenKind::T195 => "i\"exchange\"",
-            TokenKind::T196 => "i\"with\"",
-            TokenKind::T197 => "i\"column\"",
-            TokenKind::T198 => "\"(\"",
-            TokenKind::T199 => "\")\"",
-            TokenKind::T200 => "i\"change\"",
-            TokenKind::T201 => "i\"modify\"",
-            TokenKind::T202 => "i\"foreign\"",
-            TokenKind::T203 => "i\"primary\"",
-            TokenKind::T204 => "i\"constraint\"",
-            TokenKind::T205 => "i\"disable\"",
-            TokenKind::T206 => "i\"keys\"",
-            TokenKind::T207 => "i\"enable\"",
-            TokenKind::T208 => "i\"index\"",
-            TokenKind::T209 => "i\"as\"",
-            TokenKind::T210 => "i\"convert\"",
-            TokenKind::T211 => "i\"default\"",
-            TokenKind::T212 => "i\"force\"",
-            TokenKind::T213 => "i\"order\"",
-            TokenKind::T214 => "i\"by\"",
-            TokenKind::T215 => "i\"set\"",
-            TokenKind::T216 => "i\"masking\"",
-            TokenKind::T217 => "i\"policy\"",
-            TokenKind::T218 => "i\"after\"",
-            TokenKind::T219 => "i\"first\"",
-            TokenKind::T220 => "i\"restrict\"",
-            TokenKind::T221 => "i\"cascade\"",
-            TokenKind::T222 => "i\"without\"",
-            TokenKind::T223 => "i\"validation\"",
-            TokenKind::T224 => "i\"remove\"",
-            TokenKind::T225 => "i\"partitioning\"",
-            TokenKind::T226 => "i\"datafile\"",
-            TokenKind::T227 => "i\"undo\"",
-            TokenKind::T228 => "i\"active\"",
-            TokenKind::T229 => "i\"inactive\"",
-            TokenKind::T230 => "i\"initial_size\"",
-            TokenKind::T231 => "i\"view\"",
-            TokenKind::T232 => "i\"materialized\"",
-            TokenKind::T233 => "i\"cascaded\"",
-            TokenKind::T234 => "i\"local\"",
-            TokenKind::T235 => "i\"option\"",
-            TokenKind::T236 => "i\"create\"",
-            TokenKind::T237 => "i\"temporary\"",
-            TokenKind::T238 => "i\"external\"",
-            TokenKind::T239 => "i\"like\"",
-            TokenKind::T240 => "i\"replace\"",
-            TokenKind::T241 => "i\"ignore\"",
-            TokenKind::T242 => "i\"language\"",
-            TokenKind::T243 => "i\"returns\"",
-            TokenKind::T244 => "i\"aggregate\"",
-            TokenKind::T245 => "i\"string\"",
-            TokenKind::T246 => "i\"real\"",
-            TokenKind::T247 => "i\"soname\"",
-            TokenKind::T248 => "i\"deterministic\"",
-            TokenKind::T249 => "i\"using\"",
-            TokenKind::T250 => "i\"sql\"",
-            TokenKind::T251 => "i\"no\"",
-            TokenKind::T252 => "i\"contains\"",
-            TokenKind::T253 => "i\"reads\"",
-            TokenKind::T254 => "i\"data\"",
-            TokenKind::T255 => "i\"modifies\"",
-            TokenKind::T256 => "i\"security\"",
-            TokenKind::T257 => "i\"definer\"",
-            TokenKind::T258 => "i\"invoker\"",
-            TokenKind::T259 => "i\"unique\"",
-            TokenKind::T260 => "i\"fulltext\"",
-            TokenKind::T261 => "i\"spatial\"",
-            TokenKind::T262 => "i\"type\"",
-            TokenKind::T263 => "i\"wrapper\"",
-            TokenKind::T264 => "i\"options\"",
-            TokenKind::T265 => "i\"host\"",
-            TokenKind::T266 => "i\"user\"",
-            TokenKind::T267 => "i\"password\"",
-            TokenKind::T268 => "i\"socket\"",
-            TokenKind::T269 => "i\"owner\"",
-            TokenKind::T270 => "i\"port\"",
-            TokenKind::T271 => "i\"use\"",
-            TokenKind::T272 => "i\"undo_buffer_size\"",
-            TokenKind::T273 => "i\"redo_buffer_size\"",
-            TokenKind::T274 => "i\"autoextend_size\"",
-            TokenKind::T275 => "i\"max_size\"",
-            TokenKind::T276 => "i\"extent_size\"",
-            TokenKind::T277 => "i\"nodegroup\"",
-            TokenKind::T278 => "i\"storage\"",
-            TokenKind::T279 => "i\"engine\"",
-            TokenKind::T280 => "i\"wait\"",
-            TokenKind::T281 => "i\"no_wait\"",
-            TokenKind::T282 => "i\"file_block_size\"",
-            TokenKind::T283 => "i\"encryption\"",
-            TokenKind::T284 => "i\"engine_attribute\"",
-            TokenKind::T285 => "i\"json\"",
-            TokenKind::T286 => "i\"relational\"",
-            TokenKind::T287 => "i\"duality\"",
-            TokenKind::T288 => "i\"or\"",
-            TokenKind::T289 => "i\"algorithm\"",
-            TokenKind::T290 => "i\"undefined\"",
-            TokenKind::T291 => "i\"merge\"",
-            TokenKind::T292 => "i\"temptable\"",
-            TokenKind::T293 => "i\"trigger\"",
-            TokenKind::T294 => "i\"before\"",
-            TokenKind::T295 => "i\"insert\"",
-            TokenKind::T296 => "i\"update\"",
-            TokenKind::T297 => "i\"delete\"",
-            TokenKind::T298 => "i\"for\"",
-            TokenKind::T299 => "i\"each\"",
-            TokenKind::T300 => "i\"row\"",
-            TokenKind::T301 => "i\"follows\"",
-            TokenKind::T302 => "i\"precedes\"",
-            TokenKind::T303 => "i\"role\"",
-            TokenKind::T304 => "i\"reference\"",
-            TokenKind::T305 => "i\"system\"",
-            TokenKind::T306 => "i\"name\"",
-            TokenKind::T307 => "i\"definition\"",
-            TokenKind::T308 => "i\"organization\"",
-            TokenKind::T309 => "i\"identified\"",
-            TokenKind::T310 => "i\"description\"",
-            TokenKind::T311 => "i\"tables\"",
-            TokenKind::T312 => "i\"from\"",
-            TokenKind::T313 => "i\"call\"",
-            TokenKind::T314 => "i\"quick\"",
-            TokenKind::T315 => "i\"low_priority\"",
-            TokenKind::T316 => "i\"handler\"",
-            TokenKind::T317 => "i\"open\"",
-            TokenKind::T318 => "i\"close\"",
-            TokenKind::T319 => "i\"next\"",
-            TokenKind::T320 => "i\"prev\"",
-            TokenKind::T321 => "i\"last\"",
-            TokenKind::T322 => "\"<\"",
-            TokenKind::T323 => "\">\"",
-            TokenKind::T324 => "\"<=\"",
-            TokenKind::T325 => "\">=\"",
-            TokenKind::T326 => "i\"delayed\"",
-            TokenKind::T327 => "i\"high_priority\"",
-            TokenKind::T328 => "i\"values\"",
-            TokenKind::T329 => "i\"value\"",
-            TokenKind::T330 => "i\"duplicate\"",
-            TokenKind::T331 => "i\"xml\"",
-            TokenKind::T332 => "i\"concurrent\"",
-            TokenKind::T333 => "i\"infile\"",
-            TokenKind::T334 => "i\"url\"",
-            TokenKind::T335 => "i\"uri\"",
-            TokenKind::T336 => "i\"s3\"",
-            TokenKind::T337 => "i\"in\"",
-            TokenKind::T338 => "i\"bulk\"",
-            TokenKind::T339 => "i\"parallel\"",
-            TokenKind::T340 => "i\"memory\"",
-            TokenKind::T341 => "i\"straight_join\"",
-            TokenKind::T342 => "i\"sql_small_result\"",
-            TokenKind::T343 => "i\"sql_big_result\"",
-            TokenKind::T344 => "i\"sql_buffer_result\"",
-            TokenKind::T345 => "i\"sql_calc_found_rows\"",
-            TokenKind::T346 => "i\"limit\"",
-            TokenKind::T347 => "i\"offset\"",
-            TokenKind::T348 => "\"?\"",
-            TokenKind::T349 => "i\"outfile\"",
-            TokenKind::T350 => "i\"parameters\"",
-            TokenKind::T351 => "i\"dumpfile\"",
-            TokenKind::T352 => "i\"having\"",
-            TokenKind::T353 => "i\"qualify\"",
-            TokenKind::T354 => "i\"window\"",
-            TokenKind::T355 => "i\"range\"",
-            TokenKind::T356 => "i\"groups\"",
-            TokenKind::T357 => "i\"unbounded\"",
-            TokenKind::T358 => "i\"preceding\"",
-            TokenKind::T359 => "i\"interval\"",
-            TokenKind::T360 => "i\"current\"",
-            TokenKind::T361 => "i\"between\"",
-            TokenKind::T362 => "i\"and\"",
-            TokenKind::T363 => "i\"following\"",
-            TokenKind::T364 => "i\"exclude\"",
-            TokenKind::T365 => "i\"ties\"",
-            TokenKind::T366 => "i\"others\"",
-            TokenKind::T367 => "i\"recursive\"",
-            TokenKind::T368 => "i\"rollup\"",
-            TokenKind::T369 => "i\"cube\"",
-            TokenKind::T370 => "i\"grouping\"",
-            TokenKind::T371 => "i\"sets\"",
-            TokenKind::T372 => "i\"asc\"",
-            TokenKind::T373 => "i\"desc\"",
-            TokenKind::T374 => "i\"dual\"",
-            TokenKind::T375 => "i\"sql_no_cache\"",
-            TokenKind::T376 => "i\"of\"",
-            TokenKind::T377 => "i\"lock\"",
-            TokenKind::T378 => "i\"share\"",
-            TokenKind::T379 => "i\"mode\"",
-            TokenKind::T380 => "i\"skip\"",
-            TokenKind::T381 => "i\"locked\"",
-            TokenKind::T382 => "i\"nowait\"",
-            TokenKind::T383 => "\"*\"",
-            TokenKind::T384 => "i\"where\"",
-            TokenKind::T385 => "i\"natural\"",
-            TokenKind::T386 => "i\"inner\"",
-            TokenKind::T387 => "i\"join\"",
-            TokenKind::T388 => "i\"left\"",
-            TokenKind::T389 => "i\"right\"",
-            TokenKind::T390 => "i\"outer\"",
-            TokenKind::T391 => "i\"cross\"",
-            TokenKind::T392 => "i\"lateral\"",
-            TokenKind::T393 => "i\"json_table\"",
-            TokenKind::T394 => "i\"ordinality\"",
-            TokenKind::T395 => "i\"exists\"",
-            TokenKind::T396 => "i\"path\"",
-            TokenKind::T397 => "i\"nested\"",
-            TokenKind::T398 => "i\"empty\"",
-            TokenKind::T399 => "i\"error\"",
-            TokenKind::T400 => "i\"null\"",
-            TokenKind::T401 => "i\"begin\"",
-            TokenKind::T402 => "i\"work\"",
-            TokenKind::T403 => "i\"savepoint\"",
-            TokenKind::T404 => "i\"rollback\"",
-            TokenKind::T405 => "i\"release\"",
-            TokenKind::T406 => "i\"instance\"",
-            TokenKind::T407 => "i\"backup\"",
-            TokenKind::T408 => "i\"unlock\"",
-            TokenKind::T409 => "i\"write\"",
-            TokenKind::T410 => "i\"xa\"",
-            TokenKind::T411 => "i\"start\"",
-            TokenKind::T412 => "i\"resume\"",
-            TokenKind::T413 => "i\"end\"",
-            TokenKind::T414 => "i\"suspend\"",
-            TokenKind::T415 => "i\"migrate\"",
-            TokenKind::T416 => "i\"prepare\"",
-            TokenKind::T417 => "i\"commit\"",
-            TokenKind::T418 => "i\"one\"",
-            TokenKind::T419 => "i\"phase\"",
-            TokenKind::T420 => "i\"recover\"",
-            TokenKind::T421 => "i\"xid\"",
-            TokenKind::T422 => "i\"purge\"",
-            TokenKind::T423 => "i\"reset\"",
-            TokenKind::T424 => "i\"persist\"",
-            TokenKind::T425 => "i\"binary\"",
-            TokenKind::T426 => "i\"logs\"",
-            TokenKind::T427 => "i\"gtids\"",
-            TokenKind::T428 => "i\"replica\"",
-            TokenKind::T429 => "i\"replication\"",
-            TokenKind::T430 => "i\"source\"",
-            TokenKind::T431 => "i\"source_host\"",
-            TokenKind::T432 => "i\"network_namespace\"",
-            TokenKind::T433 => "i\"source_bind\"",
-            TokenKind::T434 => "i\"source_user\"",
-            TokenKind::T435 => "i\"source_password\"",
-            TokenKind::T436 => "i\"source_port\"",
-            TokenKind::T437 => "i\"source_connect_retry\"",
-            TokenKind::T438 => "i\"source_retry_count\"",
-            TokenKind::T439 => "i\"source_delay\"",
-            TokenKind::T440 => "i\"source_ssl\"",
-            TokenKind::T441 => "i\"source_ssl_ca\"",
-            TokenKind::T442 => "i\"source_ssl_capath\"",
-            TokenKind::T443 => "i\"source_tls_version\"",
-            TokenKind::T444 => "i\"source_ssl_cert\"",
-            TokenKind::T445 => "i\"source_tls_ciphersuites\"",
-            TokenKind::T446 => "i\"source_ssl_cipher\"",
-            TokenKind::T447 => "i\"source_ssl_key\"",
-            TokenKind::T448 => "i\"source_ssl_verify_server_cert\"",
-            TokenKind::T449 => "i\"source_ssl_crl\"",
-            TokenKind::T450 => "i\"source_ssl_crlpath\"",
-            TokenKind::T451 => "i\"source_public_key_path\"",
-            TokenKind::T452 => "i\"get_source_public_key\"",
-            TokenKind::T453 => "i\"source_heartbeat_period\"",
-            TokenKind::T454 => "i\"ignore_server_ids\"",
-            TokenKind::T455 => "i\"source_compression_algorithms\"",
-            TokenKind::T456 => "i\"source_zstd_compression_level\"",
-            TokenKind::T457 => "i\"source_auto_position\"",
-            TokenKind::T458 => "i\"privilege_checks_user\"",
-            TokenKind::T459 => "i\"require_row_format\"",
-            TokenKind::T460 => "i\"require_table_primary_key_check\"",
-            TokenKind::T461 => "i\"source_connection_auto_failover\"",
-            TokenKind::T462 => "i\"assign_gtids_to_anonymous_transactions\"",
-            TokenKind::T463 => "i\"gtid_only\"",
-            TokenKind::T464 => "i\"stream\"",
-            TokenKind::T465 => "i\"generate\"",
-            TokenKind::T466 => "i\"source_log_file\"",
-            TokenKind::T467 => "i\"source_log_pos\"",
-            TokenKind::T468 => "i\"relay_log_file\"",
-            TokenKind::T469 => "i\"relay_log_pos\"",
-            TokenKind::T470 => "i\"filter\"",
-            TokenKind::T471 => "i\"replicate_do_db\"",
-            TokenKind::T472 => "i\"replicate_ignore_db\"",
-            TokenKind::T473 => "i\"replicate_do_table\"",
-            TokenKind::T474 => "i\"replicate_ignore_table\"",
-            TokenKind::T475 => "i\"replicate_wild_do_table\"",
-            TokenKind::T476 => "i\"replicate_wild_ignore_table\"",
-            TokenKind::T477 => "i\"replicate_rewrite_db\"",
-            TokenKind::T478 => "i\"until\"",
-            TokenKind::T479 => "i\"stop\"",
-            TokenKind::T480 => "i\"sql_before_gtids\"",
-            TokenKind::T481 => "i\"sql_after_gtids\"",
-            TokenKind::T482 => "i\"sql_after_mts_gaps\"",
-            TokenKind::T483 => "i\"default_auth\"",
-            TokenKind::T484 => "i\"plugin_dir\"",
-            TokenKind::T485 => "i\"sql_thread\"",
-            TokenKind::T486 => "i\"slave\"",
-            TokenKind::T487 => "i\"deallocate\"",
-            TokenKind::T488 => "i\"execute\"",
-            TokenKind::T489 => "i\"clone\"",
-            TokenKind::T490 => "i\"directory\"",
-            TokenKind::T491 => "\":\"",
-            TokenKind::T492 => "i\"require\"",
-            TokenKind::T493 => "i\"ssl\"",
-            TokenKind::T494 => "i\"old\"",
-            TokenKind::T495 => "i\"none\"",
-            TokenKind::T496 => "i\"session_user(\"",
-            TokenKind::T497 => "i\"system_user(\"",
-            TokenKind::T498 => "i\"attribute\"",
-            TokenKind::T499 => "i\"x509\"",
-            TokenKind::T500 => "i\"account\"",
-            TokenKind::T501 => "i\"expire\"",
-            TokenKind::T502 => "i\"never\"",
-            TokenKind::T503 => "i\"history\"",
-            TokenKind::T504 => "i\"reuse\"",
-            TokenKind::T505 => "i\"optional\"",
-            TokenKind::T506 => "i\"failed_login_attempts\"",
-            TokenKind::T507 => "i\"password_lock_time\"",
-            TokenKind::T508 => "i\"grant\"",
-            TokenKind::T509 => "i\"admin\"",
-            TokenKind::T510 => "i\"privileges\"",
-            TokenKind::T511 => "i\"proxy\"",
-            TokenKind::T512 => "i\"except\"",
-            TokenKind::T513 => "i\"revoke\"",
-            TokenKind::T514 => "i\"select\"",
-            TokenKind::T515 => "i\"references\"",
-            TokenKind::T516 => "i\"usage\"",
-            TokenKind::T517 => "i\"reload\"",
-            TokenKind::T518 => "i\"shutdown\"",
-            TokenKind::T519 => "i\"process\"",
-            TokenKind::T520 => "i\"file\"",
-            TokenKind::T521 => "i\"super\"",
-            TokenKind::T522 => "i\"show\"",
-            TokenKind::T523 => "i\"routine\"",
-            TokenKind::T524 => "i\"client\"",
-            TokenKind::T525 => "i\"cipher\"",
-            TokenKind::T526 => "i\"issuer\"",
-            TokenKind::T527 => "i\"subject\"",
-            TokenKind::T528 => "i\"checksum\"",
-            TokenKind::T529 => "i\"extended\"",
-            TokenKind::T530 => "i\"manual\"",
-            TokenKind::T531 => "i\"auto\"",
-            TokenKind::T532 => "i\"buckets\"",
-            TokenKind::T533 => "i\"histogram\"",
-            TokenKind::T534 => "i\"upgrade\"",
-            TokenKind::T535 => "i\"fast\"",
-            TokenKind::T536 => "i\"medium\"",
-            TokenKind::T537 => "i\"changed\"",
-            TokenKind::T538 => "i\"use_frm\"",
-            TokenKind::T539 => "i\"uninstall\"",
-            TokenKind::T540 => "i\"plugin\"",
-            TokenKind::T541 => "i\"component\"",
-            TokenKind::T542 => "i\"install\"",
-            TokenKind::T543 => "i\"global\"",
-            TokenKind::T544 => "i\"transaction\"",
-            TokenKind::T545 => "i\"random\"",
-            TokenKind::T546 => "i\"isolation\"",
-            TokenKind::T547 => "i\"level\"",
-            TokenKind::T548 => "i\"repeatable\"",
-            TokenKind::T549 => "i\"committed\"",
-            TokenKind::T550 => "i\"uncommitted\"",
-            TokenKind::T551 => "i\"serializable\"",
-            TokenKind::T552 => "i\"full\"",
-            TokenKind::T553 => "i\"triggers\"",
-            TokenKind::T554 => "i\"events\"",
-            TokenKind::T555 => "i\"status\"",
-            TokenKind::T556 => "i\"parse_tree\"",
-            TokenKind::T557 => "i\"plugins\"",
-            TokenKind::T558 => "i\"mutex\"",
-            TokenKind::T559 => "i\"log\"",
-            TokenKind::T560 => "i\"replicas\"",
-            TokenKind::T561 => "i\"binlog\"",
-            TokenKind::T562 => "i\"relaylog\"",
-            TokenKind::T563 => "i\"indexes\"",
-            TokenKind::T564 => "i\"engines\"",
-            TokenKind::T565 => "i\"count(\"",
-            TokenKind::T566 => "i\"warnings\"",
-            TokenKind::T567 => "i\"errors\"",
-            TokenKind::T568 => "i\"profiles\"",
-            TokenKind::T569 => "i\"profile\"",
-            TokenKind::T570 => "i\"query\"",
-            TokenKind::T571 => "i\"processlist\"",
-            TokenKind::T572 => "i\"variables\"",
-            TokenKind::T573 => "i\"collation\"",
-            TokenKind::T574 => "i\"grants\"",
-            TokenKind::T575 => "i\"code\"",
-            TokenKind::T576 => "i\"block\"",
-            TokenKind::T577 => "i\"io\"",
-            TokenKind::T578 => "i\"context\"",
-            TokenKind::T579 => "i\"switches\"",
-            TokenKind::T580 => "i\"page\"",
-            TokenKind::T581 => "i\"faults\"",
-            TokenKind::T582 => "i\"cpu\"",
-            TokenKind::T583 => "i\"ipc\"",
-            TokenKind::T584 => "i\"swaps\"",
-            TokenKind::T585 => "i\"cache\"",
-            TokenKind::T586 => "i\"flush\"",
-            TokenKind::T587 => "i\"kill\"",
-            TokenKind::T588 => "i\"connection\"",
-            TokenKind::T589 => "i\"load\"",
-            TokenKind::T590 => "i\"user_resources\"",
-            TokenKind::T591 => "i\"relay\"",
-            TokenKind::T592 => "i\"optimizer_costs\"",
-            TokenKind::T593 => "i\"general\"",
-            TokenKind::T594 => "i\"slow\"",
-            TokenKind::T595 => "i\"export\"",
-            TokenKind::T596 => "i\"leaves\"",
-            TokenKind::T597 => "i\"resource\"",
-            TokenKind::T598 => "i\"vcpu\"",
-            TokenKind::T599 => "\"-\"",
-            TokenKind::T600 => "i\"thread_priority\"",
-            TokenKind::T601 => "i\"explain\"",
-            TokenKind::T602 => "i\"describe\"",
-            TokenKind::T603 => "i\"help\"",
-            TokenKind::T604 => "i\"restart\"",
-            TokenKind::T605 => "\"<=>\"",
-            TokenKind::T606 => "i\"array\"",
-            TokenKind::T607 => "\"->\"",
-            TokenKind::T608 => "\"->>\"",
-            TokenKind::T609 => "i\"avg\"",
-            TokenKind::T610 => "i\"bit_and(\"",
-            TokenKind::T611 => "i\"bit_or(\"",
-            TokenKind::T612 => "i\"bit_xor(\"",
-            TokenKind::T613 => "i\"st_collect(\"",
-            TokenKind::T614 => "i\"min(\"",
-            TokenKind::T615 => "i\"max(\"",
-            TokenKind::T616 => "i\"stddev(\"",
-            TokenKind::T617 => "i\"stddev_pop(\"",
-            TokenKind::T618 => "i\"std(\"",
-            TokenKind::T619 => "i\"variance(\"",
-            TokenKind::T620 => "i\"var_pop(\"",
-            TokenKind::T621 => "i\"stddev_samp(\"",
-            TokenKind::T622 => "i\"var_samp(\"",
-            TokenKind::T623 => "i\"sum(\"",
-            TokenKind::T624 => "i\"group_concat(\"",
-            TokenKind::T625 => "i\"separator\"",
-            TokenKind::T626 => "i\"row_number\"",
-            TokenKind::T627 => "i\"rank\"",
-            TokenKind::T628 => "i\"dense_rank\"",
-            TokenKind::T629 => "i\"cume_dist\"",
-            TokenKind::T630 => "i\"percent_rank\"",
-            TokenKind::T631 => "i\"ntile\"",
-            TokenKind::T632 => "i\"lead\"",
-            TokenKind::T633 => "i\"lag\"",
-            TokenKind::T634 => "i\"first_value\"",
-            TokenKind::T635 => "i\"last_value\"",
-            TokenKind::T636 => "i\"nth_value\"",
-            TokenKind::T637 => "i\"bernoulli\"",
-            TokenKind::T638 => "i\"tablesample\"",
-            TokenKind::T639 => "i\"over\"",
-            TokenKind::T640 => "i\"respect\"",
-            TokenKind::T641 => "i\"nulls\"",
-            TokenKind::T642 => "i\"json_arrayagg(\"",
-            TokenKind::T643 => "i\"json_objectagg(\"",
-            TokenKind::T644 => "i\"boolean\"",
-            TokenKind::T645 => "i\"expansion\"",
-            TokenKind::T646 => "i\"current_user\"",
-            TokenKind::T647 => "i\"date\"",
-            TokenKind::T648 => "i\"json_value\"",
-            TokenKind::T649 => "i\"time\"",
-            TokenKind::T650 => "i\"timestamp\"",
-            TokenKind::T651 => "i\"adddate(\"",
-            TokenKind::T652 => "i\"subdate(\"",
-            TokenKind::T653 => "i\"curdate(\"",
-            TokenKind::T654 => "i\"current_date\"",
-            TokenKind::T655 => "i\"curtime(\"",
-            TokenKind::T656 => "i\"current_time\"",
-            TokenKind::T657 => "i\"date_add(\"",
-            TokenKind::T658 => "i\"date_sub(\"",
-            TokenKind::T659 => "i\"extract(\"",
-            TokenKind::T660 => "i\"get_format\"",
-            TokenKind::T661 => "i\"now(\"",
-            TokenKind::T662 => "i\"position(\"",
-            TokenKind::T663 => "i\"sysdate(\"",
-            TokenKind::T664 => "i\"timestampadd\"",
-            TokenKind::T665 => "i\"timestampdiff\"",
-            TokenKind::T666 => "i\"json_duality_object(\"",
-            TokenKind::T667 => "i\"utc_date\"",
-            TokenKind::T668 => "i\"utc_time\"",
-            TokenKind::T669 => "i\"utc_timestamp\"",
-            TokenKind::T670 => "i\"ascii\"",
-            TokenKind::T671 => "i\"charset\"",
-            TokenKind::T672 => "i\"if\"",
-            TokenKind::T673 => "i\"format\"",
-            TokenKind::T674 => "i\"microsecond\"",
-            TokenKind::T675 => "i\"mod\"",
-            TokenKind::T676 => "i\"repeat\"",
-            TokenKind::T677 => "i\"reverse\"",
-            TokenKind::T678 => "i\"row_count\"",
-            TokenKind::T679 => "i\"weight_string\"",
-            TokenKind::T680 => "i\"returning\"",
-            TokenKind::T681 => "i\"linestring\"",
-            TokenKind::T682 => "i\"multilinestring\"",
-            TokenKind::T683 => "i\"multipoint\"",
-            TokenKind::T684 => "i\"multipolygon\"",
-            TokenKind::T685 => "i\"point\"",
-            TokenKind::T686 => "i\"polygon\"",
-            TokenKind::T687 => "i\"datetime\"",
-            TokenKind::T688 => "i\"trim(\"",
-            TokenKind::T689 => "i\"leading\"",
-            TokenKind::T690 => "i\"trailing\"",
-            TokenKind::T691 => "i\"both\"",
-            TokenKind::T692 => "i\"mid(\"",
-            TokenKind::T693 => "i\"substr(\"",
-            TokenKind::T694 => "i\"substring(\"",
-            TokenKind::T695 => "i\"when\"",
-            TokenKind::T696 => "i\"then\"",
-            TokenKind::T697 => "i\"else\"",
-            TokenKind::T698 => "i\"signed\"",
-            TokenKind::T699 => "i\"unsigned\"",
-            TokenKind::T700 => "i\"second_microsecond\"",
-            TokenKind::T701 => "i\"minute_microsecond\"",
-            TokenKind::T702 => "i\"minute_second\"",
-            TokenKind::T703 => "i\"hour_microsecond\"",
-            TokenKind::T704 => "i\"hour_second\"",
-            TokenKind::T705 => "i\"hour_minute\"",
-            TokenKind::T706 => "i\"day_microsecond\"",
-            TokenKind::T707 => "i\"day_second\"",
-            TokenKind::T708 => "i\"day_minute\"",
-            TokenKind::T709 => "i\"day_hour\"",
-            TokenKind::T710 => "i\"year_month\"",
-            TokenKind::T711 => "i\"absent\"",
-            TokenKind::T712 => "i\"channel\"",
-            TokenKind::T713 => "i\"return\"",
-            TokenKind::T714 => "i\"elseif\"",
-            TokenKind::T715 => "i\"case\"",
-            TokenKind::T716 => "i\"loop\"",
-            TokenKind::T717 => "i\"while\"",
-            TokenKind::T718 => "i\"declare\"",
-            TokenKind::T719 => "i\"condition\"",
-            TokenKind::T720 => "i\"sqlstate\"",
-            TokenKind::T721 => "i\"continue\"",
-            TokenKind::T722 => "i\"exit\"",
-            TokenKind::T723 => "i\"sqlwarning\"",
-            TokenKind::T724 => "i\"found\"",
-            TokenKind::T725 => "i\"sqlexception\"",
-            TokenKind::T726 => "i\"cursor\"",
-            TokenKind::T727 => "i\"iterate\"",
-            TokenKind::T728 => "i\"leave\"",
-            TokenKind::T729 => "i\"get\"",
-            TokenKind::T730 => "i\"stacked\"",
-            TokenKind::T731 => "i\"diagnostics\"",
-            TokenKind::T732 => "i\"number\"",
-            TokenKind::T733 => "i\"returned_sqlstate\"",
-            TokenKind::T734 => "i\"class_origin\"",
-            TokenKind::T735 => "i\"subclass_origin\"",
-            TokenKind::T736 => "i\"constraint_catalog\"",
-            TokenKind::T737 => "i\"constraint_schema\"",
-            TokenKind::T738 => "i\"constraint_name\"",
-            TokenKind::T739 => "i\"catalog_name\"",
-            TokenKind::T740 => "i\"schema_name\"",
-            TokenKind::T741 => "i\"table_name\"",
-            TokenKind::T742 => "i\"column_name\"",
-            TokenKind::T743 => "i\"cursor_name\"",
-            TokenKind::T744 => "i\"message_text\"",
-            TokenKind::T745 => "i\"mysql_errno\"",
-            TokenKind::T746 => "i\"signal\"",
-            TokenKind::T747 => "i\"resignal\"",
-            TokenKind::T748 => "i\"fetch\"",
-            TokenKind::T749 => "i\"at\"",
-            TokenKind::T750 => "i\"every\"",
-            TokenKind::T751 => "i\"starts\"",
-            TokenKind::T752 => "i\"ends\"",
-            TokenKind::T753 => "i\"enforced\"",
-            TokenKind::T754 => "i\"generated\"",
-            TokenKind::T755 => "i\"always\"",
-            TokenKind::T756 => "i\"virtual\"",
-            TokenKind::T757 => "i\"stored\"",
-            TokenKind::T758 => "i\"secondary\"",
-            TokenKind::T759 => "i\"auto_increment\"",
-            TokenKind::T760 => "i\"serial\"",
-            TokenKind::T761 => "i\"column_format\"",
-            TokenKind::T762 => "i\"srid\"",
-            TokenKind::T763 => "i\"secondary_engine_attribute\"",
-            TokenKind::T764 => "i\"external_format\"",
-            TokenKind::T765 => "i\"fixed\"",
-            TokenKind::T766 => "i\"dynamic\"",
-            TokenKind::T767 => "i\"disk\"",
-            TokenKind::T768 => "i\"match\"",
-            TokenKind::T769 => "i\"partial\"",
-            TokenKind::T770 => "i\"simple\"",
-            TokenKind::T771 => "i\"action\"",
-            TokenKind::T772 => "i\"btree\"",
-            TokenKind::T773 => "i\"rtree\"",
-            TokenKind::T774 => "i\"hash\"",
-            TokenKind::T775 => "i\"key_block_size\"",
-            TokenKind::T776 => "i\"visible\"",
-            TokenKind::T777 => "i\"invisible\"",
-            TokenKind::T778 => "i\"parser\"",
-            TokenKind::T779 => "i\"precision\"",
-            TokenKind::T780 => "i\"numeric\"",
-            TokenKind::T781 => "i\"bit\"",
-            TokenKind::T782 => "i\"bool\"",
-            TokenKind::T783 => "i\"varying\"",
-            TokenKind::T784 => "i\"national\"",
-            TokenKind::T785 => "i\"nvarchar\"",
-            TokenKind::T786 => "i\"nchar\"",
-            TokenKind::T787 => "i\"varbinary\"",
-            TokenKind::T788 => "i\"tinyblob\"",
-            TokenKind::T789 => "i\"blob\"",
-            TokenKind::T790 => "i\"mediumblob\"",
-            TokenKind::T791 => "i\"longblob\"",
-            TokenKind::T792 => "i\"long\"",
-            TokenKind::T793 => "i\"tinytext\"",
-            TokenKind::T794 => "i\"text\"",
-            TokenKind::T795 => "i\"mediumtext\"",
-            TokenKind::T796 => "i\"longtext\"",
-            TokenKind::T797 => "i\"enum\"",
-            TokenKind::T798 => "i\"vector\"",
-            TokenKind::T799 => "i\"geometry\"",
-            TokenKind::T800 => "i\"zerofill\"",
-            TokenKind::T801 => "i\"byte\"",
-            TokenKind::T802 => "i\"unicode\"",
-            TokenKind::T803 => "i\"secondary_engine\"",
-            TokenKind::T804 => "i\"max_rows\"",
-            TokenKind::T805 => "i\"min_rows\"",
-            TokenKind::T806 => "i\"avg_row_length\"",
-            TokenKind::T807 => "i\"compression\"",
-            TokenKind::T808 => "i\"pack_keys\"",
-            TokenKind::T809 => "i\"stats_auto_recalc\"",
-            TokenKind::T810 => "i\"stats_persistent\"",
-            TokenKind::T811 => "i\"stats_sample_pages\"",
-            TokenKind::T812 => "i\"table_checksum\"",
-            TokenKind::T813 => "i\"delay_key_write\"",
-            TokenKind::T814 => "i\"row_format\"",
-            TokenKind::T815 => "i\"compressed\"",
-            TokenKind::T816 => "i\"redundant\"",
-            TokenKind::T817 => "i\"compact\"",
-            TokenKind::T818 => "i\"union\"",
-            TokenKind::T819 => "i\"insert_method\"",
-            TokenKind::T820 => "i\"allow_missing_files\"",
-            TokenKind::T821 => "i\"auto_refresh\"",
-            TokenKind::T822 => "i\"strict_load\"",
-            TokenKind::T823 => "i\"verify_key_constraints\"",
-            TokenKind::T824 => "i\"auto_refresh_source\"",
-            TokenKind::T825 => "i\"files\"",
-            TokenKind::T826 => "i\"file_format\"",
-            TokenKind::T827 => "i\"file_name\"",
-            TokenKind::T828 => "i\"file_pattern\"",
-            TokenKind::T829 => "i\"file_prefix\"",
-            TokenKind::T830 => "i\"collate\"",
-            TokenKind::T831 => "i\"linear\"",
-            TokenKind::T832 => "i\"list\"",
-            TokenKind::T833 => "i\"subpartition\"",
-            TokenKind::T834 => "i\"subpartitions\"",
-            TokenKind::T835 => "i\"maxvalue\"",
-            TokenKind::T836 => "i\"unknown\"",
-            TokenKind::T837 => "i\"out\"",
-            TokenKind::T838 => "i\"inout\"",
-            TokenKind::T839 => "i\"header\"",
-            TokenKind::T840 => "i\"lines\"",
-            TokenKind::T841 => "i\"terminated\"",
-            TokenKind::T842 => "i\"optionally\"",
-            TokenKind::T843 => "i\"enclosed\"",
-            TokenKind::T844 => "i\"escaped\"",
-            TokenKind::T845 => "i\"starting\"",
-            TokenKind::T846 => "i\"initial\"",
-            TokenKind::T847 => "i\"authentication\"",
-            TokenKind::T848 => "i\"retain\"",
-            TokenKind::T849 => "i\"initiate\"",
-            TokenKind::T850 => "i\"registration\"",
-            TokenKind::T851 => "i\"unregister\"",
-            TokenKind::T852 => "i\"finish\"",
-            TokenKind::T853 => "i\"challenge_response\"",
-            TokenKind::T854 => "i\"factor\"",
-            TokenKind::T855 => "i\"no_write_to_binlog\"",
-            TokenKind::T856 => "\"+\"",
-            TokenKind::T857 => "i\"true\"",
-            TokenKind::T858 => "i\"false\"",
-            TokenKind::T859 => "\":=\"",
-            TokenKind::T860 => "i\"persist_only\"",
-            TokenKind::T861 => "i\"session\"",
-            TokenKind::T862 => "i\"max_queries_per_hour\"",
-            TokenKind::T863 => "i\"max_updates_per_hour\"",
-            TokenKind::T864 => "i\"max_connections_per_hour\"",
-            TokenKind::T865 => "i\"max_user_connections\"",
-            TokenKind::T866 => "i\"less\"",
-            TokenKind::T867 => "i\"than\"",
-            TokenKind::T868 => "\"{\"",
-            TokenKind::T869 => "\"}\"",
-            TokenKind::T870 => "i\"against\"",
-            TokenKind::T871 => "i\"cast(\"",
-            TokenKind::T872 => "i\"zone\"",
-            TokenKind::T873 => "\"!\"",
-            TokenKind::T874 => "\"~\"",
-            TokenKind::T875 => "\"^\"",
-            TokenKind::T876 => "\"/\"",
-            TokenKind::T877 => "\"%\"",
-            TokenKind::T878 => "i\"div\"",
-            TokenKind::T879 => "\"<<\"",
-            TokenKind::T880 => "\">>\"",
-            TokenKind::T881 => "\"&\"",
-            TokenKind::T882 => "\"|\"",
-            TokenKind::T883 => "i\"member\"",
-            TokenKind::T884 => "i\"sounds\"",
-            TokenKind::T885 => "i\"escape\"",
-            TokenKind::T886 => "i\"is\"",
-            TokenKind::T887 => "\"&&\"",
-            TokenKind::T888 => "i\"xor\"",
-            TokenKind::T889 => "\"||\"",
-            TokenKind::T890 => "\".\"",
-            TokenKind::T891 => "i\"names\"",
-            TokenKind::T892 => "\"@\"",
-            TokenKind::T893 => "i\"intersect\"",
-            TokenKind::T894 => "i\"oj\"",
-            TokenKind::T895 => "i\"group_replication\"",
-            TokenKind::T896 => "i\"rotate\"",
-            TokenKind::T897 => "i\"master\"",
-            TokenKind::T898 => "i\"tls\"",
-            TokenKind::T899 => "i\"keyring\"",
-            TokenKind::T900 => "i\"chain\"",
-            TokenKind::T901 => "i\"consistent\"",
-            TokenKind::T902 => "i\"snapshot\"",
-            TokenKind::T903 => "[$ 0-9 A-Z _ a-z \\u{80}-\\u{ffff}]",
+            TokenKind::T133 => "IdentifierWordToken",
+            TokenKind::T134 => "LabelIdentifierRejectedKeywords",
+            TokenKind::T135 => "LabelIdentifierWordToken",
+            TokenKind::T136 => "RoleIdentifierRejectedKeywords",
+            TokenKind::T137 => "RoleIdentifierWordToken",
+            TokenKind::T138 => "LValueIdentifierRejectedKeywords",
+            TokenKind::T139 => "LValueIdentifierWordToken",
+            TokenKind::T140 => "ReservedWord",
+            TokenKind::T141 => "UnambiguousKeywordWord",
+            TokenKind::T142 => "Ambiguous1Word",
+            TokenKind::T143 => "Ambiguous2Word",
+            TokenKind::T144 => "Ambiguous3Word",
+            TokenKind::T145 => "Ambiguous4Word",
+            TokenKind::T146 => "FunctionOnlyWord",
+            TokenKind::T147 => "IdentifierLiteralShape",
+            TokenKind::T148 => "\";\"",
+            TokenKind::T149 => "i\"alter\"",
+            TokenKind::T150 => "i\"procedure\"",
+            TokenKind::T151 => "i\"function\"",
+            TokenKind::T152 => "i\"library\"",
+            TokenKind::T153 => "i\"comment\"",
+            TokenKind::T154 => "i\"read\"",
+            TokenKind::T155 => "i\"only\"",
+            TokenKind::T156 => "\"=\"",
+            TokenKind::T157 => "i\"event\"",
+            TokenKind::T158 => "i\"rename\"",
+            TokenKind::T159 => "i\"to\"",
+            TokenKind::T160 => "i\"do\"",
+            TokenKind::T161 => "i\"on\"",
+            TokenKind::T162 => "i\"schedule\"",
+            TokenKind::T163 => "i\"completion\"",
+            TokenKind::T164 => "i\"not\"",
+            TokenKind::T165 => "i\"preserve\"",
+            TokenKind::T166 => "i\"logfile\"",
+            TokenKind::T167 => "i\"group\"",
+            TokenKind::T168 => "i\"add\"",
+            TokenKind::T169 => "i\"undofile\"",
+            TokenKind::T170 => "\",\"",
+            TokenKind::T171 => "i\"server\"",
+            TokenKind::T172 => "i\"table\"",
+            TokenKind::T173 => "i\"discard\"",
+            TokenKind::T174 => "i\"tablespace\"",
+            TokenKind::T175 => "i\"import\"",
+            TokenKind::T176 => "i\"secondary_load\"",
+            TokenKind::T177 => "i\"validate\"",
+            TokenKind::T178 => "i\"all\"",
+            TokenKind::T179 => "i\"rows\"",
+            TokenKind::T180 => "i\"guided\"",
+            TokenKind::T181 => "i\"off\"",
+            TokenKind::T182 => "i\"secondary_unload\"",
+            TokenKind::T183 => "i\"partition\"",
+            TokenKind::T184 => "i\"partitions\"",
+            TokenKind::T185 => "i\"drop\"",
+            TokenKind::T186 => "i\"rebuild\"",
+            TokenKind::T187 => "i\"optimize\"",
+            TokenKind::T188 => "i\"analyze\"",
+            TokenKind::T189 => "i\"check\"",
+            TokenKind::T190 => "i\"repair\"",
+            TokenKind::T191 => "i\"coalesce\"",
+            TokenKind::T192 => "i\"truncate\"",
+            TokenKind::T193 => "i\"reorganize\"",
+            TokenKind::T194 => "i\"exchange\"",
+            TokenKind::T195 => "i\"with\"",
+            TokenKind::T196 => "i\"column\"",
+            TokenKind::T197 => "\"(\"",
+            TokenKind::T198 => "\")\"",
+            TokenKind::T199 => "i\"change\"",
+            TokenKind::T200 => "i\"modify\"",
+            TokenKind::T201 => "i\"foreign\"",
+            TokenKind::T202 => "i\"primary\"",
+            TokenKind::T203 => "i\"constraint\"",
+            TokenKind::T204 => "i\"disable\"",
+            TokenKind::T205 => "i\"keys\"",
+            TokenKind::T206 => "i\"enable\"",
+            TokenKind::T207 => "i\"index\"",
+            TokenKind::T208 => "i\"as\"",
+            TokenKind::T209 => "i\"convert\"",
+            TokenKind::T210 => "i\"default\"",
+            TokenKind::T211 => "i\"force\"",
+            TokenKind::T212 => "i\"order\"",
+            TokenKind::T213 => "i\"by\"",
+            TokenKind::T214 => "i\"set\"",
+            TokenKind::T215 => "i\"masking\"",
+            TokenKind::T216 => "i\"policy\"",
+            TokenKind::T217 => "i\"after\"",
+            TokenKind::T218 => "i\"first\"",
+            TokenKind::T219 => "i\"restrict\"",
+            TokenKind::T220 => "i\"cascade\"",
+            TokenKind::T221 => "i\"without\"",
+            TokenKind::T222 => "i\"validation\"",
+            TokenKind::T223 => "i\"remove\"",
+            TokenKind::T224 => "i\"partitioning\"",
+            TokenKind::T225 => "i\"datafile\"",
+            TokenKind::T226 => "i\"undo\"",
+            TokenKind::T227 => "i\"active\"",
+            TokenKind::T228 => "i\"inactive\"",
+            TokenKind::T229 => "i\"initial_size\"",
+            TokenKind::T230 => "i\"view\"",
+            TokenKind::T231 => "i\"materialized\"",
+            TokenKind::T232 => "i\"cascaded\"",
+            TokenKind::T233 => "i\"local\"",
+            TokenKind::T234 => "i\"option\"",
+            TokenKind::T235 => "i\"create\"",
+            TokenKind::T236 => "i\"temporary\"",
+            TokenKind::T237 => "i\"external\"",
+            TokenKind::T238 => "i\"like\"",
+            TokenKind::T239 => "i\"replace\"",
+            TokenKind::T240 => "i\"ignore\"",
+            TokenKind::T241 => "i\"language\"",
+            TokenKind::T242 => "i\"returns\"",
+            TokenKind::T243 => "i\"aggregate\"",
+            TokenKind::T244 => "i\"string\"",
+            TokenKind::T245 => "i\"real\"",
+            TokenKind::T246 => "i\"soname\"",
+            TokenKind::T247 => "i\"deterministic\"",
+            TokenKind::T248 => "i\"using\"",
+            TokenKind::T249 => "i\"sql\"",
+            TokenKind::T250 => "i\"no\"",
+            TokenKind::T251 => "i\"contains\"",
+            TokenKind::T252 => "i\"reads\"",
+            TokenKind::T253 => "i\"data\"",
+            TokenKind::T254 => "i\"modifies\"",
+            TokenKind::T255 => "i\"security\"",
+            TokenKind::T256 => "i\"definer\"",
+            TokenKind::T257 => "i\"invoker\"",
+            TokenKind::T258 => "i\"unique\"",
+            TokenKind::T259 => "i\"fulltext\"",
+            TokenKind::T260 => "i\"spatial\"",
+            TokenKind::T261 => "i\"type\"",
+            TokenKind::T262 => "i\"wrapper\"",
+            TokenKind::T263 => "i\"options\"",
+            TokenKind::T264 => "i\"host\"",
+            TokenKind::T265 => "i\"user\"",
+            TokenKind::T266 => "i\"password\"",
+            TokenKind::T267 => "i\"socket\"",
+            TokenKind::T268 => "i\"owner\"",
+            TokenKind::T269 => "i\"port\"",
+            TokenKind::T270 => "i\"use\"",
+            TokenKind::T271 => "i\"undo_buffer_size\"",
+            TokenKind::T272 => "i\"redo_buffer_size\"",
+            TokenKind::T273 => "i\"autoextend_size\"",
+            TokenKind::T274 => "i\"max_size\"",
+            TokenKind::T275 => "i\"extent_size\"",
+            TokenKind::T276 => "i\"nodegroup\"",
+            TokenKind::T277 => "i\"storage\"",
+            TokenKind::T278 => "i\"engine\"",
+            TokenKind::T279 => "i\"wait\"",
+            TokenKind::T280 => "i\"no_wait\"",
+            TokenKind::T281 => "i\"file_block_size\"",
+            TokenKind::T282 => "i\"encryption\"",
+            TokenKind::T283 => "i\"engine_attribute\"",
+            TokenKind::T284 => "i\"json\"",
+            TokenKind::T285 => "i\"relational\"",
+            TokenKind::T286 => "i\"duality\"",
+            TokenKind::T287 => "i\"or\"",
+            TokenKind::T288 => "i\"algorithm\"",
+            TokenKind::T289 => "i\"undefined\"",
+            TokenKind::T290 => "i\"merge\"",
+            TokenKind::T291 => "i\"temptable\"",
+            TokenKind::T292 => "i\"trigger\"",
+            TokenKind::T293 => "i\"before\"",
+            TokenKind::T294 => "i\"insert\"",
+            TokenKind::T295 => "i\"update\"",
+            TokenKind::T296 => "i\"delete\"",
+            TokenKind::T297 => "i\"for\"",
+            TokenKind::T298 => "i\"each\"",
+            TokenKind::T299 => "i\"row\"",
+            TokenKind::T300 => "i\"follows\"",
+            TokenKind::T301 => "i\"precedes\"",
+            TokenKind::T302 => "i\"role\"",
+            TokenKind::T303 => "i\"reference\"",
+            TokenKind::T304 => "i\"system\"",
+            TokenKind::T305 => "i\"name\"",
+            TokenKind::T306 => "i\"definition\"",
+            TokenKind::T307 => "i\"organization\"",
+            TokenKind::T308 => "i\"identified\"",
+            TokenKind::T309 => "i\"description\"",
+            TokenKind::T310 => "i\"tables\"",
+            TokenKind::T311 => "i\"from\"",
+            TokenKind::T312 => "i\"call\"",
+            TokenKind::T313 => "i\"quick\"",
+            TokenKind::T314 => "i\"low_priority\"",
+            TokenKind::T315 => "i\"handler\"",
+            TokenKind::T316 => "i\"open\"",
+            TokenKind::T317 => "i\"close\"",
+            TokenKind::T318 => "i\"next\"",
+            TokenKind::T319 => "i\"prev\"",
+            TokenKind::T320 => "i\"last\"",
+            TokenKind::T321 => "\"<\"",
+            TokenKind::T322 => "\">\"",
+            TokenKind::T323 => "\"<=\"",
+            TokenKind::T324 => "\">=\"",
+            TokenKind::T325 => "i\"delayed\"",
+            TokenKind::T326 => "i\"high_priority\"",
+            TokenKind::T327 => "i\"values\"",
+            TokenKind::T328 => "i\"value\"",
+            TokenKind::T329 => "i\"duplicate\"",
+            TokenKind::T330 => "i\"xml\"",
+            TokenKind::T331 => "i\"concurrent\"",
+            TokenKind::T332 => "i\"infile\"",
+            TokenKind::T333 => "i\"url\"",
+            TokenKind::T334 => "i\"uri\"",
+            TokenKind::T335 => "i\"s3\"",
+            TokenKind::T336 => "i\"in\"",
+            TokenKind::T337 => "i\"bulk\"",
+            TokenKind::T338 => "i\"parallel\"",
+            TokenKind::T339 => "i\"memory\"",
+            TokenKind::T340 => "i\"straight_join\"",
+            TokenKind::T341 => "i\"sql_small_result\"",
+            TokenKind::T342 => "i\"sql_big_result\"",
+            TokenKind::T343 => "i\"sql_buffer_result\"",
+            TokenKind::T344 => "i\"sql_calc_found_rows\"",
+            TokenKind::T345 => "i\"limit\"",
+            TokenKind::T346 => "i\"offset\"",
+            TokenKind::T347 => "\"?\"",
+            TokenKind::T348 => "i\"outfile\"",
+            TokenKind::T349 => "i\"parameters\"",
+            TokenKind::T350 => "i\"dumpfile\"",
+            TokenKind::T351 => "i\"having\"",
+            TokenKind::T352 => "i\"qualify\"",
+            TokenKind::T353 => "i\"window\"",
+            TokenKind::T354 => "i\"range\"",
+            TokenKind::T355 => "i\"groups\"",
+            TokenKind::T356 => "i\"unbounded\"",
+            TokenKind::T357 => "i\"preceding\"",
+            TokenKind::T358 => "i\"interval\"",
+            TokenKind::T359 => "i\"current\"",
+            TokenKind::T360 => "i\"between\"",
+            TokenKind::T361 => "i\"and\"",
+            TokenKind::T362 => "i\"following\"",
+            TokenKind::T363 => "i\"exclude\"",
+            TokenKind::T364 => "i\"ties\"",
+            TokenKind::T365 => "i\"others\"",
+            TokenKind::T366 => "i\"recursive\"",
+            TokenKind::T367 => "i\"rollup\"",
+            TokenKind::T368 => "i\"cube\"",
+            TokenKind::T369 => "i\"grouping\"",
+            TokenKind::T370 => "i\"sets\"",
+            TokenKind::T371 => "i\"asc\"",
+            TokenKind::T372 => "i\"desc\"",
+            TokenKind::T373 => "i\"dual\"",
+            TokenKind::T374 => "i\"sql_no_cache\"",
+            TokenKind::T375 => "i\"of\"",
+            TokenKind::T376 => "i\"lock\"",
+            TokenKind::T377 => "i\"share\"",
+            TokenKind::T378 => "i\"mode\"",
+            TokenKind::T379 => "i\"skip\"",
+            TokenKind::T380 => "i\"locked\"",
+            TokenKind::T381 => "i\"nowait\"",
+            TokenKind::T382 => "\"*\"",
+            TokenKind::T383 => "i\"where\"",
+            TokenKind::T384 => "i\"natural\"",
+            TokenKind::T385 => "i\"inner\"",
+            TokenKind::T386 => "i\"join\"",
+            TokenKind::T387 => "i\"left\"",
+            TokenKind::T388 => "i\"right\"",
+            TokenKind::T389 => "i\"outer\"",
+            TokenKind::T390 => "i\"cross\"",
+            TokenKind::T391 => "i\"lateral\"",
+            TokenKind::T392 => "i\"json_table\"",
+            TokenKind::T393 => "i\"ordinality\"",
+            TokenKind::T394 => "i\"exists\"",
+            TokenKind::T395 => "i\"path\"",
+            TokenKind::T396 => "i\"nested\"",
+            TokenKind::T397 => "i\"empty\"",
+            TokenKind::T398 => "i\"error\"",
+            TokenKind::T399 => "i\"null\"",
+            TokenKind::T400 => "i\"begin\"",
+            TokenKind::T401 => "i\"work\"",
+            TokenKind::T402 => "i\"savepoint\"",
+            TokenKind::T403 => "i\"rollback\"",
+            TokenKind::T404 => "i\"release\"",
+            TokenKind::T405 => "i\"instance\"",
+            TokenKind::T406 => "i\"backup\"",
+            TokenKind::T407 => "i\"unlock\"",
+            TokenKind::T408 => "i\"write\"",
+            TokenKind::T409 => "i\"xa\"",
+            TokenKind::T410 => "i\"start\"",
+            TokenKind::T411 => "i\"resume\"",
+            TokenKind::T412 => "i\"end\"",
+            TokenKind::T413 => "i\"suspend\"",
+            TokenKind::T414 => "i\"migrate\"",
+            TokenKind::T415 => "i\"prepare\"",
+            TokenKind::T416 => "i\"commit\"",
+            TokenKind::T417 => "i\"one\"",
+            TokenKind::T418 => "i\"phase\"",
+            TokenKind::T419 => "i\"recover\"",
+            TokenKind::T420 => "i\"xid\"",
+            TokenKind::T421 => "i\"purge\"",
+            TokenKind::T422 => "i\"reset\"",
+            TokenKind::T423 => "i\"persist\"",
+            TokenKind::T424 => "i\"binary\"",
+            TokenKind::T425 => "i\"logs\"",
+            TokenKind::T426 => "i\"gtids\"",
+            TokenKind::T427 => "i\"replica\"",
+            TokenKind::T428 => "i\"replication\"",
+            TokenKind::T429 => "i\"source\"",
+            TokenKind::T430 => "i\"source_host\"",
+            TokenKind::T431 => "i\"network_namespace\"",
+            TokenKind::T432 => "i\"source_bind\"",
+            TokenKind::T433 => "i\"source_user\"",
+            TokenKind::T434 => "i\"source_password\"",
+            TokenKind::T435 => "i\"source_port\"",
+            TokenKind::T436 => "i\"source_connect_retry\"",
+            TokenKind::T437 => "i\"source_retry_count\"",
+            TokenKind::T438 => "i\"source_delay\"",
+            TokenKind::T439 => "i\"source_ssl\"",
+            TokenKind::T440 => "i\"source_ssl_ca\"",
+            TokenKind::T441 => "i\"source_ssl_capath\"",
+            TokenKind::T442 => "i\"source_tls_version\"",
+            TokenKind::T443 => "i\"source_ssl_cert\"",
+            TokenKind::T444 => "i\"source_tls_ciphersuites\"",
+            TokenKind::T445 => "i\"source_ssl_cipher\"",
+            TokenKind::T446 => "i\"source_ssl_key\"",
+            TokenKind::T447 => "i\"source_ssl_verify_server_cert\"",
+            TokenKind::T448 => "i\"source_ssl_crl\"",
+            TokenKind::T449 => "i\"source_ssl_crlpath\"",
+            TokenKind::T450 => "i\"source_public_key_path\"",
+            TokenKind::T451 => "i\"get_source_public_key\"",
+            TokenKind::T452 => "i\"source_heartbeat_period\"",
+            TokenKind::T453 => "i\"ignore_server_ids\"",
+            TokenKind::T454 => "i\"source_compression_algorithms\"",
+            TokenKind::T455 => "i\"source_zstd_compression_level\"",
+            TokenKind::T456 => "i\"source_auto_position\"",
+            TokenKind::T457 => "i\"privilege_checks_user\"",
+            TokenKind::T458 => "i\"require_row_format\"",
+            TokenKind::T459 => "i\"require_table_primary_key_check\"",
+            TokenKind::T460 => "i\"source_connection_auto_failover\"",
+            TokenKind::T461 => "i\"assign_gtids_to_anonymous_transactions\"",
+            TokenKind::T462 => "i\"gtid_only\"",
+            TokenKind::T463 => "i\"stream\"",
+            TokenKind::T464 => "i\"generate\"",
+            TokenKind::T465 => "i\"source_log_file\"",
+            TokenKind::T466 => "i\"source_log_pos\"",
+            TokenKind::T467 => "i\"relay_log_file\"",
+            TokenKind::T468 => "i\"relay_log_pos\"",
+            TokenKind::T469 => "i\"filter\"",
+            TokenKind::T470 => "i\"replicate_do_db\"",
+            TokenKind::T471 => "i\"replicate_ignore_db\"",
+            TokenKind::T472 => "i\"replicate_do_table\"",
+            TokenKind::T473 => "i\"replicate_ignore_table\"",
+            TokenKind::T474 => "i\"replicate_wild_do_table\"",
+            TokenKind::T475 => "i\"replicate_wild_ignore_table\"",
+            TokenKind::T476 => "i\"replicate_rewrite_db\"",
+            TokenKind::T477 => "i\"until\"",
+            TokenKind::T478 => "i\"stop\"",
+            TokenKind::T479 => "i\"sql_before_gtids\"",
+            TokenKind::T480 => "i\"sql_after_gtids\"",
+            TokenKind::T481 => "i\"sql_after_mts_gaps\"",
+            TokenKind::T482 => "i\"default_auth\"",
+            TokenKind::T483 => "i\"plugin_dir\"",
+            TokenKind::T484 => "i\"sql_thread\"",
+            TokenKind::T485 => "i\"slave\"",
+            TokenKind::T486 => "i\"deallocate\"",
+            TokenKind::T487 => "i\"execute\"",
+            TokenKind::T488 => "i\"clone\"",
+            TokenKind::T489 => "i\"directory\"",
+            TokenKind::T490 => "\":\"",
+            TokenKind::T491 => "i\"require\"",
+            TokenKind::T492 => "i\"ssl\"",
+            TokenKind::T493 => "i\"old\"",
+            TokenKind::T494 => "i\"none\"",
+            TokenKind::T495 => "i\"session_user(\"",
+            TokenKind::T496 => "i\"system_user(\"",
+            TokenKind::T497 => "i\"attribute\"",
+            TokenKind::T498 => "i\"x509\"",
+            TokenKind::T499 => "i\"account\"",
+            TokenKind::T500 => "i\"expire\"",
+            TokenKind::T501 => "i\"never\"",
+            TokenKind::T502 => "i\"history\"",
+            TokenKind::T503 => "i\"reuse\"",
+            TokenKind::T504 => "i\"optional\"",
+            TokenKind::T505 => "i\"failed_login_attempts\"",
+            TokenKind::T506 => "i\"password_lock_time\"",
+            TokenKind::T507 => "i\"grant\"",
+            TokenKind::T508 => "i\"admin\"",
+            TokenKind::T509 => "i\"privileges\"",
+            TokenKind::T510 => "i\"proxy\"",
+            TokenKind::T511 => "i\"except\"",
+            TokenKind::T512 => "i\"revoke\"",
+            TokenKind::T513 => "i\"select\"",
+            TokenKind::T514 => "i\"references\"",
+            TokenKind::T515 => "i\"usage\"",
+            TokenKind::T516 => "i\"reload\"",
+            TokenKind::T517 => "i\"shutdown\"",
+            TokenKind::T518 => "i\"process\"",
+            TokenKind::T519 => "i\"file\"",
+            TokenKind::T520 => "i\"super\"",
+            TokenKind::T521 => "i\"show\"",
+            TokenKind::T522 => "i\"routine\"",
+            TokenKind::T523 => "i\"client\"",
+            TokenKind::T524 => "i\"cipher\"",
+            TokenKind::T525 => "i\"issuer\"",
+            TokenKind::T526 => "i\"subject\"",
+            TokenKind::T527 => "i\"checksum\"",
+            TokenKind::T528 => "i\"extended\"",
+            TokenKind::T529 => "i\"manual\"",
+            TokenKind::T530 => "i\"auto\"",
+            TokenKind::T531 => "i\"buckets\"",
+            TokenKind::T532 => "i\"histogram\"",
+            TokenKind::T533 => "i\"upgrade\"",
+            TokenKind::T534 => "i\"fast\"",
+            TokenKind::T535 => "i\"medium\"",
+            TokenKind::T536 => "i\"changed\"",
+            TokenKind::T537 => "i\"use_frm\"",
+            TokenKind::T538 => "i\"uninstall\"",
+            TokenKind::T539 => "i\"plugin\"",
+            TokenKind::T540 => "i\"component\"",
+            TokenKind::T541 => "i\"install\"",
+            TokenKind::T542 => "i\"global\"",
+            TokenKind::T543 => "i\"transaction\"",
+            TokenKind::T544 => "i\"random\"",
+            TokenKind::T545 => "i\"isolation\"",
+            TokenKind::T546 => "i\"level\"",
+            TokenKind::T547 => "i\"repeatable\"",
+            TokenKind::T548 => "i\"committed\"",
+            TokenKind::T549 => "i\"uncommitted\"",
+            TokenKind::T550 => "i\"serializable\"",
+            TokenKind::T551 => "i\"full\"",
+            TokenKind::T552 => "i\"triggers\"",
+            TokenKind::T553 => "i\"events\"",
+            TokenKind::T554 => "i\"status\"",
+            TokenKind::T555 => "i\"parse_tree\"",
+            TokenKind::T556 => "i\"plugins\"",
+            TokenKind::T557 => "i\"mutex\"",
+            TokenKind::T558 => "i\"log\"",
+            TokenKind::T559 => "i\"replicas\"",
+            TokenKind::T560 => "i\"binlog\"",
+            TokenKind::T561 => "i\"relaylog\"",
+            TokenKind::T562 => "i\"indexes\"",
+            TokenKind::T563 => "i\"engines\"",
+            TokenKind::T564 => "i\"count(\"",
+            TokenKind::T565 => "i\"warnings\"",
+            TokenKind::T566 => "i\"errors\"",
+            TokenKind::T567 => "i\"profiles\"",
+            TokenKind::T568 => "i\"profile\"",
+            TokenKind::T569 => "i\"query\"",
+            TokenKind::T570 => "i\"processlist\"",
+            TokenKind::T571 => "i\"variables\"",
+            TokenKind::T572 => "i\"collation\"",
+            TokenKind::T573 => "i\"grants\"",
+            TokenKind::T574 => "i\"code\"",
+            TokenKind::T575 => "i\"block\"",
+            TokenKind::T576 => "i\"io\"",
+            TokenKind::T577 => "i\"context\"",
+            TokenKind::T578 => "i\"switches\"",
+            TokenKind::T579 => "i\"page\"",
+            TokenKind::T580 => "i\"faults\"",
+            TokenKind::T581 => "i\"cpu\"",
+            TokenKind::T582 => "i\"ipc\"",
+            TokenKind::T583 => "i\"swaps\"",
+            TokenKind::T584 => "i\"cache\"",
+            TokenKind::T585 => "i\"flush\"",
+            TokenKind::T586 => "i\"kill\"",
+            TokenKind::T587 => "i\"connection\"",
+            TokenKind::T588 => "i\"load\"",
+            TokenKind::T589 => "i\"user_resources\"",
+            TokenKind::T590 => "i\"relay\"",
+            TokenKind::T591 => "i\"optimizer_costs\"",
+            TokenKind::T592 => "i\"general\"",
+            TokenKind::T593 => "i\"slow\"",
+            TokenKind::T594 => "i\"export\"",
+            TokenKind::T595 => "i\"leaves\"",
+            TokenKind::T596 => "i\"resource\"",
+            TokenKind::T597 => "i\"vcpu\"",
+            TokenKind::T598 => "\"-\"",
+            TokenKind::T599 => "i\"thread_priority\"",
+            TokenKind::T600 => "i\"explain\"",
+            TokenKind::T601 => "i\"describe\"",
+            TokenKind::T602 => "i\"help\"",
+            TokenKind::T603 => "i\"restart\"",
+            TokenKind::T604 => "\"<=>\"",
+            TokenKind::T605 => "i\"array\"",
+            TokenKind::T606 => "\"->\"",
+            TokenKind::T607 => "\"->>\"",
+            TokenKind::T608 => "i\"avg\"",
+            TokenKind::T609 => "i\"bit_and(\"",
+            TokenKind::T610 => "i\"bit_or(\"",
+            TokenKind::T611 => "i\"bit_xor(\"",
+            TokenKind::T612 => "i\"st_collect(\"",
+            TokenKind::T613 => "i\"min(\"",
+            TokenKind::T614 => "i\"max(\"",
+            TokenKind::T615 => "i\"stddev(\"",
+            TokenKind::T616 => "i\"stddev_pop(\"",
+            TokenKind::T617 => "i\"std(\"",
+            TokenKind::T618 => "i\"variance(\"",
+            TokenKind::T619 => "i\"var_pop(\"",
+            TokenKind::T620 => "i\"stddev_samp(\"",
+            TokenKind::T621 => "i\"var_samp(\"",
+            TokenKind::T622 => "i\"sum(\"",
+            TokenKind::T623 => "i\"group_concat(\"",
+            TokenKind::T624 => "i\"separator\"",
+            TokenKind::T625 => "i\"row_number\"",
+            TokenKind::T626 => "i\"rank\"",
+            TokenKind::T627 => "i\"dense_rank\"",
+            TokenKind::T628 => "i\"cume_dist\"",
+            TokenKind::T629 => "i\"percent_rank\"",
+            TokenKind::T630 => "i\"ntile\"",
+            TokenKind::T631 => "i\"lead\"",
+            TokenKind::T632 => "i\"lag\"",
+            TokenKind::T633 => "i\"first_value\"",
+            TokenKind::T634 => "i\"last_value\"",
+            TokenKind::T635 => "i\"nth_value\"",
+            TokenKind::T636 => "i\"bernoulli\"",
+            TokenKind::T637 => "i\"tablesample\"",
+            TokenKind::T638 => "i\"over\"",
+            TokenKind::T639 => "i\"respect\"",
+            TokenKind::T640 => "i\"nulls\"",
+            TokenKind::T641 => "i\"json_arrayagg(\"",
+            TokenKind::T642 => "i\"json_objectagg(\"",
+            TokenKind::T643 => "i\"boolean\"",
+            TokenKind::T644 => "i\"expansion\"",
+            TokenKind::T645 => "i\"current_user\"",
+            TokenKind::T646 => "i\"date\"",
+            TokenKind::T647 => "i\"json_value\"",
+            TokenKind::T648 => "i\"time\"",
+            TokenKind::T649 => "i\"timestamp\"",
+            TokenKind::T650 => "i\"adddate(\"",
+            TokenKind::T651 => "i\"subdate(\"",
+            TokenKind::T652 => "i\"curdate(\"",
+            TokenKind::T653 => "i\"current_date\"",
+            TokenKind::T654 => "i\"curtime(\"",
+            TokenKind::T655 => "i\"current_time\"",
+            TokenKind::T656 => "i\"date_add(\"",
+            TokenKind::T657 => "i\"date_sub(\"",
+            TokenKind::T658 => "i\"extract(\"",
+            TokenKind::T659 => "i\"get_format\"",
+            TokenKind::T660 => "i\"now(\"",
+            TokenKind::T661 => "i\"position(\"",
+            TokenKind::T662 => "i\"sysdate(\"",
+            TokenKind::T663 => "i\"timestampadd\"",
+            TokenKind::T664 => "i\"timestampdiff\"",
+            TokenKind::T665 => "i\"json_duality_object(\"",
+            TokenKind::T666 => "i\"utc_date\"",
+            TokenKind::T667 => "i\"utc_time\"",
+            TokenKind::T668 => "i\"utc_timestamp\"",
+            TokenKind::T669 => "i\"ascii\"",
+            TokenKind::T670 => "i\"charset\"",
+            TokenKind::T671 => "i\"if\"",
+            TokenKind::T672 => "i\"format\"",
+            TokenKind::T673 => "i\"microsecond\"",
+            TokenKind::T674 => "i\"mod\"",
+            TokenKind::T675 => "i\"repeat\"",
+            TokenKind::T676 => "i\"reverse\"",
+            TokenKind::T677 => "i\"row_count\"",
+            TokenKind::T678 => "i\"weight_string\"",
+            TokenKind::T679 => "i\"returning\"",
+            TokenKind::T680 => "i\"linestring\"",
+            TokenKind::T681 => "i\"multilinestring\"",
+            TokenKind::T682 => "i\"multipoint\"",
+            TokenKind::T683 => "i\"multipolygon\"",
+            TokenKind::T684 => "i\"point\"",
+            TokenKind::T685 => "i\"polygon\"",
+            TokenKind::T686 => "i\"datetime\"",
+            TokenKind::T687 => "i\"trim(\"",
+            TokenKind::T688 => "i\"leading\"",
+            TokenKind::T689 => "i\"trailing\"",
+            TokenKind::T690 => "i\"both\"",
+            TokenKind::T691 => "i\"mid(\"",
+            TokenKind::T692 => "i\"substr(\"",
+            TokenKind::T693 => "i\"substring(\"",
+            TokenKind::T694 => "i\"when\"",
+            TokenKind::T695 => "i\"then\"",
+            TokenKind::T696 => "i\"else\"",
+            TokenKind::T697 => "i\"signed\"",
+            TokenKind::T698 => "i\"unsigned\"",
+            TokenKind::T699 => "i\"second_microsecond\"",
+            TokenKind::T700 => "i\"minute_microsecond\"",
+            TokenKind::T701 => "i\"minute_second\"",
+            TokenKind::T702 => "i\"hour_microsecond\"",
+            TokenKind::T703 => "i\"hour_second\"",
+            TokenKind::T704 => "i\"hour_minute\"",
+            TokenKind::T705 => "i\"day_microsecond\"",
+            TokenKind::T706 => "i\"day_second\"",
+            TokenKind::T707 => "i\"day_minute\"",
+            TokenKind::T708 => "i\"day_hour\"",
+            TokenKind::T709 => "i\"year_month\"",
+            TokenKind::T710 => "i\"absent\"",
+            TokenKind::T711 => "i\"channel\"",
+            TokenKind::T712 => "i\"return\"",
+            TokenKind::T713 => "i\"elseif\"",
+            TokenKind::T714 => "i\"case\"",
+            TokenKind::T715 => "i\"loop\"",
+            TokenKind::T716 => "i\"while\"",
+            TokenKind::T717 => "i\"declare\"",
+            TokenKind::T718 => "i\"condition\"",
+            TokenKind::T719 => "i\"sqlstate\"",
+            TokenKind::T720 => "i\"continue\"",
+            TokenKind::T721 => "i\"exit\"",
+            TokenKind::T722 => "i\"sqlwarning\"",
+            TokenKind::T723 => "i\"found\"",
+            TokenKind::T724 => "i\"sqlexception\"",
+            TokenKind::T725 => "i\"cursor\"",
+            TokenKind::T726 => "i\"iterate\"",
+            TokenKind::T727 => "i\"leave\"",
+            TokenKind::T728 => "i\"get\"",
+            TokenKind::T729 => "i\"stacked\"",
+            TokenKind::T730 => "i\"diagnostics\"",
+            TokenKind::T731 => "i\"number\"",
+            TokenKind::T732 => "i\"returned_sqlstate\"",
+            TokenKind::T733 => "i\"class_origin\"",
+            TokenKind::T734 => "i\"subclass_origin\"",
+            TokenKind::T735 => "i\"constraint_catalog\"",
+            TokenKind::T736 => "i\"constraint_schema\"",
+            TokenKind::T737 => "i\"constraint_name\"",
+            TokenKind::T738 => "i\"catalog_name\"",
+            TokenKind::T739 => "i\"schema_name\"",
+            TokenKind::T740 => "i\"table_name\"",
+            TokenKind::T741 => "i\"column_name\"",
+            TokenKind::T742 => "i\"cursor_name\"",
+            TokenKind::T743 => "i\"message_text\"",
+            TokenKind::T744 => "i\"mysql_errno\"",
+            TokenKind::T745 => "i\"signal\"",
+            TokenKind::T746 => "i\"resignal\"",
+            TokenKind::T747 => "i\"fetch\"",
+            TokenKind::T748 => "i\"at\"",
+            TokenKind::T749 => "i\"every\"",
+            TokenKind::T750 => "i\"starts\"",
+            TokenKind::T751 => "i\"ends\"",
+            TokenKind::T752 => "i\"enforced\"",
+            TokenKind::T753 => "i\"generated\"",
+            TokenKind::T754 => "i\"always\"",
+            TokenKind::T755 => "i\"virtual\"",
+            TokenKind::T756 => "i\"stored\"",
+            TokenKind::T757 => "i\"secondary\"",
+            TokenKind::T758 => "i\"auto_increment\"",
+            TokenKind::T759 => "i\"serial\"",
+            TokenKind::T760 => "i\"column_format\"",
+            TokenKind::T761 => "i\"srid\"",
+            TokenKind::T762 => "i\"secondary_engine_attribute\"",
+            TokenKind::T763 => "i\"external_format\"",
+            TokenKind::T764 => "i\"fixed\"",
+            TokenKind::T765 => "i\"dynamic\"",
+            TokenKind::T766 => "i\"disk\"",
+            TokenKind::T767 => "i\"match\"",
+            TokenKind::T768 => "i\"partial\"",
+            TokenKind::T769 => "i\"simple\"",
+            TokenKind::T770 => "i\"action\"",
+            TokenKind::T771 => "i\"btree\"",
+            TokenKind::T772 => "i\"rtree\"",
+            TokenKind::T773 => "i\"hash\"",
+            TokenKind::T774 => "i\"key_block_size\"",
+            TokenKind::T775 => "i\"visible\"",
+            TokenKind::T776 => "i\"invisible\"",
+            TokenKind::T777 => "i\"parser\"",
+            TokenKind::T778 => "i\"precision\"",
+            TokenKind::T779 => "i\"numeric\"",
+            TokenKind::T780 => "i\"bit\"",
+            TokenKind::T781 => "i\"bool\"",
+            TokenKind::T782 => "i\"varying\"",
+            TokenKind::T783 => "i\"national\"",
+            TokenKind::T784 => "i\"nvarchar\"",
+            TokenKind::T785 => "i\"nchar\"",
+            TokenKind::T786 => "i\"varbinary\"",
+            TokenKind::T787 => "i\"tinyblob\"",
+            TokenKind::T788 => "i\"blob\"",
+            TokenKind::T789 => "i\"mediumblob\"",
+            TokenKind::T790 => "i\"longblob\"",
+            TokenKind::T791 => "i\"long\"",
+            TokenKind::T792 => "i\"tinytext\"",
+            TokenKind::T793 => "i\"text\"",
+            TokenKind::T794 => "i\"mediumtext\"",
+            TokenKind::T795 => "i\"longtext\"",
+            TokenKind::T796 => "i\"enum\"",
+            TokenKind::T797 => "i\"vector\"",
+            TokenKind::T798 => "i\"geometry\"",
+            TokenKind::T799 => "i\"zerofill\"",
+            TokenKind::T800 => "i\"byte\"",
+            TokenKind::T801 => "i\"unicode\"",
+            TokenKind::T802 => "i\"secondary_engine\"",
+            TokenKind::T803 => "i\"max_rows\"",
+            TokenKind::T804 => "i\"min_rows\"",
+            TokenKind::T805 => "i\"avg_row_length\"",
+            TokenKind::T806 => "i\"compression\"",
+            TokenKind::T807 => "i\"pack_keys\"",
+            TokenKind::T808 => "i\"stats_auto_recalc\"",
+            TokenKind::T809 => "i\"stats_persistent\"",
+            TokenKind::T810 => "i\"stats_sample_pages\"",
+            TokenKind::T811 => "i\"table_checksum\"",
+            TokenKind::T812 => "i\"delay_key_write\"",
+            TokenKind::T813 => "i\"row_format\"",
+            TokenKind::T814 => "i\"compressed\"",
+            TokenKind::T815 => "i\"redundant\"",
+            TokenKind::T816 => "i\"compact\"",
+            TokenKind::T817 => "i\"union\"",
+            TokenKind::T818 => "i\"insert_method\"",
+            TokenKind::T819 => "i\"allow_missing_files\"",
+            TokenKind::T820 => "i\"auto_refresh\"",
+            TokenKind::T821 => "i\"strict_load\"",
+            TokenKind::T822 => "i\"verify_key_constraints\"",
+            TokenKind::T823 => "i\"auto_refresh_source\"",
+            TokenKind::T824 => "i\"files\"",
+            TokenKind::T825 => "i\"file_format\"",
+            TokenKind::T826 => "i\"file_name\"",
+            TokenKind::T827 => "i\"file_pattern\"",
+            TokenKind::T828 => "i\"file_prefix\"",
+            TokenKind::T829 => "i\"collate\"",
+            TokenKind::T830 => "i\"linear\"",
+            TokenKind::T831 => "i\"list\"",
+            TokenKind::T832 => "i\"subpartition\"",
+            TokenKind::T833 => "i\"subpartitions\"",
+            TokenKind::T834 => "i\"maxvalue\"",
+            TokenKind::T835 => "i\"unknown\"",
+            TokenKind::T836 => "i\"out\"",
+            TokenKind::T837 => "i\"inout\"",
+            TokenKind::T838 => "i\"header\"",
+            TokenKind::T839 => "i\"lines\"",
+            TokenKind::T840 => "i\"terminated\"",
+            TokenKind::T841 => "i\"optionally\"",
+            TokenKind::T842 => "i\"enclosed\"",
+            TokenKind::T843 => "i\"escaped\"",
+            TokenKind::T844 => "i\"starting\"",
+            TokenKind::T845 => "i\"initial\"",
+            TokenKind::T846 => "i\"authentication\"",
+            TokenKind::T847 => "i\"retain\"",
+            TokenKind::T848 => "i\"initiate\"",
+            TokenKind::T849 => "i\"registration\"",
+            TokenKind::T850 => "i\"unregister\"",
+            TokenKind::T851 => "i\"finish\"",
+            TokenKind::T852 => "i\"challenge_response\"",
+            TokenKind::T853 => "i\"factor\"",
+            TokenKind::T854 => "i\"no_write_to_binlog\"",
+            TokenKind::T855 => "\"+\"",
+            TokenKind::T856 => "i\"true\"",
+            TokenKind::T857 => "i\"false\"",
+            TokenKind::T858 => "\":=\"",
+            TokenKind::T859 => "i\"persist_only\"",
+            TokenKind::T860 => "i\"session\"",
+            TokenKind::T861 => "i\"max_queries_per_hour\"",
+            TokenKind::T862 => "i\"max_updates_per_hour\"",
+            TokenKind::T863 => "i\"max_connections_per_hour\"",
+            TokenKind::T864 => "i\"max_user_connections\"",
+            TokenKind::T865 => "i\"less\"",
+            TokenKind::T866 => "i\"than\"",
+            TokenKind::T867 => "\"{\"",
+            TokenKind::T868 => "\"}\"",
+            TokenKind::T869 => "i\"against\"",
+            TokenKind::T870 => "i\"cast(\"",
+            TokenKind::T871 => "i\"zone\"",
+            TokenKind::T872 => "\"!\"",
+            TokenKind::T873 => "\"~\"",
+            TokenKind::T874 => "\"^\"",
+            TokenKind::T875 => "\"/\"",
+            TokenKind::T876 => "\"%\"",
+            TokenKind::T877 => "i\"div\"",
+            TokenKind::T878 => "\"<<\"",
+            TokenKind::T879 => "\">>\"",
+            TokenKind::T880 => "\"&\"",
+            TokenKind::T881 => "\"|\"",
+            TokenKind::T882 => "i\"member\"",
+            TokenKind::T883 => "i\"sounds\"",
+            TokenKind::T884 => "i\"escape\"",
+            TokenKind::T885 => "i\"is\"",
+            TokenKind::T886 => "\"&&\"",
+            TokenKind::T887 => "i\"xor\"",
+            TokenKind::T888 => "\"||\"",
+            TokenKind::T889 => "\".\"",
+            TokenKind::T890 => "i\"names\"",
+            TokenKind::T891 => "\"@\"",
+            TokenKind::T892 => "i\"intersect\"",
+            TokenKind::T893 => "i\"oj\"",
+            TokenKind::T894 => "i\"group_replication\"",
+            TokenKind::T895 => "i\"rotate\"",
+            TokenKind::T896 => "i\"master\"",
+            TokenKind::T897 => "i\"tls\"",
+            TokenKind::T898 => "i\"keyring\"",
+            TokenKind::T899 => "i\"chain\"",
+            TokenKind::T900 => "i\"consistent\"",
+            TokenKind::T901 => "i\"snapshot\"",
+            TokenKind::T902 => "[$ 0-9 A-Z _ a-z \\u{80}-\\u{ffff}]",
         }
     }
 }
@@ -3567,7 +3564,6 @@ pub type StartAlterAlgorithmName<'a> = Start<&'a AlterAlgorithmName<'a>, &'a Lay
 pub type StartAlterLockName<'a> = Start<&'a AlterLockName<'a>, &'a Layout<'a>>;
 pub type StartLayout<'a> = Start<&'a Layout<'a>, ()>;
 pub type StartUnquotedIdentifier<'a> = Start<&'a UnquotedIdentifier<'a>, &'a Layout<'a>>;
-pub type StartIdentifierContextGuard<'a> = Start<&'a IdentifierContextGuard<'a>, &'a Layout<'a>>;
 #[derive(Debug, Clone, Copy)]
 pub enum ParseTree<'a> {
     Queries(&'a Queries<'a>),
@@ -4342,7 +4338,6 @@ pub enum ParseTree<'a> {
     AlterLockName(&'a AlterLockName<'a>),
     Layout(&'a Layout<'a>),
     UnquotedIdentifier(&'a UnquotedIdentifier<'a>),
-    IdentifierContextGuard(&'a IdentifierContextGuard<'a>),
     // Query+
     Plus0(&'a Plus0<'a>),
     // Query*
@@ -6446,7 +6441,6 @@ impl<'a> ParseTree<'a> {
             ParseTree::AlterLockName(node) => node.display_name(),
             ParseTree::Layout(node) => node.display_name(),
             ParseTree::UnquotedIdentifier(node) => node.display_name(),
-            ParseTree::IdentifierContextGuard(node) => node.display_name(),
             ParseTree::Plus0(node) => node.display_name(),
             ParseTree::Star0(node) => node.display_name(),
             ParseTree::Opt0(node) => node.display_name(),
@@ -7881,7 +7875,6 @@ impl<'a> ParseTree<'a> {
             ParseTree::AlterLockName(node) => node.child(index),
             ParseTree::Layout(node) => node.child(index),
             ParseTree::UnquotedIdentifier(node) => node.child(index),
-            ParseTree::IdentifierContextGuard(node) => node.child(index),
             ParseTree::Plus0(node) => node.child(index),
             ParseTree::Star0(node) => node.child(index),
             ParseTree::Opt0(node) => node.child(index),
@@ -9316,7 +9309,6 @@ impl<'a> ParseTree<'a> {
             ParseTree::AlterLockName(node) => node.child_count(),
             ParseTree::Layout(node) => node.child_count(),
             ParseTree::UnquotedIdentifier(node) => node.child_count(),
-            ParseTree::IdentifierContextGuard(node) => node.child_count(),
             ParseTree::Plus0(node) => node.child_count(),
             ParseTree::Star0(node) => node.child_count(),
             ParseTree::Opt0(node) => node.child_count(),
@@ -10751,7 +10743,6 @@ impl<'a> ParseTree<'a> {
             ParseTree::AlterLockName(node) => node.span(),
             ParseTree::Layout(node) => node.span(),
             ParseTree::UnquotedIdentifier(node) => node.span(),
-            ParseTree::IdentifierContextGuard(node) => node.span(),
             ParseTree::Plus0(node) => node.span(),
             ParseTree::Star0(node) => node.span(),
             ParseTree::Opt0(node) => node.span(),
@@ -12398,9 +12389,6 @@ impl<'a> ParseTree<'a> {
             ParseTree::AlterLockName(node) => matches!(node, AlterLockName::Amb(_)),
             ParseTree::Layout(node) => matches!(node, Layout::Amb(_)),
             ParseTree::UnquotedIdentifier(node) => matches!(node, UnquotedIdentifier::Amb(_)),
-            ParseTree::IdentifierContextGuard(node) => {
-                matches!(node, IdentifierContextGuard::Amb(_))
-            }
             ParseTree::Plus0(node) => matches!(node, Plus0::Amb(_)),
             ParseTree::Star0(node) => matches!(node, Star0::Amb(_)),
             ParseTree::Opt0(node) => matches!(node, Opt0::Amb(_)),
@@ -13845,7 +13833,6 @@ impl<'a> ParseTree<'a> {
             ParseTree::AlterLockName(node) => Some(*node as *const _ as usize),
             ParseTree::Layout(node) => Some(*node as *const _ as usize),
             ParseTree::UnquotedIdentifier(node) => Some(*node as *const _ as usize),
-            ParseTree::IdentifierContextGuard(node) => Some(*node as *const _ as usize),
             ParseTree::Plus0(node) => Some(*node as *const _ as usize),
             ParseTree::Star0(node) => Some(*node as *const _ as usize),
             ParseTree::Opt0(node) => Some(*node as *const _ as usize),
@@ -15358,7 +15345,6 @@ impl<'a> ParseTree<'a> {
             ParseTree::AlterLockName(_) => Some(grammar::ALTER_LOCK_NAME),
             ParseTree::Layout(_) => Some(grammar::LAYOUT),
             ParseTree::UnquotedIdentifier(_) => Some(grammar::UNQUOTED_IDENTIFIER),
-            ParseTree::IdentifierContextGuard(_) => Some(grammar::IDENTIFIER_CONTEXT_GUARD),
             ParseTree::Plus0(_) => Some(grammar::PLUS_0),
             ParseTree::Star0(_) => Some(grammar::STAR_0),
             ParseTree::Opt0(_) => Some(grammar::OPT_0),
@@ -16792,7 +16778,6 @@ impl<'a> ParseTree<'a> {
             ParseTree::AlterLockName(node) => node.origin(),
             ParseTree::Layout(node) => node.origin(),
             ParseTree::UnquotedIdentifier(node) => node.origin(),
-            ParseTree::IdentifierContextGuard(node) => node.origin(),
             ParseTree::Plus0(node) => node.origin(),
             ParseTree::Star0(node) => node.origin(),
             ParseTree::Opt0(node) => node.origin(),
@@ -22130,12 +22115,6 @@ impl<'a> ParseTree<'a> {
     pub(crate) fn unwrap_unquoted_identifier(self) -> &'a UnquotedIdentifier<'a> {
         match self {
             ParseTree::UnquotedIdentifier(node) => node,
-            _ => Self::unexpected_node(),
-        }
-    }
-    pub(crate) fn unwrap_identifier_context_guard(self) -> &'a IdentifierContextGuard<'a> {
-        match self {
-            ParseTree::IdentifierContextGuard(node) => node,
             _ => Self::unexpected_node(),
         }
     }
@@ -40426,9 +40405,8 @@ pub enum ParameterName<'a> {
 }
 #[derive(Debug)]
 pub enum LabelIdentifier<'a> {
-    // LabelIdentifier = IdentifierContextGuard LabelIdentifierWordToken
+    // LabelIdentifier = LabelIdentifierWordToken
     Alt0 {
-        identifier_context_guard: &'a IdentifierContextGuard<'a>,
         label_identifier_word_token: Token,
         span: Span,
     },
@@ -40450,9 +40428,8 @@ pub enum LabelRef<'a> {
 }
 #[derive(Debug)]
 pub enum RoleIdentifier<'a> {
-    // RoleIdentifier = IdentifierContextGuard RoleIdentifierWordToken
+    // RoleIdentifier = RoleIdentifierWordToken
     Alt0 {
-        identifier_context_guard: &'a IdentifierContextGuard<'a>,
         role_identifier_word_token: Token,
         span: Span,
     },
@@ -40507,9 +40484,8 @@ pub enum PureIdentifier<'a> {
 }
 #[derive(Debug)]
 pub enum Identifier<'a> {
-    // Identifier = IdentifierContextGuard IdentifierWordToken
+    // Identifier = IdentifierWordToken
     Alt0 {
-        identifier_context_guard: &'a IdentifierContextGuard<'a>,
         identifier_word_token: Token,
         span: Span,
     },
@@ -40898,9 +40874,8 @@ pub enum TextOrIdentifier<'a> {
 }
 #[derive(Debug)]
 pub enum LValueIdentifier<'a> {
-    // LValueIdentifier = IdentifierContextGuard LValueIdentifierWordToken
+    // LValueIdentifier = LValueIdentifierWordToken
     Alt0 {
-        identifier_context_guard: &'a IdentifierContextGuard<'a>,
         l_value_identifier_word_token: Token,
         span: Span,
     },
@@ -41923,6 +41898,16 @@ pub enum ExpressionColumnRef<'a> {
     // ExpressionColumnRef = TemporalKeyword
     Alt2 {
         temporal_keyword: Token,
+        span: Span,
+    },
+    // ExpressionColumnRef = Identifier
+    Alt3 {
+        identifier: &'a Identifier<'a>,
+        span: Span,
+    },
+    // ExpressionColumnRef = Identifier
+    Alt4 {
+        identifier: &'a Identifier<'a>,
         span: Span,
     },
     Amb(&'a [ParseTree<'a>]),
@@ -43428,20 +43413,13 @@ pub enum Layout<'a> {
     Alt0 { star_32: &'a Star32<'a>, span: Span },
     Amb(&'a [ParseTree<'a>]),
 }
-// UnquotedIdentifier = IdentifierContextGuard UnquotedIdentifierWordToken
+// UnquotedIdentifier = UnquotedIdentifierWordToken
 #[derive(Debug)]
 pub enum UnquotedIdentifier<'a> {
     Alt0 {
-        identifier_context_guard: &'a IdentifierContextGuard<'a>,
         unquoted_identifier_word_token: Token,
         span: Span,
     },
-    Amb(&'a [ParseTree<'a>]),
-}
-// IdentifierContextGuard =
-#[derive(Debug)]
-pub enum IdentifierContextGuard<'a> {
-    Alt0 { span: Span },
     Amb(&'a [ParseTree<'a>]),
 }
 // Query+
@@ -101043,17 +101021,10 @@ impl<'a> LabelIdentifier<'a> {
         match (self, index) {
             (
                 LabelIdentifier::Alt0 {
-                    identifier_context_guard,
-                    ..
-                },
-                0,
-            ) => Some(ParseTree::IdentifierContextGuard(identifier_context_guard)),
-            (
-                LabelIdentifier::Alt0 {
                     label_identifier_word_token,
                     ..
                 },
-                1,
+                0,
             ) => Some(ParseTree::Token(*label_identifier_word_token)),
             (LabelIdentifier::Alt0 { .. }, _) => None,
             (
@@ -101069,7 +101040,7 @@ impl<'a> LabelIdentifier<'a> {
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            LabelIdentifier::Alt0 { .. } => 2usize,
+            LabelIdentifier::Alt0 { .. } => 1usize,
             LabelIdentifier::Alt1 { .. } => 1usize,
             LabelIdentifier::Amb(alts) => alts.len(),
         }
@@ -101145,17 +101116,10 @@ impl<'a> RoleIdentifier<'a> {
         match (self, index) {
             (
                 RoleIdentifier::Alt0 {
-                    identifier_context_guard,
-                    ..
-                },
-                0,
-            ) => Some(ParseTree::IdentifierContextGuard(identifier_context_guard)),
-            (
-                RoleIdentifier::Alt0 {
                     role_identifier_word_token,
                     ..
                 },
-                1,
+                0,
             ) => Some(ParseTree::Token(*role_identifier_word_token)),
             (RoleIdentifier::Alt0 { .. }, _) => None,
             (
@@ -101171,7 +101135,7 @@ impl<'a> RoleIdentifier<'a> {
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            RoleIdentifier::Alt0 { .. } => 2usize,
+            RoleIdentifier::Alt0 { .. } => 1usize,
             RoleIdentifier::Alt1 { .. } => 1usize,
             RoleIdentifier::Amb(alts) => alts.len(),
         }
@@ -101407,17 +101371,10 @@ impl<'a> Identifier<'a> {
         match (self, index) {
             (
                 Identifier::Alt0 {
-                    identifier_context_guard,
-                    ..
-                },
-                0,
-            ) => Some(ParseTree::IdentifierContextGuard(identifier_context_guard)),
-            (
-                Identifier::Alt0 {
                     identifier_word_token,
                     ..
                 },
-                1,
+                0,
             ) => Some(ParseTree::Token(*identifier_word_token)),
             (Identifier::Alt0 { .. }, _) => None,
             (
@@ -101433,7 +101390,7 @@ impl<'a> Identifier<'a> {
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            Identifier::Alt0 { .. } => 2usize,
+            Identifier::Alt0 { .. } => 1usize,
             Identifier::Alt1 { .. } => 1usize,
             Identifier::Amb(alts) => alts.len(),
         }
@@ -102675,17 +102632,10 @@ impl<'a> LValueIdentifier<'a> {
         match (self, index) {
             (
                 LValueIdentifier::Alt0 {
-                    identifier_context_guard,
-                    ..
-                },
-                0,
-            ) => Some(ParseTree::IdentifierContextGuard(identifier_context_guard)),
-            (
-                LValueIdentifier::Alt0 {
                     l_value_identifier_word_token,
                     ..
                 },
-                1,
+                0,
             ) => Some(ParseTree::Token(*l_value_identifier_word_token)),
             (LValueIdentifier::Alt0 { .. }, _) => None,
             (
@@ -102701,7 +102651,7 @@ impl<'a> LValueIdentifier<'a> {
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            LValueIdentifier::Alt0 { .. } => 2usize,
+            LValueIdentifier::Alt0 { .. } => 1usize,
             LValueIdentifier::Alt1 { .. } => 1usize,
             LValueIdentifier::Amb(alts) => alts.len(),
         }
@@ -104994,6 +104944,14 @@ impl<'a> ExpressionColumnRef<'a> {
                 0,
             ) => Some(ParseTree::Token(*temporal_keyword)),
             (ExpressionColumnRef::Alt2 { .. }, _) => None,
+            (ExpressionColumnRef::Alt3 { identifier, .. }, 0) => {
+                Some(ParseTree::Identifier(identifier))
+            }
+            (ExpressionColumnRef::Alt3 { .. }, _) => None,
+            (ExpressionColumnRef::Alt4 { identifier, .. }, 0) => {
+                Some(ParseTree::Identifier(identifier))
+            }
+            (ExpressionColumnRef::Alt4 { .. }, _) => None,
             (ExpressionColumnRef::Amb(alts), _) => alts.get(index).copied(),
         }
     }
@@ -105002,6 +104960,8 @@ impl<'a> ExpressionColumnRef<'a> {
             ExpressionColumnRef::Alt0 { .. } => 3usize,
             ExpressionColumnRef::Alt1 { .. } => 1usize,
             ExpressionColumnRef::Alt2 { .. } => 1usize,
+            ExpressionColumnRef::Alt3 { .. } => 1usize,
+            ExpressionColumnRef::Alt4 { .. } => 1usize,
             ExpressionColumnRef::Amb(alts) => alts.len(),
         }
     }
@@ -105010,6 +104970,8 @@ impl<'a> ExpressionColumnRef<'a> {
             ExpressionColumnRef::Alt0 { span, .. } => *span,
             ExpressionColumnRef::Alt1 { span, .. } => *span,
             ExpressionColumnRef::Alt2 { span, .. } => *span,
+            ExpressionColumnRef::Alt3 { span, .. } => *span,
+            ExpressionColumnRef::Alt4 { span, .. } => *span,
             ExpressionColumnRef::Amb(alts) => alts[0].span(),
         }
     }
@@ -109697,17 +109659,10 @@ impl<'a> UnquotedIdentifier<'a> {
         match (self, index) {
             (
                 UnquotedIdentifier::Alt0 {
-                    identifier_context_guard,
-                    ..
-                },
-                0,
-            ) => Some(ParseTree::IdentifierContextGuard(identifier_context_guard)),
-            (
-                UnquotedIdentifier::Alt0 {
                     unquoted_identifier_word_token,
                     ..
                 },
-                1,
+                0,
             ) => Some(ParseTree::Token(*unquoted_identifier_word_token)),
             (UnquotedIdentifier::Alt0 { .. }, _) => None,
             (UnquotedIdentifier::Amb(alts), _) => alts.get(index).copied(),
@@ -109715,7 +109670,7 @@ impl<'a> UnquotedIdentifier<'a> {
     }
     pub(crate) fn child_count(&self) -> usize {
         match self {
-            UnquotedIdentifier::Alt0 { .. } => 2usize,
+            UnquotedIdentifier::Alt0 { .. } => 1usize,
             UnquotedIdentifier::Amb(alts) => alts.len(),
         }
     }
@@ -109734,15 +109689,6 @@ impl<'a> UnquotedIdentifier<'a> {
     pub fn origin(&self) -> Option<Origin> {
         None
     }
-    pub fn identifier_context_guard(&self) -> &'a IdentifierContextGuard<'a> {
-        match self {
-            UnquotedIdentifier::Alt0 {
-                identifier_context_guard,
-                ..
-            } => identifier_context_guard,
-            UnquotedIdentifier::Amb(_) => panic!("UnquotedIdentifier is ambiguous"),
-        }
-    }
     pub fn unquoted_identifier_word_token(&self) -> Token {
         match self {
             UnquotedIdentifier::Alt0 {
@@ -109751,38 +109697,6 @@ impl<'a> UnquotedIdentifier<'a> {
             } => *unquoted_identifier_word_token,
             UnquotedIdentifier::Amb(_) => panic!("UnquotedIdentifier is ambiguous"),
         }
-    }
-}
-impl<'a> IdentifierContextGuard<'a> {
-    pub fn as_parse_tree(&'a self) -> ParseTree<'a> {
-        ParseTree::IdentifierContextGuard(self)
-    }
-    pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
-        match (self, index) {
-            (IdentifierContextGuard::Alt0 { .. }, _) => None,
-            (IdentifierContextGuard::Amb(alts), _) => alts.get(index).copied(),
-        }
-    }
-    pub(crate) fn child_count(&self) -> usize {
-        match self {
-            IdentifierContextGuard::Alt0 { .. } => 0usize,
-            IdentifierContextGuard::Amb(alts) => alts.len(),
-        }
-    }
-    pub fn span(&self) -> Span {
-        match self {
-            IdentifierContextGuard::Alt0 { span, .. } => *span,
-            IdentifierContextGuard::Amb(alts) => alts[0].span(),
-        }
-    }
-    pub fn display_name(&self) -> &'static str {
-        match self {
-            IdentifierContextGuard::Amb(_) => "Amb",
-            _ => "IdentifierContextGuard",
-        }
-    }
-    pub fn origin(&self) -> Option<Origin> {
-        None
     }
 }
 impl<'a> Plus0<'a> {
@@ -147602,6 +147516,66 @@ impl<'a> InsertIdentifier<'a> {
         }
     }
 }
+impl<'a> LabelIdentifier<'a> {
+    pub fn as_label_identifier_word_token(&self) -> Option<&Token> {
+        match self {
+            LabelIdentifier::Alt0 {
+                label_identifier_word_token,
+                ..
+            } => Some(label_identifier_word_token),
+            _ => None,
+        }
+    }
+    pub fn as_backtick_identifier(&self) -> Option<&Token> {
+        match self {
+            LabelIdentifier::Alt1 {
+                backtick_identifier,
+                ..
+            } => Some(backtick_identifier),
+            _ => None,
+        }
+    }
+}
+impl<'a> RoleIdentifier<'a> {
+    pub fn as_role_identifier_word_token(&self) -> Option<&Token> {
+        match self {
+            RoleIdentifier::Alt0 {
+                role_identifier_word_token,
+                ..
+            } => Some(role_identifier_word_token),
+            _ => None,
+        }
+    }
+    pub fn as_backtick_identifier(&self) -> Option<&Token> {
+        match self {
+            RoleIdentifier::Alt1 {
+                backtick_identifier,
+                ..
+            } => Some(backtick_identifier),
+            _ => None,
+        }
+    }
+}
+impl<'a> Identifier<'a> {
+    pub fn as_identifier_word_token(&self) -> Option<&Token> {
+        match self {
+            Identifier::Alt0 {
+                identifier_word_token,
+                ..
+            } => Some(identifier_word_token),
+            _ => None,
+        }
+    }
+    pub fn as_backtick_identifier(&self) -> Option<&Token> {
+        match self {
+            Identifier::Alt1 {
+                backtick_identifier,
+                ..
+            } => Some(backtick_identifier),
+            _ => None,
+        }
+    }
+}
 impl<'a> UlongNumber<'a> {
     pub fn as_integer_literal(&self) -> Option<&Token> {
         match self {
@@ -147880,6 +147854,26 @@ impl<'a> TextOrIdentifier<'a> {
                 text_string_literal,
                 ..
             } => Some(text_string_literal),
+            _ => None,
+        }
+    }
+}
+impl<'a> LValueIdentifier<'a> {
+    pub fn as_l_value_identifier_word_token(&self) -> Option<&Token> {
+        match self {
+            LValueIdentifier::Alt0 {
+                l_value_identifier_word_token,
+                ..
+            } => Some(l_value_identifier_word_token),
+            _ => None,
+        }
+    }
+    pub fn as_backtick_identifier(&self) -> Option<&Token> {
+        match self {
+            LValueIdentifier::Alt1 {
+                backtick_identifier,
+                ..
+            } => Some(backtick_identifier),
             _ => None,
         }
     }
@@ -151529,1548 +151523,1546 @@ fn token_kind(terminal_id: ids::TerminalId) -> TokenKind {
         ids::TerminalId(131) => TokenKind::T131,
         // IdentifierRejectedKeywords
         ids::TerminalId(132) => TokenKind::T132,
-        // IdentifierInvalidStart
-        ids::TerminalId(133) => TokenKind::T133,
         // IdentifierWordToken
-        ids::TerminalId(134) => TokenKind::T134,
+        ids::TerminalId(133) => TokenKind::T133,
         // LabelIdentifierRejectedKeywords
-        ids::TerminalId(135) => TokenKind::T135,
+        ids::TerminalId(134) => TokenKind::T134,
         // LabelIdentifierWordToken
-        ids::TerminalId(136) => TokenKind::T136,
+        ids::TerminalId(135) => TokenKind::T135,
         // RoleIdentifierRejectedKeywords
-        ids::TerminalId(137) => TokenKind::T137,
+        ids::TerminalId(136) => TokenKind::T136,
         // RoleIdentifierWordToken
-        ids::TerminalId(138) => TokenKind::T138,
+        ids::TerminalId(137) => TokenKind::T137,
         // LValueIdentifierRejectedKeywords
-        ids::TerminalId(139) => TokenKind::T139,
+        ids::TerminalId(138) => TokenKind::T138,
         // LValueIdentifierWordToken
-        ids::TerminalId(140) => TokenKind::T140,
+        ids::TerminalId(139) => TokenKind::T139,
         // ReservedWord
-        ids::TerminalId(141) => TokenKind::T141,
+        ids::TerminalId(140) => TokenKind::T140,
         // UnambiguousKeywordWord
-        ids::TerminalId(142) => TokenKind::T142,
+        ids::TerminalId(141) => TokenKind::T141,
         // Ambiguous1Word
-        ids::TerminalId(143) => TokenKind::T143,
+        ids::TerminalId(142) => TokenKind::T142,
         // Ambiguous2Word
-        ids::TerminalId(144) => TokenKind::T144,
+        ids::TerminalId(143) => TokenKind::T143,
         // Ambiguous3Word
-        ids::TerminalId(145) => TokenKind::T145,
+        ids::TerminalId(144) => TokenKind::T144,
         // Ambiguous4Word
-        ids::TerminalId(146) => TokenKind::T146,
+        ids::TerminalId(145) => TokenKind::T145,
         // FunctionOnlyWord
-        ids::TerminalId(147) => TokenKind::T147,
+        ids::TerminalId(146) => TokenKind::T146,
         // IdentifierLiteralShape
-        ids::TerminalId(148) => TokenKind::T148,
+        ids::TerminalId(147) => TokenKind::T147,
         // ";"
-        ids::TerminalId(149) => TokenKind::T149,
+        ids::TerminalId(148) => TokenKind::T148,
         // i"alter"
-        ids::TerminalId(150) => TokenKind::T150,
+        ids::TerminalId(149) => TokenKind::T149,
         // i"procedure"
-        ids::TerminalId(151) => TokenKind::T151,
+        ids::TerminalId(150) => TokenKind::T150,
         // i"function"
-        ids::TerminalId(152) => TokenKind::T152,
+        ids::TerminalId(151) => TokenKind::T151,
         // i"library"
-        ids::TerminalId(153) => TokenKind::T153,
+        ids::TerminalId(152) => TokenKind::T152,
         // i"comment"
-        ids::TerminalId(154) => TokenKind::T154,
+        ids::TerminalId(153) => TokenKind::T153,
         // i"read"
-        ids::TerminalId(155) => TokenKind::T155,
+        ids::TerminalId(154) => TokenKind::T154,
         // i"only"
-        ids::TerminalId(156) => TokenKind::T156,
+        ids::TerminalId(155) => TokenKind::T155,
         // "="
-        ids::TerminalId(157) => TokenKind::T157,
+        ids::TerminalId(156) => TokenKind::T156,
         // i"event"
-        ids::TerminalId(158) => TokenKind::T158,
+        ids::TerminalId(157) => TokenKind::T157,
         // i"rename"
-        ids::TerminalId(159) => TokenKind::T159,
+        ids::TerminalId(158) => TokenKind::T158,
         // i"to"
-        ids::TerminalId(160) => TokenKind::T160,
+        ids::TerminalId(159) => TokenKind::T159,
         // i"do"
-        ids::TerminalId(161) => TokenKind::T161,
+        ids::TerminalId(160) => TokenKind::T160,
         // i"on"
-        ids::TerminalId(162) => TokenKind::T162,
+        ids::TerminalId(161) => TokenKind::T161,
         // i"schedule"
-        ids::TerminalId(163) => TokenKind::T163,
+        ids::TerminalId(162) => TokenKind::T162,
         // i"completion"
-        ids::TerminalId(164) => TokenKind::T164,
+        ids::TerminalId(163) => TokenKind::T163,
         // i"not"
-        ids::TerminalId(165) => TokenKind::T165,
+        ids::TerminalId(164) => TokenKind::T164,
         // i"preserve"
-        ids::TerminalId(166) => TokenKind::T166,
+        ids::TerminalId(165) => TokenKind::T165,
         // i"logfile"
-        ids::TerminalId(167) => TokenKind::T167,
+        ids::TerminalId(166) => TokenKind::T166,
         // i"group"
-        ids::TerminalId(168) => TokenKind::T168,
+        ids::TerminalId(167) => TokenKind::T167,
         // i"add"
-        ids::TerminalId(169) => TokenKind::T169,
+        ids::TerminalId(168) => TokenKind::T168,
         // i"undofile"
-        ids::TerminalId(170) => TokenKind::T170,
+        ids::TerminalId(169) => TokenKind::T169,
         // ","
-        ids::TerminalId(171) => TokenKind::T171,
+        ids::TerminalId(170) => TokenKind::T170,
         // i"server"
-        ids::TerminalId(172) => TokenKind::T172,
+        ids::TerminalId(171) => TokenKind::T171,
         // i"table"
-        ids::TerminalId(173) => TokenKind::T173,
+        ids::TerminalId(172) => TokenKind::T172,
         // i"discard"
-        ids::TerminalId(174) => TokenKind::T174,
+        ids::TerminalId(173) => TokenKind::T173,
         // i"tablespace"
-        ids::TerminalId(175) => TokenKind::T175,
+        ids::TerminalId(174) => TokenKind::T174,
         // i"import"
-        ids::TerminalId(176) => TokenKind::T176,
+        ids::TerminalId(175) => TokenKind::T175,
         // i"secondary_load"
-        ids::TerminalId(177) => TokenKind::T177,
+        ids::TerminalId(176) => TokenKind::T176,
         // i"validate"
-        ids::TerminalId(178) => TokenKind::T178,
+        ids::TerminalId(177) => TokenKind::T177,
         // i"all"
-        ids::TerminalId(179) => TokenKind::T179,
+        ids::TerminalId(178) => TokenKind::T178,
         // i"rows"
-        ids::TerminalId(180) => TokenKind::T180,
+        ids::TerminalId(179) => TokenKind::T179,
         // i"guided"
-        ids::TerminalId(181) => TokenKind::T181,
+        ids::TerminalId(180) => TokenKind::T180,
         // i"off"
-        ids::TerminalId(182) => TokenKind::T182,
+        ids::TerminalId(181) => TokenKind::T181,
         // i"secondary_unload"
-        ids::TerminalId(183) => TokenKind::T183,
+        ids::TerminalId(182) => TokenKind::T182,
         // i"partition"
-        ids::TerminalId(184) => TokenKind::T184,
+        ids::TerminalId(183) => TokenKind::T183,
         // i"partitions"
-        ids::TerminalId(185) => TokenKind::T185,
+        ids::TerminalId(184) => TokenKind::T184,
         // i"drop"
-        ids::TerminalId(186) => TokenKind::T186,
+        ids::TerminalId(185) => TokenKind::T185,
         // i"rebuild"
-        ids::TerminalId(187) => TokenKind::T187,
+        ids::TerminalId(186) => TokenKind::T186,
         // i"optimize"
-        ids::TerminalId(188) => TokenKind::T188,
+        ids::TerminalId(187) => TokenKind::T187,
         // i"analyze"
-        ids::TerminalId(189) => TokenKind::T189,
+        ids::TerminalId(188) => TokenKind::T188,
         // i"check"
-        ids::TerminalId(190) => TokenKind::T190,
+        ids::TerminalId(189) => TokenKind::T189,
         // i"repair"
-        ids::TerminalId(191) => TokenKind::T191,
+        ids::TerminalId(190) => TokenKind::T190,
         // i"coalesce"
-        ids::TerminalId(192) => TokenKind::T192,
+        ids::TerminalId(191) => TokenKind::T191,
         // i"truncate"
-        ids::TerminalId(193) => TokenKind::T193,
+        ids::TerminalId(192) => TokenKind::T192,
         // i"reorganize"
-        ids::TerminalId(194) => TokenKind::T194,
+        ids::TerminalId(193) => TokenKind::T193,
         // i"exchange"
-        ids::TerminalId(195) => TokenKind::T195,
+        ids::TerminalId(194) => TokenKind::T194,
         // i"with"
-        ids::TerminalId(196) => TokenKind::T196,
+        ids::TerminalId(195) => TokenKind::T195,
         // i"column"
-        ids::TerminalId(197) => TokenKind::T197,
+        ids::TerminalId(196) => TokenKind::T196,
         // "("
-        ids::TerminalId(198) => TokenKind::T198,
+        ids::TerminalId(197) => TokenKind::T197,
         // ")"
-        ids::TerminalId(199) => TokenKind::T199,
+        ids::TerminalId(198) => TokenKind::T198,
         // i"change"
-        ids::TerminalId(200) => TokenKind::T200,
+        ids::TerminalId(199) => TokenKind::T199,
         // i"modify"
-        ids::TerminalId(201) => TokenKind::T201,
+        ids::TerminalId(200) => TokenKind::T200,
         // i"foreign"
-        ids::TerminalId(202) => TokenKind::T202,
+        ids::TerminalId(201) => TokenKind::T201,
         // i"primary"
-        ids::TerminalId(203) => TokenKind::T203,
+        ids::TerminalId(202) => TokenKind::T202,
         // i"constraint"
-        ids::TerminalId(204) => TokenKind::T204,
+        ids::TerminalId(203) => TokenKind::T203,
         // i"disable"
-        ids::TerminalId(205) => TokenKind::T205,
+        ids::TerminalId(204) => TokenKind::T204,
         // i"keys"
-        ids::TerminalId(206) => TokenKind::T206,
+        ids::TerminalId(205) => TokenKind::T205,
         // i"enable"
-        ids::TerminalId(207) => TokenKind::T207,
+        ids::TerminalId(206) => TokenKind::T206,
         // i"index"
-        ids::TerminalId(208) => TokenKind::T208,
+        ids::TerminalId(207) => TokenKind::T207,
         // i"as"
-        ids::TerminalId(209) => TokenKind::T209,
+        ids::TerminalId(208) => TokenKind::T208,
         // i"convert"
-        ids::TerminalId(210) => TokenKind::T210,
+        ids::TerminalId(209) => TokenKind::T209,
         // i"default"
-        ids::TerminalId(211) => TokenKind::T211,
+        ids::TerminalId(210) => TokenKind::T210,
         // i"force"
-        ids::TerminalId(212) => TokenKind::T212,
+        ids::TerminalId(211) => TokenKind::T211,
         // i"order"
-        ids::TerminalId(213) => TokenKind::T213,
+        ids::TerminalId(212) => TokenKind::T212,
         // i"by"
-        ids::TerminalId(214) => TokenKind::T214,
+        ids::TerminalId(213) => TokenKind::T213,
         // i"set"
-        ids::TerminalId(215) => TokenKind::T215,
+        ids::TerminalId(214) => TokenKind::T214,
         // i"masking"
-        ids::TerminalId(216) => TokenKind::T216,
+        ids::TerminalId(215) => TokenKind::T215,
         // i"policy"
-        ids::TerminalId(217) => TokenKind::T217,
+        ids::TerminalId(216) => TokenKind::T216,
         // i"after"
-        ids::TerminalId(218) => TokenKind::T218,
+        ids::TerminalId(217) => TokenKind::T217,
         // i"first"
-        ids::TerminalId(219) => TokenKind::T219,
+        ids::TerminalId(218) => TokenKind::T218,
         // i"restrict"
-        ids::TerminalId(220) => TokenKind::T220,
+        ids::TerminalId(219) => TokenKind::T219,
         // i"cascade"
-        ids::TerminalId(221) => TokenKind::T221,
+        ids::TerminalId(220) => TokenKind::T220,
         // i"without"
-        ids::TerminalId(222) => TokenKind::T222,
+        ids::TerminalId(221) => TokenKind::T221,
         // i"validation"
-        ids::TerminalId(223) => TokenKind::T223,
+        ids::TerminalId(222) => TokenKind::T222,
         // i"remove"
-        ids::TerminalId(224) => TokenKind::T224,
+        ids::TerminalId(223) => TokenKind::T223,
         // i"partitioning"
-        ids::TerminalId(225) => TokenKind::T225,
+        ids::TerminalId(224) => TokenKind::T224,
         // i"datafile"
-        ids::TerminalId(226) => TokenKind::T226,
+        ids::TerminalId(225) => TokenKind::T225,
         // i"undo"
-        ids::TerminalId(227) => TokenKind::T227,
+        ids::TerminalId(226) => TokenKind::T226,
         // i"active"
-        ids::TerminalId(228) => TokenKind::T228,
+        ids::TerminalId(227) => TokenKind::T227,
         // i"inactive"
-        ids::TerminalId(229) => TokenKind::T229,
+        ids::TerminalId(228) => TokenKind::T228,
         // i"initial_size"
-        ids::TerminalId(230) => TokenKind::T230,
+        ids::TerminalId(229) => TokenKind::T229,
         // i"view"
-        ids::TerminalId(231) => TokenKind::T231,
+        ids::TerminalId(230) => TokenKind::T230,
         // i"materialized"
-        ids::TerminalId(232) => TokenKind::T232,
+        ids::TerminalId(231) => TokenKind::T231,
         // i"cascaded"
-        ids::TerminalId(233) => TokenKind::T233,
+        ids::TerminalId(232) => TokenKind::T232,
         // i"local"
-        ids::TerminalId(234) => TokenKind::T234,
+        ids::TerminalId(233) => TokenKind::T233,
         // i"option"
-        ids::TerminalId(235) => TokenKind::T235,
+        ids::TerminalId(234) => TokenKind::T234,
         // i"create"
-        ids::TerminalId(236) => TokenKind::T236,
+        ids::TerminalId(235) => TokenKind::T235,
         // i"temporary"
-        ids::TerminalId(237) => TokenKind::T237,
+        ids::TerminalId(236) => TokenKind::T236,
         // i"external"
-        ids::TerminalId(238) => TokenKind::T238,
+        ids::TerminalId(237) => TokenKind::T237,
         // i"like"
-        ids::TerminalId(239) => TokenKind::T239,
+        ids::TerminalId(238) => TokenKind::T238,
         // i"replace"
-        ids::TerminalId(240) => TokenKind::T240,
+        ids::TerminalId(239) => TokenKind::T239,
         // i"ignore"
-        ids::TerminalId(241) => TokenKind::T241,
+        ids::TerminalId(240) => TokenKind::T240,
         // i"language"
-        ids::TerminalId(242) => TokenKind::T242,
+        ids::TerminalId(241) => TokenKind::T241,
         // i"returns"
-        ids::TerminalId(243) => TokenKind::T243,
+        ids::TerminalId(242) => TokenKind::T242,
         // i"aggregate"
-        ids::TerminalId(244) => TokenKind::T244,
+        ids::TerminalId(243) => TokenKind::T243,
         // i"string"
-        ids::TerminalId(245) => TokenKind::T245,
+        ids::TerminalId(244) => TokenKind::T244,
         // i"real"
-        ids::TerminalId(246) => TokenKind::T246,
+        ids::TerminalId(245) => TokenKind::T245,
         // i"soname"
-        ids::TerminalId(247) => TokenKind::T247,
+        ids::TerminalId(246) => TokenKind::T246,
         // i"deterministic"
-        ids::TerminalId(248) => TokenKind::T248,
+        ids::TerminalId(247) => TokenKind::T247,
         // i"using"
-        ids::TerminalId(249) => TokenKind::T249,
+        ids::TerminalId(248) => TokenKind::T248,
         // i"sql"
-        ids::TerminalId(250) => TokenKind::T250,
+        ids::TerminalId(249) => TokenKind::T249,
         // i"no"
-        ids::TerminalId(251) => TokenKind::T251,
+        ids::TerminalId(250) => TokenKind::T250,
         // i"contains"
-        ids::TerminalId(252) => TokenKind::T252,
+        ids::TerminalId(251) => TokenKind::T251,
         // i"reads"
-        ids::TerminalId(253) => TokenKind::T253,
+        ids::TerminalId(252) => TokenKind::T252,
         // i"data"
-        ids::TerminalId(254) => TokenKind::T254,
+        ids::TerminalId(253) => TokenKind::T253,
         // i"modifies"
-        ids::TerminalId(255) => TokenKind::T255,
+        ids::TerminalId(254) => TokenKind::T254,
         // i"security"
-        ids::TerminalId(256) => TokenKind::T256,
+        ids::TerminalId(255) => TokenKind::T255,
         // i"definer"
-        ids::TerminalId(257) => TokenKind::T257,
+        ids::TerminalId(256) => TokenKind::T256,
         // i"invoker"
-        ids::TerminalId(258) => TokenKind::T258,
+        ids::TerminalId(257) => TokenKind::T257,
         // i"unique"
-        ids::TerminalId(259) => TokenKind::T259,
+        ids::TerminalId(258) => TokenKind::T258,
         // i"fulltext"
-        ids::TerminalId(260) => TokenKind::T260,
+        ids::TerminalId(259) => TokenKind::T259,
         // i"spatial"
-        ids::TerminalId(261) => TokenKind::T261,
+        ids::TerminalId(260) => TokenKind::T260,
         // i"type"
-        ids::TerminalId(262) => TokenKind::T262,
+        ids::TerminalId(261) => TokenKind::T261,
         // i"wrapper"
-        ids::TerminalId(263) => TokenKind::T263,
+        ids::TerminalId(262) => TokenKind::T262,
         // i"options"
-        ids::TerminalId(264) => TokenKind::T264,
+        ids::TerminalId(263) => TokenKind::T263,
         // i"host"
-        ids::TerminalId(265) => TokenKind::T265,
+        ids::TerminalId(264) => TokenKind::T264,
         // i"user"
-        ids::TerminalId(266) => TokenKind::T266,
+        ids::TerminalId(265) => TokenKind::T265,
         // i"password"
-        ids::TerminalId(267) => TokenKind::T267,
+        ids::TerminalId(266) => TokenKind::T266,
         // i"socket"
-        ids::TerminalId(268) => TokenKind::T268,
+        ids::TerminalId(267) => TokenKind::T267,
         // i"owner"
-        ids::TerminalId(269) => TokenKind::T269,
+        ids::TerminalId(268) => TokenKind::T268,
         // i"port"
-        ids::TerminalId(270) => TokenKind::T270,
+        ids::TerminalId(269) => TokenKind::T269,
         // i"use"
-        ids::TerminalId(271) => TokenKind::T271,
+        ids::TerminalId(270) => TokenKind::T270,
         // i"undo_buffer_size"
-        ids::TerminalId(272) => TokenKind::T272,
+        ids::TerminalId(271) => TokenKind::T271,
         // i"redo_buffer_size"
-        ids::TerminalId(273) => TokenKind::T273,
+        ids::TerminalId(272) => TokenKind::T272,
         // i"autoextend_size"
-        ids::TerminalId(274) => TokenKind::T274,
+        ids::TerminalId(273) => TokenKind::T273,
         // i"max_size"
-        ids::TerminalId(275) => TokenKind::T275,
+        ids::TerminalId(274) => TokenKind::T274,
         // i"extent_size"
-        ids::TerminalId(276) => TokenKind::T276,
+        ids::TerminalId(275) => TokenKind::T275,
         // i"nodegroup"
-        ids::TerminalId(277) => TokenKind::T277,
+        ids::TerminalId(276) => TokenKind::T276,
         // i"storage"
-        ids::TerminalId(278) => TokenKind::T278,
+        ids::TerminalId(277) => TokenKind::T277,
         // i"engine"
-        ids::TerminalId(279) => TokenKind::T279,
+        ids::TerminalId(278) => TokenKind::T278,
         // i"wait"
-        ids::TerminalId(280) => TokenKind::T280,
+        ids::TerminalId(279) => TokenKind::T279,
         // i"no_wait"
-        ids::TerminalId(281) => TokenKind::T281,
+        ids::TerminalId(280) => TokenKind::T280,
         // i"file_block_size"
-        ids::TerminalId(282) => TokenKind::T282,
+        ids::TerminalId(281) => TokenKind::T281,
         // i"encryption"
-        ids::TerminalId(283) => TokenKind::T283,
+        ids::TerminalId(282) => TokenKind::T282,
         // i"engine_attribute"
-        ids::TerminalId(284) => TokenKind::T284,
+        ids::TerminalId(283) => TokenKind::T283,
         // i"json"
-        ids::TerminalId(285) => TokenKind::T285,
+        ids::TerminalId(284) => TokenKind::T284,
         // i"relational"
-        ids::TerminalId(286) => TokenKind::T286,
+        ids::TerminalId(285) => TokenKind::T285,
         // i"duality"
-        ids::TerminalId(287) => TokenKind::T287,
+        ids::TerminalId(286) => TokenKind::T286,
         // i"or"
-        ids::TerminalId(288) => TokenKind::T288,
+        ids::TerminalId(287) => TokenKind::T287,
         // i"algorithm"
-        ids::TerminalId(289) => TokenKind::T289,
+        ids::TerminalId(288) => TokenKind::T288,
         // i"undefined"
-        ids::TerminalId(290) => TokenKind::T290,
+        ids::TerminalId(289) => TokenKind::T289,
         // i"merge"
-        ids::TerminalId(291) => TokenKind::T291,
+        ids::TerminalId(290) => TokenKind::T290,
         // i"temptable"
-        ids::TerminalId(292) => TokenKind::T292,
+        ids::TerminalId(291) => TokenKind::T291,
         // i"trigger"
-        ids::TerminalId(293) => TokenKind::T293,
+        ids::TerminalId(292) => TokenKind::T292,
         // i"before"
-        ids::TerminalId(294) => TokenKind::T294,
+        ids::TerminalId(293) => TokenKind::T293,
         // i"insert"
-        ids::TerminalId(295) => TokenKind::T295,
+        ids::TerminalId(294) => TokenKind::T294,
         // i"update"
-        ids::TerminalId(296) => TokenKind::T296,
+        ids::TerminalId(295) => TokenKind::T295,
         // i"delete"
-        ids::TerminalId(297) => TokenKind::T297,
+        ids::TerminalId(296) => TokenKind::T296,
         // i"for"
-        ids::TerminalId(298) => TokenKind::T298,
+        ids::TerminalId(297) => TokenKind::T297,
         // i"each"
-        ids::TerminalId(299) => TokenKind::T299,
+        ids::TerminalId(298) => TokenKind::T298,
         // i"row"
-        ids::TerminalId(300) => TokenKind::T300,
+        ids::TerminalId(299) => TokenKind::T299,
         // i"follows"
-        ids::TerminalId(301) => TokenKind::T301,
+        ids::TerminalId(300) => TokenKind::T300,
         // i"precedes"
-        ids::TerminalId(302) => TokenKind::T302,
+        ids::TerminalId(301) => TokenKind::T301,
         // i"role"
-        ids::TerminalId(303) => TokenKind::T303,
+        ids::TerminalId(302) => TokenKind::T302,
         // i"reference"
-        ids::TerminalId(304) => TokenKind::T304,
+        ids::TerminalId(303) => TokenKind::T303,
         // i"system"
-        ids::TerminalId(305) => TokenKind::T305,
+        ids::TerminalId(304) => TokenKind::T304,
         // i"name"
-        ids::TerminalId(306) => TokenKind::T306,
+        ids::TerminalId(305) => TokenKind::T305,
         // i"definition"
-        ids::TerminalId(307) => TokenKind::T307,
+        ids::TerminalId(306) => TokenKind::T306,
         // i"organization"
-        ids::TerminalId(308) => TokenKind::T308,
+        ids::TerminalId(307) => TokenKind::T307,
         // i"identified"
-        ids::TerminalId(309) => TokenKind::T309,
+        ids::TerminalId(308) => TokenKind::T308,
         // i"description"
-        ids::TerminalId(310) => TokenKind::T310,
+        ids::TerminalId(309) => TokenKind::T309,
         // i"tables"
-        ids::TerminalId(311) => TokenKind::T311,
+        ids::TerminalId(310) => TokenKind::T310,
         // i"from"
-        ids::TerminalId(312) => TokenKind::T312,
+        ids::TerminalId(311) => TokenKind::T311,
         // i"call"
-        ids::TerminalId(313) => TokenKind::T313,
+        ids::TerminalId(312) => TokenKind::T312,
         // i"quick"
-        ids::TerminalId(314) => TokenKind::T314,
+        ids::TerminalId(313) => TokenKind::T313,
         // i"low_priority"
-        ids::TerminalId(315) => TokenKind::T315,
+        ids::TerminalId(314) => TokenKind::T314,
         // i"handler"
-        ids::TerminalId(316) => TokenKind::T316,
+        ids::TerminalId(315) => TokenKind::T315,
         // i"open"
-        ids::TerminalId(317) => TokenKind::T317,
+        ids::TerminalId(316) => TokenKind::T316,
         // i"close"
-        ids::TerminalId(318) => TokenKind::T318,
+        ids::TerminalId(317) => TokenKind::T317,
         // i"next"
-        ids::TerminalId(319) => TokenKind::T319,
+        ids::TerminalId(318) => TokenKind::T318,
         // i"prev"
-        ids::TerminalId(320) => TokenKind::T320,
+        ids::TerminalId(319) => TokenKind::T319,
         // i"last"
-        ids::TerminalId(321) => TokenKind::T321,
+        ids::TerminalId(320) => TokenKind::T320,
         // "<"
-        ids::TerminalId(322) => TokenKind::T322,
+        ids::TerminalId(321) => TokenKind::T321,
         // ">"
-        ids::TerminalId(323) => TokenKind::T323,
+        ids::TerminalId(322) => TokenKind::T322,
         // "<="
-        ids::TerminalId(324) => TokenKind::T324,
+        ids::TerminalId(323) => TokenKind::T323,
         // ">="
-        ids::TerminalId(325) => TokenKind::T325,
+        ids::TerminalId(324) => TokenKind::T324,
         // i"delayed"
-        ids::TerminalId(326) => TokenKind::T326,
+        ids::TerminalId(325) => TokenKind::T325,
         // i"high_priority"
-        ids::TerminalId(327) => TokenKind::T327,
+        ids::TerminalId(326) => TokenKind::T326,
         // i"values"
-        ids::TerminalId(328) => TokenKind::T328,
+        ids::TerminalId(327) => TokenKind::T327,
         // i"value"
-        ids::TerminalId(329) => TokenKind::T329,
+        ids::TerminalId(328) => TokenKind::T328,
         // i"duplicate"
-        ids::TerminalId(330) => TokenKind::T330,
+        ids::TerminalId(329) => TokenKind::T329,
         // i"xml"
-        ids::TerminalId(331) => TokenKind::T331,
+        ids::TerminalId(330) => TokenKind::T330,
         // i"concurrent"
-        ids::TerminalId(332) => TokenKind::T332,
+        ids::TerminalId(331) => TokenKind::T331,
         // i"infile"
-        ids::TerminalId(333) => TokenKind::T333,
+        ids::TerminalId(332) => TokenKind::T332,
         // i"url"
-        ids::TerminalId(334) => TokenKind::T334,
+        ids::TerminalId(333) => TokenKind::T333,
         // i"uri"
-        ids::TerminalId(335) => TokenKind::T335,
+        ids::TerminalId(334) => TokenKind::T334,
         // i"s3"
-        ids::TerminalId(336) => TokenKind::T336,
+        ids::TerminalId(335) => TokenKind::T335,
         // i"in"
-        ids::TerminalId(337) => TokenKind::T337,
+        ids::TerminalId(336) => TokenKind::T336,
         // i"bulk"
-        ids::TerminalId(338) => TokenKind::T338,
+        ids::TerminalId(337) => TokenKind::T337,
         // i"parallel"
-        ids::TerminalId(339) => TokenKind::T339,
+        ids::TerminalId(338) => TokenKind::T338,
         // i"memory"
-        ids::TerminalId(340) => TokenKind::T340,
+        ids::TerminalId(339) => TokenKind::T339,
         // i"straight_join"
-        ids::TerminalId(341) => TokenKind::T341,
+        ids::TerminalId(340) => TokenKind::T340,
         // i"sql_small_result"
-        ids::TerminalId(342) => TokenKind::T342,
+        ids::TerminalId(341) => TokenKind::T341,
         // i"sql_big_result"
-        ids::TerminalId(343) => TokenKind::T343,
+        ids::TerminalId(342) => TokenKind::T342,
         // i"sql_buffer_result"
-        ids::TerminalId(344) => TokenKind::T344,
+        ids::TerminalId(343) => TokenKind::T343,
         // i"sql_calc_found_rows"
-        ids::TerminalId(345) => TokenKind::T345,
+        ids::TerminalId(344) => TokenKind::T344,
         // i"limit"
-        ids::TerminalId(346) => TokenKind::T346,
+        ids::TerminalId(345) => TokenKind::T345,
         // i"offset"
-        ids::TerminalId(347) => TokenKind::T347,
+        ids::TerminalId(346) => TokenKind::T346,
         // "?"
-        ids::TerminalId(348) => TokenKind::T348,
+        ids::TerminalId(347) => TokenKind::T347,
         // i"outfile"
-        ids::TerminalId(349) => TokenKind::T349,
+        ids::TerminalId(348) => TokenKind::T348,
         // i"parameters"
-        ids::TerminalId(350) => TokenKind::T350,
+        ids::TerminalId(349) => TokenKind::T349,
         // i"dumpfile"
-        ids::TerminalId(351) => TokenKind::T351,
+        ids::TerminalId(350) => TokenKind::T350,
         // i"having"
-        ids::TerminalId(352) => TokenKind::T352,
+        ids::TerminalId(351) => TokenKind::T351,
         // i"qualify"
-        ids::TerminalId(353) => TokenKind::T353,
+        ids::TerminalId(352) => TokenKind::T352,
         // i"window"
-        ids::TerminalId(354) => TokenKind::T354,
+        ids::TerminalId(353) => TokenKind::T353,
         // i"range"
-        ids::TerminalId(355) => TokenKind::T355,
+        ids::TerminalId(354) => TokenKind::T354,
         // i"groups"
-        ids::TerminalId(356) => TokenKind::T356,
+        ids::TerminalId(355) => TokenKind::T355,
         // i"unbounded"
-        ids::TerminalId(357) => TokenKind::T357,
+        ids::TerminalId(356) => TokenKind::T356,
         // i"preceding"
-        ids::TerminalId(358) => TokenKind::T358,
+        ids::TerminalId(357) => TokenKind::T357,
         // i"interval"
-        ids::TerminalId(359) => TokenKind::T359,
+        ids::TerminalId(358) => TokenKind::T358,
         // i"current"
-        ids::TerminalId(360) => TokenKind::T360,
+        ids::TerminalId(359) => TokenKind::T359,
         // i"between"
-        ids::TerminalId(361) => TokenKind::T361,
+        ids::TerminalId(360) => TokenKind::T360,
         // i"and"
-        ids::TerminalId(362) => TokenKind::T362,
+        ids::TerminalId(361) => TokenKind::T361,
         // i"following"
-        ids::TerminalId(363) => TokenKind::T363,
+        ids::TerminalId(362) => TokenKind::T362,
         // i"exclude"
-        ids::TerminalId(364) => TokenKind::T364,
+        ids::TerminalId(363) => TokenKind::T363,
         // i"ties"
-        ids::TerminalId(365) => TokenKind::T365,
+        ids::TerminalId(364) => TokenKind::T364,
         // i"others"
-        ids::TerminalId(366) => TokenKind::T366,
+        ids::TerminalId(365) => TokenKind::T365,
         // i"recursive"
-        ids::TerminalId(367) => TokenKind::T367,
+        ids::TerminalId(366) => TokenKind::T366,
         // i"rollup"
-        ids::TerminalId(368) => TokenKind::T368,
+        ids::TerminalId(367) => TokenKind::T367,
         // i"cube"
-        ids::TerminalId(369) => TokenKind::T369,
+        ids::TerminalId(368) => TokenKind::T368,
         // i"grouping"
-        ids::TerminalId(370) => TokenKind::T370,
+        ids::TerminalId(369) => TokenKind::T369,
         // i"sets"
-        ids::TerminalId(371) => TokenKind::T371,
+        ids::TerminalId(370) => TokenKind::T370,
         // i"asc"
-        ids::TerminalId(372) => TokenKind::T372,
+        ids::TerminalId(371) => TokenKind::T371,
         // i"desc"
-        ids::TerminalId(373) => TokenKind::T373,
+        ids::TerminalId(372) => TokenKind::T372,
         // i"dual"
-        ids::TerminalId(374) => TokenKind::T374,
+        ids::TerminalId(373) => TokenKind::T373,
         // i"sql_no_cache"
-        ids::TerminalId(375) => TokenKind::T375,
+        ids::TerminalId(374) => TokenKind::T374,
         // i"of"
-        ids::TerminalId(376) => TokenKind::T376,
+        ids::TerminalId(375) => TokenKind::T375,
         // i"lock"
-        ids::TerminalId(377) => TokenKind::T377,
+        ids::TerminalId(376) => TokenKind::T376,
         // i"share"
-        ids::TerminalId(378) => TokenKind::T378,
+        ids::TerminalId(377) => TokenKind::T377,
         // i"mode"
-        ids::TerminalId(379) => TokenKind::T379,
+        ids::TerminalId(378) => TokenKind::T378,
         // i"skip"
-        ids::TerminalId(380) => TokenKind::T380,
+        ids::TerminalId(379) => TokenKind::T379,
         // i"locked"
-        ids::TerminalId(381) => TokenKind::T381,
+        ids::TerminalId(380) => TokenKind::T380,
         // i"nowait"
-        ids::TerminalId(382) => TokenKind::T382,
+        ids::TerminalId(381) => TokenKind::T381,
         // "*"
-        ids::TerminalId(383) => TokenKind::T383,
+        ids::TerminalId(382) => TokenKind::T382,
         // i"where"
-        ids::TerminalId(384) => TokenKind::T384,
+        ids::TerminalId(383) => TokenKind::T383,
         // i"natural"
-        ids::TerminalId(385) => TokenKind::T385,
+        ids::TerminalId(384) => TokenKind::T384,
         // i"inner"
-        ids::TerminalId(386) => TokenKind::T386,
+        ids::TerminalId(385) => TokenKind::T385,
         // i"join"
-        ids::TerminalId(387) => TokenKind::T387,
+        ids::TerminalId(386) => TokenKind::T386,
         // i"left"
-        ids::TerminalId(388) => TokenKind::T388,
+        ids::TerminalId(387) => TokenKind::T387,
         // i"right"
-        ids::TerminalId(389) => TokenKind::T389,
+        ids::TerminalId(388) => TokenKind::T388,
         // i"outer"
-        ids::TerminalId(390) => TokenKind::T390,
+        ids::TerminalId(389) => TokenKind::T389,
         // i"cross"
-        ids::TerminalId(391) => TokenKind::T391,
+        ids::TerminalId(390) => TokenKind::T390,
         // i"lateral"
-        ids::TerminalId(392) => TokenKind::T392,
+        ids::TerminalId(391) => TokenKind::T391,
         // i"json_table"
-        ids::TerminalId(393) => TokenKind::T393,
+        ids::TerminalId(392) => TokenKind::T392,
         // i"ordinality"
-        ids::TerminalId(394) => TokenKind::T394,
+        ids::TerminalId(393) => TokenKind::T393,
         // i"exists"
-        ids::TerminalId(395) => TokenKind::T395,
+        ids::TerminalId(394) => TokenKind::T394,
         // i"path"
-        ids::TerminalId(396) => TokenKind::T396,
+        ids::TerminalId(395) => TokenKind::T395,
         // i"nested"
-        ids::TerminalId(397) => TokenKind::T397,
+        ids::TerminalId(396) => TokenKind::T396,
         // i"empty"
-        ids::TerminalId(398) => TokenKind::T398,
+        ids::TerminalId(397) => TokenKind::T397,
         // i"error"
-        ids::TerminalId(399) => TokenKind::T399,
+        ids::TerminalId(398) => TokenKind::T398,
         // i"null"
-        ids::TerminalId(400) => TokenKind::T400,
+        ids::TerminalId(399) => TokenKind::T399,
         // i"begin"
-        ids::TerminalId(401) => TokenKind::T401,
+        ids::TerminalId(400) => TokenKind::T400,
         // i"work"
-        ids::TerminalId(402) => TokenKind::T402,
+        ids::TerminalId(401) => TokenKind::T401,
         // i"savepoint"
-        ids::TerminalId(403) => TokenKind::T403,
+        ids::TerminalId(402) => TokenKind::T402,
         // i"rollback"
-        ids::TerminalId(404) => TokenKind::T404,
+        ids::TerminalId(403) => TokenKind::T403,
         // i"release"
-        ids::TerminalId(405) => TokenKind::T405,
+        ids::TerminalId(404) => TokenKind::T404,
         // i"instance"
-        ids::TerminalId(406) => TokenKind::T406,
+        ids::TerminalId(405) => TokenKind::T405,
         // i"backup"
-        ids::TerminalId(407) => TokenKind::T407,
+        ids::TerminalId(406) => TokenKind::T406,
         // i"unlock"
-        ids::TerminalId(408) => TokenKind::T408,
+        ids::TerminalId(407) => TokenKind::T407,
         // i"write"
-        ids::TerminalId(409) => TokenKind::T409,
+        ids::TerminalId(408) => TokenKind::T408,
         // i"xa"
-        ids::TerminalId(410) => TokenKind::T410,
+        ids::TerminalId(409) => TokenKind::T409,
         // i"start"
-        ids::TerminalId(411) => TokenKind::T411,
+        ids::TerminalId(410) => TokenKind::T410,
         // i"resume"
-        ids::TerminalId(412) => TokenKind::T412,
+        ids::TerminalId(411) => TokenKind::T411,
         // i"end"
-        ids::TerminalId(413) => TokenKind::T413,
+        ids::TerminalId(412) => TokenKind::T412,
         // i"suspend"
-        ids::TerminalId(414) => TokenKind::T414,
+        ids::TerminalId(413) => TokenKind::T413,
         // i"migrate"
-        ids::TerminalId(415) => TokenKind::T415,
+        ids::TerminalId(414) => TokenKind::T414,
         // i"prepare"
-        ids::TerminalId(416) => TokenKind::T416,
+        ids::TerminalId(415) => TokenKind::T415,
         // i"commit"
-        ids::TerminalId(417) => TokenKind::T417,
+        ids::TerminalId(416) => TokenKind::T416,
         // i"one"
-        ids::TerminalId(418) => TokenKind::T418,
+        ids::TerminalId(417) => TokenKind::T417,
         // i"phase"
-        ids::TerminalId(419) => TokenKind::T419,
+        ids::TerminalId(418) => TokenKind::T418,
         // i"recover"
-        ids::TerminalId(420) => TokenKind::T420,
+        ids::TerminalId(419) => TokenKind::T419,
         // i"xid"
-        ids::TerminalId(421) => TokenKind::T421,
+        ids::TerminalId(420) => TokenKind::T420,
         // i"purge"
-        ids::TerminalId(422) => TokenKind::T422,
+        ids::TerminalId(421) => TokenKind::T421,
         // i"reset"
-        ids::TerminalId(423) => TokenKind::T423,
+        ids::TerminalId(422) => TokenKind::T422,
         // i"persist"
-        ids::TerminalId(424) => TokenKind::T424,
+        ids::TerminalId(423) => TokenKind::T423,
         // i"binary"
-        ids::TerminalId(425) => TokenKind::T425,
+        ids::TerminalId(424) => TokenKind::T424,
         // i"logs"
-        ids::TerminalId(426) => TokenKind::T426,
+        ids::TerminalId(425) => TokenKind::T425,
         // i"gtids"
-        ids::TerminalId(427) => TokenKind::T427,
+        ids::TerminalId(426) => TokenKind::T426,
         // i"replica"
-        ids::TerminalId(428) => TokenKind::T428,
+        ids::TerminalId(427) => TokenKind::T427,
         // i"replication"
-        ids::TerminalId(429) => TokenKind::T429,
+        ids::TerminalId(428) => TokenKind::T428,
         // i"source"
-        ids::TerminalId(430) => TokenKind::T430,
+        ids::TerminalId(429) => TokenKind::T429,
         // i"source_host"
-        ids::TerminalId(431) => TokenKind::T431,
+        ids::TerminalId(430) => TokenKind::T430,
         // i"network_namespace"
-        ids::TerminalId(432) => TokenKind::T432,
+        ids::TerminalId(431) => TokenKind::T431,
         // i"source_bind"
-        ids::TerminalId(433) => TokenKind::T433,
+        ids::TerminalId(432) => TokenKind::T432,
         // i"source_user"
-        ids::TerminalId(434) => TokenKind::T434,
+        ids::TerminalId(433) => TokenKind::T433,
         // i"source_password"
-        ids::TerminalId(435) => TokenKind::T435,
+        ids::TerminalId(434) => TokenKind::T434,
         // i"source_port"
-        ids::TerminalId(436) => TokenKind::T436,
+        ids::TerminalId(435) => TokenKind::T435,
         // i"source_connect_retry"
-        ids::TerminalId(437) => TokenKind::T437,
+        ids::TerminalId(436) => TokenKind::T436,
         // i"source_retry_count"
-        ids::TerminalId(438) => TokenKind::T438,
+        ids::TerminalId(437) => TokenKind::T437,
         // i"source_delay"
-        ids::TerminalId(439) => TokenKind::T439,
+        ids::TerminalId(438) => TokenKind::T438,
         // i"source_ssl"
-        ids::TerminalId(440) => TokenKind::T440,
+        ids::TerminalId(439) => TokenKind::T439,
         // i"source_ssl_ca"
-        ids::TerminalId(441) => TokenKind::T441,
+        ids::TerminalId(440) => TokenKind::T440,
         // i"source_ssl_capath"
-        ids::TerminalId(442) => TokenKind::T442,
+        ids::TerminalId(441) => TokenKind::T441,
         // i"source_tls_version"
-        ids::TerminalId(443) => TokenKind::T443,
+        ids::TerminalId(442) => TokenKind::T442,
         // i"source_ssl_cert"
-        ids::TerminalId(444) => TokenKind::T444,
+        ids::TerminalId(443) => TokenKind::T443,
         // i"source_tls_ciphersuites"
-        ids::TerminalId(445) => TokenKind::T445,
+        ids::TerminalId(444) => TokenKind::T444,
         // i"source_ssl_cipher"
-        ids::TerminalId(446) => TokenKind::T446,
+        ids::TerminalId(445) => TokenKind::T445,
         // i"source_ssl_key"
-        ids::TerminalId(447) => TokenKind::T447,
+        ids::TerminalId(446) => TokenKind::T446,
         // i"source_ssl_verify_server_cert"
-        ids::TerminalId(448) => TokenKind::T448,
+        ids::TerminalId(447) => TokenKind::T447,
         // i"source_ssl_crl"
-        ids::TerminalId(449) => TokenKind::T449,
+        ids::TerminalId(448) => TokenKind::T448,
         // i"source_ssl_crlpath"
-        ids::TerminalId(450) => TokenKind::T450,
+        ids::TerminalId(449) => TokenKind::T449,
         // i"source_public_key_path"
-        ids::TerminalId(451) => TokenKind::T451,
+        ids::TerminalId(450) => TokenKind::T450,
         // i"get_source_public_key"
-        ids::TerminalId(452) => TokenKind::T452,
+        ids::TerminalId(451) => TokenKind::T451,
         // i"source_heartbeat_period"
-        ids::TerminalId(453) => TokenKind::T453,
+        ids::TerminalId(452) => TokenKind::T452,
         // i"ignore_server_ids"
-        ids::TerminalId(454) => TokenKind::T454,
+        ids::TerminalId(453) => TokenKind::T453,
         // i"source_compression_algorithms"
-        ids::TerminalId(455) => TokenKind::T455,
+        ids::TerminalId(454) => TokenKind::T454,
         // i"source_zstd_compression_level"
-        ids::TerminalId(456) => TokenKind::T456,
+        ids::TerminalId(455) => TokenKind::T455,
         // i"source_auto_position"
-        ids::TerminalId(457) => TokenKind::T457,
+        ids::TerminalId(456) => TokenKind::T456,
         // i"privilege_checks_user"
-        ids::TerminalId(458) => TokenKind::T458,
+        ids::TerminalId(457) => TokenKind::T457,
         // i"require_row_format"
-        ids::TerminalId(459) => TokenKind::T459,
+        ids::TerminalId(458) => TokenKind::T458,
         // i"require_table_primary_key_check"
-        ids::TerminalId(460) => TokenKind::T460,
+        ids::TerminalId(459) => TokenKind::T459,
         // i"source_connection_auto_failover"
-        ids::TerminalId(461) => TokenKind::T461,
+        ids::TerminalId(460) => TokenKind::T460,
         // i"assign_gtids_to_anonymous_transactions"
-        ids::TerminalId(462) => TokenKind::T462,
+        ids::TerminalId(461) => TokenKind::T461,
         // i"gtid_only"
-        ids::TerminalId(463) => TokenKind::T463,
+        ids::TerminalId(462) => TokenKind::T462,
         // i"stream"
-        ids::TerminalId(464) => TokenKind::T464,
+        ids::TerminalId(463) => TokenKind::T463,
         // i"generate"
-        ids::TerminalId(465) => TokenKind::T465,
+        ids::TerminalId(464) => TokenKind::T464,
         // i"source_log_file"
-        ids::TerminalId(466) => TokenKind::T466,
+        ids::TerminalId(465) => TokenKind::T465,
         // i"source_log_pos"
-        ids::TerminalId(467) => TokenKind::T467,
+        ids::TerminalId(466) => TokenKind::T466,
         // i"relay_log_file"
-        ids::TerminalId(468) => TokenKind::T468,
+        ids::TerminalId(467) => TokenKind::T467,
         // i"relay_log_pos"
-        ids::TerminalId(469) => TokenKind::T469,
+        ids::TerminalId(468) => TokenKind::T468,
         // i"filter"
-        ids::TerminalId(470) => TokenKind::T470,
+        ids::TerminalId(469) => TokenKind::T469,
         // i"replicate_do_db"
-        ids::TerminalId(471) => TokenKind::T471,
+        ids::TerminalId(470) => TokenKind::T470,
         // i"replicate_ignore_db"
-        ids::TerminalId(472) => TokenKind::T472,
+        ids::TerminalId(471) => TokenKind::T471,
         // i"replicate_do_table"
-        ids::TerminalId(473) => TokenKind::T473,
+        ids::TerminalId(472) => TokenKind::T472,
         // i"replicate_ignore_table"
-        ids::TerminalId(474) => TokenKind::T474,
+        ids::TerminalId(473) => TokenKind::T473,
         // i"replicate_wild_do_table"
-        ids::TerminalId(475) => TokenKind::T475,
+        ids::TerminalId(474) => TokenKind::T474,
         // i"replicate_wild_ignore_table"
-        ids::TerminalId(476) => TokenKind::T476,
+        ids::TerminalId(475) => TokenKind::T475,
         // i"replicate_rewrite_db"
-        ids::TerminalId(477) => TokenKind::T477,
+        ids::TerminalId(476) => TokenKind::T476,
         // i"until"
-        ids::TerminalId(478) => TokenKind::T478,
+        ids::TerminalId(477) => TokenKind::T477,
         // i"stop"
-        ids::TerminalId(479) => TokenKind::T479,
+        ids::TerminalId(478) => TokenKind::T478,
         // i"sql_before_gtids"
-        ids::TerminalId(480) => TokenKind::T480,
+        ids::TerminalId(479) => TokenKind::T479,
         // i"sql_after_gtids"
-        ids::TerminalId(481) => TokenKind::T481,
+        ids::TerminalId(480) => TokenKind::T480,
         // i"sql_after_mts_gaps"
-        ids::TerminalId(482) => TokenKind::T482,
+        ids::TerminalId(481) => TokenKind::T481,
         // i"default_auth"
-        ids::TerminalId(483) => TokenKind::T483,
+        ids::TerminalId(482) => TokenKind::T482,
         // i"plugin_dir"
-        ids::TerminalId(484) => TokenKind::T484,
+        ids::TerminalId(483) => TokenKind::T483,
         // i"sql_thread"
-        ids::TerminalId(485) => TokenKind::T485,
+        ids::TerminalId(484) => TokenKind::T484,
         // i"slave"
-        ids::TerminalId(486) => TokenKind::T486,
+        ids::TerminalId(485) => TokenKind::T485,
         // i"deallocate"
-        ids::TerminalId(487) => TokenKind::T487,
+        ids::TerminalId(486) => TokenKind::T486,
         // i"execute"
-        ids::TerminalId(488) => TokenKind::T488,
+        ids::TerminalId(487) => TokenKind::T487,
         // i"clone"
-        ids::TerminalId(489) => TokenKind::T489,
+        ids::TerminalId(488) => TokenKind::T488,
         // i"directory"
-        ids::TerminalId(490) => TokenKind::T490,
+        ids::TerminalId(489) => TokenKind::T489,
         // ":"
-        ids::TerminalId(491) => TokenKind::T491,
+        ids::TerminalId(490) => TokenKind::T490,
         // i"require"
-        ids::TerminalId(492) => TokenKind::T492,
+        ids::TerminalId(491) => TokenKind::T491,
         // i"ssl"
-        ids::TerminalId(493) => TokenKind::T493,
+        ids::TerminalId(492) => TokenKind::T492,
         // i"old"
-        ids::TerminalId(494) => TokenKind::T494,
+        ids::TerminalId(493) => TokenKind::T493,
         // i"none"
-        ids::TerminalId(495) => TokenKind::T495,
+        ids::TerminalId(494) => TokenKind::T494,
         // i"session_user("
-        ids::TerminalId(496) => TokenKind::T496,
+        ids::TerminalId(495) => TokenKind::T495,
         // i"system_user("
-        ids::TerminalId(497) => TokenKind::T497,
+        ids::TerminalId(496) => TokenKind::T496,
         // i"attribute"
-        ids::TerminalId(498) => TokenKind::T498,
+        ids::TerminalId(497) => TokenKind::T497,
         // i"x509"
-        ids::TerminalId(499) => TokenKind::T499,
+        ids::TerminalId(498) => TokenKind::T498,
         // i"account"
-        ids::TerminalId(500) => TokenKind::T500,
+        ids::TerminalId(499) => TokenKind::T499,
         // i"expire"
-        ids::TerminalId(501) => TokenKind::T501,
+        ids::TerminalId(500) => TokenKind::T500,
         // i"never"
-        ids::TerminalId(502) => TokenKind::T502,
+        ids::TerminalId(501) => TokenKind::T501,
         // i"history"
-        ids::TerminalId(503) => TokenKind::T503,
+        ids::TerminalId(502) => TokenKind::T502,
         // i"reuse"
-        ids::TerminalId(504) => TokenKind::T504,
+        ids::TerminalId(503) => TokenKind::T503,
         // i"optional"
-        ids::TerminalId(505) => TokenKind::T505,
+        ids::TerminalId(504) => TokenKind::T504,
         // i"failed_login_attempts"
-        ids::TerminalId(506) => TokenKind::T506,
+        ids::TerminalId(505) => TokenKind::T505,
         // i"password_lock_time"
-        ids::TerminalId(507) => TokenKind::T507,
+        ids::TerminalId(506) => TokenKind::T506,
         // i"grant"
-        ids::TerminalId(508) => TokenKind::T508,
+        ids::TerminalId(507) => TokenKind::T507,
         // i"admin"
-        ids::TerminalId(509) => TokenKind::T509,
+        ids::TerminalId(508) => TokenKind::T508,
         // i"privileges"
-        ids::TerminalId(510) => TokenKind::T510,
+        ids::TerminalId(509) => TokenKind::T509,
         // i"proxy"
-        ids::TerminalId(511) => TokenKind::T511,
+        ids::TerminalId(510) => TokenKind::T510,
         // i"except"
-        ids::TerminalId(512) => TokenKind::T512,
+        ids::TerminalId(511) => TokenKind::T511,
         // i"revoke"
-        ids::TerminalId(513) => TokenKind::T513,
+        ids::TerminalId(512) => TokenKind::T512,
         // i"select"
-        ids::TerminalId(514) => TokenKind::T514,
+        ids::TerminalId(513) => TokenKind::T513,
         // i"references"
-        ids::TerminalId(515) => TokenKind::T515,
+        ids::TerminalId(514) => TokenKind::T514,
         // i"usage"
-        ids::TerminalId(516) => TokenKind::T516,
+        ids::TerminalId(515) => TokenKind::T515,
         // i"reload"
-        ids::TerminalId(517) => TokenKind::T517,
+        ids::TerminalId(516) => TokenKind::T516,
         // i"shutdown"
-        ids::TerminalId(518) => TokenKind::T518,
+        ids::TerminalId(517) => TokenKind::T517,
         // i"process"
-        ids::TerminalId(519) => TokenKind::T519,
+        ids::TerminalId(518) => TokenKind::T518,
         // i"file"
-        ids::TerminalId(520) => TokenKind::T520,
+        ids::TerminalId(519) => TokenKind::T519,
         // i"super"
-        ids::TerminalId(521) => TokenKind::T521,
+        ids::TerminalId(520) => TokenKind::T520,
         // i"show"
-        ids::TerminalId(522) => TokenKind::T522,
+        ids::TerminalId(521) => TokenKind::T521,
         // i"routine"
-        ids::TerminalId(523) => TokenKind::T523,
+        ids::TerminalId(522) => TokenKind::T522,
         // i"client"
-        ids::TerminalId(524) => TokenKind::T524,
+        ids::TerminalId(523) => TokenKind::T523,
         // i"cipher"
-        ids::TerminalId(525) => TokenKind::T525,
+        ids::TerminalId(524) => TokenKind::T524,
         // i"issuer"
-        ids::TerminalId(526) => TokenKind::T526,
+        ids::TerminalId(525) => TokenKind::T525,
         // i"subject"
-        ids::TerminalId(527) => TokenKind::T527,
+        ids::TerminalId(526) => TokenKind::T526,
         // i"checksum"
-        ids::TerminalId(528) => TokenKind::T528,
+        ids::TerminalId(527) => TokenKind::T527,
         // i"extended"
-        ids::TerminalId(529) => TokenKind::T529,
+        ids::TerminalId(528) => TokenKind::T528,
         // i"manual"
-        ids::TerminalId(530) => TokenKind::T530,
+        ids::TerminalId(529) => TokenKind::T529,
         // i"auto"
-        ids::TerminalId(531) => TokenKind::T531,
+        ids::TerminalId(530) => TokenKind::T530,
         // i"buckets"
-        ids::TerminalId(532) => TokenKind::T532,
+        ids::TerminalId(531) => TokenKind::T531,
         // i"histogram"
-        ids::TerminalId(533) => TokenKind::T533,
+        ids::TerminalId(532) => TokenKind::T532,
         // i"upgrade"
-        ids::TerminalId(534) => TokenKind::T534,
+        ids::TerminalId(533) => TokenKind::T533,
         // i"fast"
-        ids::TerminalId(535) => TokenKind::T535,
+        ids::TerminalId(534) => TokenKind::T534,
         // i"medium"
-        ids::TerminalId(536) => TokenKind::T536,
+        ids::TerminalId(535) => TokenKind::T535,
         // i"changed"
-        ids::TerminalId(537) => TokenKind::T537,
+        ids::TerminalId(536) => TokenKind::T536,
         // i"use_frm"
-        ids::TerminalId(538) => TokenKind::T538,
+        ids::TerminalId(537) => TokenKind::T537,
         // i"uninstall"
-        ids::TerminalId(539) => TokenKind::T539,
+        ids::TerminalId(538) => TokenKind::T538,
         // i"plugin"
-        ids::TerminalId(540) => TokenKind::T540,
+        ids::TerminalId(539) => TokenKind::T539,
         // i"component"
-        ids::TerminalId(541) => TokenKind::T541,
+        ids::TerminalId(540) => TokenKind::T540,
         // i"install"
-        ids::TerminalId(542) => TokenKind::T542,
+        ids::TerminalId(541) => TokenKind::T541,
         // i"global"
-        ids::TerminalId(543) => TokenKind::T543,
+        ids::TerminalId(542) => TokenKind::T542,
         // i"transaction"
-        ids::TerminalId(544) => TokenKind::T544,
+        ids::TerminalId(543) => TokenKind::T543,
         // i"random"
-        ids::TerminalId(545) => TokenKind::T545,
+        ids::TerminalId(544) => TokenKind::T544,
         // i"isolation"
-        ids::TerminalId(546) => TokenKind::T546,
+        ids::TerminalId(545) => TokenKind::T545,
         // i"level"
-        ids::TerminalId(547) => TokenKind::T547,
+        ids::TerminalId(546) => TokenKind::T546,
         // i"repeatable"
-        ids::TerminalId(548) => TokenKind::T548,
+        ids::TerminalId(547) => TokenKind::T547,
         // i"committed"
-        ids::TerminalId(549) => TokenKind::T549,
+        ids::TerminalId(548) => TokenKind::T548,
         // i"uncommitted"
-        ids::TerminalId(550) => TokenKind::T550,
+        ids::TerminalId(549) => TokenKind::T549,
         // i"serializable"
-        ids::TerminalId(551) => TokenKind::T551,
+        ids::TerminalId(550) => TokenKind::T550,
         // i"full"
-        ids::TerminalId(552) => TokenKind::T552,
+        ids::TerminalId(551) => TokenKind::T551,
         // i"triggers"
-        ids::TerminalId(553) => TokenKind::T553,
+        ids::TerminalId(552) => TokenKind::T552,
         // i"events"
-        ids::TerminalId(554) => TokenKind::T554,
+        ids::TerminalId(553) => TokenKind::T553,
         // i"status"
-        ids::TerminalId(555) => TokenKind::T555,
+        ids::TerminalId(554) => TokenKind::T554,
         // i"parse_tree"
-        ids::TerminalId(556) => TokenKind::T556,
+        ids::TerminalId(555) => TokenKind::T555,
         // i"plugins"
-        ids::TerminalId(557) => TokenKind::T557,
+        ids::TerminalId(556) => TokenKind::T556,
         // i"mutex"
-        ids::TerminalId(558) => TokenKind::T558,
+        ids::TerminalId(557) => TokenKind::T557,
         // i"log"
-        ids::TerminalId(559) => TokenKind::T559,
+        ids::TerminalId(558) => TokenKind::T558,
         // i"replicas"
-        ids::TerminalId(560) => TokenKind::T560,
+        ids::TerminalId(559) => TokenKind::T559,
         // i"binlog"
-        ids::TerminalId(561) => TokenKind::T561,
+        ids::TerminalId(560) => TokenKind::T560,
         // i"relaylog"
-        ids::TerminalId(562) => TokenKind::T562,
+        ids::TerminalId(561) => TokenKind::T561,
         // i"indexes"
-        ids::TerminalId(563) => TokenKind::T563,
+        ids::TerminalId(562) => TokenKind::T562,
         // i"engines"
-        ids::TerminalId(564) => TokenKind::T564,
+        ids::TerminalId(563) => TokenKind::T563,
         // i"count("
-        ids::TerminalId(565) => TokenKind::T565,
+        ids::TerminalId(564) => TokenKind::T564,
         // i"warnings"
-        ids::TerminalId(566) => TokenKind::T566,
+        ids::TerminalId(565) => TokenKind::T565,
         // i"errors"
-        ids::TerminalId(567) => TokenKind::T567,
+        ids::TerminalId(566) => TokenKind::T566,
         // i"profiles"
-        ids::TerminalId(568) => TokenKind::T568,
+        ids::TerminalId(567) => TokenKind::T567,
         // i"profile"
-        ids::TerminalId(569) => TokenKind::T569,
+        ids::TerminalId(568) => TokenKind::T568,
         // i"query"
-        ids::TerminalId(570) => TokenKind::T570,
+        ids::TerminalId(569) => TokenKind::T569,
         // i"processlist"
-        ids::TerminalId(571) => TokenKind::T571,
+        ids::TerminalId(570) => TokenKind::T570,
         // i"variables"
-        ids::TerminalId(572) => TokenKind::T572,
+        ids::TerminalId(571) => TokenKind::T571,
         // i"collation"
-        ids::TerminalId(573) => TokenKind::T573,
+        ids::TerminalId(572) => TokenKind::T572,
         // i"grants"
-        ids::TerminalId(574) => TokenKind::T574,
+        ids::TerminalId(573) => TokenKind::T573,
         // i"code"
-        ids::TerminalId(575) => TokenKind::T575,
+        ids::TerminalId(574) => TokenKind::T574,
         // i"block"
-        ids::TerminalId(576) => TokenKind::T576,
+        ids::TerminalId(575) => TokenKind::T575,
         // i"io"
-        ids::TerminalId(577) => TokenKind::T577,
+        ids::TerminalId(576) => TokenKind::T576,
         // i"context"
-        ids::TerminalId(578) => TokenKind::T578,
+        ids::TerminalId(577) => TokenKind::T577,
         // i"switches"
-        ids::TerminalId(579) => TokenKind::T579,
+        ids::TerminalId(578) => TokenKind::T578,
         // i"page"
-        ids::TerminalId(580) => TokenKind::T580,
+        ids::TerminalId(579) => TokenKind::T579,
         // i"faults"
-        ids::TerminalId(581) => TokenKind::T581,
+        ids::TerminalId(580) => TokenKind::T580,
         // i"cpu"
-        ids::TerminalId(582) => TokenKind::T582,
+        ids::TerminalId(581) => TokenKind::T581,
         // i"ipc"
-        ids::TerminalId(583) => TokenKind::T583,
+        ids::TerminalId(582) => TokenKind::T582,
         // i"swaps"
-        ids::TerminalId(584) => TokenKind::T584,
+        ids::TerminalId(583) => TokenKind::T583,
         // i"cache"
-        ids::TerminalId(585) => TokenKind::T585,
+        ids::TerminalId(584) => TokenKind::T584,
         // i"flush"
-        ids::TerminalId(586) => TokenKind::T586,
+        ids::TerminalId(585) => TokenKind::T585,
         // i"kill"
-        ids::TerminalId(587) => TokenKind::T587,
+        ids::TerminalId(586) => TokenKind::T586,
         // i"connection"
-        ids::TerminalId(588) => TokenKind::T588,
+        ids::TerminalId(587) => TokenKind::T587,
         // i"load"
-        ids::TerminalId(589) => TokenKind::T589,
+        ids::TerminalId(588) => TokenKind::T588,
         // i"user_resources"
-        ids::TerminalId(590) => TokenKind::T590,
+        ids::TerminalId(589) => TokenKind::T589,
         // i"relay"
-        ids::TerminalId(591) => TokenKind::T591,
+        ids::TerminalId(590) => TokenKind::T590,
         // i"optimizer_costs"
-        ids::TerminalId(592) => TokenKind::T592,
+        ids::TerminalId(591) => TokenKind::T591,
         // i"general"
-        ids::TerminalId(593) => TokenKind::T593,
+        ids::TerminalId(592) => TokenKind::T592,
         // i"slow"
-        ids::TerminalId(594) => TokenKind::T594,
+        ids::TerminalId(593) => TokenKind::T593,
         // i"export"
-        ids::TerminalId(595) => TokenKind::T595,
+        ids::TerminalId(594) => TokenKind::T594,
         // i"leaves"
-        ids::TerminalId(596) => TokenKind::T596,
+        ids::TerminalId(595) => TokenKind::T595,
         // i"resource"
-        ids::TerminalId(597) => TokenKind::T597,
+        ids::TerminalId(596) => TokenKind::T596,
         // i"vcpu"
-        ids::TerminalId(598) => TokenKind::T598,
+        ids::TerminalId(597) => TokenKind::T597,
         // "-"
-        ids::TerminalId(599) => TokenKind::T599,
+        ids::TerminalId(598) => TokenKind::T598,
         // i"thread_priority"
-        ids::TerminalId(600) => TokenKind::T600,
+        ids::TerminalId(599) => TokenKind::T599,
         // i"explain"
-        ids::TerminalId(601) => TokenKind::T601,
+        ids::TerminalId(600) => TokenKind::T600,
         // i"describe"
-        ids::TerminalId(602) => TokenKind::T602,
+        ids::TerminalId(601) => TokenKind::T601,
         // i"help"
-        ids::TerminalId(603) => TokenKind::T603,
+        ids::TerminalId(602) => TokenKind::T602,
         // i"restart"
-        ids::TerminalId(604) => TokenKind::T604,
+        ids::TerminalId(603) => TokenKind::T603,
         // "<=>"
-        ids::TerminalId(605) => TokenKind::T605,
+        ids::TerminalId(604) => TokenKind::T604,
         // i"array"
-        ids::TerminalId(606) => TokenKind::T606,
+        ids::TerminalId(605) => TokenKind::T605,
         // "->"
-        ids::TerminalId(607) => TokenKind::T607,
+        ids::TerminalId(606) => TokenKind::T606,
         // "->>"
-        ids::TerminalId(608) => TokenKind::T608,
+        ids::TerminalId(607) => TokenKind::T607,
         // i"avg"
-        ids::TerminalId(609) => TokenKind::T609,
+        ids::TerminalId(608) => TokenKind::T608,
         // i"bit_and("
-        ids::TerminalId(610) => TokenKind::T610,
+        ids::TerminalId(609) => TokenKind::T609,
         // i"bit_or("
-        ids::TerminalId(611) => TokenKind::T611,
+        ids::TerminalId(610) => TokenKind::T610,
         // i"bit_xor("
-        ids::TerminalId(612) => TokenKind::T612,
+        ids::TerminalId(611) => TokenKind::T611,
         // i"st_collect("
-        ids::TerminalId(613) => TokenKind::T613,
+        ids::TerminalId(612) => TokenKind::T612,
         // i"min("
-        ids::TerminalId(614) => TokenKind::T614,
+        ids::TerminalId(613) => TokenKind::T613,
         // i"max("
-        ids::TerminalId(615) => TokenKind::T615,
+        ids::TerminalId(614) => TokenKind::T614,
         // i"stddev("
-        ids::TerminalId(616) => TokenKind::T616,
+        ids::TerminalId(615) => TokenKind::T615,
         // i"stddev_pop("
-        ids::TerminalId(617) => TokenKind::T617,
+        ids::TerminalId(616) => TokenKind::T616,
         // i"std("
-        ids::TerminalId(618) => TokenKind::T618,
+        ids::TerminalId(617) => TokenKind::T617,
         // i"variance("
-        ids::TerminalId(619) => TokenKind::T619,
+        ids::TerminalId(618) => TokenKind::T618,
         // i"var_pop("
-        ids::TerminalId(620) => TokenKind::T620,
+        ids::TerminalId(619) => TokenKind::T619,
         // i"stddev_samp("
-        ids::TerminalId(621) => TokenKind::T621,
+        ids::TerminalId(620) => TokenKind::T620,
         // i"var_samp("
-        ids::TerminalId(622) => TokenKind::T622,
+        ids::TerminalId(621) => TokenKind::T621,
         // i"sum("
-        ids::TerminalId(623) => TokenKind::T623,
+        ids::TerminalId(622) => TokenKind::T622,
         // i"group_concat("
-        ids::TerminalId(624) => TokenKind::T624,
+        ids::TerminalId(623) => TokenKind::T623,
         // i"separator"
-        ids::TerminalId(625) => TokenKind::T625,
+        ids::TerminalId(624) => TokenKind::T624,
         // i"row_number"
-        ids::TerminalId(626) => TokenKind::T626,
+        ids::TerminalId(625) => TokenKind::T625,
         // i"rank"
-        ids::TerminalId(627) => TokenKind::T627,
+        ids::TerminalId(626) => TokenKind::T626,
         // i"dense_rank"
-        ids::TerminalId(628) => TokenKind::T628,
+        ids::TerminalId(627) => TokenKind::T627,
         // i"cume_dist"
-        ids::TerminalId(629) => TokenKind::T629,
+        ids::TerminalId(628) => TokenKind::T628,
         // i"percent_rank"
-        ids::TerminalId(630) => TokenKind::T630,
+        ids::TerminalId(629) => TokenKind::T629,
         // i"ntile"
-        ids::TerminalId(631) => TokenKind::T631,
+        ids::TerminalId(630) => TokenKind::T630,
         // i"lead"
-        ids::TerminalId(632) => TokenKind::T632,
+        ids::TerminalId(631) => TokenKind::T631,
         // i"lag"
-        ids::TerminalId(633) => TokenKind::T633,
+        ids::TerminalId(632) => TokenKind::T632,
         // i"first_value"
-        ids::TerminalId(634) => TokenKind::T634,
+        ids::TerminalId(633) => TokenKind::T633,
         // i"last_value"
-        ids::TerminalId(635) => TokenKind::T635,
+        ids::TerminalId(634) => TokenKind::T634,
         // i"nth_value"
-        ids::TerminalId(636) => TokenKind::T636,
+        ids::TerminalId(635) => TokenKind::T635,
         // i"bernoulli"
-        ids::TerminalId(637) => TokenKind::T637,
+        ids::TerminalId(636) => TokenKind::T636,
         // i"tablesample"
-        ids::TerminalId(638) => TokenKind::T638,
+        ids::TerminalId(637) => TokenKind::T637,
         // i"over"
-        ids::TerminalId(639) => TokenKind::T639,
+        ids::TerminalId(638) => TokenKind::T638,
         // i"respect"
-        ids::TerminalId(640) => TokenKind::T640,
+        ids::TerminalId(639) => TokenKind::T639,
         // i"nulls"
-        ids::TerminalId(641) => TokenKind::T641,
+        ids::TerminalId(640) => TokenKind::T640,
         // i"json_arrayagg("
-        ids::TerminalId(642) => TokenKind::T642,
+        ids::TerminalId(641) => TokenKind::T641,
         // i"json_objectagg("
-        ids::TerminalId(643) => TokenKind::T643,
+        ids::TerminalId(642) => TokenKind::T642,
         // i"boolean"
-        ids::TerminalId(644) => TokenKind::T644,
+        ids::TerminalId(643) => TokenKind::T643,
         // i"expansion"
-        ids::TerminalId(645) => TokenKind::T645,
+        ids::TerminalId(644) => TokenKind::T644,
         // i"current_user"
-        ids::TerminalId(646) => TokenKind::T646,
+        ids::TerminalId(645) => TokenKind::T645,
         // i"date"
-        ids::TerminalId(647) => TokenKind::T647,
+        ids::TerminalId(646) => TokenKind::T646,
         // i"json_value"
-        ids::TerminalId(648) => TokenKind::T648,
+        ids::TerminalId(647) => TokenKind::T647,
         // i"time"
-        ids::TerminalId(649) => TokenKind::T649,
+        ids::TerminalId(648) => TokenKind::T648,
         // i"timestamp"
-        ids::TerminalId(650) => TokenKind::T650,
+        ids::TerminalId(649) => TokenKind::T649,
         // i"adddate("
-        ids::TerminalId(651) => TokenKind::T651,
+        ids::TerminalId(650) => TokenKind::T650,
         // i"subdate("
-        ids::TerminalId(652) => TokenKind::T652,
+        ids::TerminalId(651) => TokenKind::T651,
         // i"curdate("
-        ids::TerminalId(653) => TokenKind::T653,
+        ids::TerminalId(652) => TokenKind::T652,
         // i"current_date"
-        ids::TerminalId(654) => TokenKind::T654,
+        ids::TerminalId(653) => TokenKind::T653,
         // i"curtime("
-        ids::TerminalId(655) => TokenKind::T655,
+        ids::TerminalId(654) => TokenKind::T654,
         // i"current_time"
-        ids::TerminalId(656) => TokenKind::T656,
+        ids::TerminalId(655) => TokenKind::T655,
         // i"date_add("
-        ids::TerminalId(657) => TokenKind::T657,
+        ids::TerminalId(656) => TokenKind::T656,
         // i"date_sub("
-        ids::TerminalId(658) => TokenKind::T658,
+        ids::TerminalId(657) => TokenKind::T657,
         // i"extract("
-        ids::TerminalId(659) => TokenKind::T659,
+        ids::TerminalId(658) => TokenKind::T658,
         // i"get_format"
-        ids::TerminalId(660) => TokenKind::T660,
+        ids::TerminalId(659) => TokenKind::T659,
         // i"now("
-        ids::TerminalId(661) => TokenKind::T661,
+        ids::TerminalId(660) => TokenKind::T660,
         // i"position("
-        ids::TerminalId(662) => TokenKind::T662,
+        ids::TerminalId(661) => TokenKind::T661,
         // i"sysdate("
-        ids::TerminalId(663) => TokenKind::T663,
+        ids::TerminalId(662) => TokenKind::T662,
         // i"timestampadd"
-        ids::TerminalId(664) => TokenKind::T664,
+        ids::TerminalId(663) => TokenKind::T663,
         // i"timestampdiff"
-        ids::TerminalId(665) => TokenKind::T665,
+        ids::TerminalId(664) => TokenKind::T664,
         // i"json_duality_object("
-        ids::TerminalId(666) => TokenKind::T666,
+        ids::TerminalId(665) => TokenKind::T665,
         // i"utc_date"
-        ids::TerminalId(667) => TokenKind::T667,
+        ids::TerminalId(666) => TokenKind::T666,
         // i"utc_time"
-        ids::TerminalId(668) => TokenKind::T668,
+        ids::TerminalId(667) => TokenKind::T667,
         // i"utc_timestamp"
-        ids::TerminalId(669) => TokenKind::T669,
+        ids::TerminalId(668) => TokenKind::T668,
         // i"ascii"
-        ids::TerminalId(670) => TokenKind::T670,
+        ids::TerminalId(669) => TokenKind::T669,
         // i"charset"
-        ids::TerminalId(671) => TokenKind::T671,
+        ids::TerminalId(670) => TokenKind::T670,
         // i"if"
-        ids::TerminalId(672) => TokenKind::T672,
+        ids::TerminalId(671) => TokenKind::T671,
         // i"format"
-        ids::TerminalId(673) => TokenKind::T673,
+        ids::TerminalId(672) => TokenKind::T672,
         // i"microsecond"
-        ids::TerminalId(674) => TokenKind::T674,
+        ids::TerminalId(673) => TokenKind::T673,
         // i"mod"
-        ids::TerminalId(675) => TokenKind::T675,
+        ids::TerminalId(674) => TokenKind::T674,
         // i"repeat"
-        ids::TerminalId(676) => TokenKind::T676,
+        ids::TerminalId(675) => TokenKind::T675,
         // i"reverse"
-        ids::TerminalId(677) => TokenKind::T677,
+        ids::TerminalId(676) => TokenKind::T676,
         // i"row_count"
-        ids::TerminalId(678) => TokenKind::T678,
+        ids::TerminalId(677) => TokenKind::T677,
         // i"weight_string"
-        ids::TerminalId(679) => TokenKind::T679,
+        ids::TerminalId(678) => TokenKind::T678,
         // i"returning"
-        ids::TerminalId(680) => TokenKind::T680,
+        ids::TerminalId(679) => TokenKind::T679,
         // i"linestring"
-        ids::TerminalId(681) => TokenKind::T681,
+        ids::TerminalId(680) => TokenKind::T680,
         // i"multilinestring"
-        ids::TerminalId(682) => TokenKind::T682,
+        ids::TerminalId(681) => TokenKind::T681,
         // i"multipoint"
-        ids::TerminalId(683) => TokenKind::T683,
+        ids::TerminalId(682) => TokenKind::T682,
         // i"multipolygon"
-        ids::TerminalId(684) => TokenKind::T684,
+        ids::TerminalId(683) => TokenKind::T683,
         // i"point"
-        ids::TerminalId(685) => TokenKind::T685,
+        ids::TerminalId(684) => TokenKind::T684,
         // i"polygon"
-        ids::TerminalId(686) => TokenKind::T686,
+        ids::TerminalId(685) => TokenKind::T685,
         // i"datetime"
-        ids::TerminalId(687) => TokenKind::T687,
+        ids::TerminalId(686) => TokenKind::T686,
         // i"trim("
-        ids::TerminalId(688) => TokenKind::T688,
+        ids::TerminalId(687) => TokenKind::T687,
         // i"leading"
-        ids::TerminalId(689) => TokenKind::T689,
+        ids::TerminalId(688) => TokenKind::T688,
         // i"trailing"
-        ids::TerminalId(690) => TokenKind::T690,
+        ids::TerminalId(689) => TokenKind::T689,
         // i"both"
-        ids::TerminalId(691) => TokenKind::T691,
+        ids::TerminalId(690) => TokenKind::T690,
         // i"mid("
-        ids::TerminalId(692) => TokenKind::T692,
+        ids::TerminalId(691) => TokenKind::T691,
         // i"substr("
-        ids::TerminalId(693) => TokenKind::T693,
+        ids::TerminalId(692) => TokenKind::T692,
         // i"substring("
-        ids::TerminalId(694) => TokenKind::T694,
+        ids::TerminalId(693) => TokenKind::T693,
         // i"when"
-        ids::TerminalId(695) => TokenKind::T695,
+        ids::TerminalId(694) => TokenKind::T694,
         // i"then"
-        ids::TerminalId(696) => TokenKind::T696,
+        ids::TerminalId(695) => TokenKind::T695,
         // i"else"
-        ids::TerminalId(697) => TokenKind::T697,
+        ids::TerminalId(696) => TokenKind::T696,
         // i"signed"
-        ids::TerminalId(698) => TokenKind::T698,
+        ids::TerminalId(697) => TokenKind::T697,
         // i"unsigned"
-        ids::TerminalId(699) => TokenKind::T699,
+        ids::TerminalId(698) => TokenKind::T698,
         // i"second_microsecond"
-        ids::TerminalId(700) => TokenKind::T700,
+        ids::TerminalId(699) => TokenKind::T699,
         // i"minute_microsecond"
-        ids::TerminalId(701) => TokenKind::T701,
+        ids::TerminalId(700) => TokenKind::T700,
         // i"minute_second"
-        ids::TerminalId(702) => TokenKind::T702,
+        ids::TerminalId(701) => TokenKind::T701,
         // i"hour_microsecond"
-        ids::TerminalId(703) => TokenKind::T703,
+        ids::TerminalId(702) => TokenKind::T702,
         // i"hour_second"
-        ids::TerminalId(704) => TokenKind::T704,
+        ids::TerminalId(703) => TokenKind::T703,
         // i"hour_minute"
-        ids::TerminalId(705) => TokenKind::T705,
+        ids::TerminalId(704) => TokenKind::T704,
         // i"day_microsecond"
-        ids::TerminalId(706) => TokenKind::T706,
+        ids::TerminalId(705) => TokenKind::T705,
         // i"day_second"
-        ids::TerminalId(707) => TokenKind::T707,
+        ids::TerminalId(706) => TokenKind::T706,
         // i"day_minute"
-        ids::TerminalId(708) => TokenKind::T708,
+        ids::TerminalId(707) => TokenKind::T707,
         // i"day_hour"
-        ids::TerminalId(709) => TokenKind::T709,
+        ids::TerminalId(708) => TokenKind::T708,
         // i"year_month"
-        ids::TerminalId(710) => TokenKind::T710,
+        ids::TerminalId(709) => TokenKind::T709,
         // i"absent"
-        ids::TerminalId(711) => TokenKind::T711,
+        ids::TerminalId(710) => TokenKind::T710,
         // i"channel"
-        ids::TerminalId(712) => TokenKind::T712,
+        ids::TerminalId(711) => TokenKind::T711,
         // i"return"
-        ids::TerminalId(713) => TokenKind::T713,
+        ids::TerminalId(712) => TokenKind::T712,
         // i"elseif"
-        ids::TerminalId(714) => TokenKind::T714,
+        ids::TerminalId(713) => TokenKind::T713,
         // i"case"
-        ids::TerminalId(715) => TokenKind::T715,
+        ids::TerminalId(714) => TokenKind::T714,
         // i"loop"
-        ids::TerminalId(716) => TokenKind::T716,
+        ids::TerminalId(715) => TokenKind::T715,
         // i"while"
-        ids::TerminalId(717) => TokenKind::T717,
+        ids::TerminalId(716) => TokenKind::T716,
         // i"declare"
-        ids::TerminalId(718) => TokenKind::T718,
+        ids::TerminalId(717) => TokenKind::T717,
         // i"condition"
-        ids::TerminalId(719) => TokenKind::T719,
+        ids::TerminalId(718) => TokenKind::T718,
         // i"sqlstate"
-        ids::TerminalId(720) => TokenKind::T720,
+        ids::TerminalId(719) => TokenKind::T719,
         // i"continue"
-        ids::TerminalId(721) => TokenKind::T721,
+        ids::TerminalId(720) => TokenKind::T720,
         // i"exit"
-        ids::TerminalId(722) => TokenKind::T722,
+        ids::TerminalId(721) => TokenKind::T721,
         // i"sqlwarning"
-        ids::TerminalId(723) => TokenKind::T723,
+        ids::TerminalId(722) => TokenKind::T722,
         // i"found"
-        ids::TerminalId(724) => TokenKind::T724,
+        ids::TerminalId(723) => TokenKind::T723,
         // i"sqlexception"
-        ids::TerminalId(725) => TokenKind::T725,
+        ids::TerminalId(724) => TokenKind::T724,
         // i"cursor"
-        ids::TerminalId(726) => TokenKind::T726,
+        ids::TerminalId(725) => TokenKind::T725,
         // i"iterate"
-        ids::TerminalId(727) => TokenKind::T727,
+        ids::TerminalId(726) => TokenKind::T726,
         // i"leave"
-        ids::TerminalId(728) => TokenKind::T728,
+        ids::TerminalId(727) => TokenKind::T727,
         // i"get"
-        ids::TerminalId(729) => TokenKind::T729,
+        ids::TerminalId(728) => TokenKind::T728,
         // i"stacked"
-        ids::TerminalId(730) => TokenKind::T730,
+        ids::TerminalId(729) => TokenKind::T729,
         // i"diagnostics"
-        ids::TerminalId(731) => TokenKind::T731,
+        ids::TerminalId(730) => TokenKind::T730,
         // i"number"
-        ids::TerminalId(732) => TokenKind::T732,
+        ids::TerminalId(731) => TokenKind::T731,
         // i"returned_sqlstate"
-        ids::TerminalId(733) => TokenKind::T733,
+        ids::TerminalId(732) => TokenKind::T732,
         // i"class_origin"
-        ids::TerminalId(734) => TokenKind::T734,
+        ids::TerminalId(733) => TokenKind::T733,
         // i"subclass_origin"
-        ids::TerminalId(735) => TokenKind::T735,
+        ids::TerminalId(734) => TokenKind::T734,
         // i"constraint_catalog"
-        ids::TerminalId(736) => TokenKind::T736,
+        ids::TerminalId(735) => TokenKind::T735,
         // i"constraint_schema"
-        ids::TerminalId(737) => TokenKind::T737,
+        ids::TerminalId(736) => TokenKind::T736,
         // i"constraint_name"
-        ids::TerminalId(738) => TokenKind::T738,
+        ids::TerminalId(737) => TokenKind::T737,
         // i"catalog_name"
-        ids::TerminalId(739) => TokenKind::T739,
+        ids::TerminalId(738) => TokenKind::T738,
         // i"schema_name"
-        ids::TerminalId(740) => TokenKind::T740,
+        ids::TerminalId(739) => TokenKind::T739,
         // i"table_name"
-        ids::TerminalId(741) => TokenKind::T741,
+        ids::TerminalId(740) => TokenKind::T740,
         // i"column_name"
-        ids::TerminalId(742) => TokenKind::T742,
+        ids::TerminalId(741) => TokenKind::T741,
         // i"cursor_name"
-        ids::TerminalId(743) => TokenKind::T743,
+        ids::TerminalId(742) => TokenKind::T742,
         // i"message_text"
-        ids::TerminalId(744) => TokenKind::T744,
+        ids::TerminalId(743) => TokenKind::T743,
         // i"mysql_errno"
-        ids::TerminalId(745) => TokenKind::T745,
+        ids::TerminalId(744) => TokenKind::T744,
         // i"signal"
-        ids::TerminalId(746) => TokenKind::T746,
+        ids::TerminalId(745) => TokenKind::T745,
         // i"resignal"
-        ids::TerminalId(747) => TokenKind::T747,
+        ids::TerminalId(746) => TokenKind::T746,
         // i"fetch"
-        ids::TerminalId(748) => TokenKind::T748,
+        ids::TerminalId(747) => TokenKind::T747,
         // i"at"
-        ids::TerminalId(749) => TokenKind::T749,
+        ids::TerminalId(748) => TokenKind::T748,
         // i"every"
-        ids::TerminalId(750) => TokenKind::T750,
+        ids::TerminalId(749) => TokenKind::T749,
         // i"starts"
-        ids::TerminalId(751) => TokenKind::T751,
+        ids::TerminalId(750) => TokenKind::T750,
         // i"ends"
-        ids::TerminalId(752) => TokenKind::T752,
+        ids::TerminalId(751) => TokenKind::T751,
         // i"enforced"
-        ids::TerminalId(753) => TokenKind::T753,
+        ids::TerminalId(752) => TokenKind::T752,
         // i"generated"
-        ids::TerminalId(754) => TokenKind::T754,
+        ids::TerminalId(753) => TokenKind::T753,
         // i"always"
-        ids::TerminalId(755) => TokenKind::T755,
+        ids::TerminalId(754) => TokenKind::T754,
         // i"virtual"
-        ids::TerminalId(756) => TokenKind::T756,
+        ids::TerminalId(755) => TokenKind::T755,
         // i"stored"
-        ids::TerminalId(757) => TokenKind::T757,
+        ids::TerminalId(756) => TokenKind::T756,
         // i"secondary"
-        ids::TerminalId(758) => TokenKind::T758,
+        ids::TerminalId(757) => TokenKind::T757,
         // i"auto_increment"
-        ids::TerminalId(759) => TokenKind::T759,
+        ids::TerminalId(758) => TokenKind::T758,
         // i"serial"
-        ids::TerminalId(760) => TokenKind::T760,
+        ids::TerminalId(759) => TokenKind::T759,
         // i"column_format"
-        ids::TerminalId(761) => TokenKind::T761,
+        ids::TerminalId(760) => TokenKind::T760,
         // i"srid"
-        ids::TerminalId(762) => TokenKind::T762,
+        ids::TerminalId(761) => TokenKind::T761,
         // i"secondary_engine_attribute"
-        ids::TerminalId(763) => TokenKind::T763,
+        ids::TerminalId(762) => TokenKind::T762,
         // i"external_format"
-        ids::TerminalId(764) => TokenKind::T764,
+        ids::TerminalId(763) => TokenKind::T763,
         // i"fixed"
-        ids::TerminalId(765) => TokenKind::T765,
+        ids::TerminalId(764) => TokenKind::T764,
         // i"dynamic"
-        ids::TerminalId(766) => TokenKind::T766,
+        ids::TerminalId(765) => TokenKind::T765,
         // i"disk"
-        ids::TerminalId(767) => TokenKind::T767,
+        ids::TerminalId(766) => TokenKind::T766,
         // i"match"
-        ids::TerminalId(768) => TokenKind::T768,
+        ids::TerminalId(767) => TokenKind::T767,
         // i"partial"
-        ids::TerminalId(769) => TokenKind::T769,
+        ids::TerminalId(768) => TokenKind::T768,
         // i"simple"
-        ids::TerminalId(770) => TokenKind::T770,
+        ids::TerminalId(769) => TokenKind::T769,
         // i"action"
-        ids::TerminalId(771) => TokenKind::T771,
+        ids::TerminalId(770) => TokenKind::T770,
         // i"btree"
-        ids::TerminalId(772) => TokenKind::T772,
+        ids::TerminalId(771) => TokenKind::T771,
         // i"rtree"
-        ids::TerminalId(773) => TokenKind::T773,
+        ids::TerminalId(772) => TokenKind::T772,
         // i"hash"
-        ids::TerminalId(774) => TokenKind::T774,
+        ids::TerminalId(773) => TokenKind::T773,
         // i"key_block_size"
-        ids::TerminalId(775) => TokenKind::T775,
+        ids::TerminalId(774) => TokenKind::T774,
         // i"visible"
-        ids::TerminalId(776) => TokenKind::T776,
+        ids::TerminalId(775) => TokenKind::T775,
         // i"invisible"
-        ids::TerminalId(777) => TokenKind::T777,
+        ids::TerminalId(776) => TokenKind::T776,
         // i"parser"
-        ids::TerminalId(778) => TokenKind::T778,
+        ids::TerminalId(777) => TokenKind::T777,
         // i"precision"
-        ids::TerminalId(779) => TokenKind::T779,
+        ids::TerminalId(778) => TokenKind::T778,
         // i"numeric"
-        ids::TerminalId(780) => TokenKind::T780,
+        ids::TerminalId(779) => TokenKind::T779,
         // i"bit"
-        ids::TerminalId(781) => TokenKind::T781,
+        ids::TerminalId(780) => TokenKind::T780,
         // i"bool"
-        ids::TerminalId(782) => TokenKind::T782,
+        ids::TerminalId(781) => TokenKind::T781,
         // i"varying"
-        ids::TerminalId(783) => TokenKind::T783,
+        ids::TerminalId(782) => TokenKind::T782,
         // i"national"
-        ids::TerminalId(784) => TokenKind::T784,
+        ids::TerminalId(783) => TokenKind::T783,
         // i"nvarchar"
-        ids::TerminalId(785) => TokenKind::T785,
+        ids::TerminalId(784) => TokenKind::T784,
         // i"nchar"
-        ids::TerminalId(786) => TokenKind::T786,
+        ids::TerminalId(785) => TokenKind::T785,
         // i"varbinary"
-        ids::TerminalId(787) => TokenKind::T787,
+        ids::TerminalId(786) => TokenKind::T786,
         // i"tinyblob"
-        ids::TerminalId(788) => TokenKind::T788,
+        ids::TerminalId(787) => TokenKind::T787,
         // i"blob"
-        ids::TerminalId(789) => TokenKind::T789,
+        ids::TerminalId(788) => TokenKind::T788,
         // i"mediumblob"
-        ids::TerminalId(790) => TokenKind::T790,
+        ids::TerminalId(789) => TokenKind::T789,
         // i"longblob"
-        ids::TerminalId(791) => TokenKind::T791,
+        ids::TerminalId(790) => TokenKind::T790,
         // i"long"
-        ids::TerminalId(792) => TokenKind::T792,
+        ids::TerminalId(791) => TokenKind::T791,
         // i"tinytext"
-        ids::TerminalId(793) => TokenKind::T793,
+        ids::TerminalId(792) => TokenKind::T792,
         // i"text"
-        ids::TerminalId(794) => TokenKind::T794,
+        ids::TerminalId(793) => TokenKind::T793,
         // i"mediumtext"
-        ids::TerminalId(795) => TokenKind::T795,
+        ids::TerminalId(794) => TokenKind::T794,
         // i"longtext"
-        ids::TerminalId(796) => TokenKind::T796,
+        ids::TerminalId(795) => TokenKind::T795,
         // i"enum"
-        ids::TerminalId(797) => TokenKind::T797,
+        ids::TerminalId(796) => TokenKind::T796,
         // i"vector"
-        ids::TerminalId(798) => TokenKind::T798,
+        ids::TerminalId(797) => TokenKind::T797,
         // i"geometry"
-        ids::TerminalId(799) => TokenKind::T799,
+        ids::TerminalId(798) => TokenKind::T798,
         // i"zerofill"
-        ids::TerminalId(800) => TokenKind::T800,
+        ids::TerminalId(799) => TokenKind::T799,
         // i"byte"
-        ids::TerminalId(801) => TokenKind::T801,
+        ids::TerminalId(800) => TokenKind::T800,
         // i"unicode"
-        ids::TerminalId(802) => TokenKind::T802,
+        ids::TerminalId(801) => TokenKind::T801,
         // i"secondary_engine"
-        ids::TerminalId(803) => TokenKind::T803,
+        ids::TerminalId(802) => TokenKind::T802,
         // i"max_rows"
-        ids::TerminalId(804) => TokenKind::T804,
+        ids::TerminalId(803) => TokenKind::T803,
         // i"min_rows"
-        ids::TerminalId(805) => TokenKind::T805,
+        ids::TerminalId(804) => TokenKind::T804,
         // i"avg_row_length"
-        ids::TerminalId(806) => TokenKind::T806,
+        ids::TerminalId(805) => TokenKind::T805,
         // i"compression"
-        ids::TerminalId(807) => TokenKind::T807,
+        ids::TerminalId(806) => TokenKind::T806,
         // i"pack_keys"
-        ids::TerminalId(808) => TokenKind::T808,
+        ids::TerminalId(807) => TokenKind::T807,
         // i"stats_auto_recalc"
-        ids::TerminalId(809) => TokenKind::T809,
+        ids::TerminalId(808) => TokenKind::T808,
         // i"stats_persistent"
-        ids::TerminalId(810) => TokenKind::T810,
+        ids::TerminalId(809) => TokenKind::T809,
         // i"stats_sample_pages"
-        ids::TerminalId(811) => TokenKind::T811,
+        ids::TerminalId(810) => TokenKind::T810,
         // i"table_checksum"
-        ids::TerminalId(812) => TokenKind::T812,
+        ids::TerminalId(811) => TokenKind::T811,
         // i"delay_key_write"
-        ids::TerminalId(813) => TokenKind::T813,
+        ids::TerminalId(812) => TokenKind::T812,
         // i"row_format"
-        ids::TerminalId(814) => TokenKind::T814,
+        ids::TerminalId(813) => TokenKind::T813,
         // i"compressed"
-        ids::TerminalId(815) => TokenKind::T815,
+        ids::TerminalId(814) => TokenKind::T814,
         // i"redundant"
-        ids::TerminalId(816) => TokenKind::T816,
+        ids::TerminalId(815) => TokenKind::T815,
         // i"compact"
-        ids::TerminalId(817) => TokenKind::T817,
+        ids::TerminalId(816) => TokenKind::T816,
         // i"union"
-        ids::TerminalId(818) => TokenKind::T818,
+        ids::TerminalId(817) => TokenKind::T817,
         // i"insert_method"
-        ids::TerminalId(819) => TokenKind::T819,
+        ids::TerminalId(818) => TokenKind::T818,
         // i"allow_missing_files"
-        ids::TerminalId(820) => TokenKind::T820,
+        ids::TerminalId(819) => TokenKind::T819,
         // i"auto_refresh"
-        ids::TerminalId(821) => TokenKind::T821,
+        ids::TerminalId(820) => TokenKind::T820,
         // i"strict_load"
-        ids::TerminalId(822) => TokenKind::T822,
+        ids::TerminalId(821) => TokenKind::T821,
         // i"verify_key_constraints"
-        ids::TerminalId(823) => TokenKind::T823,
+        ids::TerminalId(822) => TokenKind::T822,
         // i"auto_refresh_source"
-        ids::TerminalId(824) => TokenKind::T824,
+        ids::TerminalId(823) => TokenKind::T823,
         // i"files"
-        ids::TerminalId(825) => TokenKind::T825,
+        ids::TerminalId(824) => TokenKind::T824,
         // i"file_format"
-        ids::TerminalId(826) => TokenKind::T826,
+        ids::TerminalId(825) => TokenKind::T825,
         // i"file_name"
-        ids::TerminalId(827) => TokenKind::T827,
+        ids::TerminalId(826) => TokenKind::T826,
         // i"file_pattern"
-        ids::TerminalId(828) => TokenKind::T828,
+        ids::TerminalId(827) => TokenKind::T827,
         // i"file_prefix"
-        ids::TerminalId(829) => TokenKind::T829,
+        ids::TerminalId(828) => TokenKind::T828,
         // i"collate"
-        ids::TerminalId(830) => TokenKind::T830,
+        ids::TerminalId(829) => TokenKind::T829,
         // i"linear"
-        ids::TerminalId(831) => TokenKind::T831,
+        ids::TerminalId(830) => TokenKind::T830,
         // i"list"
-        ids::TerminalId(832) => TokenKind::T832,
+        ids::TerminalId(831) => TokenKind::T831,
         // i"subpartition"
-        ids::TerminalId(833) => TokenKind::T833,
+        ids::TerminalId(832) => TokenKind::T832,
         // i"subpartitions"
-        ids::TerminalId(834) => TokenKind::T834,
+        ids::TerminalId(833) => TokenKind::T833,
         // i"maxvalue"
-        ids::TerminalId(835) => TokenKind::T835,
+        ids::TerminalId(834) => TokenKind::T834,
         // i"unknown"
-        ids::TerminalId(836) => TokenKind::T836,
+        ids::TerminalId(835) => TokenKind::T835,
         // i"out"
-        ids::TerminalId(837) => TokenKind::T837,
+        ids::TerminalId(836) => TokenKind::T836,
         // i"inout"
-        ids::TerminalId(838) => TokenKind::T838,
+        ids::TerminalId(837) => TokenKind::T837,
         // i"header"
-        ids::TerminalId(839) => TokenKind::T839,
+        ids::TerminalId(838) => TokenKind::T838,
         // i"lines"
-        ids::TerminalId(840) => TokenKind::T840,
+        ids::TerminalId(839) => TokenKind::T839,
         // i"terminated"
-        ids::TerminalId(841) => TokenKind::T841,
+        ids::TerminalId(840) => TokenKind::T840,
         // i"optionally"
-        ids::TerminalId(842) => TokenKind::T842,
+        ids::TerminalId(841) => TokenKind::T841,
         // i"enclosed"
-        ids::TerminalId(843) => TokenKind::T843,
+        ids::TerminalId(842) => TokenKind::T842,
         // i"escaped"
-        ids::TerminalId(844) => TokenKind::T844,
+        ids::TerminalId(843) => TokenKind::T843,
         // i"starting"
-        ids::TerminalId(845) => TokenKind::T845,
+        ids::TerminalId(844) => TokenKind::T844,
         // i"initial"
-        ids::TerminalId(846) => TokenKind::T846,
+        ids::TerminalId(845) => TokenKind::T845,
         // i"authentication"
-        ids::TerminalId(847) => TokenKind::T847,
+        ids::TerminalId(846) => TokenKind::T846,
         // i"retain"
-        ids::TerminalId(848) => TokenKind::T848,
+        ids::TerminalId(847) => TokenKind::T847,
         // i"initiate"
-        ids::TerminalId(849) => TokenKind::T849,
+        ids::TerminalId(848) => TokenKind::T848,
         // i"registration"
-        ids::TerminalId(850) => TokenKind::T850,
+        ids::TerminalId(849) => TokenKind::T849,
         // i"unregister"
-        ids::TerminalId(851) => TokenKind::T851,
+        ids::TerminalId(850) => TokenKind::T850,
         // i"finish"
-        ids::TerminalId(852) => TokenKind::T852,
+        ids::TerminalId(851) => TokenKind::T851,
         // i"challenge_response"
-        ids::TerminalId(853) => TokenKind::T853,
+        ids::TerminalId(852) => TokenKind::T852,
         // i"factor"
-        ids::TerminalId(854) => TokenKind::T854,
+        ids::TerminalId(853) => TokenKind::T853,
         // i"no_write_to_binlog"
-        ids::TerminalId(855) => TokenKind::T855,
+        ids::TerminalId(854) => TokenKind::T854,
         // "+"
-        ids::TerminalId(856) => TokenKind::T856,
+        ids::TerminalId(855) => TokenKind::T855,
         // i"true"
-        ids::TerminalId(857) => TokenKind::T857,
+        ids::TerminalId(856) => TokenKind::T856,
         // i"false"
-        ids::TerminalId(858) => TokenKind::T858,
+        ids::TerminalId(857) => TokenKind::T857,
         // ":="
-        ids::TerminalId(859) => TokenKind::T859,
+        ids::TerminalId(858) => TokenKind::T858,
         // i"persist_only"
-        ids::TerminalId(860) => TokenKind::T860,
+        ids::TerminalId(859) => TokenKind::T859,
         // i"session"
-        ids::TerminalId(861) => TokenKind::T861,
+        ids::TerminalId(860) => TokenKind::T860,
         // i"max_queries_per_hour"
-        ids::TerminalId(862) => TokenKind::T862,
+        ids::TerminalId(861) => TokenKind::T861,
         // i"max_updates_per_hour"
-        ids::TerminalId(863) => TokenKind::T863,
+        ids::TerminalId(862) => TokenKind::T862,
         // i"max_connections_per_hour"
-        ids::TerminalId(864) => TokenKind::T864,
+        ids::TerminalId(863) => TokenKind::T863,
         // i"max_user_connections"
-        ids::TerminalId(865) => TokenKind::T865,
+        ids::TerminalId(864) => TokenKind::T864,
         // i"less"
-        ids::TerminalId(866) => TokenKind::T866,
+        ids::TerminalId(865) => TokenKind::T865,
         // i"than"
-        ids::TerminalId(867) => TokenKind::T867,
+        ids::TerminalId(866) => TokenKind::T866,
         // "{"
-        ids::TerminalId(868) => TokenKind::T868,
+        ids::TerminalId(867) => TokenKind::T867,
         // "}"
-        ids::TerminalId(869) => TokenKind::T869,
+        ids::TerminalId(868) => TokenKind::T868,
         // i"against"
-        ids::TerminalId(870) => TokenKind::T870,
+        ids::TerminalId(869) => TokenKind::T869,
         // i"cast("
-        ids::TerminalId(871) => TokenKind::T871,
+        ids::TerminalId(870) => TokenKind::T870,
         // i"zone"
-        ids::TerminalId(872) => TokenKind::T872,
+        ids::TerminalId(871) => TokenKind::T871,
         // "!"
-        ids::TerminalId(873) => TokenKind::T873,
+        ids::TerminalId(872) => TokenKind::T872,
         // "~"
-        ids::TerminalId(874) => TokenKind::T874,
+        ids::TerminalId(873) => TokenKind::T873,
         // "^"
-        ids::TerminalId(875) => TokenKind::T875,
+        ids::TerminalId(874) => TokenKind::T874,
         // "/"
-        ids::TerminalId(876) => TokenKind::T876,
+        ids::TerminalId(875) => TokenKind::T875,
         // "%"
-        ids::TerminalId(877) => TokenKind::T877,
+        ids::TerminalId(876) => TokenKind::T876,
         // i"div"
-        ids::TerminalId(878) => TokenKind::T878,
+        ids::TerminalId(877) => TokenKind::T877,
         // "<<"
-        ids::TerminalId(879) => TokenKind::T879,
+        ids::TerminalId(878) => TokenKind::T878,
         // ">>"
-        ids::TerminalId(880) => TokenKind::T880,
+        ids::TerminalId(879) => TokenKind::T879,
         // "&"
-        ids::TerminalId(881) => TokenKind::T881,
+        ids::TerminalId(880) => TokenKind::T880,
         // "|"
-        ids::TerminalId(882) => TokenKind::T882,
+        ids::TerminalId(881) => TokenKind::T881,
         // i"member"
-        ids::TerminalId(883) => TokenKind::T883,
+        ids::TerminalId(882) => TokenKind::T882,
         // i"sounds"
-        ids::TerminalId(884) => TokenKind::T884,
+        ids::TerminalId(883) => TokenKind::T883,
         // i"escape"
-        ids::TerminalId(885) => TokenKind::T885,
+        ids::TerminalId(884) => TokenKind::T884,
         // i"is"
-        ids::TerminalId(886) => TokenKind::T886,
+        ids::TerminalId(885) => TokenKind::T885,
         // "&&"
-        ids::TerminalId(887) => TokenKind::T887,
+        ids::TerminalId(886) => TokenKind::T886,
         // i"xor"
-        ids::TerminalId(888) => TokenKind::T888,
+        ids::TerminalId(887) => TokenKind::T887,
         // "||"
-        ids::TerminalId(889) => TokenKind::T889,
+        ids::TerminalId(888) => TokenKind::T888,
         // "."
-        ids::TerminalId(890) => TokenKind::T890,
+        ids::TerminalId(889) => TokenKind::T889,
         // i"names"
-        ids::TerminalId(891) => TokenKind::T891,
+        ids::TerminalId(890) => TokenKind::T890,
         // "@"
-        ids::TerminalId(892) => TokenKind::T892,
+        ids::TerminalId(891) => TokenKind::T891,
         // i"intersect"
-        ids::TerminalId(893) => TokenKind::T893,
+        ids::TerminalId(892) => TokenKind::T892,
         // i"oj"
-        ids::TerminalId(894) => TokenKind::T894,
+        ids::TerminalId(893) => TokenKind::T893,
         // i"group_replication"
-        ids::TerminalId(895) => TokenKind::T895,
+        ids::TerminalId(894) => TokenKind::T894,
         // i"rotate"
-        ids::TerminalId(896) => TokenKind::T896,
+        ids::TerminalId(895) => TokenKind::T895,
         // i"master"
-        ids::TerminalId(897) => TokenKind::T897,
+        ids::TerminalId(896) => TokenKind::T896,
         // i"tls"
-        ids::TerminalId(898) => TokenKind::T898,
+        ids::TerminalId(897) => TokenKind::T897,
         // i"keyring"
-        ids::TerminalId(899) => TokenKind::T899,
+        ids::TerminalId(898) => TokenKind::T898,
         // i"chain"
-        ids::TerminalId(900) => TokenKind::T900,
+        ids::TerminalId(899) => TokenKind::T899,
         // i"consistent"
-        ids::TerminalId(901) => TokenKind::T901,
+        ids::TerminalId(900) => TokenKind::T900,
         // i"snapshot"
-        ids::TerminalId(902) => TokenKind::T902,
+        ids::TerminalId(901) => TokenKind::T901,
         // [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
-        ids::TerminalId(903) => TokenKind::T903,
+        ids::TerminalId(902) => TokenKind::T902,
         _ => unreachable!("Unknown TerminalId: {:?}", terminal_id),
     }
 }
@@ -155398,9 +155390,6 @@ impl<'a> MySqlParseTreeBuilder<'a> {
             grammar::LAYOUT => ParseTree::Layout(self.arena.alloc(Layout::Amb(alternatives))),
             grammar::UNQUOTED_IDENTIFIER => ParseTree::UnquotedIdentifier(
                 self.arena.alloc(UnquotedIdentifier::Amb(alternatives)),
-            ),
-            grammar::IDENTIFIER_CONTEXT_GUARD => ParseTree::IdentifierContextGuard(
-                self.arena.alloc(IdentifierContextGuard::Amb(alternatives)),
             ),
             grammar::PLUS_0 => ParseTree::Plus0(self.arena.alloc(Plus0::Amb(alternatives))),
             grammar::STAR_0 => ParseTree::Star0(self.arena.alloc(Star0::Amb(alternatives))),
@@ -158240,9 +158229,6 @@ impl<'a> MySqlParseTreeBuilder<'a> {
             grammar::START_LAYOUT => self.start_ambiguity_node(grammar::LAYOUT, alternatives),
             grammar::START_UNQUOTED_IDENTIFIER => {
                 self.start_ambiguity_node(grammar::UNQUOTED_IDENTIFIER, alternatives)
-            }
-            grammar::START_IDENTIFIER_CONTEXT_GUARD => {
-                self.start_ambiguity_node(grammar::IDENTIFIER_CONTEXT_GUARD, alternatives)
             }
             _ => unreachable!("nonterminal cannot be ambiguous"),
         }
@@ -181985,20 +181971,18 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // LabelIdentifier = IdentifierContextGuard LabelIdentifierWordToken
-            SlotId(7503) => {
-                let &[label_identifier_word_token, identifier_context_guard] = children else {
+            // LabelIdentifier = LabelIdentifierWordToken
+            SlotId(7502) => {
+                let &[label_identifier_word_token] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::LabelIdentifier(self.arena.alloc(LabelIdentifier::Alt0 {
-                    identifier_context_guard:
-                        identifier_context_guard.unwrap_identifier_context_guard(),
                     label_identifier_word_token: label_identifier_word_token.unwrap_token(),
                     span,
                 }))
             }
             // LabelIdentifier = BacktickIdentifier
-            SlotId(7505) => {
+            SlotId(7504) => {
                 let &[backtick_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182008,7 +181992,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // LabelRef = LabelIdentifier
-            SlotId(7507) => {
+            SlotId(7506) => {
                 let &[label_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182017,20 +182001,18 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // RoleIdentifier = IdentifierContextGuard RoleIdentifierWordToken
-            SlotId(7510) => {
-                let &[role_identifier_word_token, identifier_context_guard] = children else {
+            // RoleIdentifier = RoleIdentifierWordToken
+            SlotId(7508) => {
+                let &[role_identifier_word_token] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::RoleIdentifier(self.arena.alloc(RoleIdentifier::Alt0 {
-                    identifier_context_guard:
-                        identifier_context_guard.unwrap_identifier_context_guard(),
                     role_identifier_word_token: role_identifier_word_token.unwrap_token(),
                     span,
                 }))
             }
             // RoleIdentifier = BacktickIdentifier
-            SlotId(7512) => {
+            SlotId(7510) => {
                 let &[backtick_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182040,7 +182022,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // PluginRef = Identifier
-            SlotId(7514) => {
+            SlotId(7512) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182050,7 +182032,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // ComponentRef = TextStringLiteral
-            SlotId(7516) => {
+            SlotId(7514) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182060,7 +182042,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // ResourceGroupRef = Identifier
-            SlotId(7518) => {
+            SlotId(7516) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182070,7 +182052,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // WindowName = Identifier
-            SlotId(7520) => {
+            SlotId(7518) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182080,7 +182062,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // PureIdentifier = (UnquotedIdentifier | BacktickIdentifier)
-            SlotId(7522) => {
+            SlotId(7520) => {
                 let &[alt_146] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182089,20 +182071,18 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // Identifier = IdentifierContextGuard IdentifierWordToken
-            SlotId(7525) => {
-                let &[identifier_word_token, identifier_context_guard] = children else {
+            // Identifier = IdentifierWordToken
+            SlotId(7522) => {
+                let &[identifier_word_token] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Identifier(self.arena.alloc(Identifier::Alt0 {
-                    identifier_context_guard:
-                        identifier_context_guard.unwrap_identifier_context_guard(),
                     identifier_word_token: identifier_word_token.unwrap_token(),
                     span,
                 }))
             }
             // Identifier = BacktickIdentifier
-            SlotId(7527) => {
+            SlotId(7524) => {
                 let &[backtick_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182112,7 +182092,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // IdentifierList = {Identifier ","}+
-            SlotId(7529) => {
+            SlotId(7526) => {
                 let &[identifiers] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182122,7 +182102,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // IdentifierListWithParentheses = "(" Layout IdentifierList Layout ")"
-            SlotId(7535) => {
+            SlotId(7532) => {
                 let &[lit_4, layout_3, identifier_list, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182138,7 +182118,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // UlongNumber = IntegerLiteral
-            SlotId(7537) => {
+            SlotId(7534) => {
                 let &[integer_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182148,7 +182128,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UlongNumber = HexLiteral
-            SlotId(7539) => {
+            SlotId(7536) => {
                 let &[hex_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182158,7 +182138,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UlongNumber = LongLiteral
-            SlotId(7541) => {
+            SlotId(7538) => {
                 let &[long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182168,7 +182148,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UlongNumber = UnsignedLongLiteral
-            SlotId(7543) => {
+            SlotId(7540) => {
                 let &[unsigned_long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182178,7 +182158,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UlongNumber = DecimalLiteral
-            SlotId(7545) => {
+            SlotId(7542) => {
                 let &[decimal_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182188,7 +182168,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UlongNumber = FloatLiteral
-            SlotId(7547) => {
+            SlotId(7544) => {
                 let &[float_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182198,7 +182178,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // RealUlongNumber = IntegerLiteral
-            SlotId(7549) => {
+            SlotId(7546) => {
                 let &[integer_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182208,7 +182188,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // RealUlongNumber = HexLiteral
-            SlotId(7551) => {
+            SlotId(7548) => {
                 let &[hex_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182218,7 +182198,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // RealUlongNumber = LongLiteral
-            SlotId(7553) => {
+            SlotId(7550) => {
                 let &[long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182228,7 +182208,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // RealUlongNumber = UnsignedLongLiteral
-            SlotId(7555) => {
+            SlotId(7552) => {
                 let &[unsigned_long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182238,7 +182218,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UlonglongNumber = IntegerLiteral
-            SlotId(7557) => {
+            SlotId(7554) => {
                 let &[integer_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182248,7 +182228,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UlonglongNumber = LongLiteral
-            SlotId(7559) => {
+            SlotId(7556) => {
                 let &[long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182258,7 +182238,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UlonglongNumber = UnsignedLongLiteral
-            SlotId(7561) => {
+            SlotId(7558) => {
                 let &[unsigned_long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182268,7 +182248,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UlonglongNumber = DecimalLiteral
-            SlotId(7563) => {
+            SlotId(7560) => {
                 let &[decimal_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182278,7 +182258,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UlonglongNumber = FloatLiteral
-            SlotId(7565) => {
+            SlotId(7562) => {
                 let &[float_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182288,7 +182268,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // RealUlonglongNumber = IntegerLiteral
-            SlotId(7567) => {
+            SlotId(7564) => {
                 let &[integer_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182298,7 +182278,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // RealUlonglongNumber = HexLiteral
-            SlotId(7569) => {
+            SlotId(7566) => {
                 let &[hex_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182308,7 +182288,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // RealUlonglongNumber = UnsignedLongLiteral
-            SlotId(7571) => {
+            SlotId(7568) => {
                 let &[unsigned_long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182318,7 +182298,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // RealUlonglongNumber = LongLiteral
-            SlotId(7573) => {
+            SlotId(7570) => {
                 let &[long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182328,7 +182308,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // SignedLiteral = Literal
-            SlotId(7575) => {
+            SlotId(7572) => {
                 let &[literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182338,7 +182318,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // SignedLiteral = "+" Layout UlongNumber
-            SlotId(7579) => {
+            SlotId(7576) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182350,7 +182330,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // SignedLiteral = "-" Layout UlongNumber
-            SlotId(7583) => {
+            SlotId(7580) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182362,7 +182342,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Literal = TextLiteral
-            SlotId(7585) => {
+            SlotId(7582) => {
                 let &[text_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182372,7 +182352,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Literal = NumLiteral
-            SlotId(7587) => {
+            SlotId(7584) => {
                 let &[num_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182382,7 +182362,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Literal = TemporalLiteral
-            SlotId(7589) => {
+            SlotId(7586) => {
                 let &[temporal_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182392,7 +182372,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Literal = NullLiteral
-            SlotId(7591) => {
+            SlotId(7588) => {
                 let &[null_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182402,7 +182382,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Literal = BoolLiteral
-            SlotId(7593) => {
+            SlotId(7590) => {
                 let &[bool_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182412,7 +182392,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Literal = CharsetIntroducer? Layout (HexLiteral | BinaryLiteral)
-            SlotId(7597) => {
+            SlotId(7594) => {
                 let &[alt_17, layout, opt_48] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182424,7 +182404,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // StringList = "(" Layout {TextString ","}+ Layout ")"
-            SlotId(7603) => {
+            SlotId(7600) => {
                 let &[lit_4, layout_3, text_strings, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182438,7 +182418,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextStringLiteral = SingleQuotedText
-            SlotId(7605) => {
+            SlotId(7602) => {
                 let &[single_quoted_text] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182448,7 +182428,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextStringLiteral = DoubleQuotedText
-            SlotId(7607) => {
+            SlotId(7604) => {
                 let &[double_quoted_text] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182458,7 +182438,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextString = TextStringLiteral
-            SlotId(7609) => {
+            SlotId(7606) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182468,7 +182448,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextString = HexLiteral
-            SlotId(7611) => {
+            SlotId(7608) => {
                 let &[hex_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182478,7 +182458,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextString = BinaryLiteral
-            SlotId(7613) => {
+            SlotId(7610) => {
                 let &[binary_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182488,7 +182468,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextStringHash = TextStringLiteral
-            SlotId(7615) => {
+            SlotId(7612) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182498,7 +182478,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextStringHash = HexLiteral
-            SlotId(7617) => {
+            SlotId(7614) => {
                 let &[hex_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182508,7 +182488,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextStringNoLinebreak = TextStringLiteral
-            SlotId(7619) => {
+            SlotId(7616) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182518,7 +182498,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextStringLiteralList = {TextStringLiteral ","}+
-            SlotId(7621) => {
+            SlotId(7618) => {
                 let &[text_string_literals] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182528,7 +182508,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // NumLiteral = Int64Literal
-            SlotId(7623) => {
+            SlotId(7620) => {
                 let &[int64_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182538,7 +182518,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // NumLiteral = DecimalLiteral
-            SlotId(7625) => {
+            SlotId(7622) => {
                 let &[decimal_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182548,7 +182528,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // NumLiteral = FloatLiteral
-            SlotId(7627) => {
+            SlotId(7624) => {
                 let &[float_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182558,7 +182538,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // BoolLiteral = i"true"
-            SlotId(7629) => {
+            SlotId(7626) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182568,7 +182548,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // BoolLiteral = i"false"
-            SlotId(7631) => {
+            SlotId(7628) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182578,7 +182558,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // NullLiteral = i"null"
-            SlotId(7633) => {
+            SlotId(7630) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182588,7 +182568,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Int64Literal = IntegerLiteral
-            SlotId(7635) => {
+            SlotId(7632) => {
                 let &[integer_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182598,7 +182578,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Int64Literal = LongLiteral
-            SlotId(7637) => {
+            SlotId(7634) => {
                 let &[long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182608,7 +182588,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Int64Literal = UnsignedLongLiteral
-            SlotId(7639) => {
+            SlotId(7636) => {
                 let &[unsigned_long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182618,7 +182598,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // FloatOptions = FieldLength
-            SlotId(7641) => {
+            SlotId(7638) => {
                 let &[field_length] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182628,7 +182608,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // FloatOptions = Precision
-            SlotId(7643) => {
+            SlotId(7640) => {
                 let &[precision] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182638,7 +182618,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // StandardFloatOptions = Precision
-            SlotId(7645) => {
+            SlotId(7642) => {
                 let &[precision] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182648,7 +182628,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Precision = "(" Layout IntegerLiteral Layout "," Layout IntegerLiteral Layout ")"
-            SlotId(7655) => {
+            SlotId(7652) => {
                 let &[
                     lit_8,
                     layout_7,
@@ -182677,7 +182657,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextOrIdentifier = Identifier
-            SlotId(7657) => {
+            SlotId(7654) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182687,7 +182667,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextOrIdentifier = TextStringLiteral
-            SlotId(7659) => {
+            SlotId(7656) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182696,20 +182676,18 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // LValueIdentifier = IdentifierContextGuard LValueIdentifierWordToken
-            SlotId(7662) => {
-                let &[l_value_identifier_word_token, identifier_context_guard] = children else {
+            // LValueIdentifier = LValueIdentifierWordToken
+            SlotId(7658) => {
+                let &[l_value_identifier_word_token] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::LValueIdentifier(self.arena.alloc(LValueIdentifier::Alt0 {
-                    identifier_context_guard:
-                        identifier_context_guard.unwrap_identifier_context_guard(),
                     l_value_identifier_word_token: l_value_identifier_word_token.unwrap_token(),
                     span,
                 }))
             }
             // LValueIdentifier = BacktickIdentifier
-            SlotId(7664) => {
+            SlotId(7660) => {
                 let &[backtick_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182719,7 +182697,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // RoleIdentifierOrText = RoleIdentifier
-            SlotId(7666) => {
+            SlotId(7662) => {
                 let &[role_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182729,7 +182707,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // RoleIdentifierOrText = TextStringLiteral
-            SlotId(7668) => {
+            SlotId(7664) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182739,7 +182717,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Parentheses = "(" Layout ")"
-            SlotId(7672) => {
+            SlotId(7668) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182751,7 +182729,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Equal = "="
-            SlotId(7674) => {
+            SlotId(7670) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182761,7 +182739,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Equal = ":="
-            SlotId(7676) => {
+            SlotId(7672) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182771,7 +182749,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // OptionType = i"persist"
-            SlotId(7678) => {
+            SlotId(7674) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182781,7 +182759,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // OptionType = i"persist_only"
-            SlotId(7680) => {
+            SlotId(7676) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182791,7 +182769,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // OptionType = i"global"
-            SlotId(7682) => {
+            SlotId(7678) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182801,7 +182779,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // OptionType = i"local"
-            SlotId(7684) => {
+            SlotId(7680) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182811,7 +182789,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // OptionType = i"session"
-            SlotId(7686) => {
+            SlotId(7682) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182821,7 +182799,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // JsonAttribute = TextStringLiteral
-            SlotId(7688) => {
+            SlotId(7684) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182831,7 +182809,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // FinalQuery = SimpleStatement
-            SlotId(7690) => {
+            SlotId(7686) => {
                 let &[simple_statement] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182841,7 +182819,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // FinalQuery = BeginWork
-            SlotId(7692) => {
+            SlotId(7688) => {
                 let &[begin_work] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182851,7 +182829,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // FlushTableList = {QualifiedIdentifier ","}+
-            SlotId(7694) => {
+            SlotId(7690) => {
                 let &[qualified_identifiers] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182861,7 +182839,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // EventStatus = i"enable"
-            SlotId(7696) => {
+            SlotId(7692) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182871,7 +182849,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // EventStatus = i"disable" Layout (i"on" Replica)?
-            SlotId(7700) => {
+            SlotId(7696) => {
                 let &[opt_280, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182883,7 +182861,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // ConnectOption = i"max_queries_per_hour" Layout UlongNumber
-            SlotId(7704) => {
+            SlotId(7700) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182895,7 +182873,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // ConnectOption = i"max_updates_per_hour" Layout UlongNumber
-            SlotId(7708) => {
+            SlotId(7704) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182907,7 +182885,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // ConnectOption = i"max_connections_per_hour" Layout UlongNumber
-            SlotId(7712) => {
+            SlotId(7708) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182919,7 +182897,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // ConnectOption = i"max_user_connections" Layout UlongNumber
-            SlotId(7716) => {
+            SlotId(7712) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -182932,7 +182910,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // OnUpdateDelete = i"on" Layout i"update" Layout DeleteOption Layout (i"on" i"delete"
             // DeleteOption)?
-            SlotId(7724) => {
+            SlotId(7720) => {
                 let &[
                     opt_281,
                     layout_5,
@@ -182958,7 +182936,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // OnUpdateDelete = i"on" Layout i"delete" Layout DeleteOption Layout (i"on" i"update"
             // DeleteOption)?
-            SlotId(7732) => {
+            SlotId(7728) => {
                 let &[
                     opt_282,
                     layout_5,
@@ -182984,7 +182962,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // PartitionValues = i"values" Layout i"less" Layout i"than" Layout
             // (PartitionValueItemListParen | i"maxvalue")
-            SlotId(7740) => {
+            SlotId(7736) => {
                 let &[alt_147, layout_5, lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183000,7 +182978,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // PartitionValues = i"values" Layout i"in" Layout PartitionValuesIn
-            SlotId(7746) => {
+            SlotId(7742) => {
                 let &[partition_values_in, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183014,7 +182992,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // InListExpressions = Expression #Single
-            SlotId(7749) => {
+            SlotId(7745) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183024,7 +183002,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // InListExpressions = Expression Layout "," Layout ExprList #Multiple
-            SlotId(7755) => {
+            SlotId(7751) => {
                 let &[expr_list, layout_3, lit_2, layout_1, expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183038,7 +183016,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // SignedLiteralOrNull = SignedLiteral
-            SlotId(7757) => {
+            SlotId(7753) => {
                 let &[signed_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183048,7 +183026,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Subquery = "(" Layout QueryExpressionWithOptLockingClauses Layout ")"
-            SlotId(7763) => {
+            SlotId(7759) => {
                 let &[
                     lit_4,
                     layout_3,
@@ -183073,7 +183051,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 )
             }
             // QueryExpressionParens = "(" Layout QueryExpressionWithOptLockingClauses Layout ")"
-            SlotId(7769) => {
+            SlotId(7765) => {
                 let &[
                     lit_4,
                     layout_3,
@@ -183098,7 +183076,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 )
             }
             // FunctionCall = UnqualifiedFunctionName Layout "(" Layout UdfExprList? Layout ")"
-            SlotId(7777) => {
+            SlotId(7773) => {
                 let &[
                     lit_6,
                     layout_5,
@@ -183124,7 +183102,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // FunctionCall = QualifiedPair Layout "(" Layout ExprList? Layout ")"
-            SlotId(7785) => {
+            SlotId(7781) => {
                 let &[
                     lit_6,
                     layout_5,
@@ -183149,7 +183127,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // UnqualifiedFunctionName = PureIdentifier
-            SlotId(7787) => {
+            SlotId(7783) => {
                 let &[pure_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183161,7 +183139,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // UnqualifiedFunctionName = ContextualFunctionName
-            SlotId(7789) => {
+            SlotId(7785) => {
                 let &[contextual_function_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183173,7 +183151,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // TextLiteral = TextLiteralHead Layout TextStringLiteral*
-            SlotId(7793) => {
+            SlotId(7789) => {
                 let &[text_string_literals, layout, text_literal_head] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183185,7 +183163,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextLiteralHead = CharsetIntroducer? Layout TextStringLiteral #Ordinary
-            SlotId(7797) => {
+            SlotId(7793) => {
                 let &[text_string_literal, layout, opt_48] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183197,7 +183175,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TextLiteralHead = NationalText #National
-            SlotId(7799) => {
+            SlotId(7795) => {
                 let &[national_text] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183207,7 +183185,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // FieldIdentifier = Identifier
-            SlotId(7801) => {
+            SlotId(7797) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183217,7 +183195,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // FieldIdentifier = QualifiedPair Layout DotIdentifier?
-            SlotId(7805) => {
+            SlotId(7801) => {
                 let &[dot_identifier, layout, qualified_pair] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183229,7 +183207,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // QualifiedPair = Identifier Layout DotIdentifier
-            SlotId(7809) => {
+            SlotId(7805) => {
                 let &[dot_identifier, layout, identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183241,7 +183219,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // QualifiedPair = KeywordQualifiedPair
-            SlotId(7811) => {
+            SlotId(7807) => {
                 let &[keyword_qualified_pair] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183251,7 +183229,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // QualifiedIdentifier = Identifier
-            SlotId(7813) => {
+            SlotId(7809) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183261,7 +183239,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // QualifiedIdentifier = QualifiedPair
-            SlotId(7815) => {
+            SlotId(7811) => {
                 let &[qualified_pair] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183271,7 +183249,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // PersistedVariableIdentifier = QualifiedIdentifier
-            SlotId(7817) => {
+            SlotId(7813) => {
                 let &[qualified_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183283,7 +183261,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // PersistedVariableIdentifier = i"default" Layout DotIdentifier
-            SlotId(7821) => {
+            SlotId(7817) => {
                 let &[dot_identifier, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183297,7 +183275,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 ))
             }
             // WsNumCodepoints = "(" Layout (RealUlongNumber) Layout ")"
-            SlotId(7827) => {
+            SlotId(7823) => {
                 let &[lit_4, layout_3, group_3, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183311,7 +183289,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // SimpleIdentifier = Identifier
-            SlotId(7829) => {
+            SlotId(7825) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183321,7 +183299,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // SimpleIdentifier = QualifiedPair Layout DotIdentifier?
-            SlotId(7833) => {
+            SlotId(7829) => {
                 let &[dot_identifier, layout, qualified_pair] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183333,7 +183311,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // FilterTableRef = QualifiedPair
-            SlotId(7835) => {
+            SlotId(7831) => {
                 let &[qualified_pair] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183343,7 +183321,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TableRefWithWildcard = Identifier Layout ("." "*")?
-            SlotId(7839) => {
+            SlotId(7835) => {
                 let &[opt_293, layout, identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183355,7 +183333,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TableRefWithWildcard = QualifiedPair Layout ("." "*")?
-            SlotId(7843) => {
+            SlotId(7839) => {
                 let &[opt_293, layout, qualified_pair] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183367,7 +183345,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // ExpressionColumnRef = QualifiedPair Layout DotIdentifier?
-            SlotId(7847) => {
+            SlotId(7843) => {
                 let &[dot_identifier, layout, qualified_pair] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183379,7 +183357,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // ExpressionColumnRef = Identifier
-            SlotId(7849) => {
+            SlotId(7845) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -183389,12 +183367,32 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // ExpressionColumnRef = TemporalKeyword
-            SlotId(7851) => {
+            SlotId(7847) => {
                 let &[temporal_keyword] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::ExpressionColumnRef(self.arena.alloc(ExpressionColumnRef::Alt2 {
                     temporal_keyword: temporal_keyword.unwrap_token(),
+                    span,
+                }))
+            }
+            // ExpressionColumnRef = Identifier
+            SlotId(7849) => {
+                let &[identifier] = children else {
+                    ParseTree::unexpected_node()
+                };
+                ParseTree::ExpressionColumnRef(self.arena.alloc(ExpressionColumnRef::Alt3 {
+                    identifier: identifier.unwrap_identifier(),
+                    span,
+                }))
+            }
+            // ExpressionColumnRef = Identifier
+            SlotId(7851) => {
+                let &[identifier] = children else {
+                    ParseTree::unexpected_node()
+                };
+                ParseTree::ExpressionColumnRef(self.arena.alloc(ExpressionColumnRef::Alt4 {
+                    identifier: identifier.unwrap_identifier(),
                     span,
                 }))
             }
@@ -185608,29 +185606,18 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                     span,
                 }))
             }
-            // UnquotedIdentifier = IdentifierContextGuard UnquotedIdentifierWordToken
-            SlotId(8514) => {
-                let &[unquoted_identifier_word_token, identifier_context_guard] = children else {
+            // UnquotedIdentifier = UnquotedIdentifierWordToken
+            SlotId(8513) => {
+                let &[unquoted_identifier_word_token] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::UnquotedIdentifier(self.arena.alloc(UnquotedIdentifier::Alt0 {
-                    identifier_context_guard:
-                        identifier_context_guard.unwrap_identifier_context_guard(),
                     unquoted_identifier_word_token: unquoted_identifier_word_token.unwrap_token(),
                     span,
                 }))
             }
-            // IdentifierContextGuard =
-            SlotId(8515) => {
-                let &[] = children else {
-                    ParseTree::unexpected_node()
-                };
-                ParseTree::IdentifierContextGuard(
-                    self.arena.alloc(IdentifierContextGuard::Alt0 { span }),
-                )
-            }
             // Plus_0 = Query+ Layout Query
-            SlotId(8519) => {
+            SlotId(8517) => {
                 let &[query_2, layout, queries_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185642,7 +185629,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_0 = Query
-            SlotId(8521) => {
+            SlotId(8519) => {
                 let &[query] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185652,7 +185639,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_0 = Query+
-            SlotId(8523) => {
+            SlotId(8521) => {
                 let &[queries] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185662,14 +185649,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_0 =
-            SlotId(8524) => {
+            SlotId(8522) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star0(self.arena.alloc(Star0::Alt1 { span }))
             }
             // Opt_0 = FinalQuery
-            SlotId(8526) => {
+            SlotId(8524) => {
                 let &[final_query] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185679,14 +185666,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_0 =
-            SlotId(8527) => {
+            SlotId(8525) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt0(self.arena.alloc(Opt0::Alt1 { span }))
             }
             // Alt_0 = SimpleStatement
-            SlotId(8529) => {
+            SlotId(8527) => {
                 let &[simple_statement] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185696,7 +185683,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_0 = BeginWork
-            SlotId(8531) => {
+            SlotId(8529) => {
                 let &[begin_work] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185706,7 +185693,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_1 = RoutineAlterOptions
-            SlotId(8533) => {
+            SlotId(8531) => {
                 let &[routine_alter_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185716,14 +185703,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_1 =
-            SlotId(8534) => {
+            SlotId(8532) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt1(self.arena.alloc(Opt1::Alt1 { span }))
             }
             // Opt_2 = SchemaRef
-            SlotId(8536) => {
+            SlotId(8534) => {
                 let &[schema_ref] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185733,14 +185720,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_2 =
-            SlotId(8537) => {
+            SlotId(8535) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt2(self.arena.alloc(Opt2::Alt1 { span }))
             }
             // Plus_1 = AlterDatabaseOption+ Layout AlterDatabaseOption
-            SlotId(8541) => {
+            SlotId(8539) => {
                 let &[alter_database_option_2, layout, alter_database_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185752,7 +185739,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_1 = AlterDatabaseOption
-            SlotId(8543) => {
+            SlotId(8541) => {
                 let &[alter_database_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185762,7 +185749,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_3 = "="
-            SlotId(8545) => {
+            SlotId(8543) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185772,14 +185759,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_3 =
-            SlotId(8546) => {
+            SlotId(8544) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt3(self.arena.alloc(Opt3::Alt1 { span }))
             }
             // Opt_4 = DefinerClause
-            SlotId(8548) => {
+            SlotId(8546) => {
                 let &[definer_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185789,14 +185776,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_4 =
-            SlotId(8549) => {
+            SlotId(8547) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt4(self.arena.alloc(Opt4::Alt1 { span }))
             }
             // Opt_5 = i"rename" Layout i"to" Layout QualifiedIdentifier
-            SlotId(8555) => {
+            SlotId(8553) => {
                 let &[qualified_identifier, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185810,14 +185797,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_5 =
-            SlotId(8556) => {
+            SlotId(8554) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt5(self.arena.alloc(Opt5::Alt1 { span }))
             }
             // Opt_6 = EventStatus
-            SlotId(8558) => {
+            SlotId(8556) => {
                 let &[event_status] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185827,14 +185814,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_6 =
-            SlotId(8559) => {
+            SlotId(8557) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt6(self.arena.alloc(Opt6::Alt1 { span }))
             }
             // Opt_7 = i"comment" Layout TextLiteral
-            SlotId(8563) => {
+            SlotId(8561) => {
                 let &[text_literal, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185846,14 +185833,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_7 =
-            SlotId(8564) => {
+            SlotId(8562) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt7(self.arena.alloc(Opt7::Alt1 { span }))
             }
             // Opt_8 = i"do" Layout CompoundStatement
-            SlotId(8568) => {
+            SlotId(8566) => {
                 let &[compound_statement, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185865,14 +185852,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_8 =
-            SlotId(8569) => {
+            SlotId(8567) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt8(self.arena.alloc(Opt8::Alt1 { span }))
             }
             // Opt_10 = i"not"
-            SlotId(8571) => {
+            SlotId(8569) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185882,14 +185869,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_10 =
-            SlotId(8572) => {
+            SlotId(8570) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt10(self.arena.alloc(Opt10::Alt1 { span }))
             }
             // Opt_9 = i"on" Layout i"completion" Layout i"not"? Layout i"preserve"
-            SlotId(8580) => {
+            SlotId(8578) => {
                 let &[lit_6, layout_5, opt_10, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185905,14 +185892,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_9 =
-            SlotId(8581) => {
+            SlotId(8579) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt9(self.arena.alloc(Opt9::Alt1 { span }))
             }
             // Opt_11 = AlterLogfileGroupOptions
-            SlotId(8583) => {
+            SlotId(8581) => {
                 let &[alter_logfile_group_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185923,14 +185910,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_11 =
-            SlotId(8584) => {
+            SlotId(8582) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt11(self.arena.alloc(Opt11::Alt1 { span }))
             }
             // Opt_12 = ","
-            SlotId(8586) => {
+            SlotId(8584) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185940,14 +185927,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_12 =
-            SlotId(8587) => {
+            SlotId(8585) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt12(self.arena.alloc(Opt12::Alt1 { span }))
             }
             // Plus_2 = {AlterLogfileGroupOption ","?}+ Layout ","? Layout AlterLogfileGroupOption
-            SlotId(8593) => {
+            SlotId(8591) => {
                 let &[
                     alter_logfile_group_option_4,
                     layout_3,
@@ -185969,7 +185956,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_2 = AlterLogfileGroupOption
-            SlotId(8595) => {
+            SlotId(8593) => {
                 let &[alter_logfile_group_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185980,7 +185967,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_13 = AlterTableActions
-            SlotId(8597) => {
+            SlotId(8595) => {
                 let &[alter_table_actions] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -185990,14 +185977,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_13 =
-            SlotId(8598) => {
+            SlotId(8596) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt13(self.arena.alloc(Opt13::Alt1 { span }))
             }
             // Alt_1 = PartitionClause
-            SlotId(8600) => {
+            SlotId(8598) => {
                 let &[partition_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186007,7 +185994,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_1 = RemovePartitioning
-            SlotId(8602) => {
+            SlotId(8600) => {
                 let &[remove_partitioning] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186017,7 +186004,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_14 = (PartitionClause | RemovePartitioning)
-            SlotId(8604) => {
+            SlotId(8602) => {
                 let &[alt_1] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186027,14 +186014,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_14 =
-            SlotId(8605) => {
+            SlotId(8603) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt14(self.arena.alloc(Opt14::Alt1 { span }))
             }
             // Opt_15 = AlterCommandsModifierList Layout ","
-            SlotId(8609) => {
+            SlotId(8607) => {
                 let &[lit_2, layout, alter_commands_modifier_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186047,14 +186034,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_15 =
-            SlotId(8610) => {
+            SlotId(8608) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt15(self.arena.alloc(Opt15::Alt1 { span }))
             }
             // Plus_3 = {AlterCommandsModifier ","}+ Layout "," Layout AlterCommandsModifier
-            SlotId(8616) => {
+            SlotId(8614) => {
                 let &[
                     alter_commands_modifier_4,
                     layout_3,
@@ -186076,7 +186063,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_3 = AlterCommandsModifier
-            SlotId(8618) => {
+            SlotId(8616) => {
                 let &[alter_commands_modifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186087,7 +186074,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_16 = UsePartition
-            SlotId(8620) => {
+            SlotId(8618) => {
                 let &[use_partition] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186097,14 +186084,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_16 =
-            SlotId(8621) => {
+            SlotId(8619) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt16(self.arena.alloc(Opt16::Alt1 { span }))
             }
             // Alt_2 = i"all"
-            SlotId(8623) => {
+            SlotId(8621) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186114,7 +186101,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_2 = Int64Literal
-            SlotId(8625) => {
+            SlotId(8623) => {
                 let &[int64_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186124,7 +186111,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_18 = (i"all" | Int64Literal) Layout i"rows"
-            SlotId(8629) => {
+            SlotId(8627) => {
                 let &[lit_2, layout, alt_2] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186136,14 +186123,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_18 =
-            SlotId(8630) => {
+            SlotId(8628) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt18(self.arena.alloc(Opt18::Alt1 { span }))
             }
             // Opt_17 = i"validate" Layout ((i"all" | Int64Literal) i"rows")? Layout i"only"
-            SlotId(8636) => {
+            SlotId(8634) => {
                 let &[lit_4, layout_3, opt_18, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186157,14 +186144,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_17 =
-            SlotId(8637) => {
+            SlotId(8635) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt17(self.arena.alloc(Opt17::Alt1 { span }))
             }
             // Alt_3 = i"on"
-            SlotId(8639) => {
+            SlotId(8637) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186174,7 +186161,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_3 = i"off"
-            SlotId(8641) => {
+            SlotId(8639) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186184,7 +186171,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_19 = i"guided" Layout (i"on" | i"off")
-            SlotId(8645) => {
+            SlotId(8643) => {
                 let &[alt_3, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186196,14 +186183,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_19 =
-            SlotId(8646) => {
+            SlotId(8644) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt19(self.arena.alloc(Opt19::Alt1 { span }))
             }
             // Opt_20 = NoWriteToBinLog
-            SlotId(8648) => {
+            SlotId(8646) => {
                 let &[no_write_to_bin_log] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186213,14 +186200,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_20 =
-            SlotId(8649) => {
+            SlotId(8647) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt20(self.arena.alloc(Opt20::Alt1 { span }))
             }
             // Alt_4 = PartitionDefinitions
-            SlotId(8651) => {
+            SlotId(8649) => {
                 let &[partition_definitions] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186230,7 +186217,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_4 = i"partitions" Layout RealUlongNumber
-            SlotId(8655) => {
+            SlotId(8653) => {
                 let &[real_ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186242,7 +186229,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_4 = CheckOption+ Layout CheckOption
-            SlotId(8659) => {
+            SlotId(8657) => {
                 let &[check_option_2, layout, check_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186254,7 +186241,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_4 = CheckOption
-            SlotId(8661) => {
+            SlotId(8659) => {
                 let &[check_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186264,7 +186251,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_1 = CheckOption+
-            SlotId(8663) => {
+            SlotId(8661) => {
                 let &[check_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186274,14 +186261,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_1 =
-            SlotId(8664) => {
+            SlotId(8662) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star1(self.arena.alloc(Star1::Alt1 { span }))
             }
             // Plus_5 = RepairType+ Layout RepairType
-            SlotId(8668) => {
+            SlotId(8666) => {
                 let &[repair_type_2, layout, repair_types_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186293,7 +186280,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_5 = RepairType
-            SlotId(8670) => {
+            SlotId(8668) => {
                 let &[repair_type] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186303,7 +186290,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_2 = RepairType+
-            SlotId(8672) => {
+            SlotId(8670) => {
                 let &[repair_types] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186313,14 +186300,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_2 =
-            SlotId(8673) => {
+            SlotId(8671) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star2(self.arena.alloc(Star2::Alt1 { span }))
             }
             // Opt_21 = IdentifierList Layout INTO Layout PartitionDefinitions
-            SlotId(8679) => {
+            SlotId(8677) => {
                 let &[
                     partition_definitions,
                     layout_3,
@@ -186341,14 +186328,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_21 =
-            SlotId(8680) => {
+            SlotId(8678) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt21(self.arena.alloc(Opt21::Alt1 { span }))
             }
             // Opt_22 = WithValidation
-            SlotId(8682) => {
+            SlotId(8680) => {
                 let &[with_validation] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186358,14 +186345,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_22 =
-            SlotId(8683) => {
+            SlotId(8681) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt22(self.arena.alloc(Opt22::Alt1 { span }))
             }
             // Alt_5 = AlterListItem
-            SlotId(8685) => {
+            SlotId(8683) => {
                 let &[alter_list_item] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186375,7 +186362,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_5 = CreateTableOptionsSpaceSeparated
-            SlotId(8687) => {
+            SlotId(8685) => {
                 let &[create_table_options_space_separated] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186388,7 +186375,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 )
             }
             // Alt_6 = AlterListItem
-            SlotId(8689) => {
+            SlotId(8687) => {
                 let &[alter_list_item] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186398,7 +186385,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_6 = AlterCommandsModifier
-            SlotId(8691) => {
+            SlotId(8689) => {
                 let &[alter_commands_modifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186409,7 +186396,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_6 = CreateTableOptionsSpaceSeparated
-            SlotId(8693) => {
+            SlotId(8691) => {
                 let &[create_table_options_space_separated] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186424,7 +186411,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             // Plus_6 = ("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))+
             // Layout "," Layout (AlterListItem | AlterCommandsModifier |
             // CreateTableOptionsSpaceSeparated)
-            SlotId(8699) => {
+            SlotId(8697) => {
                 let &[alt_6, layout_3, lit_2, layout_1, plus_6] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186439,7 +186426,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Plus_6 = "," Layout (AlterListItem | AlterCommandsModifier |
             // CreateTableOptionsSpaceSeparated)
-            SlotId(8703) => {
+            SlotId(8701) => {
                 let &[alt_6, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186451,7 +186438,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_3 = ("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))+
-            SlotId(8705) => {
+            SlotId(8703) => {
                 let &[plus_6] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186461,14 +186448,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_3 =
-            SlotId(8706) => {
+            SlotId(8704) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star3(self.arena.alloc(Star3::Alt1 { span }))
             }
             // Opt_23 = i"column"
-            SlotId(8708) => {
+            SlotId(8706) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186478,14 +186465,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_23 =
-            SlotId(8709) => {
+            SlotId(8707) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt23(self.arena.alloc(Opt23::Alt1 { span }))
             }
             // Opt_24 = CheckOrReferences
-            SlotId(8711) => {
+            SlotId(8709) => {
                 let &[check_or_references] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186495,14 +186482,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_24 =
-            SlotId(8712) => {
+            SlotId(8710) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt24(self.arena.alloc(Opt24::Alt1 { span }))
             }
             // Opt_25 = Place
-            SlotId(8714) => {
+            SlotId(8712) => {
                 let &[place] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186512,14 +186499,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_25 =
-            SlotId(8715) => {
+            SlotId(8713) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt25(self.arena.alloc(Opt25::Alt1 { span }))
             }
             // Opt_26 = Restrict
-            SlotId(8717) => {
+            SlotId(8715) => {
                 let &[restrict] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186529,14 +186516,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_26 =
-            SlotId(8718) => {
+            SlotId(8716) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt26(self.arena.alloc(Opt26::Alt1 { span }))
             }
             // Alt_7 = i"to"
-            SlotId(8720) => {
+            SlotId(8718) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186546,7 +186533,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_7 = i"as"
-            SlotId(8722) => {
+            SlotId(8720) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186556,7 +186543,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_27 = (i"to" | i"as")
-            SlotId(8724) => {
+            SlotId(8722) => {
                 let &[alt_7] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186566,14 +186553,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_27 =
-            SlotId(8725) => {
+            SlotId(8723) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt27(self.arena.alloc(Opt27::Alt1 { span }))
             }
             // Alt_8 = i"default"
-            SlotId(8727) => {
+            SlotId(8725) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186583,7 +186570,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_8 = CharsetName
-            SlotId(8729) => {
+            SlotId(8727) => {
                 let &[charset_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186593,7 +186580,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_28 = Collate
-            SlotId(8731) => {
+            SlotId(8729) => {
                 let &[collate] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186603,14 +186590,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_28 =
-            SlotId(8732) => {
+            SlotId(8730) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt28(self.arena.alloc(Opt28::Alt1 { span }))
             }
             // Alt_9 = ExprWithParentheses
-            SlotId(8734) => {
+            SlotId(8732) => {
                 let &[expr_with_parentheses] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186620,7 +186607,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_9 = SignedLiteralOrNull
-            SlotId(8736) => {
+            SlotId(8734) => {
                 let &[signed_literal_or_null] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186630,7 +186617,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_29 = Direction
-            SlotId(8738) => {
+            SlotId(8736) => {
                 let &[direction] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186640,14 +186627,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_29 =
-            SlotId(8739) => {
+            SlotId(8737) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt29(self.arena.alloc(Opt29::Alt1 { span }))
             }
             // Group_0 = Identifier Layout Direction?
-            SlotId(8743) => {
+            SlotId(8741) => {
                 let &[direction, layout, identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186659,7 +186646,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_7 = {(Identifier Direction?) ","}+ Layout "," Layout (Identifier Direction?)
-            SlotId(8749) => {
+            SlotId(8747) => {
                 let &[group_0, layout_3, lit_2, layout_1, plus_7] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186673,7 +186660,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_7 = (Identifier Direction?)
-            SlotId(8751) => {
+            SlotId(8749) => {
                 let &[group_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186683,7 +186670,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_30 = AlterLockOption
-            SlotId(8753) => {
+            SlotId(8751) => {
                 let &[alter_lock_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186693,14 +186680,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_30 =
-            SlotId(8754) => {
+            SlotId(8752) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt30(self.arena.alloc(Opt30::Alt1 { span }))
             }
             // Opt_31 = AlterAlgorithmOption
-            SlotId(8756) => {
+            SlotId(8754) => {
                 let &[alter_algorithm_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186710,14 +186697,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_31 =
-            SlotId(8757) => {
+            SlotId(8755) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt31(self.arena.alloc(Opt31::Alt1 { span }))
             }
             // Alt_10 = i"with"
-            SlotId(8759) => {
+            SlotId(8757) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186727,7 +186714,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_10 = i"without"
-            SlotId(8761) => {
+            SlotId(8759) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186737,7 +186724,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_11 = i"add"
-            SlotId(8763) => {
+            SlotId(8761) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186747,7 +186734,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_11 = i"drop"
-            SlotId(8765) => {
+            SlotId(8763) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186757,7 +186744,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_32 = AlterTablespaceOptions
-            SlotId(8767) => {
+            SlotId(8765) => {
                 let &[alter_tablespace_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186768,14 +186755,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_32 =
-            SlotId(8768) => {
+            SlotId(8766) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt32(self.arena.alloc(Opt32::Alt1 { span }))
             }
             // Alt_12 = i"active"
-            SlotId(8770) => {
+            SlotId(8768) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186785,7 +186772,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_12 = i"inactive"
-            SlotId(8772) => {
+            SlotId(8770) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186795,7 +186782,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_33 = UndoTableSpaceOptions
-            SlotId(8774) => {
+            SlotId(8772) => {
                 let &[undo_table_space_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186806,14 +186793,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_33 =
-            SlotId(8775) => {
+            SlotId(8773) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt33(self.arena.alloc(Opt33::Alt1 { span }))
             }
             // Plus_8 = {UndoTableSpaceOption ","?}+ Layout ","? Layout UndoTableSpaceOption
-            SlotId(8781) => {
+            SlotId(8779) => {
                 let &[
                     undo_table_space_option_4,
                     layout_3,
@@ -186835,7 +186822,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_8 = UndoTableSpaceOption
-            SlotId(8783) => {
+            SlotId(8781) => {
                 let &[undo_table_space_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186846,7 +186833,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_9 = {AlterTablespaceOption ","?}+ Layout ","? Layout AlterTablespaceOption
-            SlotId(8789) => {
+            SlotId(8787) => {
                 let &[
                     alter_tablespace_option_4,
                     layout_3,
@@ -186868,7 +186855,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_9 = AlterTablespaceOption
-            SlotId(8791) => {
+            SlotId(8789) => {
                 let &[alter_tablespace_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186879,7 +186866,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_34 = ViewAlgorithmOrMaterialization
-            SlotId(8793) => {
+            SlotId(8791) => {
                 let &[view_algorithm_or_materialization] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186892,14 +186879,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 )
             }
             // Opt_34 =
-            SlotId(8794) => {
+            SlotId(8792) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt34(self.arena.alloc(Opt34::Alt1 { span }))
             }
             // Opt_35 = ViewSuid
-            SlotId(8796) => {
+            SlotId(8794) => {
                 let &[view_suid] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186909,14 +186896,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_35 =
-            SlotId(8797) => {
+            SlotId(8795) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt35(self.arena.alloc(Opt35::Alt1 { span }))
             }
             // Opt_36 = JsonDuality
-            SlotId(8799) => {
+            SlotId(8797) => {
                 let &[json_duality] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186926,14 +186913,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_36 =
-            SlotId(8800) => {
+            SlotId(8798) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt36(self.arena.alloc(Opt36::Alt1 { span }))
             }
             // Opt_37 = i"materialized"
-            SlotId(8802) => {
+            SlotId(8800) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186943,14 +186930,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_37 =
-            SlotId(8803) => {
+            SlotId(8801) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt37(self.arena.alloc(Opt37::Alt1 { span }))
             }
             // Opt_38 = ColumnInternalRefList
-            SlotId(8805) => {
+            SlotId(8803) => {
                 let &[column_internal_ref_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186961,14 +186948,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_38 =
-            SlotId(8806) => {
+            SlotId(8804) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt38(self.arena.alloc(Opt38::Alt1 { span }))
             }
             // Opt_39 = ViewCheckOption
-            SlotId(8808) => {
+            SlotId(8806) => {
                 let &[view_check_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186978,14 +186965,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_39 =
-            SlotId(8809) => {
+            SlotId(8807) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt39(self.arena.alloc(Opt39::Alt1 { span }))
             }
             // Alt_13 = i"cascaded"
-            SlotId(8811) => {
+            SlotId(8809) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -186995,7 +186982,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_13 = i"local"
-            SlotId(8813) => {
+            SlotId(8811) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187005,7 +186992,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_40 = (i"cascaded" | i"local")
-            SlotId(8815) => {
+            SlotId(8813) => {
                 let &[alt_13] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187015,14 +187002,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_40 =
-            SlotId(8816) => {
+            SlotId(8814) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt40(self.arena.alloc(Opt40::Alt1 { span }))
             }
             // Alt_14 = CreateDatabase
-            SlotId(8818) => {
+            SlotId(8816) => {
                 let &[create_database] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187032,7 +187019,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateTable
-            SlotId(8820) => {
+            SlotId(8818) => {
                 let &[create_table] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187042,7 +187029,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateFunction
-            SlotId(8822) => {
+            SlotId(8820) => {
                 let &[create_function] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187052,7 +187039,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateProcedure
-            SlotId(8824) => {
+            SlotId(8822) => {
                 let &[create_procedure] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187062,7 +187049,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateUdf
-            SlotId(8826) => {
+            SlotId(8824) => {
                 let &[create_udf] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187072,7 +187059,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateLogfileGroup
-            SlotId(8828) => {
+            SlotId(8826) => {
                 let &[create_logfile_group] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187082,7 +187069,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateView
-            SlotId(8830) => {
+            SlotId(8828) => {
                 let &[create_view] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187092,7 +187079,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateTrigger
-            SlotId(8832) => {
+            SlotId(8830) => {
                 let &[create_trigger] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187102,7 +187089,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateIndex
-            SlotId(8834) => {
+            SlotId(8832) => {
                 let &[create_index] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187112,7 +187099,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateServer
-            SlotId(8836) => {
+            SlotId(8834) => {
                 let &[create_server] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187122,7 +187109,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateTablespace
-            SlotId(8838) => {
+            SlotId(8836) => {
                 let &[create_tablespace] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187132,7 +187119,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateEvent
-            SlotId(8840) => {
+            SlotId(8838) => {
                 let &[create_event] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187142,7 +187129,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateRole
-            SlotId(8842) => {
+            SlotId(8840) => {
                 let &[create_role] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187152,7 +187139,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateSpatialReference
-            SlotId(8844) => {
+            SlotId(8842) => {
                 let &[create_spatial_reference] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187163,7 +187150,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateUndoTablespace
-            SlotId(8846) => {
+            SlotId(8844) => {
                 let &[create_undo_tablespace] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187173,7 +187160,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateLibrary
-            SlotId(8848) => {
+            SlotId(8846) => {
                 let &[create_library] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187183,7 +187170,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_14 = CreateMaskingPolicy
-            SlotId(8850) => {
+            SlotId(8848) => {
                 let &[create_masking_policy] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187193,7 +187180,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_41 = IfNotExists
-            SlotId(8852) => {
+            SlotId(8850) => {
                 let &[if_not_exists] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187203,14 +187190,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_41 =
-            SlotId(8853) => {
+            SlotId(8851) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt41(self.arena.alloc(Opt41::Alt1 { span }))
             }
             // Plus_10 = CreateDatabaseOption+ Layout CreateDatabaseOption
-            SlotId(8857) => {
+            SlotId(8855) => {
                 let &[create_database_option_2, layout, create_database_options_0] = children
                 else {
                     ParseTree::unexpected_node()
@@ -187224,7 +187211,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_10 = CreateDatabaseOption
-            SlotId(8859) => {
+            SlotId(8857) => {
                 let &[create_database_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187234,7 +187221,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_4 = CreateDatabaseOption+
-            SlotId(8861) => {
+            SlotId(8859) => {
                 let &[create_database_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187244,14 +187231,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_4 =
-            SlotId(8862) => {
+            SlotId(8860) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star4(self.arena.alloc(Star4::Alt1 { span }))
             }
             // Alt_15 = i"temporary"
-            SlotId(8864) => {
+            SlotId(8862) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187261,7 +187248,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_15 = i"external"
-            SlotId(8866) => {
+            SlotId(8864) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187271,7 +187258,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_42 = (i"temporary" | i"external")
-            SlotId(8868) => {
+            SlotId(8866) => {
                 let &[alt_15] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187281,14 +187268,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_42 =
-            SlotId(8869) => {
+            SlotId(8867) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt42(self.arena.alloc(Opt42::Alt1 { span }))
             }
             // Opt_43 = "(" Layout TableElementList Layout ")"
-            SlotId(8875) => {
+            SlotId(8873) => {
                 let &[lit_4, layout_3, table_element_list, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187302,14 +187289,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_43 =
-            SlotId(8876) => {
+            SlotId(8874) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt43(self.arena.alloc(Opt43::Alt1 { span }))
             }
             // Opt_44 = CreateTableOptionsEtc
-            SlotId(8878) => {
+            SlotId(8876) => {
                 let &[create_table_options_etc] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187320,14 +187307,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_44 =
-            SlotId(8879) => {
+            SlotId(8877) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt44(self.arena.alloc(Opt44::Alt1 { span }))
             }
             // Plus_11 = {TableElement ","}+ Layout "," Layout TableElement
-            SlotId(8885) => {
+            SlotId(8883) => {
                 let &[table_element_4, layout_3, lit_2, layout_1, table_elements_0] = children
                 else {
                     ParseTree::unexpected_node()
@@ -187342,7 +187329,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_11 = TableElement
-            SlotId(8887) => {
+            SlotId(8885) => {
                 let &[table_element] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187352,7 +187339,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_16 = i"replace"
-            SlotId(8889) => {
+            SlotId(8887) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187362,7 +187349,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_16 = i"ignore"
-            SlotId(8891) => {
+            SlotId(8889) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187372,7 +187359,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_45 = (i"replace" | i"ignore")
-            SlotId(8893) => {
+            SlotId(8891) => {
                 let &[alt_16] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187382,14 +187369,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_45 =
-            SlotId(8894) => {
+            SlotId(8892) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt45(self.arena.alloc(Opt45::Alt1 { span }))
             }
             // Opt_46 = i"as"
-            SlotId(8896) => {
+            SlotId(8894) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187399,14 +187386,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_46 =
-            SlotId(8897) => {
+            SlotId(8895) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt46(self.arena.alloc(Opt46::Alt1 { span }))
             }
             // Opt_47 = LockingClauseList
-            SlotId(8899) => {
+            SlotId(8897) => {
                 let &[locking_clause_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187416,14 +187403,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_47 =
-            SlotId(8900) => {
+            SlotId(8898) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt47(self.arena.alloc(Opt47::Alt1 { span }))
             }
             // Plus_12 = {ProcedureParameter ","}+ Layout "," Layout ProcedureParameter
-            SlotId(8906) => {
+            SlotId(8904) => {
                 let &[
                     procedure_parameter_4,
                     layout_3,
@@ -187444,7 +187431,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_12 = ProcedureParameter
-            SlotId(8908) => {
+            SlotId(8906) => {
                 let &[procedure_parameter] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187454,7 +187441,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_5 = {ProcedureParameter ","}+
-            SlotId(8910) => {
+            SlotId(8908) => {
                 let &[procedure_parameters] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187464,14 +187451,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_5 =
-            SlotId(8911) => {
+            SlotId(8909) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star5(self.arena.alloc(Star5::Alt1 { span }))
             }
             // Plus_13 = (i"comment" TextStringLiteral)+ Layout i"comment" Layout TextStringLiteral
-            SlotId(8917) => {
+            SlotId(8915) => {
                 let &[text_string_literal, layout_3, lit_2, layout_1, plus_13] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187485,7 +187472,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_13 = i"comment" Layout TextStringLiteral
-            SlotId(8921) => {
+            SlotId(8919) => {
                 let &[text_string_literal, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187497,7 +187484,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_6 = (i"comment" TextStringLiteral)+
-            SlotId(8923) => {
+            SlotId(8921) => {
                 let &[plus_13] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187507,14 +187494,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_6 =
-            SlotId(8924) => {
+            SlotId(8922) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star6(self.arena.alloc(Star6::Alt1 { span }))
             }
             // Plus_14 = LibraryOption+ Layout LibraryOption
-            SlotId(8928) => {
+            SlotId(8926) => {
                 let &[library_option_2, layout, library_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187526,7 +187513,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_14 = LibraryOption
-            SlotId(8930) => {
+            SlotId(8928) => {
                 let &[library_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187536,7 +187523,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_7 = LibraryOption+
-            SlotId(8932) => {
+            SlotId(8930) => {
                 let &[library_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187546,14 +187533,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_7 =
-            SlotId(8933) => {
+            SlotId(8931) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star7(self.arena.alloc(Star7::Alt1 { span }))
             }
             // Opt_48 = CharsetIntroducer
-            SlotId(8935) => {
+            SlotId(8933) => {
                 let &[charset_introducer] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187563,14 +187550,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_48 =
-            SlotId(8936) => {
+            SlotId(8934) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt48(self.arena.alloc(Opt48::Alt1 { span }))
             }
             // Alt_17 = HexLiteral
-            SlotId(8938) => {
+            SlotId(8936) => {
                 let &[hex_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187580,7 +187567,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_17 = BinaryLiteral
-            SlotId(8940) => {
+            SlotId(8938) => {
                 let &[binary_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187590,7 +187577,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_15 = {LibraryName ","}+ Layout "," Layout LibraryName
-            SlotId(8946) => {
+            SlotId(8944) => {
                 let &[library_name_4, layout_3, lit_2, layout_1, library_names_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187604,7 +187591,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_15 = LibraryName
-            SlotId(8948) => {
+            SlotId(8946) => {
                 let &[library_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187614,7 +187601,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_49 = i"as"? Layout Identifier
-            SlotId(8952) => {
+            SlotId(8950) => {
                 let &[identifier, layout, opt_46] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187626,14 +187613,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_49 =
-            SlotId(8953) => {
+            SlotId(8951) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt49(self.arena.alloc(Opt49::Alt1 { span }))
             }
             // Plus_16 = {FunctionParameter ","}+ Layout "," Layout FunctionParameter
-            SlotId(8959) => {
+            SlotId(8957) => {
                 let &[
                     function_parameter_4,
                     layout_3,
@@ -187654,7 +187641,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_16 = FunctionParameter
-            SlotId(8961) => {
+            SlotId(8959) => {
                 let &[function_parameter] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187664,7 +187651,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_8 = {FunctionParameter ","}+
-            SlotId(8963) => {
+            SlotId(8961) => {
                 let &[function_parameters] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187674,14 +187661,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_8 =
-            SlotId(8964) => {
+            SlotId(8962) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star8(self.arena.alloc(Star8::Alt1 { span }))
             }
             // Opt_50 = i"aggregate"
-            SlotId(8966) => {
+            SlotId(8964) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187691,14 +187678,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_50 =
-            SlotId(8967) => {
+            SlotId(8965) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt50(self.arena.alloc(Opt50::Alt1 { span }))
             }
             // Alt_18 = i"string"
-            SlotId(8969) => {
+            SlotId(8967) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187708,7 +187695,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_18 = INT
-            SlotId(8971) => {
+            SlotId(8969) => {
                 let &[int] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187718,7 +187705,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_18 = i"real"
-            SlotId(8973) => {
+            SlotId(8971) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187728,7 +187715,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_18 = DECIMAL
-            SlotId(8975) => {
+            SlotId(8973) => {
                 let &[decimal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187738,7 +187725,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_17 = RoutineCreateOption+ Layout RoutineCreateOption
-            SlotId(8979) => {
+            SlotId(8977) => {
                 let &[routine_create_option_2, layout, routine_create_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187750,7 +187737,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_17 = RoutineCreateOption
-            SlotId(8981) => {
+            SlotId(8979) => {
                 let &[routine_create_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187760,7 +187747,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_9 = RoutineCreateOption+
-            SlotId(8983) => {
+            SlotId(8981) => {
                 let &[routine_create_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187770,14 +187757,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_9 =
-            SlotId(8984) => {
+            SlotId(8982) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star9(self.arena.alloc(Star9::Alt1 { span }))
             }
             // Opt_51 = i"using" Layout "(" Layout LibraryList Layout ")" Layout RoutineCreateOption*
-            SlotId(8994) => {
+            SlotId(8992) => {
                 let &[
                     routine_create_options,
                     layout_7,
@@ -187806,14 +187793,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_51 =
-            SlotId(8995) => {
+            SlotId(8993) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt51(self.arena.alloc(Opt51::Alt1 { span }))
             }
             // Plus_18 = RoutineOption+ Layout RoutineOption
-            SlotId(8999) => {
+            SlotId(8997) => {
                 let &[routine_option_2, layout, routine_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187825,7 +187812,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_18 = RoutineOption
-            SlotId(9001) => {
+            SlotId(8999) => {
                 let &[routine_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187835,7 +187822,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_10 = RoutineOption+
-            SlotId(9003) => {
+            SlotId(9001) => {
                 let &[routine_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187845,14 +187832,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_10 =
-            SlotId(9004) => {
+            SlotId(9002) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star10(self.arena.alloc(Star10::Alt1 { span }))
             }
             // Opt_52 = LibraryList
-            SlotId(9006) => {
+            SlotId(9004) => {
                 let &[library_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187862,14 +187849,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_52 =
-            SlotId(9007) => {
+            SlotId(9005) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt52(self.arena.alloc(Opt52::Alt1 { span }))
             }
             // Alt_19 = i"sql"
-            SlotId(9009) => {
+            SlotId(9007) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187879,7 +187866,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_19 = Identifier
-            SlotId(9011) => {
+            SlotId(9009) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187889,7 +187876,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_20 = i"definer"
-            SlotId(9013) => {
+            SlotId(9011) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187899,7 +187886,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_20 = i"invoker"
-            SlotId(9015) => {
+            SlotId(9013) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187909,7 +187896,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_53 = i"unique"
-            SlotId(9017) => {
+            SlotId(9015) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187919,14 +187906,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_53 =
-            SlotId(9018) => {
+            SlotId(9016) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt53(self.arena.alloc(Opt53::Alt1 { span }))
             }
             // Opt_54 = IndexTypeClause
-            SlotId(9020) => {
+            SlotId(9018) => {
                 let &[index_type_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187936,14 +187923,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_54 =
-            SlotId(9021) => {
+            SlotId(9019) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt54(self.arena.alloc(Opt54::Alt1 { span }))
             }
             // Plus_19 = IndexOption+ Layout IndexOption
-            SlotId(9025) => {
+            SlotId(9023) => {
                 let &[index_option_2, layout, index_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187955,7 +187942,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_19 = IndexOption
-            SlotId(9027) => {
+            SlotId(9025) => {
                 let &[index_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187965,7 +187952,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_11 = IndexOption+
-            SlotId(9029) => {
+            SlotId(9027) => {
                 let &[index_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187975,14 +187962,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_11 =
-            SlotId(9030) => {
+            SlotId(9028) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star11(self.arena.alloc(Star11::Alt1 { span }))
             }
             // Opt_55 = IndexLockAndAlgorithm
-            SlotId(9032) => {
+            SlotId(9030) => {
                 let &[index_lock_and_algorithm] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -187993,14 +187980,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_55 =
-            SlotId(9033) => {
+            SlotId(9031) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt55(self.arena.alloc(Opt55::Alt1 { span }))
             }
             // Plus_20 = FulltextIndexOption+ Layout FulltextIndexOption
-            SlotId(9037) => {
+            SlotId(9035) => {
                 let &[fulltext_index_option_2, layout, fulltext_index_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188012,7 +187999,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_20 = FulltextIndexOption
-            SlotId(9039) => {
+            SlotId(9037) => {
                 let &[fulltext_index_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188022,7 +188009,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_12 = FulltextIndexOption+
-            SlotId(9041) => {
+            SlotId(9039) => {
                 let &[fulltext_index_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188032,14 +188019,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_12 =
-            SlotId(9042) => {
+            SlotId(9040) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star12(self.arena.alloc(Star12::Alt1 { span }))
             }
             // Plus_21 = SpatialIndexOption+ Layout SpatialIndexOption
-            SlotId(9046) => {
+            SlotId(9044) => {
                 let &[spatial_index_option_2, layout, spatial_index_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188051,7 +188038,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_21 = SpatialIndexOption
-            SlotId(9048) => {
+            SlotId(9046) => {
                 let &[spatial_index_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188061,7 +188048,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_13 = SpatialIndexOption+
-            SlotId(9050) => {
+            SlotId(9048) => {
                 let &[spatial_index_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188071,14 +188058,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_13 =
-            SlotId(9051) => {
+            SlotId(9049) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star13(self.arena.alloc(Star13::Alt1 { span }))
             }
             // Opt_56 = IndexName
-            SlotId(9053) => {
+            SlotId(9051) => {
                 let &[index_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188088,14 +188075,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_56 =
-            SlotId(9054) => {
+            SlotId(9052) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt56(self.arena.alloc(Opt56::Alt1 { span }))
             }
             // Opt_57 = LogfileGroupOptions
-            SlotId(9056) => {
+            SlotId(9054) => {
                 let &[logfile_group_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188105,14 +188092,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_57 =
-            SlotId(9057) => {
+            SlotId(9055) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt57(self.arena.alloc(Opt57::Alt1 { span }))
             }
             // Plus_22 = {LogfileGroupOption ","?}+ Layout ","? Layout LogfileGroupOption
-            SlotId(9063) => {
+            SlotId(9061) => {
                 let &[
                     logfile_group_option_4,
                     layout_3,
@@ -188133,7 +188120,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_22 = LogfileGroupOption
-            SlotId(9065) => {
+            SlotId(9063) => {
                 let &[logfile_group_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188143,7 +188130,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_23 = {ServerOption ","}+ Layout "," Layout ServerOption
-            SlotId(9071) => {
+            SlotId(9069) => {
                 let &[server_option_4, layout_3, lit_2, layout_1, server_options_0] = children
                 else {
                     ParseTree::unexpected_node()
@@ -188158,7 +188145,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_23 = ServerOption
-            SlotId(9073) => {
+            SlotId(9071) => {
                 let &[server_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188168,7 +188155,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_58 = i"use" Layout i"logfile" Layout i"group" Layout LogfileGroupRef
-            SlotId(9081) => {
+            SlotId(9079) => {
                 let &[
                     logfile_group_ref,
                     layout_5,
@@ -188193,14 +188180,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_58 =
-            SlotId(9082) => {
+            SlotId(9080) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt58(self.arena.alloc(Opt58::Alt1 { span }))
             }
             // Opt_59 = TablespaceOptions
-            SlotId(9084) => {
+            SlotId(9082) => {
                 let &[tablespace_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188210,14 +188197,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_59 =
-            SlotId(9085) => {
+            SlotId(9083) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt59(self.arena.alloc(Opt59::Alt1 { span }))
             }
             // Plus_24 = {TablespaceOption ","?}+ Layout ","? Layout TablespaceOption
-            SlotId(9091) => {
+            SlotId(9089) => {
                 let &[
                     tablespace_option_4,
                     layout_3,
@@ -188238,7 +188225,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_24 = TablespaceOption
-            SlotId(9093) => {
+            SlotId(9091) => {
                 let &[tablespace_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188248,7 +188235,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_21 = i"undo_buffer_size"
-            SlotId(9095) => {
+            SlotId(9093) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188258,7 +188245,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_21 = i"redo_buffer_size"
-            SlotId(9097) => {
+            SlotId(9095) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188268,7 +188255,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_60 = i"storage"
-            SlotId(9099) => {
+            SlotId(9097) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188278,14 +188265,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_60 =
-            SlotId(9100) => {
+            SlotId(9098) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt60(self.arena.alloc(Opt60::Alt1 { span }))
             }
             // Alt_22 = i"wait"
-            SlotId(9102) => {
+            SlotId(9100) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188295,7 +188282,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_22 = i"no_wait"
-            SlotId(9104) => {
+            SlotId(9102) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188305,7 +188292,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_61 = ViewPrefix
-            SlotId(9106) => {
+            SlotId(9104) => {
                 let &[view_prefix] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188315,14 +188302,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_61 =
-            SlotId(9107) => {
+            SlotId(9105) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt61(self.arena.alloc(Opt61::Alt1 { span }))
             }
             // Opt_62 = i"relational"
-            SlotId(9109) => {
+            SlotId(9107) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188332,14 +188319,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_62 =
-            SlotId(9110) => {
+            SlotId(9108) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt62(self.arena.alloc(Opt62::Alt1 { span }))
             }
             // Opt_63 = ViewAlgorithm
-            SlotId(9112) => {
+            SlotId(9110) => {
                 let &[view_algorithm] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188349,14 +188336,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_63 =
-            SlotId(9113) => {
+            SlotId(9111) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt63(self.arena.alloc(Opt63::Alt1 { span }))
             }
             // Alt_23 = i"undefined"
-            SlotId(9115) => {
+            SlotId(9113) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188366,7 +188353,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_23 = i"merge"
-            SlotId(9117) => {
+            SlotId(9115) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188376,7 +188363,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_23 = i"temptable"
-            SlotId(9119) => {
+            SlotId(9117) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188386,7 +188373,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_24 = i"before"
-            SlotId(9121) => {
+            SlotId(9119) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188396,7 +188383,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_24 = i"after"
-            SlotId(9123) => {
+            SlotId(9121) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188406,7 +188393,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_25 = i"insert"
-            SlotId(9125) => {
+            SlotId(9123) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188416,7 +188403,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_25 = i"update"
-            SlotId(9127) => {
+            SlotId(9125) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188426,7 +188413,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_25 = i"delete"
-            SlotId(9129) => {
+            SlotId(9127) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188436,7 +188423,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_64 = TriggerFollowsPrecedesClause
-            SlotId(9131) => {
+            SlotId(9129) => {
                 let &[trigger_follows_precedes_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188447,14 +188434,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_64 =
-            SlotId(9132) => {
+            SlotId(9130) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt64(self.arena.alloc(Opt64::Alt1 { span }))
             }
             // Alt_26 = i"follows"
-            SlotId(9134) => {
+            SlotId(9132) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188464,7 +188451,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_26 = i"precedes"
-            SlotId(9136) => {
+            SlotId(9134) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188474,7 +188461,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_25 = SrsAttribute+ Layout SrsAttribute
-            SlotId(9140) => {
+            SlotId(9138) => {
                 let &[srs_attribute_2, layout, srs_attributes_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188486,7 +188473,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_25 = SrsAttribute
-            SlotId(9142) => {
+            SlotId(9140) => {
                 let &[srs_attribute] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188496,7 +188483,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_14 = SrsAttribute+
-            SlotId(9144) => {
+            SlotId(9142) => {
                 let &[srs_attributes] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188506,14 +188493,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_14 =
-            SlotId(9145) => {
+            SlotId(9143) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star14(self.arena.alloc(Star14::Alt1 { span }))
             }
             // Alt_27 = DropDatabase
-            SlotId(9147) => {
+            SlotId(9145) => {
                 let &[drop_database] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188523,7 +188510,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropEvent
-            SlotId(9149) => {
+            SlotId(9147) => {
                 let &[drop_event] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188533,7 +188520,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropFunction
-            SlotId(9151) => {
+            SlotId(9149) => {
                 let &[drop_function] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188543,7 +188530,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropProcedure
-            SlotId(9153) => {
+            SlotId(9151) => {
                 let &[drop_procedure] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188553,7 +188540,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropIndex
-            SlotId(9155) => {
+            SlotId(9153) => {
                 let &[drop_index] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188563,7 +188550,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropLogfileGroup
-            SlotId(9157) => {
+            SlotId(9155) => {
                 let &[drop_logfile_group] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188573,7 +188560,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropServer
-            SlotId(9159) => {
+            SlotId(9157) => {
                 let &[drop_server] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188583,7 +188570,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropTable
-            SlotId(9161) => {
+            SlotId(9159) => {
                 let &[drop_table] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188593,7 +188580,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropTableSpace
-            SlotId(9163) => {
+            SlotId(9161) => {
                 let &[drop_table_space] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188603,7 +188590,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropTrigger
-            SlotId(9165) => {
+            SlotId(9163) => {
                 let &[drop_trigger] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188613,7 +188600,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropView
-            SlotId(9167) => {
+            SlotId(9165) => {
                 let &[drop_view] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188623,7 +188610,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropRole
-            SlotId(9169) => {
+            SlotId(9167) => {
                 let &[drop_role] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188633,7 +188620,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropSpatialReference
-            SlotId(9171) => {
+            SlotId(9169) => {
                 let &[drop_spatial_reference] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188643,7 +188630,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropUndoTablespace
-            SlotId(9173) => {
+            SlotId(9171) => {
                 let &[drop_undo_tablespace] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188653,7 +188640,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropLibrary
-            SlotId(9175) => {
+            SlotId(9173) => {
                 let &[drop_library] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188663,7 +188650,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_27 = DropMaskingPolicy
-            SlotId(9177) => {
+            SlotId(9175) => {
                 let &[drop_masking_policy] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188673,7 +188660,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_65 = IfExists
-            SlotId(9179) => {
+            SlotId(9177) => {
                 let &[if_exists] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188683,14 +188670,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_65 =
-            SlotId(9180) => {
+            SlotId(9178) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt65(self.arena.alloc(Opt65::Alt1 { span }))
             }
             // Plus_26 = {DropLogfileGroupOption ","?}+ Layout ","? Layout DropLogfileGroupOption
-            SlotId(9186) => {
+            SlotId(9184) => {
                 let &[
                     drop_logfile_group_option_4,
                     layout_3,
@@ -188712,7 +188699,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_26 = DropLogfileGroupOption
-            SlotId(9188) => {
+            SlotId(9186) => {
                 let &[drop_logfile_group_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188723,7 +188710,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_15 = {DropLogfileGroupOption ","?}+
-            SlotId(9190) => {
+            SlotId(9188) => {
                 let &[drop_logfile_group_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188733,14 +188720,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_15 =
-            SlotId(9191) => {
+            SlotId(9189) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star15(self.arena.alloc(Star15::Alt1 { span }))
             }
             // Opt_66 = i"temporary"
-            SlotId(9193) => {
+            SlotId(9191) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188750,14 +188737,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_66 =
-            SlotId(9194) => {
+            SlotId(9192) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt66(self.arena.alloc(Opt66::Alt1 { span }))
             }
             // Alt_28 = i"table"
-            SlotId(9196) => {
+            SlotId(9194) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188767,7 +188754,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_28 = i"tables"
-            SlotId(9198) => {
+            SlotId(9196) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188777,7 +188764,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_29 = i"restrict"
-            SlotId(9200) => {
+            SlotId(9198) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188787,7 +188774,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_29 = i"cascade"
-            SlotId(9202) => {
+            SlotId(9200) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188797,7 +188784,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_67 = (i"restrict" | i"cascade")
-            SlotId(9204) => {
+            SlotId(9202) => {
                 let &[alt_29] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188807,14 +188794,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_67 =
-            SlotId(9205) => {
+            SlotId(9203) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt67(self.arena.alloc(Opt67::Alt1 { span }))
             }
             // Plus_27 = {RenamePair ","}+ Layout "," Layout RenamePair
-            SlotId(9211) => {
+            SlotId(9209) => {
                 let &[rename_pair_4, layout_3, lit_2, layout_1, rename_pairs_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188828,7 +188815,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_27 = RenamePair
-            SlotId(9213) => {
+            SlotId(9211) => {
                 let &[rename_pair] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188838,7 +188825,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_68 = i"table"
-            SlotId(9215) => {
+            SlotId(9213) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188848,14 +188835,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_68 =
-            SlotId(9216) => {
+            SlotId(9214) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt68(self.arena.alloc(Opt68::Alt1 { span }))
             }
             // Opt_70 = ExprList
-            SlotId(9218) => {
+            SlotId(9216) => {
                 let &[expr_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188865,14 +188852,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_70 =
-            SlotId(9219) => {
+            SlotId(9217) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt70(self.arena.alloc(Opt70::Alt1 { span }))
             }
             // Opt_69 = "(" Layout ExprList? Layout ")"
-            SlotId(9225) => {
+            SlotId(9223) => {
                 let &[lit_4, layout_3, expr_list, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188886,14 +188873,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_69 =
-            SlotId(9226) => {
+            SlotId(9224) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt69(self.arena.alloc(Opt69::Alt1 { span }))
             }
             // Opt_71 = WithClause
-            SlotId(9228) => {
+            SlotId(9226) => {
                 let &[with_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188903,14 +188890,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_71 =
-            SlotId(9229) => {
+            SlotId(9227) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt71(self.arena.alloc(Opt71::Alt1 { span }))
             }
             // Plus_28 = DeleteStatementOption+ Layout DeleteStatementOption
-            SlotId(9233) => {
+            SlotId(9231) => {
                 let &[
                     delete_statement_option_2,
                     layout,
@@ -188928,7 +188915,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_28 = DeleteStatementOption
-            SlotId(9235) => {
+            SlotId(9233) => {
                 let &[delete_statement_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188939,7 +188926,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_16 = DeleteStatementOption+
-            SlotId(9237) => {
+            SlotId(9235) => {
                 let &[delete_statement_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188949,14 +188936,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_16 =
-            SlotId(9238) => {
+            SlotId(9236) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star16(self.arena.alloc(Star16::Alt1 { span }))
             }
             // Opt_72 = TableAlias
-            SlotId(9240) => {
+            SlotId(9238) => {
                 let &[table_alias] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188966,14 +188953,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_72 =
-            SlotId(9241) => {
+            SlotId(9239) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt72(self.arena.alloc(Opt72::Alt1 { span }))
             }
             // Opt_73 = PartitionDelete
-            SlotId(9243) => {
+            SlotId(9241) => {
                 let &[partition_delete] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -188983,14 +188970,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_73 =
-            SlotId(9244) => {
+            SlotId(9242) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt73(self.arena.alloc(Opt73::Alt1 { span }))
             }
             // Opt_74 = WhereClause
-            SlotId(9246) => {
+            SlotId(9244) => {
                 let &[where_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189000,14 +188987,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_74 =
-            SlotId(9247) => {
+            SlotId(9245) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt74(self.arena.alloc(Opt74::Alt1 { span }))
             }
             // Opt_75 = OrderClause
-            SlotId(9249) => {
+            SlotId(9247) => {
                 let &[order_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189017,14 +189004,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_75 =
-            SlotId(9250) => {
+            SlotId(9248) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt75(self.arena.alloc(Opt75::Alt1 { span }))
             }
             // Opt_76 = SimpleLimitClause
-            SlotId(9252) => {
+            SlotId(9250) => {
                 let &[simple_limit_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189034,14 +189021,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_76 =
-            SlotId(9253) => {
+            SlotId(9251) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt76(self.arena.alloc(Opt76::Alt1 { span }))
             }
             // Opt_77 = LimitClause
-            SlotId(9255) => {
+            SlotId(9253) => {
                 let &[limit_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189051,14 +189038,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_77 =
-            SlotId(9256) => {
+            SlotId(9254) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt77(self.arena.alloc(Opt77::Alt1 { span }))
             }
             // Alt_30 = i"first"
-            SlotId(9258) => {
+            SlotId(9256) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189068,7 +189055,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_30 = i"next"
-            SlotId(9260) => {
+            SlotId(9258) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189078,7 +189065,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_31 = i"first"
-            SlotId(9262) => {
+            SlotId(9260) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189088,7 +189075,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_31 = i"next"
-            SlotId(9264) => {
+            SlotId(9262) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189098,7 +189085,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_31 = i"prev"
-            SlotId(9266) => {
+            SlotId(9264) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189108,7 +189095,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_31 = i"last"
-            SlotId(9268) => {
+            SlotId(9266) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189118,7 +189105,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_32 = "="
-            SlotId(9270) => {
+            SlotId(9268) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189128,7 +189115,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_32 = "<"
-            SlotId(9272) => {
+            SlotId(9270) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189138,7 +189125,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_32 = ">"
-            SlotId(9274) => {
+            SlotId(9272) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189148,7 +189135,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_32 = "<="
-            SlotId(9276) => {
+            SlotId(9274) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189158,7 +189145,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_32 = ">="
-            SlotId(9278) => {
+            SlotId(9276) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189168,7 +189155,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_78 = InsertLockOption
-            SlotId(9280) => {
+            SlotId(9278) => {
                 let &[insert_lock_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189178,14 +189165,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_78 =
-            SlotId(9281) => {
+            SlotId(9279) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt78(self.arena.alloc(Opt78::Alt1 { span }))
             }
             // Opt_79 = i"ignore"
-            SlotId(9283) => {
+            SlotId(9281) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189195,14 +189182,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_79 =
-            SlotId(9284) => {
+            SlotId(9282) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt79(self.arena.alloc(Opt79::Alt1 { span }))
             }
             // Opt_80 = INTO
-            SlotId(9286) => {
+            SlotId(9284) => {
                 let &[into] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189212,14 +189199,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_80 =
-            SlotId(9287) => {
+            SlotId(9285) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt80(self.arena.alloc(Opt80::Alt1 { span }))
             }
             // Opt_81 = InsertUpdateList
-            SlotId(9289) => {
+            SlotId(9287) => {
                 let &[insert_update_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189229,14 +189216,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_81 =
-            SlotId(9290) => {
+            SlotId(9288) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt81(self.arena.alloc(Opt81::Alt1 { span }))
             }
             // Opt_82 = ValuesReference
-            SlotId(9292) => {
+            SlotId(9290) => {
                 let &[values_reference] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189246,14 +189233,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_82 =
-            SlotId(9293) => {
+            SlotId(9291) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt82(self.arena.alloc(Opt82::Alt1 { span }))
             }
             // Opt_84 = Fields
-            SlotId(9295) => {
+            SlotId(9293) => {
                 let &[fields] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189263,14 +189250,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_84 =
-            SlotId(9296) => {
+            SlotId(9294) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt84(self.arena.alloc(Opt84::Alt1 { span }))
             }
             // Opt_83 = "(" Layout Fields? Layout ")"
-            SlotId(9302) => {
+            SlotId(9300) => {
                 let &[lit_4, layout_3, fields, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189284,14 +189271,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_83 =
-            SlotId(9303) => {
+            SlotId(9301) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt83(self.arena.alloc(Opt83::Alt1 { span }))
             }
             // Plus_29 = {InsertIdentifier ","}+ Layout "," Layout InsertIdentifier
-            SlotId(9309) => {
+            SlotId(9307) => {
                 let &[
                     insert_identifier_4,
                     layout_3,
@@ -189312,7 +189299,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_29 = InsertIdentifier
-            SlotId(9311) => {
+            SlotId(9309) => {
                 let &[insert_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189322,7 +189309,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_33 = i"values"
-            SlotId(9313) => {
+            SlotId(9311) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189332,7 +189319,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_33 = i"value"
-            SlotId(9315) => {
+            SlotId(9313) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189342,7 +189329,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_85 = Values
-            SlotId(9317) => {
+            SlotId(9315) => {
                 let &[values] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189352,14 +189339,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_85 =
-            SlotId(9318) => {
+            SlotId(9316) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt85(self.arena.alloc(Opt85::Alt1 { span }))
             }
             // Group_1 = "(" Layout Values? Layout ")"
-            SlotId(9324) => {
+            SlotId(9322) => {
                 let &[lit_4, layout_3, values, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189373,7 +189360,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_30 = {("(" Values? ")") ","}+ Layout "," Layout ("(" Values? ")")
-            SlotId(9330) => {
+            SlotId(9328) => {
                 let &[group_1, layout_3, lit_2, layout_1, plus_30] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189387,7 +189374,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_30 = ("(" Values? ")")
-            SlotId(9332) => {
+            SlotId(9330) => {
                 let &[group_1] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189397,7 +189384,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_34 = Expression
-            SlotId(9334) => {
+            SlotId(9332) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189407,7 +189394,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_34 = i"default"
-            SlotId(9336) => {
+            SlotId(9334) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189417,7 +189404,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_31 = ("," (Expression | i"default"))+ Layout "," Layout (Expression | i"default")
-            SlotId(9342) => {
+            SlotId(9340) => {
                 let &[alt_34, layout_3, lit_2, layout_1, plus_31] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189431,7 +189418,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_31 = "," Layout (Expression | i"default")
-            SlotId(9346) => {
+            SlotId(9344) => {
                 let &[alt_34, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189443,7 +189430,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_17 = ("," (Expression | i"default"))+
-            SlotId(9348) => {
+            SlotId(9346) => {
                 let &[plus_31] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189453,14 +189440,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_17 =
-            SlotId(9349) => {
+            SlotId(9347) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star17(self.arena.alloc(Star17::Alt1 { span }))
             }
             // Alt_35 = i"url"
-            SlotId(9351) => {
+            SlotId(9349) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189470,7 +189457,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_35 = i"uri"
-            SlotId(9353) => {
+            SlotId(9351) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189480,7 +189467,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_35 = i"s3"
-            SlotId(9355) => {
+            SlotId(9353) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189490,7 +189477,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_86 = IgnoreLines
-            SlotId(9357) => {
+            SlotId(9355) => {
                 let &[ignore_lines] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189500,14 +189487,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_86 =
-            SlotId(9358) => {
+            SlotId(9356) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt86(self.arena.alloc(Opt86::Alt1 { span }))
             }
             // Opt_87 = LoadDataFileTargetList
-            SlotId(9360) => {
+            SlotId(9358) => {
                 let &[load_data_file_target_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189518,14 +189505,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_87 =
-            SlotId(9361) => {
+            SlotId(9359) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt87(self.arena.alloc(Opt87::Alt1 { span }))
             }
             // Opt_88 = i"set" Layout UpdateList
-            SlotId(9365) => {
+            SlotId(9363) => {
                 let &[update_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189537,14 +189524,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_88 =
-            SlotId(9366) => {
+            SlotId(9364) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt88(self.arena.alloc(Opt88::Alt1 { span }))
             }
             // Opt_89 = FieldOrVariableList
-            SlotId(9368) => {
+            SlotId(9366) => {
                 let &[field_or_variable_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189554,14 +189541,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_89 =
-            SlotId(9369) => {
+            SlotId(9367) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt89(self.arena.alloc(Opt89::Alt1 { span }))
             }
             // Alt_36 = i"low_priority"
-            SlotId(9371) => {
+            SlotId(9369) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189571,7 +189558,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_36 = i"delayed"
-            SlotId(9373) => {
+            SlotId(9371) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189581,7 +189568,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_90 = (i"low_priority" | i"delayed")
-            SlotId(9375) => {
+            SlotId(9373) => {
                 let &[alt_36] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189591,14 +189578,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_90 =
-            SlotId(9376) => {
+            SlotId(9374) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt90(self.arena.alloc(Opt90::Alt1 { span }))
             }
             // Alt_37 = ","
-            SlotId(9378) => {
+            SlotId(9376) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189608,7 +189595,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_37 = i"offset"
-            SlotId(9380) => {
+            SlotId(9378) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189618,7 +189605,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_91 = ("," | i"offset") Layout LimitOption
-            SlotId(9384) => {
+            SlotId(9382) => {
                 let &[limit_option, layout, alt_37] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189630,14 +189617,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_91 =
-            SlotId(9385) => {
+            SlotId(9383) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt91(self.arena.alloc(Opt91::Alt1 { span }))
             }
             // Alt_38 = "?"
-            SlotId(9387) => {
+            SlotId(9385) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189647,7 +189634,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_38 = UnsignedLongLiteral
-            SlotId(9389) => {
+            SlotId(9387) => {
                 let &[unsigned_long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189657,7 +189644,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_38 = LongLiteral
-            SlotId(9391) => {
+            SlotId(9389) => {
                 let &[long_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189667,7 +189654,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_38 = IntegerLiteral
-            SlotId(9393) => {
+            SlotId(9391) => {
                 let &[integer_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189677,7 +189664,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_40 = i"uri"
-            SlotId(9395) => {
+            SlotId(9393) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189687,7 +189674,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_40 = i"url"
-            SlotId(9397) => {
+            SlotId(9395) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189697,7 +189684,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_39 = TextStringLiteral
-            SlotId(9399) => {
+            SlotId(9397) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189707,7 +189694,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_39 = (i"uri" | i"url") Layout TextString
-            SlotId(9403) => {
+            SlotId(9401) => {
                 let &[text_string, layout, alt_40] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189719,7 +189706,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_32 = OutfileFileInfo+ Layout OutfileFileInfo
-            SlotId(9407) => {
+            SlotId(9405) => {
                 let &[outfile_file_info_2, layout, outfile_file_infos_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189731,7 +189718,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_32 = OutfileFileInfo
-            SlotId(9409) => {
+            SlotId(9407) => {
                 let &[outfile_file_info] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189741,7 +189728,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_18 = OutfileFileInfo+
-            SlotId(9411) => {
+            SlotId(9409) => {
                 let &[outfile_file_infos] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189751,14 +189738,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_18 =
-            SlotId(9412) => {
+            SlotId(9410) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star18(self.arena.alloc(Star18::Alt1 { span }))
             }
             // Opt_92 = FieldsClause
-            SlotId(9414) => {
+            SlotId(9412) => {
                 let &[fields_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189768,14 +189755,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_92 =
-            SlotId(9415) => {
+            SlotId(9413) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt92(self.arena.alloc(Opt92::Alt1 { span }))
             }
             // Opt_93 = LinesClause
-            SlotId(9417) => {
+            SlotId(9415) => {
                 let &[lines_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189785,14 +189772,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_93 =
-            SlotId(9418) => {
+            SlotId(9416) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt93(self.arena.alloc(Opt93::Alt1 { span }))
             }
             // Alt_41 = TextOrIdentifier
-            SlotId(9420) => {
+            SlotId(9418) => {
                 let &[text_or_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189802,7 +189789,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_41 = UserVariable
-            SlotId(9422) => {
+            SlotId(9420) => {
                 let &[user_variable] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189813,7 +189800,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Plus_33 = {(TextOrIdentifier | UserVariable) ","}+ Layout "," Layout (TextOrIdentifier |
             // UserVariable)
-            SlotId(9428) => {
+            SlotId(9426) => {
                 let &[alt_41, layout_3, lit_2, layout_1, plus_33] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189827,7 +189814,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_33 = (TextOrIdentifier | UserVariable)
-            SlotId(9430) => {
+            SlotId(9428) => {
                 let &[alt_41] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189837,7 +189824,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_34 = {WindowDefinition ","}+ Layout "," Layout WindowDefinition
-            SlotId(9436) => {
+            SlotId(9434) => {
                 let &[
                     window_definition_4,
                     layout_3,
@@ -189858,7 +189845,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_34 = WindowDefinition
-            SlotId(9438) => {
+            SlotId(9436) => {
                 let &[window_definition] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189868,7 +189855,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_94 = WindowName
-            SlotId(9440) => {
+            SlotId(9438) => {
                 let &[window_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189878,14 +189865,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_94 =
-            SlotId(9441) => {
+            SlotId(9439) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt94(self.arena.alloc(Opt94::Alt1 { span }))
             }
             // Opt_95 = i"partition" Layout i"by" Layout OrderList
-            SlotId(9447) => {
+            SlotId(9445) => {
                 let &[order_list, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189899,14 +189886,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_95 =
-            SlotId(9448) => {
+            SlotId(9446) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt95(self.arena.alloc(Opt95::Alt1 { span }))
             }
             // Opt_96 = WindowFrameClause
-            SlotId(9450) => {
+            SlotId(9448) => {
                 let &[window_frame_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189916,14 +189903,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_96 =
-            SlotId(9451) => {
+            SlotId(9449) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt96(self.arena.alloc(Opt96::Alt1 { span }))
             }
             // Opt_97 = WindowFrameExclusion
-            SlotId(9453) => {
+            SlotId(9451) => {
                 let &[window_frame_exclusion] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189933,14 +189920,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_97 =
-            SlotId(9454) => {
+            SlotId(9452) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt97(self.arena.alloc(Opt97::Alt1 { span }))
             }
             // Opt_98 = i"recursive"
-            SlotId(9456) => {
+            SlotId(9454) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189950,14 +189937,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_98 =
-            SlotId(9457) => {
+            SlotId(9455) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt98(self.arena.alloc(Opt98::Alt1 { span }))
             }
             // Plus_35 = {CommonTableExpression ","}+ Layout "," Layout CommonTableExpression
-            SlotId(9463) => {
+            SlotId(9461) => {
                 let &[
                     common_table_expression_4,
                     layout_3,
@@ -189979,7 +189966,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_35 = CommonTableExpression
-            SlotId(9465) => {
+            SlotId(9463) => {
                 let &[common_table_expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -189990,7 +189977,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_99 = OlapOption
-            SlotId(9467) => {
+            SlotId(9465) => {
                 let &[olap_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190000,14 +189987,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_99 =
-            SlotId(9468) => {
+            SlotId(9466) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt99(self.arena.alloc(Opt99::Alt1 { span }))
             }
             // Alt_42 = i"rollup"
-            SlotId(9470) => {
+            SlotId(9468) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190017,7 +190004,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_42 = i"cube"
-            SlotId(9472) => {
+            SlotId(9470) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190027,7 +190014,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_36 = {GroupingSet ","}+ Layout "," Layout GroupingSet
-            SlotId(9478) => {
+            SlotId(9476) => {
                 let &[grouping_set_4, layout_3, lit_2, layout_1, grouping_sets_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190041,7 +190028,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_36 = GroupingSet
-            SlotId(9480) => {
+            SlotId(9478) => {
                 let &[grouping_set] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190051,7 +190038,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_100 = GroupList
-            SlotId(9482) => {
+            SlotId(9480) => {
                 let &[group_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190061,14 +190048,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_100 =
-            SlotId(9483) => {
+            SlotId(9481) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt100(self.arena.alloc(Opt100::Alt1 { span }))
             }
             // Alt_43 = i"dual"
-            SlotId(9485) => {
+            SlotId(9483) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190078,7 +190065,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_43 = TableReferenceList
-            SlotId(9487) => {
+            SlotId(9485) => {
                 let &[table_reference_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190088,7 +190075,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_37 = {TableReference ","}+ Layout "," Layout TableReference
-            SlotId(9493) => {
+            SlotId(9491) => {
                 let &[
                     table_reference_4,
                     layout_3,
@@ -190109,7 +190096,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_37 = TableReference
-            SlotId(9495) => {
+            SlotId(9493) => {
                 let &[table_reference] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190119,7 +190106,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_38 = {RowValueExplicit ","}+ Layout "," Layout RowValueExplicit
-            SlotId(9501) => {
+            SlotId(9499) => {
                 let &[
                     row_value_explicit_4,
                     layout_3,
@@ -190140,7 +190127,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_38 = RowValueExplicit
-            SlotId(9503) => {
+            SlotId(9501) => {
                 let &[row_value_explicit] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190150,7 +190137,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_39 = LockingClause+ Layout LockingClause
-            SlotId(9507) => {
+            SlotId(9505) => {
                 let &[locking_clause_2, layout, locking_clauses_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190162,7 +190149,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_39 = LockingClause
-            SlotId(9509) => {
+            SlotId(9507) => {
                 let &[locking_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190172,7 +190159,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_101 = i"of" Layout TableAliasRefList
-            SlotId(9513) => {
+            SlotId(9511) => {
                 let &[table_alias_ref_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190184,14 +190171,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_101 =
-            SlotId(9514) => {
+            SlotId(9512) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt101(self.arena.alloc(Opt101::Alt1 { span }))
             }
             // Opt_102 = LockedRowAction
-            SlotId(9516) => {
+            SlotId(9514) => {
                 let &[locked_row_action] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190201,14 +190188,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_102 =
-            SlotId(9517) => {
+            SlotId(9515) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt102(self.arena.alloc(Opt102::Alt1 { span }))
             }
             // Alt_44 = SelectItem
-            SlotId(9519) => {
+            SlotId(9517) => {
                 let &[select_item] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190218,7 +190205,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_44 = "*"
-            SlotId(9521) => {
+            SlotId(9519) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190228,7 +190215,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_40 = ("," SelectItem)+ Layout "," Layout SelectItem
-            SlotId(9527) => {
+            SlotId(9525) => {
                 let &[select_item, layout_3, lit_2, layout_1, plus_40] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190242,7 +190229,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_40 = "," Layout SelectItem
-            SlotId(9531) => {
+            SlotId(9529) => {
                 let &[select_item, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190254,7 +190241,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_19 = ("," SelectItem)+
-            SlotId(9533) => {
+            SlotId(9531) => {
                 let &[plus_40] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190264,14 +190251,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_19 =
-            SlotId(9534) => {
+            SlotId(9532) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star19(self.arena.alloc(Star19::Alt1 { span }))
             }
             // Opt_103 = SelectAlias
-            SlotId(9536) => {
+            SlotId(9534) => {
                 let &[select_alias] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190281,14 +190268,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_103 =
-            SlotId(9537) => {
+            SlotId(9535) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt103(self.arena.alloc(Opt103::Alt1 { span }))
             }
             // Alt_45 = Identifier
-            SlotId(9539) => {
+            SlotId(9537) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190298,7 +190285,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_45 = TextStringLiteral
-            SlotId(9541) => {
+            SlotId(9539) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190308,7 +190295,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_104 = i"inner"
-            SlotId(9543) => {
+            SlotId(9541) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190318,14 +190305,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_104 =
-            SlotId(9544) => {
+            SlotId(9542) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt104(self.arena.alloc(Opt104::Alt1 { span }))
             }
             // Alt_46 = i"left"
-            SlotId(9546) => {
+            SlotId(9544) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190335,7 +190322,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_46 = i"right"
-            SlotId(9548) => {
+            SlotId(9546) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190345,7 +190332,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_105 = i"outer"
-            SlotId(9550) => {
+            SlotId(9548) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190355,14 +190342,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_105 =
-            SlotId(9551) => {
+            SlotId(9549) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt105(self.arena.alloc(Opt105::Alt1 { span }))
             }
             // Alt_47 = i"inner"
-            SlotId(9553) => {
+            SlotId(9551) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190372,7 +190359,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_47 = i"cross"
-            SlotId(9555) => {
+            SlotId(9553) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190382,7 +190369,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_106 = (i"inner" | i"cross")
-            SlotId(9557) => {
+            SlotId(9555) => {
                 let &[alt_47] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190392,14 +190379,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_106 =
-            SlotId(9558) => {
+            SlotId(9556) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt106(self.arena.alloc(Opt106::Alt1 { span }))
             }
             // Opt_107 = IndexHintList
-            SlotId(9560) => {
+            SlotId(9558) => {
                 let &[index_hint_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190409,14 +190396,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_107 =
-            SlotId(9561) => {
+            SlotId(9559) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt107(self.arena.alloc(Opt107::Alt1 { span }))
             }
             // Opt_108 = TablesampleClause
-            SlotId(9563) => {
+            SlotId(9561) => {
                 let &[tablesample_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190426,14 +190413,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_108 =
-            SlotId(9564) => {
+            SlotId(9562) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt108(self.arena.alloc(Opt108::Alt1 { span }))
             }
             // Alt_48 = SingleTable
-            SlotId(9566) => {
+            SlotId(9564) => {
                 let &[single_table] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190443,7 +190430,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_48 = SingleTableParens
-            SlotId(9568) => {
+            SlotId(9566) => {
                 let &[single_table_parens] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190453,7 +190440,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_41 = {JtColumn ","}+ Layout "," Layout JtColumn
-            SlotId(9574) => {
+            SlotId(9572) => {
                 let &[jt_column_4, layout_3, lit_2, layout_1, jt_columns_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190467,7 +190454,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_41 = JtColumn
-            SlotId(9576) => {
+            SlotId(9574) => {
                 let &[jt_column] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190477,7 +190464,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_109 = i"exists"
-            SlotId(9578) => {
+            SlotId(9576) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190487,14 +190474,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_109 =
-            SlotId(9579) => {
+            SlotId(9577) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt109(self.arena.alloc(Opt109::Alt1 { span }))
             }
             // Opt_110 = OnEmptyOrErrorJsonTable
-            SlotId(9581) => {
+            SlotId(9579) => {
                 let &[on_empty_or_error_json_table] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190505,14 +190492,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_110 =
-            SlotId(9582) => {
+            SlotId(9580) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt110(self.arena.alloc(Opt110::Alt1 { span }))
             }
             // Opt_111 = OnError
-            SlotId(9584) => {
+            SlotId(9582) => {
                 let &[on_error] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190522,14 +190509,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_111 =
-            SlotId(9585) => {
+            SlotId(9583) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt111(self.arena.alloc(Opt111::Alt1 { span }))
             }
             // Alt_49 = i"as"
-            SlotId(9587) => {
+            SlotId(9585) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190539,7 +190526,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_49 = "="
-            SlotId(9589) => {
+            SlotId(9587) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190549,7 +190536,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_112 = (i"as" | "=")
-            SlotId(9591) => {
+            SlotId(9589) => {
                 let &[alt_49] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190559,14 +190546,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_112 =
-            SlotId(9592) => {
+            SlotId(9590) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt112(self.arena.alloc(Opt112::Alt1 { span }))
             }
             // Opt_113 = IndexHintClause
-            SlotId(9594) => {
+            SlotId(9592) => {
                 let &[index_hint_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190576,14 +190563,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_113 =
-            SlotId(9595) => {
+            SlotId(9593) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt113(self.arena.alloc(Opt113::Alt1 { span }))
             }
             // Opt_114 = IndexList
-            SlotId(9597) => {
+            SlotId(9595) => {
                 let &[index_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190593,14 +190580,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_114 =
-            SlotId(9598) => {
+            SlotId(9596) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt114(self.arena.alloc(Opt114::Alt1 { span }))
             }
             // Plus_42 = {IndexListElement ","}+ Layout "," Layout IndexListElement
-            SlotId(9604) => {
+            SlotId(9602) => {
                 let &[
                     index_list_element_4,
                     layout_3,
@@ -190621,7 +190608,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_42 = IndexListElement
-            SlotId(9606) => {
+            SlotId(9604) => {
                 let &[index_list_element] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190631,7 +190618,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_115 = i"low_priority"
-            SlotId(9608) => {
+            SlotId(9606) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190641,14 +190628,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_115 =
-            SlotId(9609) => {
+            SlotId(9607) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt115(self.arena.alloc(Opt115::Alt1 { span }))
             }
             // Opt_116 = i"work"
-            SlotId(9611) => {
+            SlotId(9609) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190658,14 +190645,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_116 =
-            SlotId(9612) => {
+            SlotId(9610) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt116(self.arena.alloc(Opt116::Alt1 { span }))
             }
             // Opt_117 = i"savepoint"
-            SlotId(9614) => {
+            SlotId(9612) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190675,14 +190662,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_117 =
-            SlotId(9615) => {
+            SlotId(9613) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt117(self.arena.alloc(Opt117::Alt1 { span }))
             }
             // Alt_50 = i"tables"
-            SlotId(9617) => {
+            SlotId(9615) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190692,7 +190679,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_50 = i"table"
-            SlotId(9619) => {
+            SlotId(9617) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190702,7 +190689,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_43 = {LockItem ","}+ Layout "," Layout LockItem
-            SlotId(9625) => {
+            SlotId(9623) => {
                 let &[lock_item_4, layout_3, lit_2, layout_1, lock_items_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190716,7 +190703,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_43 = LockItem
-            SlotId(9627) => {
+            SlotId(9625) => {
                 let &[lock_item] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190726,7 +190713,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_51 = i"tables"
-            SlotId(9629) => {
+            SlotId(9627) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190736,7 +190723,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_51 = i"table"
-            SlotId(9631) => {
+            SlotId(9629) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190746,7 +190733,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_51 = i"instance"
-            SlotId(9633) => {
+            SlotId(9631) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190756,7 +190743,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_118 = i"local"
-            SlotId(9635) => {
+            SlotId(9633) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190766,14 +190753,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_118 =
-            SlotId(9636) => {
+            SlotId(9634) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt118(self.arena.alloc(Opt118::Alt1 { span }))
             }
             // Alt_52 = i"start"
-            SlotId(9638) => {
+            SlotId(9636) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190783,7 +190770,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_52 = i"begin"
-            SlotId(9640) => {
+            SlotId(9638) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190793,7 +190780,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_53 = i"join"
-            SlotId(9642) => {
+            SlotId(9640) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190803,7 +190790,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_53 = i"resume"
-            SlotId(9644) => {
+            SlotId(9642) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190813,7 +190800,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_119 = (i"join" | i"resume")
-            SlotId(9646) => {
+            SlotId(9644) => {
                 let &[alt_53] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190823,14 +190810,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_119 =
-            SlotId(9647) => {
+            SlotId(9645) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt119(self.arena.alloc(Opt119::Alt1 { span }))
             }
             // Opt_121 = i"for" Layout i"migrate"
-            SlotId(9651) => {
+            SlotId(9649) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190842,14 +190829,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_121 =
-            SlotId(9652) => {
+            SlotId(9650) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt121(self.arena.alloc(Opt121::Alt1 { span }))
             }
             // Opt_120 = i"suspend" Layout (i"for" i"migrate")?
-            SlotId(9656) => {
+            SlotId(9654) => {
                 let &[opt_121, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190861,14 +190848,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_120 =
-            SlotId(9657) => {
+            SlotId(9655) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt120(self.arena.alloc(Opt120::Alt1 { span }))
             }
             // Opt_122 = i"one" Layout i"phase"
-            SlotId(9661) => {
+            SlotId(9659) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190880,14 +190867,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_122 =
-            SlotId(9662) => {
+            SlotId(9660) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt122(self.arena.alloc(Opt122::Alt1 { span }))
             }
             // Opt_123 = XaConvert
-            SlotId(9664) => {
+            SlotId(9662) => {
                 let &[xa_convert] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190897,14 +190884,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_123 =
-            SlotId(9665) => {
+            SlotId(9663) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt123(self.arena.alloc(Opt123::Alt1 { span }))
             }
             // Opt_125 = "," Layout UlongNumber
-            SlotId(9669) => {
+            SlotId(9667) => {
                 let &[ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190916,14 +190903,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_125 =
-            SlotId(9670) => {
+            SlotId(9668) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt125(self.arena.alloc(Opt125::Alt1 { span }))
             }
             // Opt_124 = "," Layout TextString Layout ("," UlongNumber)?
-            SlotId(9676) => {
+            SlotId(9674) => {
                 let &[opt_125, layout_3, text_string, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190937,14 +190924,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_124 =
-            SlotId(9677) => {
+            SlotId(9675) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt124(self.arena.alloc(Opt124::Alt1 { span }))
             }
             // Plus_44 = {ResetOption ","}+ Layout "," Layout ResetOption
-            SlotId(9683) => {
+            SlotId(9681) => {
                 let &[reset_option_4, layout_3, lit_2, layout_1, reset_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190958,7 +190945,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_44 = ResetOption
-            SlotId(9685) => {
+            SlotId(9683) => {
                 let &[reset_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190968,7 +190955,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_126 = IfExistsIdentifier
-            SlotId(9687) => {
+            SlotId(9685) => {
                 let &[if_exists_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190978,14 +190965,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_126 =
-            SlotId(9688) => {
+            SlotId(9686) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt126(self.arena.alloc(Opt126::Alt1 { span }))
             }
             // Opt_127 = SourceResetOptions
-            SlotId(9690) => {
+            SlotId(9688) => {
                 let &[source_reset_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -190995,14 +190982,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_127 =
-            SlotId(9691) => {
+            SlotId(9689) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt127(self.arena.alloc(Opt127::Alt1 { span }))
             }
             // Opt_128 = i"all"
-            SlotId(9693) => {
+            SlotId(9691) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191012,14 +190999,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_128 =
-            SlotId(9694) => {
+            SlotId(9692) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt128(self.arena.alloc(Opt128::Alt1 { span }))
             }
             // Opt_129 = Channel
-            SlotId(9696) => {
+            SlotId(9694) => {
                 let &[channel] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191029,14 +191016,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_129 =
-            SlotId(9697) => {
+            SlotId(9695) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt129(self.arena.alloc(Opt129::Alt1 { span }))
             }
             // Plus_45 = {SourceDefinition ","}+ Layout "," Layout SourceDefinition
-            SlotId(9703) => {
+            SlotId(9701) => {
                 let &[
                     source_definition_4,
                     layout_3,
@@ -191057,7 +191044,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_45 = SourceDefinition
-            SlotId(9705) => {
+            SlotId(9703) => {
                 let &[source_definition] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191067,7 +191054,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_46 = {UlongNumber ","}+ Layout "," Layout UlongNumber
-            SlotId(9711) => {
+            SlotId(9709) => {
                 let &[ulong_number_4, layout_3, lit_2, layout_1, ulong_numbers_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191081,7 +191068,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_46 = UlongNumber
-            SlotId(9713) => {
+            SlotId(9711) => {
                 let &[ulong_number] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191091,7 +191078,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_20 = {UlongNumber ","}+
-            SlotId(9715) => {
+            SlotId(9713) => {
                 let &[ulong_numbers] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191101,14 +191088,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_20 =
-            SlotId(9716) => {
+            SlotId(9714) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star20(self.arena.alloc(Star20::Alt1 { span }))
             }
             // Plus_47 = {FilterDefinition ","}+ Layout "," Layout FilterDefinition
-            SlotId(9722) => {
+            SlotId(9720) => {
                 let &[
                     filter_definition_4,
                     layout_3,
@@ -191129,7 +191116,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_47 = FilterDefinition
-            SlotId(9724) => {
+            SlotId(9722) => {
                 let &[filter_definition] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191139,7 +191126,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_130 = FilterDbList
-            SlotId(9726) => {
+            SlotId(9724) => {
                 let &[filter_db_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191149,14 +191136,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_130 =
-            SlotId(9727) => {
+            SlotId(9725) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt130(self.arena.alloc(Opt130::Alt1 { span }))
             }
             // Opt_131 = FilterTableList
-            SlotId(9729) => {
+            SlotId(9727) => {
                 let &[filter_table_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191166,14 +191153,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_131 =
-            SlotId(9730) => {
+            SlotId(9728) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt131(self.arena.alloc(Opt131::Alt1 { span }))
             }
             // Opt_132 = FilterStringList
-            SlotId(9732) => {
+            SlotId(9730) => {
                 let &[filter_string_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191183,14 +191170,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_132 =
-            SlotId(9733) => {
+            SlotId(9731) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt132(self.arena.alloc(Opt132::Alt1 { span }))
             }
             // Opt_133 = FilterDbPairList
-            SlotId(9735) => {
+            SlotId(9733) => {
                 let &[filter_db_pair_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191200,14 +191187,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_133 =
-            SlotId(9736) => {
+            SlotId(9734) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt133(self.arena.alloc(Opt133::Alt1 { span }))
             }
             // Plus_48 = {SchemaRef ","}+ Layout "," Layout SchemaRef
-            SlotId(9742) => {
+            SlotId(9740) => {
                 let &[schema_ref_4, layout_3, lit_2, layout_1, schema_refs_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191221,7 +191208,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_48 = SchemaRef
-            SlotId(9744) => {
+            SlotId(9742) => {
                 let &[schema_ref] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191231,7 +191218,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_49 = {FilterTableRef ","}+ Layout "," Layout FilterTableRef
-            SlotId(9750) => {
+            SlotId(9748) => {
                 let &[
                     filter_table_ref_4,
                     layout_3,
@@ -191252,7 +191239,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_49 = FilterTableRef
-            SlotId(9752) => {
+            SlotId(9750) => {
                 let &[filter_table_ref] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191262,7 +191249,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_50 = {FilterWildDbTableString ","}+ Layout "," Layout FilterWildDbTableString
-            SlotId(9758) => {
+            SlotId(9756) => {
                 let &[
                     filter_wild_db_table_string_4,
                     layout_3,
@@ -191284,7 +191271,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_50 = FilterWildDbTableString
-            SlotId(9760) => {
+            SlotId(9758) => {
                 let &[filter_wild_db_table_string] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191295,7 +191282,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_51 = {SchemaIdentifierPair ","}+ Layout "," Layout SchemaIdentifierPair
-            SlotId(9766) => {
+            SlotId(9764) => {
                 let &[
                     schema_identifier_pair_4,
                     layout_3,
@@ -191317,7 +191304,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_51 = SchemaIdentifierPair
-            SlotId(9768) => {
+            SlotId(9766) => {
                 let &[schema_identifier_pair] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191327,7 +191314,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_134 = ReplicaThreadOptions
-            SlotId(9770) => {
+            SlotId(9768) => {
                 let &[replica_thread_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191337,14 +191324,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_134 =
-            SlotId(9771) => {
+            SlotId(9769) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt134(self.arena.alloc(Opt134::Alt1 { span }))
             }
             // Opt_135 = i"until" Layout ReplicaUntil
-            SlotId(9775) => {
+            SlotId(9773) => {
                 let &[replica_until, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191356,14 +191343,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_135 =
-            SlotId(9776) => {
+            SlotId(9774) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt135(self.arena.alloc(Opt135::Alt1 { span }))
             }
             // Opt_136 = UserOption
-            SlotId(9778) => {
+            SlotId(9776) => {
                 let &[user_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191373,14 +191360,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_136 =
-            SlotId(9779) => {
+            SlotId(9777) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt136(self.arena.alloc(Opt136::Alt1 { span }))
             }
             // Opt_137 = PasswordOption
-            SlotId(9781) => {
+            SlotId(9779) => {
                 let &[password_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191390,14 +191377,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_137 =
-            SlotId(9782) => {
+            SlotId(9780) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt137(self.arena.alloc(Opt137::Alt1 { span }))
             }
             // Opt_138 = DefaultAuthOption
-            SlotId(9784) => {
+            SlotId(9782) => {
                 let &[default_auth_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191407,14 +191394,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_138 =
-            SlotId(9785) => {
+            SlotId(9783) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt138(self.arena.alloc(Opt138::Alt1 { span }))
             }
             // Opt_139 = PluginDirOption
-            SlotId(9787) => {
+            SlotId(9785) => {
                 let &[plugin_dir_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191424,14 +191411,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_139 =
-            SlotId(9788) => {
+            SlotId(9786) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt139(self.arena.alloc(Opt139::Alt1 { span }))
             }
             // Plus_52 = {SourceFileDef ","}+ Layout "," Layout SourceFileDef
-            SlotId(9794) => {
+            SlotId(9792) => {
                 let &[
                     source_file_def_4,
                     layout_3,
@@ -191452,7 +191439,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_52 = SourceFileDef
-            SlotId(9796) => {
+            SlotId(9794) => {
                 let &[source_file_def] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191462,7 +191449,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_54 = i"sql_before_gtids"
-            SlotId(9798) => {
+            SlotId(9796) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191472,7 +191459,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_54 = i"sql_after_gtids"
-            SlotId(9800) => {
+            SlotId(9798) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191482,7 +191469,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_53 = ("," SourceFileDef)+ Layout "," Layout SourceFileDef
-            SlotId(9806) => {
+            SlotId(9804) => {
                 let &[source_file_def, layout_3, lit_2, layout_1, plus_53] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191496,7 +191483,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_53 = "," Layout SourceFileDef
-            SlotId(9810) => {
+            SlotId(9808) => {
                 let &[source_file_def, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191508,7 +191495,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_21 = ("," SourceFileDef)+
-            SlotId(9812) => {
+            SlotId(9810) => {
                 let &[plus_53] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191518,14 +191505,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_21 =
-            SlotId(9813) => {
+            SlotId(9811) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star21(self.arena.alloc(Star21::Alt1 { span }))
             }
             // Plus_54 = {ReplicaThreadOption ","}+ Layout "," Layout ReplicaThreadOption
-            SlotId(9819) => {
+            SlotId(9817) => {
                 let &[
                     replica_thread_option_4,
                     layout_3,
@@ -191546,7 +191533,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_54 = ReplicaThreadOption
-            SlotId(9821) => {
+            SlotId(9819) => {
                 let &[replica_thread_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191556,7 +191543,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_55 = {GroupReplicationStartOption ","}+ Layout "," Layout GroupReplicationStartOption
-            SlotId(9827) => {
+            SlotId(9825) => {
                 let &[
                     group_replication_start_option_4,
                     layout_3,
@@ -191579,7 +191566,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_55 = GroupReplicationStartOption
-            SlotId(9829) => {
+            SlotId(9827) => {
                 let &[group_replication_start_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191590,7 +191577,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_55 = TextLiteral
-            SlotId(9831) => {
+            SlotId(9829) => {
                 let &[text_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191600,7 +191587,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_55 = UserVariable
-            SlotId(9833) => {
+            SlotId(9831) => {
                 let &[user_variable] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191610,7 +191597,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_56 = i"deallocate"
-            SlotId(9835) => {
+            SlotId(9833) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191620,7 +191607,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_56 = i"drop"
-            SlotId(9837) => {
+            SlotId(9835) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191630,7 +191617,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_140 = i"using" Layout ExecuteVarList
-            SlotId(9841) => {
+            SlotId(9839) => {
                 let &[execute_var_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191642,14 +191629,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_140 =
-            SlotId(9842) => {
+            SlotId(9840) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt140(self.arena.alloc(Opt140::Alt1 { span }))
             }
             // Plus_56 = {UserVariable ","}+ Layout "," Layout UserVariable
-            SlotId(9848) => {
+            SlotId(9846) => {
                 let &[user_variable_4, layout_3, lit_2, layout_1, user_variables_0] = children
                 else {
                     ParseTree::unexpected_node()
@@ -191664,7 +191651,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_56 = UserVariable
-            SlotId(9850) => {
+            SlotId(9848) => {
                 let &[user_variable] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191674,7 +191661,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_141 = Equal
-            SlotId(9852) => {
+            SlotId(9850) => {
                 let &[equal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191684,14 +191671,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_141 =
-            SlotId(9853) => {
+            SlotId(9851) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt141(self.arena.alloc(Opt141::Alt1 { span }))
             }
             // Opt_142 = DataDirSSL
-            SlotId(9855) => {
+            SlotId(9853) => {
                 let &[data_dir_ssl] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191701,14 +191688,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_142 =
-            SlotId(9856) => {
+            SlotId(9854) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt142(self.arena.alloc(Opt142::Alt1 { span }))
             }
             // Opt_143 = Ssl
-            SlotId(9858) => {
+            SlotId(9856) => {
                 let &[ssl] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191718,14 +191705,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_143 =
-            SlotId(9859) => {
+            SlotId(9857) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt143(self.arena.alloc(Opt143::Alt1 { span }))
             }
             // Opt_144 = i"no"
-            SlotId(9861) => {
+            SlotId(9859) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191735,14 +191722,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_144 =
-            SlotId(9862) => {
+            SlotId(9860) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt144(self.arena.alloc(Opt144::Alt1 { span }))
             }
             // Alt_57 = IdentifiedByRandomPassword
-            SlotId(9864) => {
+            SlotId(9862) => {
                 let &[identified_by_random_password] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191753,7 +191740,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_57 = IdentifiedByPassword
-            SlotId(9866) => {
+            SlotId(9864) => {
                 let &[identified_by_password] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191763,7 +191750,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_145 = ReplacePassword
-            SlotId(9868) => {
+            SlotId(9866) => {
                 let &[replace_password] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191773,14 +191760,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_145 =
-            SlotId(9869) => {
+            SlotId(9867) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt145(self.arena.alloc(Opt145::Alt1 { span }))
             }
             // Opt_146 = RetainCurrentPassword
-            SlotId(9871) => {
+            SlotId(9869) => {
                 let &[retain_current_password] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191791,14 +191778,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_146 =
-            SlotId(9872) => {
+            SlotId(9870) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt146(self.arena.alloc(Opt146::Alt1 { span }))
             }
             // Alt_58 = i"all"
-            SlotId(9874) => {
+            SlotId(9872) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191808,7 +191795,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_58 = i"none"
-            SlotId(9876) => {
+            SlotId(9874) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191818,7 +191805,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_58 = RoleList
-            SlotId(9878) => {
+            SlotId(9876) => {
                 let &[role_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191828,7 +191815,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_57 = {AlterUser ","}+ Layout "," Layout AlterUser
-            SlotId(9884) => {
+            SlotId(9882) => {
                 let &[alter_user_4, layout_3, lit_2, layout_1, alter_users_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191842,7 +191829,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_57 = AlterUser
-            SlotId(9886) => {
+            SlotId(9884) => {
                 let &[alter_user] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191852,7 +191839,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_147 = i"replace" Layout TextStringLiteral
-            SlotId(9890) => {
+            SlotId(9888) => {
                 let &[text_string_literal, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191864,14 +191851,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_147 =
-            SlotId(9891) => {
+            SlotId(9889) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt147(self.arena.alloc(Opt147::Alt1 { span }))
             }
             // Opt_148 = DiscardOldPassword
-            SlotId(9893) => {
+            SlotId(9891) => {
                 let &[discard_old_password] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191881,14 +191868,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_148 =
-            SlotId(9894) => {
+            SlotId(9892) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt148(self.arena.alloc(Opt148::Alt1 { span }))
             }
             // Opt_149 = i"add" Layout Factor Layout Identification
-            SlotId(9900) => {
+            SlotId(9898) => {
                 let &[identification, layout_3, factor, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191902,14 +191889,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_149 =
-            SlotId(9901) => {
+            SlotId(9899) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt149(self.arena.alloc(Opt149::Alt1 { span }))
             }
             // Opt_150 = i"modify" Layout Factor Layout Identification
-            SlotId(9907) => {
+            SlotId(9905) => {
                 let &[identification, layout_3, factor, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191923,14 +191910,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_150 =
-            SlotId(9908) => {
+            SlotId(9906) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt150(self.arena.alloc(Opt150::Alt1 { span }))
             }
             // Opt_151 = i"drop" Layout Factor
-            SlotId(9912) => {
+            SlotId(9910) => {
                 let &[factor, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191942,14 +191929,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_151 =
-            SlotId(9913) => {
+            SlotId(9911) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt151(self.arena.alloc(Opt151::Alt1 { span }))
             }
             // Alt_59 = i"session_user("
-            SlotId(9915) => {
+            SlotId(9913) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191959,7 +191946,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_59 = i"system_user("
-            SlotId(9917) => {
+            SlotId(9915) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191969,7 +191956,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_152 = DefaultRoleClause
-            SlotId(9919) => {
+            SlotId(9917) => {
                 let &[default_role_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191979,14 +191966,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_152 =
-            SlotId(9920) => {
+            SlotId(9918) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt152(self.arena.alloc(Opt152::Alt1 { span }))
             }
             // Opt_153 = RequireClause
-            SlotId(9922) => {
+            SlotId(9920) => {
                 let &[require_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -191996,14 +191983,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_153 =
-            SlotId(9923) => {
+            SlotId(9921) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt153(self.arena.alloc(Opt153::Alt1 { span }))
             }
             // Opt_154 = ConnectOptions
-            SlotId(9925) => {
+            SlotId(9923) => {
                 let &[connect_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192013,14 +192000,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_154 =
-            SlotId(9926) => {
+            SlotId(9924) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt154(self.arena.alloc(Opt154::Alt1 { span }))
             }
             // Plus_58 = AccountLockPasswordExpireOptions+ Layout AccountLockPasswordExpireOptions
-            SlotId(9930) => {
+            SlotId(9928) => {
                 let &[
                     account_lock_password_expire_options_2,
                     layout,
@@ -192042,7 +192029,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 )
             }
             // Plus_58 = AccountLockPasswordExpireOptions
-            SlotId(9932) => {
+            SlotId(9930) => {
                 let &[account_lock_password_expire_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192055,7 +192042,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 )
             }
             // Star_22 = AccountLockPasswordExpireOptions+
-            SlotId(9934) => {
+            SlotId(9932) => {
                 let &[account_lock_password_expire_optionses] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192066,14 +192053,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_22 =
-            SlotId(9935) => {
+            SlotId(9933) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star22(self.arena.alloc(Star22::Alt1 { span }))
             }
             // Opt_155 = UserAttributes
-            SlotId(9937) => {
+            SlotId(9935) => {
                 let &[user_attributes] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192083,14 +192070,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_155 =
-            SlotId(9938) => {
+            SlotId(9936) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt155(self.arena.alloc(Opt155::Alt1 { span }))
             }
             // Alt_60 = i"ssl"
-            SlotId(9940) => {
+            SlotId(9938) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192100,7 +192087,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_60 = i"x509"
-            SlotId(9942) => {
+            SlotId(9940) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192110,7 +192097,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_60 = i"none"
-            SlotId(9944) => {
+            SlotId(9942) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192120,7 +192107,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_59 = ConnectOption+ Layout ConnectOption
-            SlotId(9948) => {
+            SlotId(9946) => {
                 let &[connect_option_2, layout, connect_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192132,7 +192119,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_59 = ConnectOption
-            SlotId(9950) => {
+            SlotId(9948) => {
                 let &[connect_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192142,7 +192129,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_61 = i"lock"
-            SlotId(9952) => {
+            SlotId(9950) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192152,7 +192139,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_61 = i"unlock"
-            SlotId(9954) => {
+            SlotId(9952) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192162,7 +192149,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_62 = i"interval" Layout RealUlongNumber Layout DAY
-            SlotId(9960) => {
+            SlotId(9958) => {
                 let &[day, layout_3, real_ulong_number, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192176,7 +192163,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_62 = i"never"
-            SlotId(9962) => {
+            SlotId(9960) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192186,7 +192173,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_62 = i"default"
-            SlotId(9964) => {
+            SlotId(9962) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192196,7 +192183,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_156 = (i"interval" RealUlongNumber DAY | i"never" | i"default")
-            SlotId(9966) => {
+            SlotId(9964) => {
                 let &[alt_62] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192206,14 +192193,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_156 =
-            SlotId(9967) => {
+            SlotId(9965) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt156(self.arena.alloc(Opt156::Alt1 { span }))
             }
             // Alt_63 = RealUlongNumber
-            SlotId(9969) => {
+            SlotId(9967) => {
                 let &[real_ulong_number] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192223,7 +192210,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_63 = i"default"
-            SlotId(9971) => {
+            SlotId(9969) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192233,7 +192220,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_64 = RealUlongNumber Layout DAY
-            SlotId(9975) => {
+            SlotId(9973) => {
                 let &[day, layout, real_ulong_number] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192245,7 +192232,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_64 = i"default"
-            SlotId(9977) => {
+            SlotId(9975) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192255,7 +192242,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_65 = i"default"
-            SlotId(9979) => {
+            SlotId(9977) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192265,7 +192252,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_65 = i"optional"
-            SlotId(9981) => {
+            SlotId(9979) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192275,7 +192262,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_157 = (i"default" | i"optional")
-            SlotId(9983) => {
+            SlotId(9981) => {
                 let &[alt_65] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192285,14 +192272,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_157 =
-            SlotId(9984) => {
+            SlotId(9982) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt157(self.arena.alloc(Opt157::Alt1 { span }))
             }
             // Alt_66 = RealUlongNumber
-            SlotId(9986) => {
+            SlotId(9984) => {
                 let &[real_ulong_number] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192302,7 +192289,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_66 = i"unbounded"
-            SlotId(9988) => {
+            SlotId(9986) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192312,7 +192299,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_158 = i"with" Layout i"admin" Layout i"option"
-            SlotId(9994) => {
+            SlotId(9992) => {
                 let &[lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192326,14 +192313,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_158 =
-            SlotId(9995) => {
+            SlotId(9993) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt158(self.arena.alloc(Opt158::Alt1 { span }))
             }
             // Opt_159 = AclType
-            SlotId(9997) => {
+            SlotId(9995) => {
                 let &[acl_type] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192343,14 +192330,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_159 =
-            SlotId(9998) => {
+            SlotId(9996) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt159(self.arena.alloc(Opt159::Alt1 { span }))
             }
             // Opt_160 = GrantOptions
-            SlotId(10000) => {
+            SlotId(9998) => {
                 let &[grant_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192360,14 +192347,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_160 =
-            SlotId(10001) => {
+            SlotId(9999) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt160(self.arena.alloc(Opt160::Alt1 { span }))
             }
             // Opt_161 = GrantAs
-            SlotId(10003) => {
+            SlotId(10001) => {
                 let &[grant_as] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192377,14 +192364,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_161 =
-            SlotId(10004) => {
+            SlotId(10002) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt161(self.arena.alloc(Opt161::Alt1 { span }))
             }
             // Opt_162 = i"privileges"
-            SlotId(10006) => {
+            SlotId(10004) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192394,14 +192381,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_162 =
-            SlotId(10007) => {
+            SlotId(10005) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt162(self.arena.alloc(Opt162::Alt1 { span }))
             }
             // Opt_163 = i"with" Layout i"grant" Layout i"option"
-            SlotId(10013) => {
+            SlotId(10011) => {
                 let &[lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192415,14 +192402,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_163 =
-            SlotId(10014) => {
+            SlotId(10012) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt163(self.arena.alloc(Opt163::Alt1 { span }))
             }
             // Opt_164 = ExceptRoleList
-            SlotId(10016) => {
+            SlotId(10014) => {
                 let &[except_role_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192432,14 +192419,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_164 =
-            SlotId(10017) => {
+            SlotId(10015) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt164(self.arena.alloc(Opt164::Alt1 { span }))
             }
             // Group_2 = User Layout i"to" Layout User
-            SlotId(10023) => {
+            SlotId(10021) => {
                 let &[user_4, layout_3, lit_2, layout_1, user_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192453,7 +192440,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_60 = {(User i"to" User) ","}+ Layout "," Layout (User i"to" User)
-            SlotId(10029) => {
+            SlotId(10027) => {
                 let &[group_2, layout_3, lit_2, layout_1, plus_60] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192467,7 +192454,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_60 = (User i"to" User)
-            SlotId(10031) => {
+            SlotId(10029) => {
                 let &[group_2] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192477,7 +192464,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_165 = IgnoreUnknownUser
-            SlotId(10033) => {
+            SlotId(10031) => {
                 let &[ignore_unknown_user] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192487,14 +192474,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_165 =
-            SlotId(10034) => {
+            SlotId(10032) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt165(self.arena.alloc(Opt165::Alt1 { span }))
             }
             // Plus_61 = {RoleOrPrivilege ","}+ Layout "," Layout RoleOrPrivilege
-            SlotId(10040) => {
+            SlotId(10038) => {
                 let &[
                     role_or_privilege_4,
                     layout_3,
@@ -192515,7 +192502,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_61 = RoleOrPrivilege
-            SlotId(10042) => {
+            SlotId(10040) => {
                 let &[role_or_privilege] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192525,7 +192512,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_67 = i"select"
-            SlotId(10044) => {
+            SlotId(10042) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192535,7 +192522,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_67 = i"insert"
-            SlotId(10046) => {
+            SlotId(10044) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192545,7 +192532,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_67 = i"update"
-            SlotId(10048) => {
+            SlotId(10046) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192555,7 +192542,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_67 = i"references"
-            SlotId(10050) => {
+            SlotId(10048) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192565,7 +192552,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"delete"
-            SlotId(10052) => {
+            SlotId(10050) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192575,7 +192562,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"usage"
-            SlotId(10054) => {
+            SlotId(10052) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192585,7 +192572,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"index"
-            SlotId(10056) => {
+            SlotId(10054) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192595,7 +192582,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"drop"
-            SlotId(10058) => {
+            SlotId(10056) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192605,7 +192592,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"execute"
-            SlotId(10060) => {
+            SlotId(10058) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192615,7 +192602,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"reload"
-            SlotId(10062) => {
+            SlotId(10060) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192625,7 +192612,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"shutdown"
-            SlotId(10064) => {
+            SlotId(10062) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192635,7 +192622,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"process"
-            SlotId(10066) => {
+            SlotId(10064) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192645,7 +192632,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"file"
-            SlotId(10068) => {
+            SlotId(10066) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192655,7 +192642,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"proxy"
-            SlotId(10070) => {
+            SlotId(10068) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192665,7 +192652,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"super"
-            SlotId(10072) => {
+            SlotId(10070) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192675,7 +192662,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"event"
-            SlotId(10074) => {
+            SlotId(10072) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192685,7 +192672,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_68 = i"trigger"
-            SlotId(10076) => {
+            SlotId(10074) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192695,7 +192682,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_70 = i"routine"
-            SlotId(10078) => {
+            SlotId(10076) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192705,7 +192692,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_70 = i"tablespace"
-            SlotId(10080) => {
+            SlotId(10078) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192715,7 +192702,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_70 = i"user"
-            SlotId(10082) => {
+            SlotId(10080) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192725,7 +192712,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_70 = i"view"
-            SlotId(10084) => {
+            SlotId(10082) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192735,7 +192722,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_69 = i"temporary" Layout i"tables"
-            SlotId(10088) => {
+            SlotId(10086) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192747,7 +192734,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_69 = (i"routine" | i"tablespace" | i"user" | i"view")
-            SlotId(10090) => {
+            SlotId(10088) => {
                 let &[alt_70] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192757,7 +192744,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_166 = (i"temporary" i"tables" | (i"routine" | i"tablespace" | i"user" | i"view"))
-            SlotId(10092) => {
+            SlotId(10090) => {
                 let &[alt_69] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192767,14 +192754,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_166 =
-            SlotId(10093) => {
+            SlotId(10091) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt166(self.arena.alloc(Opt166::Alt1 { span }))
             }
             // Alt_71 = i"client"
-            SlotId(10095) => {
+            SlotId(10093) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192784,7 +192771,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_71 = i"slave"
-            SlotId(10097) => {
+            SlotId(10095) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192794,7 +192781,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_167 = i"routine"
-            SlotId(10099) => {
+            SlotId(10097) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192804,14 +192791,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_167 =
-            SlotId(10100) => {
+            SlotId(10098) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt167(self.arena.alloc(Opt167::Alt1 { span }))
             }
             // Alt_72 = i"create"
-            SlotId(10102) => {
+            SlotId(10100) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192821,7 +192808,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_72 = i"drop"
-            SlotId(10104) => {
+            SlotId(10102) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192831,7 +192818,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_168 = i"and"
-            SlotId(10106) => {
+            SlotId(10104) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192841,14 +192828,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_168 =
-            SlotId(10107) => {
+            SlotId(10105) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt168(self.arena.alloc(Opt168::Alt1 { span }))
             }
             // Plus_62 = {RequireListElement i"and"?}+ Layout i"and"? Layout RequireListElement
-            SlotId(10113) => {
+            SlotId(10111) => {
                 let &[
                     require_list_element_4,
                     layout_3,
@@ -192869,7 +192856,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_62 = RequireListElement
-            SlotId(10115) => {
+            SlotId(10113) => {
                 let &[require_list_element] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192879,7 +192866,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_73 = i"none"
-            SlotId(10117) => {
+            SlotId(10115) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192889,7 +192876,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_73 = i"default"
-            SlotId(10119) => {
+            SlotId(10117) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192899,7 +192886,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_74 = RoleList
-            SlotId(10121) => {
+            SlotId(10119) => {
                 let &[role_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192909,7 +192896,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_74 = i"none"
-            SlotId(10123) => {
+            SlotId(10121) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192919,7 +192906,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_74 = i"all"
-            SlotId(10125) => {
+            SlotId(10123) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192929,7 +192916,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_169 = i"except" Layout RoleList
-            SlotId(10129) => {
+            SlotId(10127) => {
                 let &[role_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192941,14 +192928,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_169 =
-            SlotId(10130) => {
+            SlotId(10128) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt169(self.arena.alloc(Opt169::Alt1 { span }))
             }
             // Plus_63 = {Role ","}+ Layout "," Layout Role
-            SlotId(10136) => {
+            SlotId(10134) => {
                 let &[role_4, layout_3, lit_2, layout_1, roles_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192962,7 +192949,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_63 = Role
-            SlotId(10138) => {
+            SlotId(10136) => {
                 let &[role] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192972,7 +192959,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_170 = UserVariable
-            SlotId(10140) => {
+            SlotId(10138) => {
                 let &[user_variable] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192982,14 +192969,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_170 =
-            SlotId(10141) => {
+            SlotId(10139) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt170(self.arena.alloc(Opt170::Alt1 { span }))
             }
             // Opt_171 = Histogram
-            SlotId(10143) => {
+            SlotId(10141) => {
                 let &[histogram] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -192999,14 +192986,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_171 =
-            SlotId(10144) => {
+            SlotId(10142) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt171(self.arena.alloc(Opt171::Alt1 { span }))
             }
             // Alt_75 = i"quick"
-            SlotId(10146) => {
+            SlotId(10144) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193016,7 +193003,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_75 = i"extended"
-            SlotId(10148) => {
+            SlotId(10146) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193026,7 +193013,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_172 = (i"quick" | i"extended")
-            SlotId(10150) => {
+            SlotId(10148) => {
                 let &[alt_75] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193036,14 +193023,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_172 =
-            SlotId(10151) => {
+            SlotId(10149) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt172(self.arena.alloc(Opt172::Alt1 { span }))
             }
             // Alt_76 = i"manual"
-            SlotId(10153) => {
+            SlotId(10151) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193053,7 +193040,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_76 = i"auto"
-            SlotId(10155) => {
+            SlotId(10153) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193063,7 +193050,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_173 = HistogramNumBuckets
-            SlotId(10157) => {
+            SlotId(10155) => {
                 let &[histogram_num_buckets] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193073,14 +193060,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_173 =
-            SlotId(10158) => {
+            SlotId(10156) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt173(self.arena.alloc(Opt173::Alt1 { span }))
             }
             // Opt_174 = HistogramAutoUpdate
-            SlotId(10160) => {
+            SlotId(10158) => {
                 let &[histogram_auto_update] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193090,14 +193077,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_174 =
-            SlotId(10161) => {
+            SlotId(10159) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt174(self.arena.alloc(Opt174::Alt1 { span }))
             }
             // Alt_77 = i"quick"
-            SlotId(10163) => {
+            SlotId(10161) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193107,7 +193094,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_77 = i"fast"
-            SlotId(10165) => {
+            SlotId(10163) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193117,7 +193104,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_77 = i"medium"
-            SlotId(10167) => {
+            SlotId(10165) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193127,7 +193114,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_77 = i"extended"
-            SlotId(10169) => {
+            SlotId(10167) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193137,7 +193124,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_77 = i"changed"
-            SlotId(10171) => {
+            SlotId(10169) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193147,7 +193134,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_64 = {ComponentRef ","}+ Layout "," Layout ComponentRef
-            SlotId(10177) => {
+            SlotId(10175) => {
                 let &[component_ref_4, layout_3, lit_2, layout_1, component_refs_0] = children
                 else {
                     ParseTree::unexpected_node()
@@ -193162,7 +193149,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_64 = ComponentRef
-            SlotId(10179) => {
+            SlotId(10177) => {
                 let &[component_ref] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193172,7 +193159,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_175 = InstallSetValueList
-            SlotId(10181) => {
+            SlotId(10179) => {
                 let &[install_set_value_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193182,14 +193169,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_175 =
-            SlotId(10182) => {
+            SlotId(10180) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt175(self.arena.alloc(Opt175::Alt1 { span }))
             }
             // Opt_176 = InstallOptionType
-            SlotId(10184) => {
+            SlotId(10182) => {
                 let &[install_option_type] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193199,14 +193186,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_176 =
-            SlotId(10185) => {
+            SlotId(10183) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt176(self.arena.alloc(Opt176::Alt1 { span }))
             }
             // Plus_65 = {InstallSetValue ","}+ Layout "," Layout InstallSetValue
-            SlotId(10191) => {
+            SlotId(10189) => {
                 let &[
                     install_set_value_4,
                     layout_3,
@@ -193227,7 +193214,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_65 = InstallSetValue
-            SlotId(10193) => {
+            SlotId(10191) => {
                 let &[install_set_value] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193237,7 +193224,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_177 = i"for" Layout User
-            SlotId(10197) => {
+            SlotId(10195) => {
                 let &[user, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193249,14 +193236,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_177 =
-            SlotId(10198) => {
+            SlotId(10196) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt177(self.arena.alloc(Opt177::Alt1 { span }))
             }
             // Opt_178 = "," Layout IsolationLevel
-            SlotId(10202) => {
+            SlotId(10200) => {
                 let &[isolation_level, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193268,14 +193255,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_178 =
-            SlotId(10203) => {
+            SlotId(10201) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt178(self.arena.alloc(Opt178::Alt1 { span }))
             }
             // Opt_179 = "," Layout TransactionAccessMode
-            SlotId(10207) => {
+            SlotId(10205) => {
                 let &[transaction_access_mode, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193288,14 +193275,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_179 =
-            SlotId(10208) => {
+            SlotId(10206) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt179(self.arena.alloc(Opt179::Alt1 { span }))
             }
             // Alt_78 = i"write"
-            SlotId(10210) => {
+            SlotId(10208) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193305,7 +193292,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_78 = i"only"
-            SlotId(10212) => {
+            SlotId(10210) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193315,7 +193302,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_79 = i"committed"
-            SlotId(10214) => {
+            SlotId(10212) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193325,7 +193312,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_79 = i"uncommitted"
-            SlotId(10216) => {
+            SlotId(10214) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193335,7 +193322,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_66 = ("," OptionValue)+ Layout "," Layout OptionValue
-            SlotId(10222) => {
+            SlotId(10220) => {
                 let &[option_value, layout_3, lit_2, layout_1, plus_66] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193349,7 +193336,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_66 = "," Layout OptionValue
-            SlotId(10226) => {
+            SlotId(10224) => {
                 let &[option_value, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193361,7 +193348,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_23 = ("," OptionValue)+
-            SlotId(10228) => {
+            SlotId(10226) => {
                 let &[plus_66] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193371,14 +193358,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_23 =
-            SlotId(10229) => {
+            SlotId(10227) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star23(self.arena.alloc(Star23::Alt1 { span }))
             }
             // Opt_180 = LikeOrWhere
-            SlotId(10231) => {
+            SlotId(10229) => {
                 let &[like_or_where] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193388,14 +193375,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_180 =
-            SlotId(10232) => {
+            SlotId(10230) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt180(self.arena.alloc(Opt180::Alt1 { span }))
             }
             // Opt_181 = ShowCommandType
-            SlotId(10234) => {
+            SlotId(10232) => {
                 let &[show_command_type] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193405,14 +193392,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_181 =
-            SlotId(10235) => {
+            SlotId(10233) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt181(self.arena.alloc(Opt181::Alt1 { span }))
             }
             // Opt_182 = InDb
-            SlotId(10237) => {
+            SlotId(10235) => {
                 let &[in_db] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193422,14 +193409,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_182 =
-            SlotId(10238) => {
+            SlotId(10236) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt182(self.arena.alloc(Opt182::Alt1 { span }))
             }
             // Opt_183 = i"full"
-            SlotId(10240) => {
+            SlotId(10238) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193439,14 +193426,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_183 =
-            SlotId(10241) => {
+            SlotId(10239) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt183(self.arena.alloc(Opt183::Alt1 { span }))
             }
             // Alt_80 = i"from"
-            SlotId(10243) => {
+            SlotId(10241) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193456,7 +193443,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_80 = i"in"
-            SlotId(10245) => {
+            SlotId(10243) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193466,7 +193453,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_184 = i"in" Layout TextString
-            SlotId(10249) => {
+            SlotId(10247) => {
                 let &[text_string, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193478,14 +193465,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_184 =
-            SlotId(10250) => {
+            SlotId(10248) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt184(self.arena.alloc(Opt184::Alt1 { span }))
             }
             // Opt_185 = i"from" Layout UlonglongNumber
-            SlotId(10254) => {
+            SlotId(10252) => {
                 let &[ulonglong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193497,14 +193484,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_185 =
-            SlotId(10255) => {
+            SlotId(10253) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt185(self.arena.alloc(Opt185::Alt1 { span }))
             }
             // Opt_186 = i"extended"
-            SlotId(10257) => {
+            SlotId(10255) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193514,14 +193501,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_186 =
-            SlotId(10258) => {
+            SlotId(10256) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt186(self.arena.alloc(Opt186::Alt1 { span }))
             }
             // Alt_81 = i"index"
-            SlotId(10260) => {
+            SlotId(10258) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193531,7 +193518,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_81 = i"indexes"
-            SlotId(10262) => {
+            SlotId(10260) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193541,7 +193528,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_81 = i"keys"
-            SlotId(10264) => {
+            SlotId(10262) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193551,7 +193538,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_187 = ProfileDefinitions
-            SlotId(10266) => {
+            SlotId(10264) => {
                 let &[profile_definitions] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193561,14 +193548,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_187 =
-            SlotId(10267) => {
+            SlotId(10265) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt187(self.arena.alloc(Opt187::Alt1 { span }))
             }
             // Opt_188 = i"for" Layout i"query" Layout IntegerLiteral
-            SlotId(10273) => {
+            SlotId(10271) => {
                 let &[integer_literal, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193582,14 +193569,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_188 =
-            SlotId(10274) => {
+            SlotId(10272) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt188(self.arena.alloc(Opt188::Alt1 { span }))
             }
             // Opt_189 = OptionType
-            SlotId(10276) => {
+            SlotId(10274) => {
                 let &[option_type] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193599,14 +193586,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_189 =
-            SlotId(10277) => {
+            SlotId(10275) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt189(self.arena.alloc(Opt189::Alt1 { span }))
             }
             // Opt_191 = i"using" Layout UserList
-            SlotId(10281) => {
+            SlotId(10279) => {
                 let &[user_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193618,14 +193605,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_191 =
-            SlotId(10282) => {
+            SlotId(10280) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt191(self.arena.alloc(Opt191::Alt1 { span }))
             }
             // Opt_190 = i"for" Layout User Layout (i"using" UserList)?
-            SlotId(10288) => {
+            SlotId(10286) => {
                 let &[opt_191, layout_3, user, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193639,14 +193626,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_190 =
-            SlotId(10289) => {
+            SlotId(10287) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt190(self.arena.alloc(Opt190::Alt1 { span }))
             }
             // Plus_67 = {ProfileDefinition ","}+ Layout "," Layout ProfileDefinition
-            SlotId(10295) => {
+            SlotId(10293) => {
                 let &[
                     profile_definition_4,
                     layout_3,
@@ -193667,7 +193654,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_67 = ProfileDefinition
-            SlotId(10297) => {
+            SlotId(10295) => {
                 let &[profile_definition] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193677,7 +193664,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_82 = i"all"
-            SlotId(10299) => {
+            SlotId(10297) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193687,7 +193674,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_82 = i"cpu"
-            SlotId(10301) => {
+            SlotId(10299) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193697,7 +193684,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_82 = i"ipc"
-            SlotId(10303) => {
+            SlotId(10301) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193707,7 +193694,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_82 = i"memory"
-            SlotId(10305) => {
+            SlotId(10303) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193717,7 +193704,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_82 = i"source"
-            SlotId(10307) => {
+            SlotId(10305) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193727,7 +193714,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_82 = i"swaps"
-            SlotId(10309) => {
+            SlotId(10307) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193737,7 +193724,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_83 = Identifier
-            SlotId(10311) => {
+            SlotId(10309) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193747,7 +193734,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_83 = i"default"
-            SlotId(10313) => {
+            SlotId(10311) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193757,7 +193744,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_68 = {FlushOption ","}+ Layout "," Layout FlushOption
-            SlotId(10319) => {
+            SlotId(10317) => {
                 let &[flush_option_4, layout_3, lit_2, layout_1, flush_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193771,7 +193758,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_68 = FlushOption
-            SlotId(10321) => {
+            SlotId(10319) => {
                 let &[flush_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193781,7 +193768,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_84 = FlushTables
-            SlotId(10323) => {
+            SlotId(10321) => {
                 let &[flush_tables] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193791,7 +193778,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_84 = {FlushOption ","}+
-            SlotId(10325) => {
+            SlotId(10323) => {
                 let &[flush_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193801,7 +193788,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_85 = i"connection"
-            SlotId(10327) => {
+            SlotId(10325) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193811,7 +193798,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_85 = i"query"
-            SlotId(10329) => {
+            SlotId(10327) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193821,7 +193808,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_192 = (i"connection" | i"query")
-            SlotId(10331) => {
+            SlotId(10329) => {
                 let &[alt_85] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193831,14 +193818,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_192 =
-            SlotId(10332) => {
+            SlotId(10330) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt192(self.arena.alloc(Opt192::Alt1 { span }))
             }
             // Plus_69 = {AssignToKeycache ","}+ Layout "," Layout AssignToKeycache
-            SlotId(10338) => {
+            SlotId(10336) => {
                 let &[
                     assign_to_keycache_4,
                     layout_3,
@@ -193859,7 +193846,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_69 = AssignToKeycache
-            SlotId(10340) => {
+            SlotId(10338) => {
                 let &[assign_to_keycache] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193869,7 +193856,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_193 = CacheKeyList
-            SlotId(10342) => {
+            SlotId(10340) => {
                 let &[cache_key_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193879,14 +193866,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_193 =
-            SlotId(10343) => {
+            SlotId(10341) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt193(self.arena.alloc(Opt193::Alt1 { span }))
             }
             // Opt_194 = KeyUsageList
-            SlotId(10345) => {
+            SlotId(10343) => {
                 let &[key_usage_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193896,14 +193883,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_194 =
-            SlotId(10346) => {
+            SlotId(10344) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt194(self.arena.alloc(Opt194::Alt1 { span }))
             }
             // Plus_70 = {KeyUsageElement ","}+ Layout "," Layout KeyUsageElement
-            SlotId(10352) => {
+            SlotId(10350) => {
                 let &[
                     key_usage_element_4,
                     layout_3,
@@ -193924,7 +193911,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_70 = KeyUsageElement
-            SlotId(10354) => {
+            SlotId(10352) => {
                 let &[key_usage_element] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193934,7 +193921,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_86 = i"privileges"
-            SlotId(10356) => {
+            SlotId(10354) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193944,7 +193931,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_86 = i"status"
-            SlotId(10358) => {
+            SlotId(10356) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193954,7 +193941,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_86 = i"user_resources"
-            SlotId(10360) => {
+            SlotId(10358) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193964,7 +193951,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_195 = LogType
-            SlotId(10362) => {
+            SlotId(10360) => {
                 let &[log_type] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193974,14 +193961,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_195 =
-            SlotId(10363) => {
+            SlotId(10361) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt195(self.arena.alloc(Opt195::Alt1 { span }))
             }
             // Opt_197 = FlushTablesOptions
-            SlotId(10365) => {
+            SlotId(10363) => {
                 let &[flush_tables_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -193991,14 +193978,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_197 =
-            SlotId(10366) => {
+            SlotId(10364) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt197(self.arena.alloc(Opt197::Alt1 { span }))
             }
             // Alt_87 = i"with" Layout i"read" Layout i"lock"
-            SlotId(10372) => {
+            SlotId(10370) => {
                 let &[lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194012,7 +193999,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_87 = FlushTableList Layout FlushTablesOptions?
-            SlotId(10376) => {
+            SlotId(10374) => {
                 let &[flush_tables_options, layout, flush_table_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194024,7 +194011,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_196 = (i"with" i"read" i"lock" | FlushTableList FlushTablesOptions?)
-            SlotId(10378) => {
+            SlotId(10376) => {
                 let &[alt_87] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194034,14 +194021,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_196 =
-            SlotId(10379) => {
+            SlotId(10377) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt196(self.arena.alloc(Opt196::Alt1 { span }))
             }
             // Opt_198 = i"ignore" Layout i"leaves"
-            SlotId(10383) => {
+            SlotId(10381) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194053,14 +194040,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_198 =
-            SlotId(10384) => {
+            SlotId(10382) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt198(self.arena.alloc(Opt198::Alt1 { span }))
             }
             // Plus_71 = {PreloadKeys ","}+ Layout "," Layout PreloadKeys
-            SlotId(10390) => {
+            SlotId(10388) => {
                 let &[preload_keys_4, layout_3, lit_2, layout_1, preload_keyses_0] = children
                 else {
                     ParseTree::unexpected_node()
@@ -194075,7 +194062,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_71 = PreloadKeys
-            SlotId(10392) => {
+            SlotId(10390) => {
                 let &[preload_keys] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194085,7 +194072,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_88 = i"user"
-            SlotId(10394) => {
+            SlotId(10392) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194095,7 +194082,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_88 = i"system"
-            SlotId(10396) => {
+            SlotId(10394) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194105,7 +194092,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_199 = ResourceGroupVcpuList
-            SlotId(10398) => {
+            SlotId(10396) => {
                 let &[resource_group_vcpu_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194116,14 +194103,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_199 =
-            SlotId(10399) => {
+            SlotId(10397) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt199(self.arena.alloc(Opt199::Alt1 { span }))
             }
             // Opt_200 = ResourceGroupPriority
-            SlotId(10401) => {
+            SlotId(10399) => {
                 let &[resource_group_priority] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194134,14 +194121,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_200 =
-            SlotId(10402) => {
+            SlotId(10400) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt200(self.arena.alloc(Opt200::Alt1 { span }))
             }
             // Opt_201 = ResourceGroupEnableDisable
-            SlotId(10404) => {
+            SlotId(10402) => {
                 let &[resource_group_enable_disable] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194152,14 +194139,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_201 =
-            SlotId(10405) => {
+            SlotId(10403) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt201(self.arena.alloc(Opt201::Alt1 { span }))
             }
             // Plus_72 = {VcpuNumOrRange ","?}+ Layout ","? Layout VcpuNumOrRange
-            SlotId(10411) => {
+            SlotId(10409) => {
                 let &[
                     vcpu_num_or_range_4,
                     layout_3,
@@ -194180,7 +194167,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_72 = VcpuNumOrRange
-            SlotId(10413) => {
+            SlotId(10411) => {
                 let &[vcpu_num_or_range] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194190,7 +194177,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_202 = "-" Layout IntegerLiteral
-            SlotId(10417) => {
+            SlotId(10415) => {
                 let &[integer_literal, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194202,14 +194189,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_202 =
-            SlotId(10418) => {
+            SlotId(10416) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt202(self.arena.alloc(Opt202::Alt1 { span }))
             }
             // Opt_203 = i"force"
-            SlotId(10420) => {
+            SlotId(10418) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194219,14 +194206,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_203 =
-            SlotId(10421) => {
+            SlotId(10419) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt203(self.arena.alloc(Opt203::Alt1 { span }))
             }
             // Opt_204 = i"for" Layout ThreadIdList
-            SlotId(10425) => {
+            SlotId(10423) => {
                 let &[thread_id_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194238,14 +194225,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_204 =
-            SlotId(10426) => {
+            SlotId(10424) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt204(self.arena.alloc(Opt204::Alt1 { span }))
             }
             // Plus_73 = {RealUlongNumber ","?}+ Layout ","? Layout RealUlongNumber
-            SlotId(10432) => {
+            SlotId(10430) => {
                 let &[
                     real_ulong_number_4,
                     layout_3,
@@ -194266,7 +194253,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_73 = RealUlongNumber
-            SlotId(10434) => {
+            SlotId(10432) => {
                 let &[real_ulong_number] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194276,7 +194263,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_89 = i"explain"
-            SlotId(10436) => {
+            SlotId(10434) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194286,7 +194273,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_89 = i"describe"
-            SlotId(10438) => {
+            SlotId(10436) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194296,7 +194283,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_89 = i"desc"
-            SlotId(10440) => {
+            SlotId(10438) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194306,7 +194293,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_90 = TextString
-            SlotId(10442) => {
+            SlotId(10440) => {
                 let &[text_string] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194316,7 +194303,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_90 = ColumnRef
-            SlotId(10444) => {
+            SlotId(10442) => {
                 let &[column_ref] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194326,7 +194313,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_205 = (TextString | ColumnRef)
-            SlotId(10446) => {
+            SlotId(10444) => {
                 let &[alt_90] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194336,14 +194323,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_205 =
-            SlotId(10447) => {
+            SlotId(10445) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt205(self.arena.alloc(Opt205::Alt1 { span }))
             }
             // Opt_206 = DISTINCT
-            SlotId(10449) => {
+            SlotId(10447) => {
                 let &[distinct] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194353,14 +194340,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_206 =
-            SlotId(10450) => {
+            SlotId(10448) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt206(self.arena.alloc(Opt206::Alt1 { span }))
             }
             // Opt_207 = WindowingClause
-            SlotId(10452) => {
+            SlotId(10450) => {
                 let &[windowing_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194370,14 +194357,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_207 =
-            SlotId(10453) => {
+            SlotId(10451) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt207(self.arena.alloc(Opt207::Alt1 { span }))
             }
             // Alt_91 = i"stddev("
-            SlotId(10455) => {
+            SlotId(10453) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194387,7 +194374,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_91 = i"stddev_pop("
-            SlotId(10457) => {
+            SlotId(10455) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194397,7 +194384,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_91 = i"std("
-            SlotId(10459) => {
+            SlotId(10457) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194407,7 +194394,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_92 = i"variance("
-            SlotId(10461) => {
+            SlotId(10459) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194417,7 +194404,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_92 = i"var_pop("
-            SlotId(10463) => {
+            SlotId(10461) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194427,7 +194414,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_208 = i"separator" Layout TextString
-            SlotId(10467) => {
+            SlotId(10465) => {
                 let &[text_string, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194439,14 +194426,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_208 =
-            SlotId(10468) => {
+            SlotId(10466) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt208(self.arena.alloc(Opt208::Alt1 { span }))
             }
             // Alt_93 = i"row_number"
-            SlotId(10470) => {
+            SlotId(10468) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194456,7 +194443,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_93 = i"rank"
-            SlotId(10472) => {
+            SlotId(10470) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194466,7 +194453,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_93 = i"dense_rank"
-            SlotId(10474) => {
+            SlotId(10472) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194476,7 +194463,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_93 = i"cume_dist"
-            SlotId(10476) => {
+            SlotId(10474) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194486,7 +194473,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_93 = i"percent_rank"
-            SlotId(10478) => {
+            SlotId(10476) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194496,7 +194483,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_94 = i"lead"
-            SlotId(10480) => {
+            SlotId(10478) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194506,7 +194493,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_94 = i"lag"
-            SlotId(10482) => {
+            SlotId(10480) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194516,7 +194503,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_209 = LeadLagInfo
-            SlotId(10484) => {
+            SlotId(10482) => {
                 let &[lead_lag_info] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194526,14 +194513,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_209 =
-            SlotId(10485) => {
+            SlotId(10483) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt209(self.arena.alloc(Opt209::Alt1 { span }))
             }
             // Opt_210 = NullTreatment
-            SlotId(10487) => {
+            SlotId(10485) => {
                 let &[null_treatment] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194543,14 +194530,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_210 =
-            SlotId(10488) => {
+            SlotId(10486) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt210(self.arena.alloc(Opt210::Alt1 { span }))
             }
             // Alt_95 = i"first_value"
-            SlotId(10490) => {
+            SlotId(10488) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194560,7 +194547,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_95 = i"last_value"
-            SlotId(10492) => {
+            SlotId(10490) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194570,7 +194557,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_96 = i"first"
-            SlotId(10494) => {
+            SlotId(10492) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194580,7 +194567,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_96 = i"last"
-            SlotId(10496) => {
+            SlotId(10494) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194590,7 +194577,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_211 = i"from" Layout (i"first" | i"last")
-            SlotId(10500) => {
+            SlotId(10498) => {
                 let &[alt_96, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194602,14 +194589,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_211 =
-            SlotId(10501) => {
+            SlotId(10499) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt211(self.arena.alloc(Opt211::Alt1 { span }))
             }
             // Alt_97 = WindowName
-            SlotId(10503) => {
+            SlotId(10501) => {
                 let &[window_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194619,7 +194606,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_97 = WindowSpec
-            SlotId(10505) => {
+            SlotId(10503) => {
                 let &[window_spec] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194629,7 +194616,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_98 = i"respect"
-            SlotId(10507) => {
+            SlotId(10505) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194639,7 +194626,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_98 = i"ignore"
-            SlotId(10509) => {
+            SlotId(10507) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194649,7 +194636,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_212 = JsonConstructorNullClause
-            SlotId(10511) => {
+            SlotId(10509) => {
                 let &[json_constructor_null_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194660,14 +194647,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_212 =
-            SlotId(10512) => {
+            SlotId(10510) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt212(self.arena.alloc(Opt212::Alt1 { span }))
             }
             // Plus_74 = {SimpleIdentifier ","}+ Layout "," Layout SimpleIdentifier
-            SlotId(10518) => {
+            SlotId(10516) => {
                 let &[
                     simple_identifier_4,
                     layout_3,
@@ -194688,7 +194675,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_74 = SimpleIdentifier
-            SlotId(10520) => {
+            SlotId(10518) => {
                 let &[simple_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194698,7 +194685,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_213 = i"with" Layout i"query" Layout i"expansion"
-            SlotId(10526) => {
+            SlotId(10524) => {
                 let &[lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194712,14 +194699,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_213 =
-            SlotId(10527) => {
+            SlotId(10525) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt213(self.arena.alloc(Opt213::Alt1 { span }))
             }
             // Opt_214 = i"using" Layout CharsetName
-            SlotId(10531) => {
+            SlotId(10529) => {
                 let &[charset_name, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194731,14 +194718,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_214 =
-            SlotId(10532) => {
+            SlotId(10530) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt214(self.arena.alloc(Opt214::Alt1 { span }))
             }
             // Opt_215 = Parentheses
-            SlotId(10534) => {
+            SlotId(10532) => {
                 let &[parentheses] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194748,14 +194735,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_215 =
-            SlotId(10535) => {
+            SlotId(10533) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt215(self.arena.alloc(Opt215::Alt1 { span }))
             }
             // Plus_75 = ("," Expression)+ Layout "," Layout Expression
-            SlotId(10541) => {
+            SlotId(10539) => {
                 let &[expression, layout_3, lit_2, layout_1, plus_75] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194769,7 +194756,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_75 = "," Layout Expression
-            SlotId(10545) => {
+            SlotId(10543) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194781,7 +194768,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_216 = ReturningType
-            SlotId(10547) => {
+            SlotId(10545) => {
                 let &[returning_type] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194791,14 +194778,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_216 =
-            SlotId(10548) => {
+            SlotId(10546) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt216(self.arena.alloc(Opt216::Alt1 { span }))
             }
             // Opt_217 = OnEmptyOrError
-            SlotId(10550) => {
+            SlotId(10548) => {
                 let &[on_empty_or_error] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194808,14 +194795,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_217 =
-            SlotId(10551) => {
+            SlotId(10549) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt217(self.arena.alloc(Opt217::Alt1 { span }))
             }
             // Opt_218 = "," Layout Expression
-            SlotId(10555) => {
+            SlotId(10553) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194827,14 +194814,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_218 =
-            SlotId(10556) => {
+            SlotId(10554) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt218(self.arena.alloc(Opt218::Alt1 { span }))
             }
             // Alt_99 = Expression
-            SlotId(10558) => {
+            SlotId(10556) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194844,7 +194831,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_99 = i"interval" Layout Expression Layout Interval
-            SlotId(10564) => {
+            SlotId(10562) => {
                 let &[interval, layout_3, expression, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194858,7 +194845,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_219 = FractionalPrecision
-            SlotId(10566) => {
+            SlotId(10564) => {
                 let &[fractional_precision] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194868,14 +194855,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_219 =
-            SlotId(10567) => {
+            SlotId(10565) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt219(self.arena.alloc(Opt219::Alt1 { span }))
             }
             // Opt_220 = TimeFunctionParameters
-            SlotId(10569) => {
+            SlotId(10567) => {
                 let &[time_function_parameters] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194886,14 +194873,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_220 =
-            SlotId(10570) => {
+            SlotId(10568) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt220(self.arena.alloc(Opt220::Alt1 { span }))
             }
             // Alt_100 = i"timestampadd"
-            SlotId(10572) => {
+            SlotId(10570) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194903,7 +194890,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_100 = i"timestampdiff"
-            SlotId(10574) => {
+            SlotId(10572) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194913,7 +194900,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_221 = JdvTableTags
-            SlotId(10576) => {
+            SlotId(10574) => {
                 let &[jdv_table_tags] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194923,14 +194910,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_221 =
-            SlotId(10577) => {
+            SlotId(10575) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt221(self.arena.alloc(Opt221::Alt1 { span }))
             }
             // Plus_76 = {JdvNameValue ","}+ Layout "," Layout JdvNameValue
-            SlotId(10583) => {
+            SlotId(10581) => {
                 let &[
                     jdv_name_value_4,
                     layout_3,
@@ -194951,7 +194938,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_76 = JdvNameValue
-            SlotId(10585) => {
+            SlotId(10583) => {
                 let &[jdv_name_value] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194961,7 +194948,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_222 = i"as" Layout CHAR Layout WsNumCodepoints
-            SlotId(10591) => {
+            SlotId(10589) => {
                 let &[ws_num_codepoints, layout_3, char, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194975,14 +194962,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_222 =
-            SlotId(10592) => {
+            SlotId(10590) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt222(self.arena.alloc(Opt222::Alt1 { span }))
             }
             // Opt_223 = i"from" Layout Expression
-            SlotId(10596) => {
+            SlotId(10594) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -194994,14 +194981,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_223 =
-            SlotId(10597) => {
+            SlotId(10595) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt223(self.arena.alloc(Opt223::Alt1 { span }))
             }
             // Opt_224 = Expression
-            SlotId(10599) => {
+            SlotId(10597) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195011,14 +194998,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_224 =
-            SlotId(10600) => {
+            SlotId(10598) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt224(self.arena.alloc(Opt224::Alt1 { span }))
             }
             // Alt_101 = i"mid("
-            SlotId(10602) => {
+            SlotId(10600) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195028,7 +195015,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_101 = i"substr("
-            SlotId(10604) => {
+            SlotId(10602) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195038,7 +195025,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_101 = i"substring("
-            SlotId(10606) => {
+            SlotId(10604) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195048,7 +195035,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_225 = i"for" Layout Expression
-            SlotId(10610) => {
+            SlotId(10608) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195060,14 +195047,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_225 =
-            SlotId(10611) => {
+            SlotId(10609) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt225(self.arena.alloc(Opt225::Alt1 { span }))
             }
             // Plus_77 = {UdfExpr ","}+ Layout "," Layout UdfExpr
-            SlotId(10617) => {
+            SlotId(10615) => {
                 let &[udf_expr_4, layout_3, lit_2, layout_1, udf_exprs_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195081,7 +195068,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_77 = UdfExpr
-            SlotId(10619) => {
+            SlotId(10617) => {
                 let &[udf_expr] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195091,7 +195078,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_226 = FieldLength
-            SlotId(10621) => {
+            SlotId(10619) => {
                 let &[field_length] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195101,14 +195088,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_226 =
-            SlotId(10622) => {
+            SlotId(10620) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt226(self.arena.alloc(Opt226::Alt1 { span }))
             }
             // Opt_227 = CharsetWithOptBinary
-            SlotId(10624) => {
+            SlotId(10622) => {
                 let &[charset_with_opt_binary] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195119,14 +195106,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_227 =
-            SlotId(10625) => {
+            SlotId(10623) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt227(self.arena.alloc(Opt227::Alt1 { span }))
             }
             // Opt_228 = INT
-            SlotId(10627) => {
+            SlotId(10625) => {
                 let &[int] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195136,14 +195123,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_228 =
-            SlotId(10628) => {
+            SlotId(10626) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt228(self.arena.alloc(Opt228::Alt1 { span }))
             }
             // Opt_229 = TypeDatetimePrecision
-            SlotId(10630) => {
+            SlotId(10628) => {
                 let &[type_datetime_precision] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195154,14 +195141,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_229 =
-            SlotId(10631) => {
+            SlotId(10629) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt229(self.arena.alloc(Opt229::Alt1 { span }))
             }
             // Opt_230 = FloatOptions
-            SlotId(10633) => {
+            SlotId(10631) => {
                 let &[float_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195171,14 +195158,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_230 =
-            SlotId(10634) => {
+            SlotId(10632) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt230(self.arena.alloc(Opt230::Alt1 { span }))
             }
             // Opt_231 = StandardFloatOptions
-            SlotId(10636) => {
+            SlotId(10634) => {
                 let &[standard_float_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195188,14 +195175,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_231 =
-            SlotId(10637) => {
+            SlotId(10635) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt231(self.arena.alloc(Opt231::Alt1 { span }))
             }
             // Alt_102 = i"point"
-            SlotId(10639) => {
+            SlotId(10637) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195205,7 +195192,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_102 = i"linestring"
-            SlotId(10641) => {
+            SlotId(10639) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195215,7 +195202,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_102 = i"polygon"
-            SlotId(10643) => {
+            SlotId(10641) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195225,7 +195212,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_102 = i"multipoint"
-            SlotId(10645) => {
+            SlotId(10643) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195235,7 +195222,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_102 = i"multilinestring"
-            SlotId(10647) => {
+            SlotId(10645) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195245,7 +195232,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_102 = i"multipolygon"
-            SlotId(10649) => {
+            SlotId(10647) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195255,7 +195242,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_102 = GEOMETRYCOLLECTION
-            SlotId(10651) => {
+            SlotId(10649) => {
                 let &[geometrycollection] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195265,7 +195252,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_78 = {Expression ","}+ Layout "," Layout Expression
-            SlotId(10657) => {
+            SlotId(10655) => {
                 let &[expression_4, layout_3, lit_2, layout_1, expressions_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195279,7 +195266,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_78 = Expression
-            SlotId(10659) => {
+            SlotId(10657) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195289,7 +195276,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"second_microsecond"
-            SlotId(10661) => {
+            SlotId(10659) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195299,7 +195286,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"minute_microsecond"
-            SlotId(10663) => {
+            SlotId(10661) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195309,7 +195296,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"minute_second"
-            SlotId(10665) => {
+            SlotId(10663) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195319,7 +195306,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"hour_microsecond"
-            SlotId(10667) => {
+            SlotId(10665) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195329,7 +195316,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"hour_second"
-            SlotId(10669) => {
+            SlotId(10667) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195339,7 +195326,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"hour_minute"
-            SlotId(10671) => {
+            SlotId(10669) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195349,7 +195336,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"day_microsecond"
-            SlotId(10673) => {
+            SlotId(10671) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195359,7 +195346,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"day_second"
-            SlotId(10675) => {
+            SlotId(10673) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195369,7 +195356,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"day_minute"
-            SlotId(10677) => {
+            SlotId(10675) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195379,7 +195366,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"day_hour"
-            SlotId(10679) => {
+            SlotId(10677) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195389,7 +195376,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_103 = i"year_month"
-            SlotId(10681) => {
+            SlotId(10679) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195399,7 +195386,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_104 = i"null"
-            SlotId(10683) => {
+            SlotId(10681) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195409,7 +195396,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_104 = i"absent"
-            SlotId(10685) => {
+            SlotId(10683) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195419,7 +195406,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_79 = {JdvTableTag ","}+ Layout "," Layout JdvTableTag
-            SlotId(10691) => {
+            SlotId(10689) => {
                 let &[jdv_table_tag_4, layout_3, lit_2, layout_1, jdv_table_tags_0] = children
                 else {
                     ParseTree::unexpected_node()
@@ -195434,7 +195421,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_79 = JdvTableTag
-            SlotId(10693) => {
+            SlotId(10691) => {
                 let &[jdv_table_tag] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195444,7 +195431,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_80 = {OrderExpression ","}+ Layout "," Layout OrderExpression
-            SlotId(10699) => {
+            SlotId(10697) => {
                 let &[
                     order_expression_4,
                     layout_3,
@@ -195465,7 +195452,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_80 = OrderExpression
-            SlotId(10701) => {
+            SlotId(10699) => {
                 let &[order_expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195475,7 +195462,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_81 = {GroupingExpression ","}+ Layout "," Layout GroupingExpression
-            SlotId(10707) => {
+            SlotId(10705) => {
                 let &[
                     grouping_expression_4,
                     layout_3,
@@ -195496,7 +195483,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_81 = GroupingExpression
-            SlotId(10709) => {
+            SlotId(10707) => {
                 let &[grouping_expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195506,7 +195493,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_105 = i"elseif" Layout IfBody
-            SlotId(10713) => {
+            SlotId(10711) => {
                 let &[if_body, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195518,7 +195505,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_105 = i"else" Layout CompoundStatementList
-            SlotId(10717) => {
+            SlotId(10715) => {
                 let &[compound_statement_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195531,7 +195518,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_232 = (i"elseif" IfBody | i"else" CompoundStatementList)
-            SlotId(10719) => {
+            SlotId(10717) => {
                 let &[alt_105] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195541,14 +195528,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_232 =
-            SlotId(10720) => {
+            SlotId(10718) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt232(self.arena.alloc(Opt232::Alt1 { span }))
             }
             // Plus_82 = (CompoundStatement ";")+ Layout CompoundStatement Layout ";"
-            SlotId(10726) => {
+            SlotId(10724) => {
                 let &[lit_4, layout_3, compound_statement, layout_1, plus_82] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195562,7 +195549,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_82 = CompoundStatement Layout ";"
-            SlotId(10730) => {
+            SlotId(10728) => {
                 let &[lit_2, layout, compound_statement] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195574,7 +195561,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_83 = (WhenExpression ThenStatement)+ Layout WhenExpression Layout ThenStatement
-            SlotId(10736) => {
+            SlotId(10734) => {
                 let &[then_statement, layout_3, when_expression, layout_1, plus_83] = children
                 else {
                     ParseTree::unexpected_node()
@@ -195589,7 +195576,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_83 = WhenExpression Layout ThenStatement
-            SlotId(10740) => {
+            SlotId(10738) => {
                 let &[then_statement, layout, when_expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195601,7 +195588,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_233 = ElseStatement
-            SlotId(10742) => {
+            SlotId(10740) => {
                 let &[else_statement] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195611,14 +195598,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_233 =
-            SlotId(10743) => {
+            SlotId(10741) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt233(self.arena.alloc(Opt233::Alt1 { span }))
             }
             // Opt_234 = LabelRef
-            SlotId(10745) => {
+            SlotId(10743) => {
                 let &[label_ref] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195628,14 +195615,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_234 =
-            SlotId(10746) => {
+            SlotId(10744) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt234(self.arena.alloc(Opt234::Alt1 { span }))
             }
             // Opt_235 = SpDeclarations
-            SlotId(10748) => {
+            SlotId(10746) => {
                 let &[sp_declarations] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195645,14 +195632,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_235 =
-            SlotId(10749) => {
+            SlotId(10747) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt235(self.arena.alloc(Opt235::Alt1 { span }))
             }
             // Opt_236 = CompoundStatementList
-            SlotId(10751) => {
+            SlotId(10749) => {
                 let &[compound_statement_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195663,14 +195650,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_236 =
-            SlotId(10752) => {
+            SlotId(10750) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt236(self.arena.alloc(Opt236::Alt1 { span }))
             }
             // Plus_84 = (SpDeclaration ";")+ Layout SpDeclaration Layout ";"
-            SlotId(10758) => {
+            SlotId(10756) => {
                 let &[lit_4, layout_3, sp_declaration, layout_1, plus_84] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195684,7 +195671,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_84 = SpDeclaration Layout ";"
-            SlotId(10762) => {
+            SlotId(10760) => {
                 let &[lit_2, layout, sp_declaration] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195696,7 +195683,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_237 = i"default" Layout Expression
-            SlotId(10766) => {
+            SlotId(10764) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195708,14 +195695,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_237 =
-            SlotId(10767) => {
+            SlotId(10765) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt237(self.arena.alloc(Opt237::Alt1 { span }))
             }
             // Opt_238 = i"value"
-            SlotId(10769) => {
+            SlotId(10767) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195725,14 +195712,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_238 =
-            SlotId(10770) => {
+            SlotId(10768) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt238(self.arena.alloc(Opt238::Alt1 { span }))
             }
             // Alt_106 = i"continue"
-            SlotId(10772) => {
+            SlotId(10770) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195742,7 +195729,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_106 = i"exit"
-            SlotId(10774) => {
+            SlotId(10772) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195752,7 +195739,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_85 = {HandlerCondition ","}+ Layout "," Layout HandlerCondition
-            SlotId(10780) => {
+            SlotId(10778) => {
                 let &[
                     handler_condition_4,
                     layout_3,
@@ -195773,7 +195760,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_85 = HandlerCondition
-            SlotId(10782) => {
+            SlotId(10780) => {
                 let &[handler_condition] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195783,7 +195770,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_107 = i"current"
-            SlotId(10784) => {
+            SlotId(10782) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195793,7 +195780,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_107 = i"stacked"
-            SlotId(10786) => {
+            SlotId(10784) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195803,7 +195790,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_239 = (i"current" | i"stacked")
-            SlotId(10788) => {
+            SlotId(10786) => {
                 let &[alt_107] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195813,14 +195800,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_239 =
-            SlotId(10789) => {
+            SlotId(10787) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt239(self.arena.alloc(Opt239::Alt1 { span }))
             }
             // Plus_86 = {StatementInformationItem ","}+ Layout "," Layout StatementInformationItem
-            SlotId(10795) => {
+            SlotId(10793) => {
                 let &[
                     statement_information_item_4,
                     layout_3,
@@ -195842,7 +195829,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_86 = StatementInformationItem
-            SlotId(10797) => {
+            SlotId(10795) => {
                 let &[statement_information_item] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195853,7 +195840,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_87 = {ConditionInformationItem ","}+ Layout "," Layout ConditionInformationItem
-            SlotId(10803) => {
+            SlotId(10801) => {
                 let &[
                     condition_information_item_4,
                     layout_3,
@@ -195875,7 +195862,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_87 = ConditionInformationItem
-            SlotId(10805) => {
+            SlotId(10803) => {
                 let &[condition_information_item] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195886,7 +195873,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_108 = UserVariable
-            SlotId(10807) => {
+            SlotId(10805) => {
                 let &[user_variable] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195896,7 +195883,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_108 = Identifier
-            SlotId(10809) => {
+            SlotId(10807) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195906,7 +195893,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_109 = i"number"
-            SlotId(10811) => {
+            SlotId(10809) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195916,7 +195903,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_109 = i"row_count"
-            SlotId(10813) => {
+            SlotId(10811) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195926,7 +195913,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_110 = SignalInformationItemName
-            SlotId(10815) => {
+            SlotId(10813) => {
                 let &[signal_information_item_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195937,7 +195924,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_110 = i"returned_sqlstate"
-            SlotId(10817) => {
+            SlotId(10815) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195947,7 +195934,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_111 = Identifier
-            SlotId(10819) => {
+            SlotId(10817) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195957,7 +195944,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_111 = Sqlstate
-            SlotId(10821) => {
+            SlotId(10819) => {
                 let &[sqlstate] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -195967,7 +195954,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_88 = {SignalInformationItem ","}+ Layout "," Layout SignalInformationItem
-            SlotId(10827) => {
+            SlotId(10825) => {
                 let &[
                     signal_information_item_4,
                     layout_3,
@@ -195989,7 +195976,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_88 = SignalInformationItem
-            SlotId(10829) => {
+            SlotId(10827) => {
                 let &[signal_information_item] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196000,7 +195987,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_240 = i"set" Layout {SignalInformationItem ","}+
-            SlotId(10833) => {
+            SlotId(10831) => {
                 let &[signal_information_items, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196012,14 +195999,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_240 =
-            SlotId(10834) => {
+            SlotId(10832) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt240(self.arena.alloc(Opt240::Alt1 { span }))
             }
             // Opt_241 = (Identifier | Sqlstate)
-            SlotId(10836) => {
+            SlotId(10834) => {
                 let &[alt_111] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196029,14 +196016,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_241 =
-            SlotId(10837) => {
+            SlotId(10835) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt241(self.arena.alloc(Opt241::Alt1 { span }))
             }
             // Opt_243 = i"next"
-            SlotId(10839) => {
+            SlotId(10837) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196046,14 +196033,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_243 =
-            SlotId(10840) => {
+            SlotId(10838) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt243(self.arena.alloc(Opt243::Alt1 { span }))
             }
             // Opt_242 = i"next"? Layout i"from"
-            SlotId(10844) => {
+            SlotId(10842) => {
                 let &[lit_2, layout, opt_243] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196065,14 +196052,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_242 =
-            SlotId(10845) => {
+            SlotId(10843) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt242(self.arena.alloc(Opt242::Alt1 { span }))
             }
             // Opt_244 = i"starts" Layout Expression
-            SlotId(10849) => {
+            SlotId(10847) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196084,14 +196071,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_244 =
-            SlotId(10850) => {
+            SlotId(10848) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt244(self.arena.alloc(Opt244::Alt1 { span }))
             }
             // Opt_245 = i"ends" Layout Expression
-            SlotId(10854) => {
+            SlotId(10852) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196103,14 +196090,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_245 =
-            SlotId(10855) => {
+            SlotId(10853) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt245(self.arena.alloc(Opt245::Alt1 { span }))
             }
             // Alt_112 = KEY
-            SlotId(10857) => {
+            SlotId(10855) => {
                 let &[key] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196120,7 +196107,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_112 = i"index"
-            SlotId(10859) => {
+            SlotId(10857) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196130,7 +196117,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_246 = IndexNameAndType
-            SlotId(10861) => {
+            SlotId(10859) => {
                 let &[index_name_and_type] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196140,14 +196127,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_246 =
-            SlotId(10862) => {
+            SlotId(10860) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt246(self.arena.alloc(Opt246::Alt1 { span }))
             }
             // Opt_247 = KeyOrIndex
-            SlotId(10864) => {
+            SlotId(10862) => {
                 let &[key_or_index] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196157,14 +196144,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_247 =
-            SlotId(10865) => {
+            SlotId(10863) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt247(self.arena.alloc(Opt247::Alt1 { span }))
             }
             // Opt_248 = ConstraintName
-            SlotId(10867) => {
+            SlotId(10865) => {
                 let &[constraint_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196174,14 +196161,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_248 =
-            SlotId(10868) => {
+            SlotId(10866) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt248(self.arena.alloc(Opt248::Alt1 { span }))
             }
             // Opt_249 = ConstraintEnforcement
-            SlotId(10870) => {
+            SlotId(10868) => {
                 let &[constraint_enforcement] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196191,14 +196178,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_249 =
-            SlotId(10871) => {
+            SlotId(10869) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt249(self.arena.alloc(Opt249::Alt1 { span }))
             }
             // Opt_250 = Identifier
-            SlotId(10873) => {
+            SlotId(10871) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196208,14 +196195,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_250 =
-            SlotId(10874) => {
+            SlotId(10872) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt250(self.arena.alloc(Opt250::Alt1 { span }))
             }
             // Plus_89 = ColumnAttribute+ Layout ColumnAttribute
-            SlotId(10878) => {
+            SlotId(10876) => {
                 let &[column_attribute_2, layout, column_attributes_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196227,7 +196214,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_89 = ColumnAttribute
-            SlotId(10880) => {
+            SlotId(10878) => {
                 let &[column_attribute] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196237,7 +196224,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_24 = ColumnAttribute+
-            SlotId(10882) => {
+            SlotId(10880) => {
                 let &[column_attributes] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196247,14 +196234,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_24 =
-            SlotId(10883) => {
+            SlotId(10881) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star24(self.arena.alloc(Star24::Alt1 { span }))
             }
             // Opt_251 = i"generated" Layout i"always"
-            SlotId(10887) => {
+            SlotId(10885) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196266,14 +196253,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_251 =
-            SlotId(10888) => {
+            SlotId(10886) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt251(self.arena.alloc(Opt251::Alt1 { span }))
             }
             // Alt_113 = i"virtual"
-            SlotId(10890) => {
+            SlotId(10888) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196283,7 +196270,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_113 = i"stored"
-            SlotId(10892) => {
+            SlotId(10890) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196293,7 +196280,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_252 = (i"virtual" | i"stored")
-            SlotId(10894) => {
+            SlotId(10892) => {
                 let &[alt_113] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196303,14 +196290,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_252 =
-            SlotId(10895) => {
+            SlotId(10893) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt252(self.arena.alloc(Opt252::Alt1 { span }))
             }
             // Alt_114 = NowOrSignedLiteral
-            SlotId(10897) => {
+            SlotId(10895) => {
                 let &[now_or_signed_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196320,7 +196307,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_114 = ExprWithParentheses
-            SlotId(10899) => {
+            SlotId(10897) => {
                 let &[expr_with_parentheses] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196330,7 +196317,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_253 = i"primary"
-            SlotId(10901) => {
+            SlotId(10899) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196340,14 +196327,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_253 =
-            SlotId(10902) => {
+            SlotId(10900) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt253(self.arena.alloc(Opt253::Alt1 { span }))
             }
             // Plus_90 = ConstraintEnforcement+ Layout ConstraintEnforcement
-            SlotId(10906) => {
+            SlotId(10904) => {
                 let &[constraint_enforcement_2, layout, constraint_enforcements_0] = children
                 else {
                     ParseTree::unexpected_node()
@@ -196361,7 +196348,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_90 = ConstraintEnforcement
-            SlotId(10908) => {
+            SlotId(10906) => {
                 let &[constraint_enforcement] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196371,7 +196358,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_25 = ConstraintEnforcement+
-            SlotId(10910) => {
+            SlotId(10908) => {
                 let &[constraint_enforcements] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196381,14 +196368,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_25 =
-            SlotId(10911) => {
+            SlotId(10909) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star25(self.arena.alloc(Star25::Alt1 { span }))
             }
             // Opt_254 = IdentifierListWithParentheses
-            SlotId(10913) => {
+            SlotId(10911) => {
                 let &[identifier_list_with_parentheses] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196399,14 +196386,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_254 =
-            SlotId(10914) => {
+            SlotId(10912) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt254(self.arena.alloc(Opt254::Alt1 { span }))
             }
             // Alt_115 = i"full"
-            SlotId(10916) => {
+            SlotId(10914) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196416,7 +196403,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_115 = i"partial"
-            SlotId(10918) => {
+            SlotId(10916) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196426,7 +196413,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_115 = i"simple"
-            SlotId(10920) => {
+            SlotId(10918) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196436,7 +196423,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_255 = i"match" Layout (i"full" | i"partial" | i"simple")
-            SlotId(10924) => {
+            SlotId(10922) => {
                 let &[alt_115, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196448,14 +196435,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_255 =
-            SlotId(10925) => {
+            SlotId(10923) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt255(self.arena.alloc(Opt255::Alt1 { span }))
             }
             // Opt_256 = OnUpdateDelete
-            SlotId(10927) => {
+            SlotId(10925) => {
                 let &[on_update_delete] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196465,14 +196452,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_256 =
-            SlotId(10928) => {
+            SlotId(10926) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt256(self.arena.alloc(Opt256::Alt1 { span }))
             }
             // Plus_91 = {KeyPart ","}+ Layout "," Layout KeyPart
-            SlotId(10934) => {
+            SlotId(10932) => {
                 let &[key_part_4, layout_3, lit_2, layout_1, key_parts_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196486,7 +196473,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_91 = KeyPart
-            SlotId(10936) => {
+            SlotId(10934) => {
                 let &[key_part] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196496,7 +196483,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_92 = {KeyPartOrExpression ","}+ Layout "," Layout KeyPartOrExpression
-            SlotId(10942) => {
+            SlotId(10940) => {
                 let &[
                     key_part_or_expression_4,
                     layout_3,
@@ -196518,7 +196505,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_92 = KeyPartOrExpression
-            SlotId(10944) => {
+            SlotId(10942) => {
                 let &[key_part_or_expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196528,7 +196515,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_116 = i"btree"
-            SlotId(10946) => {
+            SlotId(10944) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196538,7 +196525,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_116 = i"rtree"
-            SlotId(10948) => {
+            SlotId(10946) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196548,7 +196535,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_116 = i"hash"
-            SlotId(10950) => {
+            SlotId(10948) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196558,7 +196545,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_117 = i"using"
-            SlotId(10952) => {
+            SlotId(10950) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196568,7 +196555,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_117 = i"type"
-            SlotId(10954) => {
+            SlotId(10952) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196578,7 +196565,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_118 = INT
-            SlotId(10956) => {
+            SlotId(10954) => {
                 let &[int] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196588,7 +196575,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_118 = TINYINT
-            SlotId(10958) => {
+            SlotId(10956) => {
                 let &[tinyint] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196598,7 +196585,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_118 = SMALLINT
-            SlotId(10960) => {
+            SlotId(10958) => {
                 let &[smallint] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196608,7 +196595,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_118 = MEDIUMINT
-            SlotId(10962) => {
+            SlotId(10960) => {
                 let &[mediumint] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196618,7 +196605,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_118 = BIGINT
-            SlotId(10964) => {
+            SlotId(10962) => {
                 let &[bigint] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196628,7 +196615,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_257 = FieldOptions
-            SlotId(10966) => {
+            SlotId(10964) => {
                 let &[field_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196638,14 +196625,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_257 =
-            SlotId(10967) => {
+            SlotId(10965) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt257(self.arena.alloc(Opt257::Alt1 { span }))
             }
             // Opt_258 = Precision
-            SlotId(10969) => {
+            SlotId(10967) => {
                 let &[precision] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196655,14 +196642,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_258 =
-            SlotId(10970) => {
+            SlotId(10968) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt258(self.arena.alloc(Opt258::Alt1 { span }))
             }
             // Opt_259 = i"precision"
-            SlotId(10972) => {
+            SlotId(10970) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196672,14 +196659,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_259 =
-            SlotId(10973) => {
+            SlotId(10971) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt259(self.arena.alloc(Opt259::Alt1 { span }))
             }
             // Alt_119 = FLOAT
-            SlotId(10975) => {
+            SlotId(10973) => {
                 let &[float] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196689,7 +196676,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_119 = DECIMAL
-            SlotId(10977) => {
+            SlotId(10975) => {
                 let &[decimal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196699,7 +196686,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_119 = i"numeric"
-            SlotId(10979) => {
+            SlotId(10977) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196709,7 +196696,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_119 = i"fixed"
-            SlotId(10981) => {
+            SlotId(10979) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196719,7 +196706,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_120 = i"bool"
-            SlotId(10983) => {
+            SlotId(10981) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196729,7 +196716,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_120 = i"boolean"
-            SlotId(10985) => {
+            SlotId(10983) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196739,7 +196726,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_260 = i"binary"
-            SlotId(10987) => {
+            SlotId(10985) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196749,14 +196736,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_260 =
-            SlotId(10988) => {
+            SlotId(10986) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt260(self.arena.alloc(Opt260::Alt1 { span }))
             }
             // Opt_261 = YearFieldLength
-            SlotId(10990) => {
+            SlotId(10988) => {
                 let &[year_field_length] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196766,14 +196753,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_261 =
-            SlotId(10991) => {
+            SlotId(10989) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt261(self.arena.alloc(Opt261::Alt1 { span }))
             }
             // Alt_121 = i"mediumblob"
-            SlotId(10993) => {
+            SlotId(10991) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196783,7 +196770,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_121 = i"longblob"
-            SlotId(10995) => {
+            SlotId(10993) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196793,7 +196780,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_122 = CHAR Layout i"varying"
-            SlotId(10999) => {
+            SlotId(10997) => {
                 let &[lit_2, layout, char] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196805,7 +196792,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_122 = VARCHAR
-            SlotId(11001) => {
+            SlotId(10999) => {
                 let &[varchar] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196815,7 +196802,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_262 = (CHAR i"varying" | VARCHAR)
-            SlotId(11003) => {
+            SlotId(11001) => {
                 let &[alt_122] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196825,14 +196812,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_262 =
-            SlotId(11004) => {
+            SlotId(11002) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt262(self.arena.alloc(Opt262::Alt1 { span }))
             }
             // Alt_123 = i"geometry"
-            SlotId(11006) => {
+            SlotId(11004) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196842,7 +196829,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_123 = GEOMETRYCOLLECTION
-            SlotId(11008) => {
+            SlotId(11006) => {
                 let &[geometrycollection] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196852,7 +196839,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_123 = i"point"
-            SlotId(11010) => {
+            SlotId(11008) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196862,7 +196849,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_123 = i"multipoint"
-            SlotId(11012) => {
+            SlotId(11010) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196872,7 +196859,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_123 = i"linestring"
-            SlotId(11014) => {
+            SlotId(11012) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196882,7 +196869,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_123 = i"multilinestring"
-            SlotId(11016) => {
+            SlotId(11014) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196892,7 +196879,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_123 = i"polygon"
-            SlotId(11018) => {
+            SlotId(11016) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196902,7 +196889,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_123 = i"multipolygon"
-            SlotId(11020) => {
+            SlotId(11018) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196912,7 +196899,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_124 = i"signed"
-            SlotId(11022) => {
+            SlotId(11020) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196922,7 +196909,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_124 = i"unsigned"
-            SlotId(11024) => {
+            SlotId(11022) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196932,7 +196919,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_124 = i"zerofill"
-            SlotId(11026) => {
+            SlotId(11024) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196943,7 +196930,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Plus_93 = (i"signed" | i"unsigned" | i"zerofill")+ Layout (i"signed" | i"unsigned" |
             // i"zerofill")
-            SlotId(11030) => {
+            SlotId(11028) => {
                 let &[alt_124, layout, plus_93] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196955,7 +196942,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_93 = (i"signed" | i"unsigned" | i"zerofill")
-            SlotId(11032) => {
+            SlotId(11030) => {
                 let &[alt_124] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196965,7 +196952,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_263 = Charset Layout CharsetName
-            SlotId(11036) => {
+            SlotId(11034) => {
                 let &[charset_name, layout, charset] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -196977,14 +196964,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_263 =
-            SlotId(11037) => {
+            SlotId(11035) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt263(self.arena.alloc(Opt263::Alt1 { span }))
             }
             // Plus_94 = {CreateTableOption ","?}+ Layout ","? Layout CreateTableOption
-            SlotId(11043) => {
+            SlotId(11041) => {
                 let &[
                     create_table_option_4,
                     layout_3,
@@ -197005,7 +196992,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_94 = CreateTableOption
-            SlotId(11045) => {
+            SlotId(11043) => {
                 let &[create_table_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197015,7 +197002,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_264 = CreatePartitioningEtc
-            SlotId(11047) => {
+            SlotId(11045) => {
                 let &[create_partitioning_etc] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197026,14 +197013,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_264 =
-            SlotId(11048) => {
+            SlotId(11046) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt264(self.arena.alloc(Opt264::Alt1 { span }))
             }
             // Opt_265 = DuplicateAsQe
-            SlotId(11050) => {
+            SlotId(11048) => {
                 let &[duplicate_as_qe] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197043,14 +197030,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_265 =
-            SlotId(11051) => {
+            SlotId(11049) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt265(self.arena.alloc(Opt265::Alt1 { span }))
             }
             // Plus_95 = CreateTableOption+ Layout CreateTableOption
-            SlotId(11055) => {
+            SlotId(11053) => {
                 let &[create_table_option_2, layout, create_table_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197062,7 +197049,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_95 = CreateTableOption
-            SlotId(11057) => {
+            SlotId(11055) => {
                 let &[create_table_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197072,7 +197059,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_125 = i"null"
-            SlotId(11059) => {
+            SlotId(11057) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197082,7 +197069,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_125 = TextOrIdentifier
-            SlotId(11061) => {
+            SlotId(11059) => {
                 let &[text_or_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197092,7 +197079,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_126 = i"stats_auto_recalc"
-            SlotId(11063) => {
+            SlotId(11061) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197102,7 +197089,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_126 = i"stats_persistent"
-            SlotId(11065) => {
+            SlotId(11063) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197112,7 +197099,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_127 = UlongNumber
-            SlotId(11067) => {
+            SlotId(11065) => {
                 let &[ulong_number] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197122,7 +197109,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_127 = i"default"
-            SlotId(11069) => {
+            SlotId(11067) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197132,7 +197119,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_128 = i"checksum"
-            SlotId(11071) => {
+            SlotId(11069) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197142,7 +197129,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_128 = i"table_checksum"
-            SlotId(11073) => {
+            SlotId(11071) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197152,7 +197139,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_129 = i"default"
-            SlotId(11075) => {
+            SlotId(11073) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197162,7 +197149,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_129 = i"dynamic"
-            SlotId(11077) => {
+            SlotId(11075) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197172,7 +197159,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_129 = i"fixed"
-            SlotId(11079) => {
+            SlotId(11077) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197182,7 +197169,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_129 = i"compressed"
-            SlotId(11081) => {
+            SlotId(11079) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197192,7 +197179,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_129 = i"redundant"
-            SlotId(11083) => {
+            SlotId(11081) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197202,7 +197189,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_129 = i"compact"
-            SlotId(11085) => {
+            SlotId(11083) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197212,7 +197199,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_130 = i"no"
-            SlotId(11087) => {
+            SlotId(11085) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197222,7 +197209,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_130 = i"first"
-            SlotId(11089) => {
+            SlotId(11087) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197232,7 +197219,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_130 = i"last"
-            SlotId(11091) => {
+            SlotId(11089) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197242,7 +197229,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_131 = i"disk"
-            SlotId(11093) => {
+            SlotId(11091) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197252,7 +197239,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_131 = i"memory"
-            SlotId(11095) => {
+            SlotId(11093) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197262,7 +197249,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_132 = i"allow_missing_files"
-            SlotId(11097) => {
+            SlotId(11095) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197272,7 +197259,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_132 = i"auto_refresh"
-            SlotId(11099) => {
+            SlotId(11097) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197282,7 +197269,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_132 = i"strict_load"
-            SlotId(11101) => {
+            SlotId(11099) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197292,7 +197279,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_132 = i"verify_key_constraints"
-            SlotId(11103) => {
+            SlotId(11101) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197302,7 +197289,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_133 = i"none"
-            SlotId(11105) => {
+            SlotId(11103) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197312,7 +197299,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_133 = TextStringLiteral
-            SlotId(11107) => {
+            SlotId(11105) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197322,7 +197309,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_97 = FileAttribute+ Layout FileAttribute
-            SlotId(11111) => {
+            SlotId(11109) => {
                 let &[file_attribute_2, layout, file_attributes_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197334,7 +197321,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_97 = FileAttribute
-            SlotId(11113) => {
+            SlotId(11111) => {
                 let &[file_attribute] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197344,7 +197331,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_96 = {FileAttribute+ ","}+ Layout "," Layout FileAttribute+
-            SlotId(11119) => {
+            SlotId(11117) => {
                 let &[file_attributes, layout_3, lit_2, layout_1, plus_96] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197358,7 +197345,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_96 = FileAttribute+
-            SlotId(11121) => {
+            SlotId(11119) => {
                 let &[file_attributes] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197368,7 +197355,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_134 = i"allow_missing_files"
-            SlotId(11123) => {
+            SlotId(11121) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197378,7 +197365,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_134 = i"strict_load"
-            SlotId(11125) => {
+            SlotId(11123) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197388,7 +197375,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_135 = i"file_name"
-            SlotId(11127) => {
+            SlotId(11125) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197398,7 +197385,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_135 = i"file_pattern"
-            SlotId(11129) => {
+            SlotId(11127) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197408,7 +197395,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_135 = i"file_prefix"
-            SlotId(11131) => {
+            SlotId(11129) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197418,7 +197405,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_135 = i"uri"
-            SlotId(11133) => {
+            SlotId(11131) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197428,7 +197415,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_135 = i"url"
-            SlotId(11135) => {
+            SlotId(11133) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197438,7 +197425,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_266 = i"default"
-            SlotId(11137) => {
+            SlotId(11135) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197448,14 +197435,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_266 =
-            SlotId(11138) => {
+            SlotId(11136) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt266(self.arena.alloc(Opt266::Alt1 { span }))
             }
             // Opt_267 = i"partitions" Layout RealUlongNumber
-            SlotId(11142) => {
+            SlotId(11140) => {
                 let &[real_ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197467,14 +197454,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_267 =
-            SlotId(11143) => {
+            SlotId(11141) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt267(self.arena.alloc(Opt267::Alt1 { span }))
             }
             // Opt_268 = SubPartitions
-            SlotId(11145) => {
+            SlotId(11143) => {
                 let &[sub_partitions] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197484,14 +197471,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_268 =
-            SlotId(11146) => {
+            SlotId(11144) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt268(self.arena.alloc(Opt268::Alt1 { span }))
             }
             // Opt_269 = PartitionDefinitions
-            SlotId(11148) => {
+            SlotId(11146) => {
                 let &[partition_definitions] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197501,14 +197488,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_269 =
-            SlotId(11149) => {
+            SlotId(11147) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt269(self.arena.alloc(Opt269::Alt1 { span }))
             }
             // Opt_270 = i"linear"
-            SlotId(11151) => {
+            SlotId(11149) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197518,14 +197505,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_270 =
-            SlotId(11152) => {
+            SlotId(11150) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt270(self.arena.alloc(Opt270::Alt1 { span }))
             }
             // Opt_271 = PartitionKeyAlgorithm
-            SlotId(11154) => {
+            SlotId(11152) => {
                 let &[partition_key_algorithm] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197536,14 +197523,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_271 =
-            SlotId(11155) => {
+            SlotId(11153) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt271(self.arena.alloc(Opt271::Alt1 { span }))
             }
             // Opt_272 = IdentifierList
-            SlotId(11157) => {
+            SlotId(11155) => {
                 let &[identifier_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197553,14 +197540,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_272 =
-            SlotId(11158) => {
+            SlotId(11156) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt272(self.arena.alloc(Opt272::Alt1 { span }))
             }
             // Alt_136 = i"range"
-            SlotId(11160) => {
+            SlotId(11158) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197570,7 +197557,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_136 = i"list"
-            SlotId(11162) => {
+            SlotId(11160) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197580,7 +197567,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_137 = "(" Layout BitExpression Layout ")"
-            SlotId(11168) => {
+            SlotId(11166) => {
                 let &[lit_4, layout_3, bit_expression, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197594,7 +197581,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_137 = COLUMNS Layout "(" Layout IdentifierList? Layout ")"
-            SlotId(11176) => {
+            SlotId(11174) => {
                 let &[
                     lit_6,
                     layout_5,
@@ -197619,7 +197606,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_273 = i"subpartitions" Layout RealUlongNumber
-            SlotId(11180) => {
+            SlotId(11178) => {
                 let &[real_ulong_number, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197631,14 +197618,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_273 =
-            SlotId(11181) => {
+            SlotId(11179) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt273(self.arena.alloc(Opt273::Alt1 { span }))
             }
             // Plus_98 = {PartitionDefinition ","}+ Layout "," Layout PartitionDefinition
-            SlotId(11187) => {
+            SlotId(11185) => {
                 let &[
                     partition_definition_4,
                     layout_3,
@@ -197659,7 +197646,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_98 = PartitionDefinition
-            SlotId(11189) => {
+            SlotId(11187) => {
                 let &[partition_definition] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197669,7 +197656,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_274 = PartitionValues
-            SlotId(11191) => {
+            SlotId(11189) => {
                 let &[partition_values] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197679,14 +197666,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_274 =
-            SlotId(11192) => {
+            SlotId(11190) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt274(self.arena.alloc(Opt274::Alt1 { span }))
             }
             // Plus_99 = PartitionOption+ Layout PartitionOption
-            SlotId(11196) => {
+            SlotId(11194) => {
                 let &[partition_option_2, layout, partition_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197698,7 +197685,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_99 = PartitionOption
-            SlotId(11198) => {
+            SlotId(11196) => {
                 let &[partition_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197708,7 +197695,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_26 = PartitionOption+
-            SlotId(11200) => {
+            SlotId(11198) => {
                 let &[partition_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197718,14 +197705,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_26 =
-            SlotId(11201) => {
+            SlotId(11199) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star26(self.arena.alloc(Star26::Alt1 { span }))
             }
             // Plus_100 = {SubpartitionDefinition ","}+ Layout "," Layout SubpartitionDefinition
-            SlotId(11207) => {
+            SlotId(11205) => {
                 let &[
                     subpartition_definition_4,
                     layout_3,
@@ -197747,7 +197734,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_100 = SubpartitionDefinition
-            SlotId(11209) => {
+            SlotId(11207) => {
                 let &[subpartition_definition] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197758,7 +197745,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_275 = "(" Layout {SubpartitionDefinition ","}+ Layout ")"
-            SlotId(11215) => {
+            SlotId(11213) => {
                 let &[lit_4, layout_3, subpartition_definitions, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197772,7 +197759,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_275 =
-            SlotId(11216) => {
+            SlotId(11214) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197780,7 +197767,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Plus_101 = {PartitionValueItemListParen ","}+ Layout "," Layout
             // PartitionValueItemListParen
-            SlotId(11222) => {
+            SlotId(11220) => {
                 let &[
                     partition_value_item_list_paren_4,
                     layout_3,
@@ -197803,7 +197790,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_101 = PartitionValueItemListParen
-            SlotId(11224) => {
+            SlotId(11222) => {
                 let &[partition_value_item_list_paren] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197814,7 +197801,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_138 = i"max_rows"
-            SlotId(11226) => {
+            SlotId(11224) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197824,7 +197811,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_138 = i"min_rows"
-            SlotId(11228) => {
+            SlotId(11226) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197834,7 +197821,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_139 = i"data"
-            SlotId(11230) => {
+            SlotId(11228) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197844,7 +197831,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_139 = i"index"
-            SlotId(11232) => {
+            SlotId(11230) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197854,7 +197841,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_102 = {PartitionValueItem ","}+ Layout "," Layout PartitionValueItem
-            SlotId(11238) => {
+            SlotId(11236) => {
                 let &[
                     partition_value_item_4,
                     layout_3,
@@ -197875,7 +197862,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_102 = PartitionValueItem
-            SlotId(11240) => {
+            SlotId(11238) => {
                 let &[partition_value_item] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197885,7 +197872,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_140 = i"in"
-            SlotId(11242) => {
+            SlotId(11240) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197895,7 +197882,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_140 = i"out"
-            SlotId(11244) => {
+            SlotId(11242) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197905,7 +197892,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_140 = i"inout"
-            SlotId(11246) => {
+            SlotId(11244) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197915,7 +197902,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_276 = (i"in" | i"out" | i"inout")
-            SlotId(11248) => {
+            SlotId(11246) => {
                 let &[alt_140] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197925,14 +197912,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_276 =
-            SlotId(11249) => {
+            SlotId(11247) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt276(self.arena.alloc(Opt276::Alt1 { span }))
             }
             // Plus_103 = {ViewRef ","}+ Layout "," Layout ViewRef
-            SlotId(11255) => {
+            SlotId(11253) => {
                 let &[view_ref_4, layout_3, lit_2, layout_1, view_refs_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197946,7 +197933,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_103 = ViewRef
-            SlotId(11257) => {
+            SlotId(11255) => {
                 let &[view_ref] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197956,7 +197943,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_104 = {UpdateElement ","}+ Layout "," Layout UpdateElement
-            SlotId(11263) => {
+            SlotId(11261) => {
                 let &[
                     update_element_4,
                     layout_3,
@@ -197977,7 +197964,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_104 = UpdateElement
-            SlotId(11265) => {
+            SlotId(11263) => {
                 let &[update_element] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197987,7 +197974,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_141 = i"compression"
-            SlotId(11267) => {
+            SlotId(11265) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -197997,7 +197984,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_141 = i"format"
-            SlotId(11269) => {
+            SlotId(11267) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198007,7 +197994,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_142 = i"lines"
-            SlotId(11271) => {
+            SlotId(11269) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198017,7 +198004,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_142 = i"rows"
-            SlotId(11273) => {
+            SlotId(11271) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198027,7 +198014,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_105 = FieldTerm+ Layout FieldTerm
-            SlotId(11277) => {
+            SlotId(11275) => {
                 let &[field_term_2, layout, field_terms_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198039,7 +198026,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_105 = FieldTerm
-            SlotId(11279) => {
+            SlotId(11277) => {
                 let &[field_term] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198049,7 +198036,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_277 = i"optionally"
-            SlotId(11281) => {
+            SlotId(11279) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198059,14 +198046,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_277 =
-            SlotId(11282) => {
+            SlotId(11280) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt277(self.arena.alloc(Opt277::Alt1 { span }))
             }
             // Alt_143 = i"date"
-            SlotId(11284) => {
+            SlotId(11282) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198076,7 +198063,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_143 = i"time"
-            SlotId(11286) => {
+            SlotId(11284) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198086,7 +198073,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_143 = i"datetime"
-            SlotId(11288) => {
+            SlotId(11286) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198096,7 +198083,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_106 = LineTerm+ Layout LineTerm
-            SlotId(11292) => {
+            SlotId(11290) => {
                 let &[line_term_2, layout, line_terms_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198108,7 +198095,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_106 = LineTerm
-            SlotId(11294) => {
+            SlotId(11292) => {
                 let &[line_term] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198118,7 +198105,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_144 = i"terminated"
-            SlotId(11296) => {
+            SlotId(11294) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198128,7 +198115,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_144 = i"starting"
-            SlotId(11298) => {
+            SlotId(11296) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198138,7 +198125,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_107 = {User ","}+ Layout "," Layout User
-            SlotId(11304) => {
+            SlotId(11302) => {
                 let &[user_4, layout_3, lit_2, layout_1, users_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198152,7 +198139,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_107 = User
-            SlotId(11306) => {
+            SlotId(11304) => {
                 let &[user] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198162,7 +198149,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_108 = {CreateUser ","}+ Layout "," Layout CreateUser
-            SlotId(11312) => {
+            SlotId(11310) => {
                 let &[create_user_4, layout_3, lit_2, layout_1, create_users_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198176,7 +198163,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_108 = CreateUser
-            SlotId(11314) => {
+            SlotId(11312) => {
                 let &[create_user] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198186,7 +198173,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_278 = CreateUserWithMfa
-            SlotId(11316) => {
+            SlotId(11314) => {
                 let &[create_user_with_mfa] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198196,14 +198183,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_278 =
-            SlotId(11317) => {
+            SlotId(11315) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt278(self.arena.alloc(Opt278::Alt1 { span }))
             }
             // Opt_279 = i"and" Layout Identification
-            SlotId(11321) => {
+            SlotId(11319) => {
                 let &[identification, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198215,14 +198202,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_279 =
-            SlotId(11322) => {
+            SlotId(11320) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt279(self.arena.alloc(Opt279::Alt1 { span }))
             }
             // Alt_145 = IdentifiedByRandomPassword
-            SlotId(11324) => {
+            SlotId(11322) => {
                 let &[identified_by_random_password] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198233,7 +198220,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_145 = IdentifiedWithPluginAsAuth
-            SlotId(11326) => {
+            SlotId(11324) => {
                 let &[identified_with_plugin_as_auth] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198244,7 +198231,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_145 = IdentifiedByPassword
-            SlotId(11328) => {
+            SlotId(11326) => {
                 let &[identified_by_password] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198254,7 +198241,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_109 = {ColumnInternalRef ","}+ Layout "," Layout ColumnInternalRef
-            SlotId(11334) => {
+            SlotId(11332) => {
                 let &[
                     column_internal_ref_4,
                     layout_3,
@@ -198275,7 +198262,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_109 = ColumnInternalRef
-            SlotId(11336) => {
+            SlotId(11334) => {
                 let &[column_internal_ref] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198285,7 +198272,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_110 = {TableRef ","}+ Layout "," Layout TableRef
-            SlotId(11342) => {
+            SlotId(11340) => {
                 let &[table_ref_4, layout_3, lit_2, layout_1, table_refs_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198299,7 +198286,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_110 = TableRef
-            SlotId(11344) => {
+            SlotId(11342) => {
                 let &[table_ref] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198309,7 +198296,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_111 = {TableRefWithWildcard ","}+ Layout "," Layout TableRefWithWildcard
-            SlotId(11350) => {
+            SlotId(11348) => {
                 let &[
                     table_ref_with_wildcard_4,
                     layout_3,
@@ -198331,7 +198318,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_111 = TableRefWithWildcard
-            SlotId(11352) => {
+            SlotId(11350) => {
                 let &[table_ref_with_wildcard] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198342,7 +198329,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_146 = UnquotedIdentifier
-            SlotId(11354) => {
+            SlotId(11352) => {
                 let &[unquoted_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198352,7 +198339,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_146 = BacktickIdentifier
-            SlotId(11356) => {
+            SlotId(11354) => {
                 let &[backtick_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198362,7 +198349,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_112 = {Identifier ","}+ Layout "," Layout Identifier
-            SlotId(11362) => {
+            SlotId(11360) => {
                 let &[identifier_4, layout_3, lit_2, layout_1, identifiers_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198376,7 +198363,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_112 = Identifier
-            SlotId(11364) => {
+            SlotId(11362) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198386,7 +198373,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_113 = {TextString ","}+ Layout "," Layout TextString
-            SlotId(11370) => {
+            SlotId(11368) => {
                 let &[text_string_4, layout_3, lit_2, layout_1, text_strings_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198400,7 +198387,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_113 = TextString
-            SlotId(11372) => {
+            SlotId(11370) => {
                 let &[text_string] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198410,7 +198397,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_114 = {TextStringLiteral ","}+ Layout "," Layout TextStringLiteral
-            SlotId(11378) => {
+            SlotId(11376) => {
                 let &[
                     text_string_literal_4,
                     layout_3,
@@ -198431,7 +198418,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_114 = TextStringLiteral
-            SlotId(11380) => {
+            SlotId(11378) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198441,7 +198428,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_115 = {QualifiedIdentifier ","}+ Layout "," Layout QualifiedIdentifier
-            SlotId(11386) => {
+            SlotId(11384) => {
                 let &[
                     qualified_identifier_4,
                     layout_3,
@@ -198462,7 +198449,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_115 = QualifiedIdentifier
-            SlotId(11388) => {
+            SlotId(11386) => {
                 let &[qualified_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198472,7 +198459,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_280 = i"on" Layout Replica
-            SlotId(11392) => {
+            SlotId(11390) => {
                 let &[replica, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198484,14 +198471,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_280 =
-            SlotId(11393) => {
+            SlotId(11391) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt280(self.arena.alloc(Opt280::Alt1 { span }))
             }
             // Opt_281 = i"on" Layout i"delete" Layout DeleteOption
-            SlotId(11399) => {
+            SlotId(11397) => {
                 let &[delete_option, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198505,14 +198492,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_281 =
-            SlotId(11400) => {
+            SlotId(11398) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt281(self.arena.alloc(Opt281::Alt1 { span }))
             }
             // Opt_282 = i"on" Layout i"update" Layout DeleteOption
-            SlotId(11406) => {
+            SlotId(11404) => {
                 let &[delete_option, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198526,14 +198513,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_282 =
-            SlotId(11407) => {
+            SlotId(11405) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt282(self.arena.alloc(Opt282::Alt1 { span }))
             }
             // Alt_147 = PartitionValueItemListParen
-            SlotId(11409) => {
+            SlotId(11407) => {
                 let &[partition_value_item_list_paren] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198544,7 +198531,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_147 = i"maxvalue"
-            SlotId(11411) => {
+            SlotId(11409) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198554,7 +198541,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_283 = JsonOperator
-            SlotId(11413) => {
+            SlotId(11411) => {
                 let &[json_operator] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198564,14 +198551,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_283 =
-            SlotId(11414) => {
+            SlotId(11412) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt283(self.arena.alloc(Opt283::Alt1 { span }))
             }
             // Opt_284 = FulltextOptions
-            SlotId(11416) => {
+            SlotId(11414) => {
                 let &[fulltext_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198581,14 +198568,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_284 =
-            SlotId(11417) => {
+            SlotId(11415) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt284(self.arena.alloc(Opt284::Alt1 { span }))
             }
             // Opt_285 = i"at" Layout i"local"
-            SlotId(11421) => {
+            SlotId(11419) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198600,14 +198587,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_285 =
-            SlotId(11422) => {
+            SlotId(11420) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt285(self.arena.alloc(Opt285::Alt1 { span }))
             }
             // Opt_286 = ArrayCast
-            SlotId(11424) => {
+            SlotId(11422) => {
                 let &[array_cast] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198617,14 +198604,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_286 =
-            SlotId(11425) => {
+            SlotId(11423) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt286(self.arena.alloc(Opt286::Alt1 { span }))
             }
             // Opt_287 = i"interval"
-            SlotId(11427) => {
+            SlotId(11425) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198634,14 +198621,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_287 =
-            SlotId(11428) => {
+            SlotId(11426) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt287(self.arena.alloc(Opt287::Alt1 { span }))
             }
             // Plus_116 = (WhenExpression ThenExpression)+ Layout WhenExpression Layout ThenExpression
-            SlotId(11434) => {
+            SlotId(11432) => {
                 let &[
                     then_expression,
                     layout_3,
@@ -198662,7 +198649,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_116 = WhenExpression Layout ThenExpression
-            SlotId(11438) => {
+            SlotId(11436) => {
                 let &[then_expression, layout, when_expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198674,7 +198661,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_288 = ElseExpression
-            SlotId(11440) => {
+            SlotId(11438) => {
                 let &[else_expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198684,14 +198671,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_288 =
-            SlotId(11441) => {
+            SlotId(11439) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt288(self.arena.alloc(Opt288::Alt1 { span }))
             }
             // Alt_148 = "+"
-            SlotId(11443) => {
+            SlotId(11441) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198701,7 +198688,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_148 = "-"
-            SlotId(11445) => {
+            SlotId(11443) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198711,7 +198698,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_148 = "~"
-            SlotId(11447) => {
+            SlotId(11445) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198721,7 +198708,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_149 = "*"
-            SlotId(11449) => {
+            SlotId(11447) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198731,7 +198718,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_149 = "/"
-            SlotId(11451) => {
+            SlotId(11449) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198741,7 +198728,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_149 = "%"
-            SlotId(11453) => {
+            SlotId(11451) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198751,7 +198738,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_149 = i"div"
-            SlotId(11455) => {
+            SlotId(11453) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198761,7 +198748,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_149 = i"mod"
-            SlotId(11457) => {
+            SlotId(11455) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198771,7 +198758,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_150 = "+"
-            SlotId(11459) => {
+            SlotId(11457) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198781,7 +198768,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_150 = "-"
-            SlotId(11461) => {
+            SlotId(11459) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198791,7 +198778,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_151 = "<<"
-            SlotId(11463) => {
+            SlotId(11461) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198801,7 +198788,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_151 = ">>"
-            SlotId(11465) => {
+            SlotId(11463) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198811,7 +198798,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_289 = NotRule
-            SlotId(11467) => {
+            SlotId(11465) => {
                 let &[not_rule] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198821,14 +198808,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_289 =
-            SlotId(11468) => {
+            SlotId(11466) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt289(self.arena.alloc(Opt289::Alt1 { span }))
             }
             // Opt_290 = i"of"
-            SlotId(11470) => {
+            SlotId(11468) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198838,14 +198825,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_290 =
-            SlotId(11471) => {
+            SlotId(11469) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt290(self.arena.alloc(Opt290::Alt1 { span }))
             }
             // Alt_152 = i"all"
-            SlotId(11473) => {
+            SlotId(11471) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198855,7 +198842,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_152 = ANY
-            SlotId(11475) => {
+            SlotId(11473) => {
                 let &[any] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198865,7 +198852,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_153 = i"true"
-            SlotId(11477) => {
+            SlotId(11475) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198875,7 +198862,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_153 = i"false"
-            SlotId(11479) => {
+            SlotId(11477) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198885,7 +198872,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_153 = i"unknown"
-            SlotId(11481) => {
+            SlotId(11479) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198895,7 +198882,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_154 = i"and"
-            SlotId(11483) => {
+            SlotId(11481) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198905,7 +198892,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_154 = "&&"
-            SlotId(11485) => {
+            SlotId(11483) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198915,7 +198902,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_155 = i"or"
-            SlotId(11487) => {
+            SlotId(11485) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198925,7 +198912,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_155 = "||"
-            SlotId(11489) => {
+            SlotId(11487) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198935,7 +198922,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_291 = UdfExprList
-            SlotId(11491) => {
+            SlotId(11489) => {
                 let &[udf_expr_list] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198945,14 +198932,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_291 =
-            SlotId(11492) => {
+            SlotId(11490) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt291(self.arena.alloc(Opt291::Alt1 { span }))
             }
             // Plus_117 = TextStringLiteral+ Layout TextStringLiteral
-            SlotId(11496) => {
+            SlotId(11494) => {
                 let &[text_string_literal_2, layout, text_string_literals_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198964,7 +198951,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_117 = TextStringLiteral
-            SlotId(11498) => {
+            SlotId(11496) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198974,7 +198961,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_27 = TextStringLiteral+
-            SlotId(11500) => {
+            SlotId(11498) => {
                 let &[text_string_literals] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -198984,14 +198971,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_27 =
-            SlotId(11501) => {
+            SlotId(11499) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star27(self.arena.alloc(Star27::Alt1 { span }))
             }
             // Opt_292 = DotIdentifier
-            SlotId(11503) => {
+            SlotId(11501) => {
                 let &[dot_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199001,14 +198988,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_292 =
-            SlotId(11504) => {
+            SlotId(11502) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt292(self.arena.alloc(Opt292::Alt1 { span }))
             }
             // Group_3 = RealUlongNumber
-            SlotId(11506) => {
+            SlotId(11504) => {
                 let &[real_ulong_number] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199018,7 +199005,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_293 = "." Layout "*"
-            SlotId(11510) => {
+            SlotId(11508) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199030,14 +199017,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_293 =
-            SlotId(11511) => {
+            SlotId(11509) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt293(self.arena.alloc(Opt293::Alt1 { span }))
             }
             // Group_4 = Identifier
-            SlotId(11513) => {
+            SlotId(11511) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199047,7 +199034,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_156 = CharsetName
-            SlotId(11515) => {
+            SlotId(11513) => {
                 let &[charset_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199057,7 +199044,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_156 = i"default"
-            SlotId(11517) => {
+            SlotId(11515) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199067,7 +199054,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Group_5 = ScopedLvalueIdentifier
-            SlotId(11519) => {
+            SlotId(11517) => {
                 let &[scoped_lvalue_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199078,7 +199065,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Group_6 = Identifier
-            SlotId(11521) => {
+            SlotId(11519) => {
                 let &[identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199088,7 +199075,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Group_7 = SystemVariableIdentifier
-            SlotId(11523) => {
+            SlotId(11521) => {
                 let &[system_variable_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199099,7 +199086,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_157 = i"persist"
-            SlotId(11525) => {
+            SlotId(11523) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199109,7 +199096,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_157 = i"persist_only"
-            SlotId(11527) => {
+            SlotId(11525) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199119,7 +199106,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_157 = i"global"
-            SlotId(11529) => {
+            SlotId(11527) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199129,7 +199116,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_157 = i"local"
-            SlotId(11531) => {
+            SlotId(11529) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199139,7 +199126,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_157 = i"session"
-            SlotId(11533) => {
+            SlotId(11531) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199149,7 +199136,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_158 = i"global"
-            SlotId(11535) => {
+            SlotId(11533) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199159,7 +199146,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_158 = i"local"
-            SlotId(11537) => {
+            SlotId(11535) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199169,7 +199156,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_158 = i"session"
-            SlotId(11539) => {
+            SlotId(11537) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199179,7 +199166,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_159 = BacktickIdentifier
-            SlotId(11541) => {
+            SlotId(11539) => {
                 let &[backtick_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199189,7 +199176,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_159 = TextStringLiteral
-            SlotId(11543) => {
+            SlotId(11541) => {
                 let &[text_string_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199199,7 +199186,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_118 = {FieldOrVariable ","}+ Layout "," Layout FieldOrVariable
-            SlotId(11549) => {
+            SlotId(11547) => {
                 let &[
                     field_or_variable_4,
                     layout_3,
@@ -199220,7 +199207,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_118 = FieldOrVariable
-            SlotId(11551) => {
+            SlotId(11549) => {
                 let &[field_or_variable] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199230,7 +199217,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Group_8 = SystemVariableIdentifier
-            SlotId(11553) => {
+            SlotId(11551) => {
                 let &[system_variable_identifier] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199241,7 +199228,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Group_9 = ScopedRvalueName
-            SlotId(11555) => {
+            SlotId(11553) => {
                 let &[scoped_rvalue_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199251,7 +199238,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_294 = i"add" Layout TsDataFile
-            SlotId(11559) => {
+            SlotId(11557) => {
                 let &[ts_data_file, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199263,14 +199250,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_294 =
-            SlotId(11560) => {
+            SlotId(11558) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt294(self.arena.alloc(Opt294::Alt1 { span }))
             }
             // Opt_295 = WithRoles
-            SlotId(11562) => {
+            SlotId(11560) => {
                 let &[with_roles] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199280,14 +199267,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_295 =
-            SlotId(11563) => {
+            SlotId(11561) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt295(self.arena.alloc(Opt295::Alt1 { span }))
             }
             // Plus_119 = SelectOption+ Layout SelectOption
-            SlotId(11567) => {
+            SlotId(11565) => {
                 let &[select_option_2, layout, select_options_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199299,7 +199286,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_119 = SelectOption
-            SlotId(11569) => {
+            SlotId(11567) => {
                 let &[select_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199309,7 +199296,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_28 = SelectOption+
-            SlotId(11571) => {
+            SlotId(11569) => {
                 let &[select_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199319,14 +199306,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_28 =
-            SlotId(11572) => {
+            SlotId(11570) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star28(self.arena.alloc(Star28::Alt1 { span }))
             }
             // Opt_296 = FromClause
-            SlotId(11574) => {
+            SlotId(11572) => {
                 let &[from_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199336,14 +199323,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_296 =
-            SlotId(11575) => {
+            SlotId(11573) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt296(self.arena.alloc(Opt296::Alt1 { span }))
             }
             // Opt_297 = GroupByClause
-            SlotId(11577) => {
+            SlotId(11575) => {
                 let &[group_by_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199353,14 +199340,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_297 =
-            SlotId(11578) => {
+            SlotId(11576) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt297(self.arena.alloc(Opt297::Alt1 { span }))
             }
             // Opt_298 = HavingClause
-            SlotId(11580) => {
+            SlotId(11578) => {
                 let &[having_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199370,14 +199357,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_298 =
-            SlotId(11581) => {
+            SlotId(11579) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt298(self.arena.alloc(Opt298::Alt1 { span }))
             }
             // Opt_299 = WindowClause
-            SlotId(11583) => {
+            SlotId(11581) => {
                 let &[window_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199387,14 +199374,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_299 =
-            SlotId(11584) => {
+            SlotId(11582) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt299(self.arena.alloc(Opt299::Alt1 { span }))
             }
             // Opt_300 = QualifyClause
-            SlotId(11586) => {
+            SlotId(11584) => {
                 let &[qualify_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199404,14 +199391,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_300 =
-            SlotId(11587) => {
+            SlotId(11585) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt300(self.arena.alloc(Opt300::Alt1 { span }))
             }
             // Opt_301 = UnionOption
-            SlotId(11589) => {
+            SlotId(11587) => {
                 let &[union_option] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199421,14 +199408,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_301 =
-            SlotId(11590) => {
+            SlotId(11588) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt301(self.arena.alloc(Opt301::Alt1 { span }))
             }
             // Plus_120 = IndexHint+ Layout IndexHint
-            SlotId(11594) => {
+            SlotId(11592) => {
                 let &[index_hint_2, layout, index_hints_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199440,7 +199427,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_120 = IndexHint
-            SlotId(11596) => {
+            SlotId(11594) => {
                 let &[index_hint] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199450,7 +199437,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_302 = LoadDataLock
-            SlotId(11598) => {
+            SlotId(11596) => {
                 let &[load_data_lock] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199460,14 +199447,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_302 =
-            SlotId(11599) => {
+            SlotId(11597) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt302(self.arena.alloc(Opt302::Alt1 { span }))
             }
             // Opt_303 = LoadFrom
-            SlotId(11601) => {
+            SlotId(11599) => {
                 let &[load_from] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199477,14 +199464,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_303 =
-            SlotId(11602) => {
+            SlotId(11600) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt303(self.arena.alloc(Opt303::Alt1 { span }))
             }
             // Opt_304 = SourceCount
-            SlotId(11604) => {
+            SlotId(11602) => {
                 let &[source_count] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199494,14 +199481,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_304 =
-            SlotId(11605) => {
+            SlotId(11603) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt304(self.arena.alloc(Opt304::Alt1 { span }))
             }
             // Opt_305 = SourceOrder
-            SlotId(11607) => {
+            SlotId(11605) => {
                 let &[source_order] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199511,14 +199498,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_305 =
-            SlotId(11608) => {
+            SlotId(11606) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt305(self.arena.alloc(Opt305::Alt1 { span }))
             }
             // Opt_306 = CharsetClause
-            SlotId(11610) => {
+            SlotId(11608) => {
                 let &[charset_clause] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199528,14 +199515,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_306 =
-            SlotId(11611) => {
+            SlotId(11609) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt306(self.arena.alloc(Opt306::Alt1 { span }))
             }
             // Opt_307 = i"compression" Layout "=" Layout TextStringLiteral
-            SlotId(11617) => {
+            SlotId(11615) => {
                 let &[text_string_literal, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199549,14 +199536,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_307 =
-            SlotId(11618) => {
+            SlotId(11616) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt307(self.arena.alloc(Opt307::Alt1 { span }))
             }
             // Opt_308 = XmlRowsIdentifiedBy
-            SlotId(11620) => {
+            SlotId(11618) => {
                 let &[xml_rows_identified_by] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199566,14 +199553,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_308 =
-            SlotId(11621) => {
+            SlotId(11619) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt308(self.arena.alloc(Opt308::Alt1 { span }))
             }
             // Opt_309 = LoadParallel
-            SlotId(11623) => {
+            SlotId(11621) => {
                 let &[load_parallel] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199583,14 +199570,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_309 =
-            SlotId(11624) => {
+            SlotId(11622) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt309(self.arena.alloc(Opt309::Alt1 { span }))
             }
             // Opt_310 = LoadMemory
-            SlotId(11626) => {
+            SlotId(11624) => {
                 let &[load_memory] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199600,14 +199587,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_310 =
-            SlotId(11627) => {
+            SlotId(11625) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt310(self.arena.alloc(Opt310::Alt1 { span }))
             }
             // Opt_311 = LoadAlgorithm
-            SlotId(11629) => {
+            SlotId(11627) => {
                 let &[load_algorithm] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199617,14 +199604,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_311 =
-            SlotId(11630) => {
+            SlotId(11628) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt311(self.arena.alloc(Opt311::Alt1 { span }))
             }
             // Group_10 = IntegerLiteral
-            SlotId(11632) => {
+            SlotId(11630) => {
                 let &[integer_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199634,7 +199621,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_160 = RealUlonglongNumber
-            SlotId(11634) => {
+            SlotId(11632) => {
                 let &[real_ulonglong_number] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199644,7 +199631,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_160 = DecimalLiteral
-            SlotId(11636) => {
+            SlotId(11634) => {
                 let &[decimal_literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199654,7 +199641,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Group_11 = (RealUlonglongNumber | DecimalLiteral)
-            SlotId(11638) => {
+            SlotId(11636) => {
                 let &[alt_160] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199664,7 +199651,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_312 = GroupReplicationStartOptions
-            SlotId(11640) => {
+            SlotId(11638) => {
                 let &[group_replication_start_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199675,14 +199662,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_312 =
-            SlotId(11641) => {
+            SlotId(11639) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt312(self.arena.alloc(Opt312::Alt1 { span }))
             }
             // Opt_313 = i"no" Layout i"rollback" Layout i"on" Layout i"error"
-            SlotId(11649) => {
+            SlotId(11647) => {
                 let &[lit_6, layout_5, lit_4, layout_3, lit_2, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199698,14 +199685,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_313 =
-            SlotId(11650) => {
+            SlotId(11648) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt313(self.arena.alloc(Opt313::Alt1 { span }))
             }
             // Alt_161 = i"enable"
-            SlotId(11652) => {
+            SlotId(11650) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199715,7 +199702,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_161 = i"disable"
-            SlotId(11654) => {
+            SlotId(11652) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199725,7 +199712,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_314 = ExplainOptions
-            SlotId(11656) => {
+            SlotId(11654) => {
                 let &[explain_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199735,14 +199722,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_314 =
-            SlotId(11657) => {
+            SlotId(11655) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt314(self.arena.alloc(Opt314::Alt1 { span }))
             }
             // Opt_315 = ExplainFormatOptions
-            SlotId(11659) => {
+            SlotId(11657) => {
                 let &[explain_format_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199752,14 +199739,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_315 =
-            SlotId(11660) => {
+            SlotId(11658) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt315(self.arena.alloc(Opt315::Alt1 { span }))
             }
             // Opt_316 = ExplainInto
-            SlotId(11662) => {
+            SlotId(11660) => {
                 let &[explain_into] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199769,14 +199756,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_316 =
-            SlotId(11663) => {
+            SlotId(11661) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt316(self.arena.alloc(Opt316::Alt1 { span }))
             }
             // Opt_317 = EmptyExplainInto
-            SlotId(11665) => {
+            SlotId(11663) => {
                 let &[empty_explain_into] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199786,14 +199773,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_317 =
-            SlotId(11666) => {
+            SlotId(11664) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt317(self.arena.alloc(Opt317::Alt1 { span }))
             }
             // Opt_318 = StartTransactionOptions
-            SlotId(11668) => {
+            SlotId(11666) => {
                 let &[start_transaction_options] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199804,14 +199791,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_318 =
-            SlotId(11669) => {
+            SlotId(11667) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt318(self.arena.alloc(Opt318::Alt1 { span }))
             }
             // Opt_319 = TransactionChain
-            SlotId(11671) => {
+            SlotId(11669) => {
                 let &[transaction_chain] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199821,14 +199808,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_319 =
-            SlotId(11672) => {
+            SlotId(11670) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt319(self.arena.alloc(Opt319::Alt1 { span }))
             }
             // Opt_320 = i"no" Layout i"release"
-            SlotId(11676) => {
+            SlotId(11674) => {
                 let &[lit_2, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199840,14 +199827,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_320 =
-            SlotId(11677) => {
+            SlotId(11675) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt320(self.arena.alloc(Opt320::Alt1 { span }))
             }
             // Opt_321 = TransactionChain
-            SlotId(11680) => {
+            SlotId(11678) => {
                 let &[transaction_chain] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199857,14 +199844,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Opt_321 =
-            SlotId(11681) => {
+            SlotId(11679) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Opt321(self.arena.alloc(Opt321::Alt1 { span }))
             }
             // Plus_121 = {StartTransactionSnapshot ","}+ Layout "," Layout StartTransactionSnapshot
-            SlotId(11687) => {
+            SlotId(11685) => {
                 let &[
                     start_transaction_snapshot_4,
                     layout_3,
@@ -199886,7 +199873,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_121 = StartTransactionSnapshot
-            SlotId(11689) => {
+            SlotId(11687) => {
                 let &[start_transaction_snapshot] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199897,7 +199884,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_122 = (StartTransactionSnapshot ",")+ Layout StartTransactionSnapshot Layout ","
-            SlotId(11695) => {
+            SlotId(11693) => {
                 let &[
                     lit_4,
                     layout_3,
@@ -199919,7 +199906,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_122 = StartTransactionSnapshot Layout ","
-            SlotId(11699) => {
+            SlotId(11697) => {
                 let &[lit_2, layout, start_transaction_snapshot] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199932,7 +199919,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_29 = (StartTransactionSnapshot ",")+
-            SlotId(11701) => {
+            SlotId(11699) => {
                 let &[plus_122] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199942,14 +199929,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_29 =
-            SlotId(11702) => {
+            SlotId(11700) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star29(self.arena.alloc(Star29::Alt1 { span }))
             }
             // Plus_123 = ("," StartTransactionOptionList)+ Layout "," Layout StartTransactionOptionList
-            SlotId(11709) => {
+            SlotId(11707) => {
                 let &[
                     start_transaction_option_list,
                     layout_3,
@@ -199971,7 +199958,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_123 = "," Layout StartTransactionOptionList
-            SlotId(11714) => {
+            SlotId(11712) => {
                 let &[start_transaction_option_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199984,7 +199971,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_30 = ("," StartTransactionOptionList)+
-            SlotId(11716) => {
+            SlotId(11714) => {
                 let &[plus_123] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -199994,14 +199981,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_30 =
-            SlotId(11717) => {
+            SlotId(11715) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star30(self.arena.alloc(Star30::Alt1 { span }))
             }
             // Plus_124 = ("," StartTransactionOptionList)+ Layout "," Layout StartTransactionOptionList
-            SlotId(11724) => {
+            SlotId(11722) => {
                 let &[
                     start_transaction_option_list,
                     layout_3,
@@ -200023,7 +200010,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_124 = "," Layout StartTransactionOptionList
-            SlotId(11729) => {
+            SlotId(11727) => {
                 let &[start_transaction_option_list, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200036,7 +200023,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_31 = ("," StartTransactionOptionList)+
-            SlotId(11731) => {
+            SlotId(11729) => {
                 let &[plus_124] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200046,14 +200033,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_31 =
-            SlotId(11732) => {
+            SlotId(11730) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star31(self.arena.alloc(Star31::Alt1 { span }))
             }
             // Alt_162 = i"default"
-            SlotId(11734) => {
+            SlotId(11732) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200063,7 +200050,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_162 = AlterAlgorithmName
-            SlotId(11736) => {
+            SlotId(11734) => {
                 let &[alter_algorithm_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200073,7 +200060,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_163 = i"default"
-            SlotId(11738) => {
+            SlotId(11736) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200083,7 +200070,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_163 = AlterLockName
-            SlotId(11740) => {
+            SlotId(11738) => {
                 let &[alter_lock_name] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200093,7 +200080,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_164 = WhiteSpace
-            SlotId(11742) => {
+            SlotId(11740) => {
                 let &[white_space] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200103,7 +200090,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_164 = BlockComment
-            SlotId(11744) => {
+            SlotId(11742) => {
                 let &[block_comment] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200113,7 +200100,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_164 = HashComment
-            SlotId(11746) => {
+            SlotId(11744) => {
                 let &[hash_comment] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200123,7 +200110,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Alt_164 = DashComment
-            SlotId(11748) => {
+            SlotId(11746) => {
                 let &[dash_comment] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200134,7 +200121,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Plus_125 = (WhiteSpace | BlockComment | HashComment | DashComment)+ (WhiteSpace |
             // BlockComment | HashComment | DashComment)
-            SlotId(11751) => {
+            SlotId(11749) => {
                 let &[alt_164, plus_125] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200145,7 +200132,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Plus_125 = (WhiteSpace | BlockComment | HashComment | DashComment)
-            SlotId(11753) => {
+            SlotId(11751) => {
                 let &[alt_164] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200155,7 +200142,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_32 = (WhiteSpace | BlockComment | HashComment | DashComment)+
-            SlotId(11755) => {
+            SlotId(11753) => {
                 let &[plus_125] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200165,14 +200152,14 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Star_32 =
-            SlotId(11756) => {
+            SlotId(11754) => {
                 let &[] = children else {
                     ParseTree::unexpected_node()
                 };
                 ParseTree::Star32(self.arena.alloc(Star32::Alt1 { span }))
             }
             // Expression = ExpressionColumnRef Layout JsonOperator? #Column
-            SlotId(14843) => {
+            SlotId(14837) => {
                 let &[json_operator, layout, expression_column_ref] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200184,7 +200171,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = RuntimeFunctionCall
-            SlotId(14846) => {
+            SlotId(14840) => {
                 let &[runtime_function_call] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200194,7 +200181,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = FunctionCall
-            SlotId(14849) => {
+            SlotId(14843) => {
                 let &[function_call] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200204,7 +200191,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Literal #Literal
-            SlotId(14852) => {
+            SlotId(14846) => {
                 let &[literal] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200214,7 +200201,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = "?"
-            SlotId(14855) => {
+            SlotId(14849) => {
                 let &[lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200224,7 +200211,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = RvalueSystemOrUserVariable
-            SlotId(14858) => {
+            SlotId(14852) => {
                 let &[rvalue_system_or_user_variable] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200235,7 +200222,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = SumExpr
-            SlotId(14861) => {
+            SlotId(14855) => {
                 let &[sum_expr] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200245,7 +200232,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = GroupingOperation
-            SlotId(14864) => {
+            SlotId(14858) => {
                 let &[grouping_operation] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200255,7 +200242,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = WindowFunctionCall
-            SlotId(14867) => {
+            SlotId(14861) => {
                 let &[window_function_call] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200265,7 +200252,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = "(" Layout Expression Layout ")" #Parenthesized
-            SlotId(14875) => {
+            SlotId(14869) => {
                 let &[lit_4, layout_3, expression, layout_1, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200279,7 +200266,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = "(" Layout Expression Layout "," Layout ExprList Layout ")"
-            SlotId(14886) => {
+            SlotId(14880) => {
                 let &[
                     lit_8,
                     layout_7,
@@ -200308,7 +200295,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = i"row" Layout "(" Layout ExprList Layout ")"
-            SlotId(14895) => {
+            SlotId(14889) => {
                 let &[lit_6, layout_5, expr_list, layout_3, lit_2, layout_1, lit_0] = children
                 else {
                     ParseTree::unexpected_node()
@@ -200325,7 +200312,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Subquery #Subquery
-            SlotId(14898) => {
+            SlotId(14892) => {
                 let &[subquery] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200335,7 +200322,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = i"exists" Layout Subquery
-            SlotId(14903) => {
+            SlotId(14897) => {
                 let &[subquery, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200347,7 +200334,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = "{" Layout Identifier Layout Expression Layout "}"
-            SlotId(14912) => {
+            SlotId(14906) => {
                 let &[
                     lit_6,
                     layout_5,
@@ -200373,7 +200360,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = i"match" Layout IdentListArg Layout i"against" Layout "(" Layout
             // BitExpression Layout FulltextOptions? Layout ")"
-            SlotId(14927) => {
+            SlotId(14921) => {
                 let &[
                     lit_12,
                     layout_11,
@@ -200411,7 +200398,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = i"cast(" Layout Expression Layout (i"at" i"local")? Layout i"as" Layout
             // CastType Layout ArrayCast? Layout ")"
-            SlotId(14942) => {
+            SlotId(14936) => {
                 let &[
                     lit_12,
                     layout_11,
@@ -200450,7 +200437,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             // Expression = i"cast(" Layout Expression Layout i"at" Layout i"time" Layout i"zone" Layout
             // i"interval"? Layout TextStringLiteral Layout i"as" Layout i"datetime" Layout
             // TypeDatetimePrecision Layout ")"
-            SlotId(14965) => {
+            SlotId(14959) => {
                 let &[
                     lit_20,
                     layout_19,
@@ -200505,7 +200492,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = i"case" Layout Expression? Layout (WhenExpression ThenExpression)+ Layout
             // ElseExpression? Layout i"end"
-            SlotId(14976) => {
+            SlotId(14970) => {
                 let &[
                     lit_8,
                     layout_7,
@@ -200534,7 +200521,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = i"convert" Layout "(" Layout Expression Layout "," Layout CastType Layout ")"
-            SlotId(14989) => {
+            SlotId(14983) => {
                 let &[
                     lit_10,
                     layout_9,
@@ -200568,7 +200555,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = i"convert" Layout "(" Layout Expression Layout i"using" Layout CharsetName
             // Layout ")"
-            SlotId(15002) => {
+            SlotId(14996) => {
                 let &[
                     lit_10,
                     layout_9,
@@ -200601,7 +200588,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = i"default" Layout "(" Layout SimpleIdentifier Layout ")"
-            SlotId(15011) => {
+            SlotId(15005) => {
                 let &[
                     lit_6,
                     layout_5,
@@ -200626,7 +200613,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = i"values" Layout "(" Layout SimpleIdentifier Layout ")"
-            SlotId(15020) => {
+            SlotId(15014) => {
                 let &[
                     lit_6,
                     layout_5,
@@ -200651,7 +200638,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Expression Layout i"collate" Layout TextOrIdentifier
-            SlotId(15029) => {
+            SlotId(15023) => {
                 let &[text_or_identifier, layout_3, lit_2, layout_1, expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200665,7 +200652,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = i"binary" Layout Expression
-            SlotId(15034) => {
+            SlotId(15028) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200677,7 +200664,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = "!" Layout Expression #Bang
-            SlotId(15039) => {
+            SlotId(15033) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200689,7 +200676,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = ("+" | "-" | "~") Layout Expression #Unary
-            SlotId(15044) => {
+            SlotId(15038) => {
                 let &[expression, layout, alt_148] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200701,7 +200688,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Expression Layout "^" Layout Expression #BitXor
-            SlotId(15053) => {
+            SlotId(15047) => {
                 let &[expression_4, layout_3, lit_2, layout_1, expression_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200716,7 +200703,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = Expression Layout ("*" | "/" | "%" | i"div" | i"mod") Layout Expression
             // #Multiply
-            SlotId(15062) => {
+            SlotId(15056) => {
                 let &[expression_4, layout_3, alt_149, layout_1, expression_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200730,7 +200717,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Expression Layout ("+" | "-") Layout Expression #Add
-            SlotId(15072) => {
+            SlotId(15066) => {
                 let &[expression_4, layout_3, alt_150, layout_1, expression_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200745,7 +200732,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = Expression Layout ("+" | "-") Layout i"interval" Layout Expression Layout
             // Interval #DateArithmetic
-            SlotId(15085) => {
+            SlotId(15079) => {
                 let &[
                     interval,
                     layout_7,
@@ -200774,7 +200761,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = i"interval" Layout Expression Layout Interval Layout "+" Layout Expression
-            SlotId(15096) => {
+            SlotId(15090) => {
                 let &[
                     expression_8,
                     layout_7,
@@ -200803,7 +200790,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Expression Layout ("<<" | ">>") Layout Expression #Shift
-            SlotId(15105) => {
+            SlotId(15099) => {
                 let &[expression_4, layout_3, alt_151, layout_1, expression_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200817,7 +200804,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Expression Layout "&" Layout Expression #BitAnd
-            SlotId(15114) => {
+            SlotId(15108) => {
                 let &[expression_4, layout_3, lit_2, layout_1, expression_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200831,7 +200818,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Expression Layout "|" Layout Expression #BitOr
-            SlotId(15123) => {
+            SlotId(15117) => {
                 let &[expression_4, layout_3, lit_2, layout_1, expression_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -200845,7 +200832,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = BitExpression Layout NotRule? Layout i"in" Layout Subquery #InQuery
-            SlotId(15134) => {
+            SlotId(15128) => {
                 let &[
                     subquery,
                     layout_5,
@@ -200871,7 +200858,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = BitExpression Layout NotRule? Layout i"in" Layout "(" Layout
             // InListExpressions Layout ")" #InList
-            SlotId(15149) => {
+            SlotId(15143) => {
                 let &[
                     lit_10,
                     layout_9,
@@ -200905,7 +200892,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = BitExpression Layout i"member" Layout i"of"? Layout SimpleExprWithParentheses
             // #Member
-            SlotId(15160) => {
+            SlotId(15154) => {
                 let &[
                     simple_expr_with_parentheses,
                     layout_5,
@@ -200932,7 +200919,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = BitExpression Layout i"sounds" Layout i"like" Layout BitExpression
             // #SoundsLike
-            SlotId(15172) => {
+            SlotId(15166) => {
                 let &[
                     bit_expression_6,
                     layout_5,
@@ -200957,7 +200944,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = BitExpression Layout NotRule? Layout i"like" Layout SimpleExpression #Like
-            SlotId(15184) => {
+            SlotId(15178) => {
                 let &[
                     simple_expression,
                     layout_5,
@@ -200983,7 +200970,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = BitExpression Layout NotRule? Layout i"like" Layout SimpleExpression Layout
             // i"escape" Layout SimpleExpression #LikeEscape
-            SlotId(15200) => {
+            SlotId(15194) => {
                 let &[
                     simple_expression_10,
                     layout_9,
@@ -201016,7 +201003,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = BitExpression Layout NotRule? Layout REGEXP Layout BitExpression #Regexp
-            SlotId(15212) => {
+            SlotId(15206) => {
                 let &[
                     bit_expression_6,
                     layout_5,
@@ -201042,7 +201029,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = BitExpression Layout NotRule? Layout i"between" Layout BitExpression Layout
             // i"and" Layout Predicate #Between
-            SlotId(15228) => {
+            SlotId(15222) => {
                 let &[
                     predicate,
                     layout_9,
@@ -201075,7 +201062,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = BooleanPrimary Layout CompOp Layout Predicate #Compare
-            SlotId(15238) => {
+            SlotId(15232) => {
                 let &[predicate, layout_3, comp_op, layout_1, boolean_primary] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201090,7 +201077,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = BooleanPrimary Layout CompOp Layout (i"all" | ANY) Layout Subquery
             // #QuantifiedCompare
-            SlotId(15249) => {
+            SlotId(15243) => {
                 let &[
                     subquery,
                     layout_5,
@@ -201115,7 +201102,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = BooleanPrimary Layout i"is" Layout NotRule? Layout i"null" #IsNull
-            SlotId(15260) => {
+            SlotId(15254) => {
                 let &[
                     lit_6,
                     layout_5,
@@ -201141,7 +201128,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // Expression = BooleanPrimary Layout i"is" Layout NotRule? Layout (i"true" | i"false" |
             // i"unknown") #IsTruth
-            SlotId(15271) => {
+            SlotId(15265) => {
                 let &[
                     alt_153,
                     layout_5,
@@ -201166,7 +201153,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = i"not" Layout Expression #Not
-            SlotId(15276) => {
+            SlotId(15270) => {
                 let &[expression, layout, lit_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201178,7 +201165,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Expression Layout (i"and" | "&&") Layout Expression #And
-            SlotId(15285) => {
+            SlotId(15279) => {
                 let &[expression_4, layout_3, alt_154, layout_1, expression_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201192,7 +201179,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Expression Layout i"xor" Layout Expression #Xor
-            SlotId(15294) => {
+            SlotId(15288) => {
                 let &[expression_4, layout_3, lit_2, layout_1, expression_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201206,7 +201193,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = Expression Layout (i"or" | "||") Layout Expression #Or
-            SlotId(15303) => {
+            SlotId(15297) => {
                 let &[expression_4, layout_3, alt_155, layout_1, expression_0] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201220,7 +201207,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Expression = UserVariable Layout ":=" Layout Expression #Assign
-            SlotId(15310) => {
+            SlotId(15304) => {
                 let &[expression, layout_3, lit_2, layout_1, user_variable] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201234,7 +201221,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // SimpleExpression = Expression
-            SlotId(15314) => {
+            SlotId(15308) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201244,7 +201231,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // BitExpression = Expression
-            SlotId(15318) => {
+            SlotId(15312) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201254,7 +201241,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // Predicate = Expression
-            SlotId(15322) => {
+            SlotId(15316) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201264,7 +201251,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // BooleanPrimary = Expression
-            SlotId(15326) => {
+            SlotId(15320) => {
                 let &[expression] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201274,7 +201261,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // QueryExpressionBody = QueryPrimary
-            SlotId(15329) => {
+            SlotId(15323) => {
                 let &[query_primary] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201284,7 +201271,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // QueryExpressionBody = QueryExpressionParens
-            SlotId(15332) => {
+            SlotId(15326) => {
                 let &[query_expression_parens] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201296,7 +201283,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // QueryExpressionBody = QueryExpressionBody Layout i"intersect" Layout UnionOption? Layout
             // QueryExpressionBody #Intersect
-            SlotId(15343) => {
+            SlotId(15337) => {
                 let &[
                     query_expression_body_6,
                     layout_5,
@@ -201322,7 +201309,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // QueryExpressionBody = QueryExpressionBody Layout i"union" Layout UnionOption? Layout
             // QueryExpressionBody #Union
-            SlotId(15354) => {
+            SlotId(15348) => {
                 let &[
                     query_expression_body_6,
                     layout_5,
@@ -201348,7 +201335,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // QueryExpressionBody = QueryExpressionBody Layout i"except" Layout UnionOption? Layout
             // QueryExpressionBody #Except
-            SlotId(15365) => {
+            SlotId(15359) => {
                 let &[
                     query_expression_body_6,
                     layout_5,
@@ -201373,7 +201360,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TableReference = TableFactor #Factor
-            SlotId(15368) => {
+            SlotId(15362) => {
                 let &[table_factor] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201383,7 +201370,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TableReference = "{" Layout i"oj" Layout EscapedTableReference Layout "}" #Escaped
-            SlotId(15377) => {
+            SlotId(15371) => {
                 let &[
                     lit_6,
                     layout_5,
@@ -201410,7 +201397,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // TableReference = TableReference Layout InnerJoinType Layout TableReference Layout
             // JoinSpecification #Inner
-            SlotId(15388) => {
+            SlotId(15382) => {
                 let &[
                     join_specification,
                     layout_5,
@@ -201436,7 +201423,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
             }
             // TableReference = TableReference Layout OuterJoinType Layout TableReference Layout
             // JoinSpecification #Outer
-            SlotId(15399) => {
+            SlotId(15393) => {
                 let &[
                     join_specification,
                     layout_5,
@@ -201461,7 +201448,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TableReference = TableReference Layout NaturalJoinType Layout TableFactor #Natural
-            SlotId(15408) => {
+            SlotId(15402) => {
                 let &[
                     table_factor,
                     layout_3,
@@ -201482,7 +201469,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // TableReference = TableReference Layout InnerJoinType Layout TableReference #Conditionless
-            SlotId(15417) => {
+            SlotId(15411) => {
                 let &[
                     table_reference_4,
                     layout_3,
@@ -201503,160 +201490,160 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // The start nonterminals with layout
-            SlotId(11760) | SlotId(11764) | SlotId(11768) | SlotId(11772) | SlotId(11776)
-            | SlotId(11780) | SlotId(11784) | SlotId(11788) | SlotId(11792) | SlotId(11796)
-            | SlotId(11800) | SlotId(11804) | SlotId(11808) | SlotId(11812) | SlotId(11816)
-            | SlotId(11820) | SlotId(11824) | SlotId(11828) | SlotId(11832) | SlotId(11836)
-            | SlotId(11840) | SlotId(11844) | SlotId(11848) | SlotId(11852) | SlotId(11856)
-            | SlotId(11860) | SlotId(11864) | SlotId(11868) | SlotId(11872) | SlotId(11876)
-            | SlotId(11880) | SlotId(11884) | SlotId(11888) | SlotId(11892) | SlotId(11896)
-            | SlotId(11900) | SlotId(11904) | SlotId(11908) | SlotId(11912) | SlotId(11916)
-            | SlotId(11920) | SlotId(11924) | SlotId(11928) | SlotId(11932) | SlotId(11936)
-            | SlotId(11940) | SlotId(11944) | SlotId(11948) | SlotId(11952) | SlotId(11956)
-            | SlotId(11960) | SlotId(11964) | SlotId(11968) | SlotId(11972) | SlotId(11976)
-            | SlotId(11980) | SlotId(11984) | SlotId(11988) | SlotId(11992) | SlotId(11996)
-            | SlotId(12000) | SlotId(12004) | SlotId(12008) | SlotId(12012) | SlotId(12016)
-            | SlotId(12020) | SlotId(12024) | SlotId(12028) | SlotId(12032) | SlotId(12036)
-            | SlotId(12040) | SlotId(12044) | SlotId(12048) | SlotId(12052) | SlotId(12056)
-            | SlotId(12060) | SlotId(12064) | SlotId(12068) | SlotId(12072) | SlotId(12076)
-            | SlotId(12080) | SlotId(12084) | SlotId(12088) | SlotId(12092) | SlotId(12096)
-            | SlotId(12100) | SlotId(12104) | SlotId(12108) | SlotId(12112) | SlotId(12116)
-            | SlotId(12120) | SlotId(12124) | SlotId(12128) | SlotId(12132) | SlotId(12136)
-            | SlotId(12140) | SlotId(12144) | SlotId(12148) | SlotId(12152) | SlotId(12156)
-            | SlotId(12160) | SlotId(12164) | SlotId(12168) | SlotId(12172) | SlotId(12176)
-            | SlotId(12180) | SlotId(12184) | SlotId(12188) | SlotId(12192) | SlotId(12196)
-            | SlotId(12200) | SlotId(12204) | SlotId(12208) | SlotId(12212) | SlotId(12216)
-            | SlotId(12220) | SlotId(12224) | SlotId(12228) | SlotId(12232) | SlotId(12236)
-            | SlotId(12240) | SlotId(12244) | SlotId(12248) | SlotId(12252) | SlotId(12256)
-            | SlotId(12260) | SlotId(12264) | SlotId(12268) | SlotId(12272) | SlotId(12276)
-            | SlotId(12280) | SlotId(12284) | SlotId(12288) | SlotId(12292) | SlotId(12296)
-            | SlotId(12300) | SlotId(12304) | SlotId(12308) | SlotId(12312) | SlotId(12316)
-            | SlotId(12320) | SlotId(12324) | SlotId(12328) | SlotId(12332) | SlotId(12336)
-            | SlotId(12340) | SlotId(12344) | SlotId(12348) | SlotId(12352) | SlotId(12356)
-            | SlotId(12360) | SlotId(12364) | SlotId(12368) | SlotId(12372) | SlotId(12376)
-            | SlotId(12380) | SlotId(12384) | SlotId(12388) | SlotId(12392) | SlotId(12396)
-            | SlotId(12400) | SlotId(12404) | SlotId(12408) | SlotId(12412) | SlotId(12416)
-            | SlotId(12420) | SlotId(12424) | SlotId(12428) | SlotId(12432) | SlotId(12436)
-            | SlotId(12440) | SlotId(12444) | SlotId(12448) | SlotId(12452) | SlotId(12456)
-            | SlotId(12460) | SlotId(12464) | SlotId(12468) | SlotId(12472) | SlotId(12476)
-            | SlotId(12480) | SlotId(12484) | SlotId(12488) | SlotId(12492) | SlotId(12496)
-            | SlotId(12500) | SlotId(12504) | SlotId(12508) | SlotId(12512) | SlotId(12516)
-            | SlotId(12520) | SlotId(12524) | SlotId(12528) | SlotId(12532) | SlotId(12536)
-            | SlotId(12540) | SlotId(12544) | SlotId(12548) | SlotId(12552) | SlotId(12556)
-            | SlotId(12560) | SlotId(12564) | SlotId(12568) | SlotId(12572) | SlotId(12576)
-            | SlotId(12580) | SlotId(12584) | SlotId(12588) | SlotId(12592) | SlotId(12596)
-            | SlotId(12600) | SlotId(12604) | SlotId(12608) | SlotId(12612) | SlotId(12616)
-            | SlotId(12620) | SlotId(12624) | SlotId(12628) | SlotId(12632) | SlotId(12636)
-            | SlotId(12640) | SlotId(12644) | SlotId(12648) | SlotId(12652) | SlotId(12656)
-            | SlotId(12660) | SlotId(12664) | SlotId(12668) | SlotId(12672) | SlotId(12676)
-            | SlotId(12680) | SlotId(12684) | SlotId(12688) | SlotId(12692) | SlotId(12696)
-            | SlotId(12700) | SlotId(12704) | SlotId(12708) | SlotId(12712) | SlotId(12716)
-            | SlotId(12720) | SlotId(12724) | SlotId(12728) | SlotId(12732) | SlotId(12736)
-            | SlotId(12740) | SlotId(12744) | SlotId(12748) | SlotId(12752) | SlotId(12756)
-            | SlotId(12760) | SlotId(12764) | SlotId(12768) | SlotId(12772) | SlotId(12776)
-            | SlotId(12780) | SlotId(12784) | SlotId(12788) | SlotId(12792) | SlotId(12796)
-            | SlotId(12800) | SlotId(12804) | SlotId(12808) | SlotId(12812) | SlotId(12816)
-            | SlotId(12820) | SlotId(12824) | SlotId(12828) | SlotId(12832) | SlotId(12836)
-            | SlotId(12840) | SlotId(12844) | SlotId(12848) | SlotId(12852) | SlotId(12856)
-            | SlotId(12860) | SlotId(12864) | SlotId(12868) | SlotId(12872) | SlotId(12876)
-            | SlotId(12880) | SlotId(12884) | SlotId(12888) | SlotId(12892) | SlotId(12896)
-            | SlotId(12900) | SlotId(12904) | SlotId(12908) | SlotId(12912) | SlotId(12916)
-            | SlotId(12920) | SlotId(12924) | SlotId(12928) | SlotId(12932) | SlotId(12936)
-            | SlotId(12940) | SlotId(12944) | SlotId(12948) | SlotId(12952) | SlotId(12956)
-            | SlotId(12960) | SlotId(12964) | SlotId(12968) | SlotId(12972) | SlotId(12976)
-            | SlotId(12980) | SlotId(12984) | SlotId(12988) | SlotId(12992) | SlotId(12996)
-            | SlotId(13000) | SlotId(13004) | SlotId(13008) | SlotId(13012) | SlotId(13016)
-            | SlotId(13020) | SlotId(13024) | SlotId(13028) | SlotId(13032) | SlotId(13036)
-            | SlotId(13040) | SlotId(13044) | SlotId(13048) | SlotId(13052) | SlotId(13056)
-            | SlotId(13060) | SlotId(13064) | SlotId(13068) | SlotId(13072) | SlotId(13076)
-            | SlotId(13080) | SlotId(13084) | SlotId(13088) | SlotId(13092) | SlotId(13096)
-            | SlotId(13100) | SlotId(13104) | SlotId(13108) | SlotId(13112) | SlotId(13116)
-            | SlotId(13120) | SlotId(13124) | SlotId(13128) | SlotId(13132) | SlotId(13136)
-            | SlotId(13140) | SlotId(13144) | SlotId(13148) | SlotId(13152) | SlotId(13156)
-            | SlotId(13160) | SlotId(13164) | SlotId(13168) | SlotId(13172) | SlotId(13176)
-            | SlotId(13180) | SlotId(13184) | SlotId(13188) | SlotId(13192) | SlotId(13196)
-            | SlotId(13200) | SlotId(13204) | SlotId(13208) | SlotId(13212) | SlotId(13216)
-            | SlotId(13220) | SlotId(13224) | SlotId(13228) | SlotId(13232) | SlotId(13236)
-            | SlotId(13240) | SlotId(13244) | SlotId(13248) | SlotId(13252) | SlotId(13256)
-            | SlotId(13260) | SlotId(13264) | SlotId(13268) | SlotId(13272) | SlotId(13276)
-            | SlotId(13280) | SlotId(13284) | SlotId(13288) | SlotId(13292) | SlotId(13296)
-            | SlotId(13300) | SlotId(13304) | SlotId(13308) | SlotId(13312) | SlotId(13316)
-            | SlotId(13320) | SlotId(13324) | SlotId(13328) | SlotId(13332) | SlotId(13336)
-            | SlotId(13340) | SlotId(13344) | SlotId(13348) | SlotId(13352) | SlotId(13356)
-            | SlotId(13360) | SlotId(13364) | SlotId(13368) | SlotId(13372) | SlotId(13376)
-            | SlotId(13380) | SlotId(13384) | SlotId(13388) | SlotId(13392) | SlotId(13396)
-            | SlotId(13400) | SlotId(13404) | SlotId(13408) | SlotId(13412) | SlotId(13416)
-            | SlotId(13420) | SlotId(13424) | SlotId(13428) | SlotId(13432) | SlotId(13436)
-            | SlotId(13440) | SlotId(13444) | SlotId(13448) | SlotId(13452) | SlotId(13456)
-            | SlotId(13460) | SlotId(13464) | SlotId(13468) | SlotId(13472) | SlotId(13476)
-            | SlotId(13480) | SlotId(13484) | SlotId(13488) | SlotId(13492) | SlotId(13496)
-            | SlotId(13500) | SlotId(13504) | SlotId(13508) | SlotId(13512) | SlotId(13516)
-            | SlotId(13520) | SlotId(13524) | SlotId(13528) | SlotId(13532) | SlotId(13536)
-            | SlotId(13540) | SlotId(13544) | SlotId(13548) | SlotId(13552) | SlotId(13556)
-            | SlotId(13560) | SlotId(13564) | SlotId(13568) | SlotId(13572) | SlotId(13576)
-            | SlotId(13580) | SlotId(13584) | SlotId(13588) | SlotId(13592) | SlotId(13596)
-            | SlotId(13600) | SlotId(13604) | SlotId(13608) | SlotId(13612) | SlotId(13616)
-            | SlotId(13620) | SlotId(13624) | SlotId(13628) | SlotId(13632) | SlotId(13636)
-            | SlotId(13640) | SlotId(13644) | SlotId(13648) | SlotId(13652) | SlotId(13656)
-            | SlotId(13660) | SlotId(13664) | SlotId(13668) | SlotId(13672) | SlotId(13676)
-            | SlotId(13680) | SlotId(13684) | SlotId(13688) | SlotId(13692) | SlotId(13696)
-            | SlotId(13700) | SlotId(13704) | SlotId(13708) | SlotId(13712) | SlotId(13716)
-            | SlotId(13720) | SlotId(13724) | SlotId(13728) | SlotId(13732) | SlotId(13736)
-            | SlotId(13740) | SlotId(13744) | SlotId(13748) | SlotId(13752) | SlotId(13756)
-            | SlotId(13760) | SlotId(13764) | SlotId(13768) | SlotId(13772) | SlotId(13776)
-            | SlotId(13780) | SlotId(13784) | SlotId(13788) | SlotId(13792) | SlotId(13796)
-            | SlotId(13800) | SlotId(13804) | SlotId(13808) | SlotId(13812) | SlotId(13816)
-            | SlotId(13820) | SlotId(13824) | SlotId(13828) | SlotId(13832) | SlotId(13836)
-            | SlotId(13840) | SlotId(13844) | SlotId(13848) | SlotId(13852) | SlotId(13856)
-            | SlotId(13860) | SlotId(13864) | SlotId(13868) | SlotId(13872) | SlotId(13876)
-            | SlotId(13880) | SlotId(13884) | SlotId(13888) | SlotId(13892) | SlotId(13896)
-            | SlotId(13900) | SlotId(13904) | SlotId(13908) | SlotId(13912) | SlotId(13916)
-            | SlotId(13920) | SlotId(13924) | SlotId(13928) | SlotId(13932) | SlotId(13936)
-            | SlotId(13940) | SlotId(13944) | SlotId(13948) | SlotId(13952) | SlotId(13956)
-            | SlotId(13960) | SlotId(13964) | SlotId(13968) | SlotId(13972) | SlotId(13976)
-            | SlotId(13980) | SlotId(13984) | SlotId(13988) | SlotId(13992) | SlotId(13996)
-            | SlotId(14000) | SlotId(14004) | SlotId(14008) | SlotId(14012) | SlotId(14016)
-            | SlotId(14020) | SlotId(14024) | SlotId(14028) | SlotId(14032) | SlotId(14036)
-            | SlotId(14040) | SlotId(14044) | SlotId(14048) | SlotId(14052) | SlotId(14056)
-            | SlotId(14060) | SlotId(14064) | SlotId(14068) | SlotId(14072) | SlotId(14076)
-            | SlotId(14080) | SlotId(14084) | SlotId(14088) | SlotId(14092) | SlotId(14096)
-            | SlotId(14100) | SlotId(14104) | SlotId(14108) | SlotId(14112) | SlotId(14116)
-            | SlotId(14120) | SlotId(14124) | SlotId(14128) | SlotId(14132) | SlotId(14136)
-            | SlotId(14140) | SlotId(14144) | SlotId(14148) | SlotId(14152) | SlotId(14156)
-            | SlotId(14160) | SlotId(14164) | SlotId(14168) | SlotId(14172) | SlotId(14176)
-            | SlotId(14180) | SlotId(14184) | SlotId(14188) | SlotId(14192) | SlotId(14196)
-            | SlotId(14200) | SlotId(14204) | SlotId(14208) | SlotId(14212) | SlotId(14216)
-            | SlotId(14220) | SlotId(14224) | SlotId(14228) | SlotId(14232) | SlotId(14236)
-            | SlotId(14240) | SlotId(14244) | SlotId(14248) | SlotId(14252) | SlotId(14256)
-            | SlotId(14260) | SlotId(14264) | SlotId(14268) | SlotId(14272) | SlotId(14276)
-            | SlotId(14280) | SlotId(14284) | SlotId(14288) | SlotId(14292) | SlotId(14296)
-            | SlotId(14300) | SlotId(14304) | SlotId(14308) | SlotId(14312) | SlotId(14316)
-            | SlotId(14320) | SlotId(14324) | SlotId(14328) | SlotId(14332) | SlotId(14336)
-            | SlotId(14340) | SlotId(14344) | SlotId(14348) | SlotId(14352) | SlotId(14356)
-            | SlotId(14360) | SlotId(14364) | SlotId(14368) | SlotId(14372) | SlotId(14376)
-            | SlotId(14380) | SlotId(14384) | SlotId(14388) | SlotId(14392) | SlotId(14396)
-            | SlotId(14400) | SlotId(14404) | SlotId(14408) | SlotId(14412) | SlotId(14416)
-            | SlotId(14420) | SlotId(14424) | SlotId(14428) | SlotId(14432) | SlotId(14436)
-            | SlotId(14440) | SlotId(14444) | SlotId(14448) | SlotId(14452) | SlotId(14456)
-            | SlotId(14460) | SlotId(14464) | SlotId(14468) | SlotId(14472) | SlotId(14476)
-            | SlotId(14480) | SlotId(14484) | SlotId(14488) | SlotId(14492) | SlotId(14496)
-            | SlotId(14500) | SlotId(14504) | SlotId(14508) | SlotId(14512) | SlotId(14516)
-            | SlotId(14520) | SlotId(14524) | SlotId(14528) | SlotId(14532) | SlotId(14536)
-            | SlotId(14540) | SlotId(14544) | SlotId(14548) | SlotId(14552) | SlotId(14556)
-            | SlotId(14560) | SlotId(14564) | SlotId(14568) | SlotId(14572) | SlotId(14576)
-            | SlotId(14580) | SlotId(14584) | SlotId(14588) | SlotId(14592) | SlotId(14596)
-            | SlotId(14600) | SlotId(14604) | SlotId(14608) | SlotId(14612) | SlotId(14616)
-            | SlotId(14620) | SlotId(14624) | SlotId(14628) | SlotId(14632) | SlotId(14636)
-            | SlotId(14640) | SlotId(14644) | SlotId(14648) | SlotId(14652) | SlotId(14656)
-            | SlotId(14660) | SlotId(14664) | SlotId(14668) | SlotId(14672) | SlotId(14676)
-            | SlotId(14680) | SlotId(14684) | SlotId(14688) | SlotId(14692) | SlotId(14696)
-            | SlotId(14700) | SlotId(14704) | SlotId(14708) | SlotId(14712) | SlotId(14716)
-            | SlotId(14720) | SlotId(14724) | SlotId(14728) | SlotId(14732) | SlotId(14736)
-            | SlotId(14740) | SlotId(14744) | SlotId(14748) | SlotId(14752) | SlotId(14756)
-            | SlotId(14760) | SlotId(14764) | SlotId(14768) | SlotId(14772) | SlotId(14776)
-            | SlotId(14780) | SlotId(14784) | SlotId(14788) | SlotId(14792) | SlotId(14796)
-            | SlotId(14800) | SlotId(14804) | SlotId(14808) | SlotId(14812) | SlotId(14816)
-            | SlotId(14820) | SlotId(14824) | SlotId(14828) | SlotId(14834) | SlotId(14838) => {
+            SlotId(11758) | SlotId(11762) | SlotId(11766) | SlotId(11770) | SlotId(11774)
+            | SlotId(11778) | SlotId(11782) | SlotId(11786) | SlotId(11790) | SlotId(11794)
+            | SlotId(11798) | SlotId(11802) | SlotId(11806) | SlotId(11810) | SlotId(11814)
+            | SlotId(11818) | SlotId(11822) | SlotId(11826) | SlotId(11830) | SlotId(11834)
+            | SlotId(11838) | SlotId(11842) | SlotId(11846) | SlotId(11850) | SlotId(11854)
+            | SlotId(11858) | SlotId(11862) | SlotId(11866) | SlotId(11870) | SlotId(11874)
+            | SlotId(11878) | SlotId(11882) | SlotId(11886) | SlotId(11890) | SlotId(11894)
+            | SlotId(11898) | SlotId(11902) | SlotId(11906) | SlotId(11910) | SlotId(11914)
+            | SlotId(11918) | SlotId(11922) | SlotId(11926) | SlotId(11930) | SlotId(11934)
+            | SlotId(11938) | SlotId(11942) | SlotId(11946) | SlotId(11950) | SlotId(11954)
+            | SlotId(11958) | SlotId(11962) | SlotId(11966) | SlotId(11970) | SlotId(11974)
+            | SlotId(11978) | SlotId(11982) | SlotId(11986) | SlotId(11990) | SlotId(11994)
+            | SlotId(11998) | SlotId(12002) | SlotId(12006) | SlotId(12010) | SlotId(12014)
+            | SlotId(12018) | SlotId(12022) | SlotId(12026) | SlotId(12030) | SlotId(12034)
+            | SlotId(12038) | SlotId(12042) | SlotId(12046) | SlotId(12050) | SlotId(12054)
+            | SlotId(12058) | SlotId(12062) | SlotId(12066) | SlotId(12070) | SlotId(12074)
+            | SlotId(12078) | SlotId(12082) | SlotId(12086) | SlotId(12090) | SlotId(12094)
+            | SlotId(12098) | SlotId(12102) | SlotId(12106) | SlotId(12110) | SlotId(12114)
+            | SlotId(12118) | SlotId(12122) | SlotId(12126) | SlotId(12130) | SlotId(12134)
+            | SlotId(12138) | SlotId(12142) | SlotId(12146) | SlotId(12150) | SlotId(12154)
+            | SlotId(12158) | SlotId(12162) | SlotId(12166) | SlotId(12170) | SlotId(12174)
+            | SlotId(12178) | SlotId(12182) | SlotId(12186) | SlotId(12190) | SlotId(12194)
+            | SlotId(12198) | SlotId(12202) | SlotId(12206) | SlotId(12210) | SlotId(12214)
+            | SlotId(12218) | SlotId(12222) | SlotId(12226) | SlotId(12230) | SlotId(12234)
+            | SlotId(12238) | SlotId(12242) | SlotId(12246) | SlotId(12250) | SlotId(12254)
+            | SlotId(12258) | SlotId(12262) | SlotId(12266) | SlotId(12270) | SlotId(12274)
+            | SlotId(12278) | SlotId(12282) | SlotId(12286) | SlotId(12290) | SlotId(12294)
+            | SlotId(12298) | SlotId(12302) | SlotId(12306) | SlotId(12310) | SlotId(12314)
+            | SlotId(12318) | SlotId(12322) | SlotId(12326) | SlotId(12330) | SlotId(12334)
+            | SlotId(12338) | SlotId(12342) | SlotId(12346) | SlotId(12350) | SlotId(12354)
+            | SlotId(12358) | SlotId(12362) | SlotId(12366) | SlotId(12370) | SlotId(12374)
+            | SlotId(12378) | SlotId(12382) | SlotId(12386) | SlotId(12390) | SlotId(12394)
+            | SlotId(12398) | SlotId(12402) | SlotId(12406) | SlotId(12410) | SlotId(12414)
+            | SlotId(12418) | SlotId(12422) | SlotId(12426) | SlotId(12430) | SlotId(12434)
+            | SlotId(12438) | SlotId(12442) | SlotId(12446) | SlotId(12450) | SlotId(12454)
+            | SlotId(12458) | SlotId(12462) | SlotId(12466) | SlotId(12470) | SlotId(12474)
+            | SlotId(12478) | SlotId(12482) | SlotId(12486) | SlotId(12490) | SlotId(12494)
+            | SlotId(12498) | SlotId(12502) | SlotId(12506) | SlotId(12510) | SlotId(12514)
+            | SlotId(12518) | SlotId(12522) | SlotId(12526) | SlotId(12530) | SlotId(12534)
+            | SlotId(12538) | SlotId(12542) | SlotId(12546) | SlotId(12550) | SlotId(12554)
+            | SlotId(12558) | SlotId(12562) | SlotId(12566) | SlotId(12570) | SlotId(12574)
+            | SlotId(12578) | SlotId(12582) | SlotId(12586) | SlotId(12590) | SlotId(12594)
+            | SlotId(12598) | SlotId(12602) | SlotId(12606) | SlotId(12610) | SlotId(12614)
+            | SlotId(12618) | SlotId(12622) | SlotId(12626) | SlotId(12630) | SlotId(12634)
+            | SlotId(12638) | SlotId(12642) | SlotId(12646) | SlotId(12650) | SlotId(12654)
+            | SlotId(12658) | SlotId(12662) | SlotId(12666) | SlotId(12670) | SlotId(12674)
+            | SlotId(12678) | SlotId(12682) | SlotId(12686) | SlotId(12690) | SlotId(12694)
+            | SlotId(12698) | SlotId(12702) | SlotId(12706) | SlotId(12710) | SlotId(12714)
+            | SlotId(12718) | SlotId(12722) | SlotId(12726) | SlotId(12730) | SlotId(12734)
+            | SlotId(12738) | SlotId(12742) | SlotId(12746) | SlotId(12750) | SlotId(12754)
+            | SlotId(12758) | SlotId(12762) | SlotId(12766) | SlotId(12770) | SlotId(12774)
+            | SlotId(12778) | SlotId(12782) | SlotId(12786) | SlotId(12790) | SlotId(12794)
+            | SlotId(12798) | SlotId(12802) | SlotId(12806) | SlotId(12810) | SlotId(12814)
+            | SlotId(12818) | SlotId(12822) | SlotId(12826) | SlotId(12830) | SlotId(12834)
+            | SlotId(12838) | SlotId(12842) | SlotId(12846) | SlotId(12850) | SlotId(12854)
+            | SlotId(12858) | SlotId(12862) | SlotId(12866) | SlotId(12870) | SlotId(12874)
+            | SlotId(12878) | SlotId(12882) | SlotId(12886) | SlotId(12890) | SlotId(12894)
+            | SlotId(12898) | SlotId(12902) | SlotId(12906) | SlotId(12910) | SlotId(12914)
+            | SlotId(12918) | SlotId(12922) | SlotId(12926) | SlotId(12930) | SlotId(12934)
+            | SlotId(12938) | SlotId(12942) | SlotId(12946) | SlotId(12950) | SlotId(12954)
+            | SlotId(12958) | SlotId(12962) | SlotId(12966) | SlotId(12970) | SlotId(12974)
+            | SlotId(12978) | SlotId(12982) | SlotId(12986) | SlotId(12990) | SlotId(12994)
+            | SlotId(12998) | SlotId(13002) | SlotId(13006) | SlotId(13010) | SlotId(13014)
+            | SlotId(13018) | SlotId(13022) | SlotId(13026) | SlotId(13030) | SlotId(13034)
+            | SlotId(13038) | SlotId(13042) | SlotId(13046) | SlotId(13050) | SlotId(13054)
+            | SlotId(13058) | SlotId(13062) | SlotId(13066) | SlotId(13070) | SlotId(13074)
+            | SlotId(13078) | SlotId(13082) | SlotId(13086) | SlotId(13090) | SlotId(13094)
+            | SlotId(13098) | SlotId(13102) | SlotId(13106) | SlotId(13110) | SlotId(13114)
+            | SlotId(13118) | SlotId(13122) | SlotId(13126) | SlotId(13130) | SlotId(13134)
+            | SlotId(13138) | SlotId(13142) | SlotId(13146) | SlotId(13150) | SlotId(13154)
+            | SlotId(13158) | SlotId(13162) | SlotId(13166) | SlotId(13170) | SlotId(13174)
+            | SlotId(13178) | SlotId(13182) | SlotId(13186) | SlotId(13190) | SlotId(13194)
+            | SlotId(13198) | SlotId(13202) | SlotId(13206) | SlotId(13210) | SlotId(13214)
+            | SlotId(13218) | SlotId(13222) | SlotId(13226) | SlotId(13230) | SlotId(13234)
+            | SlotId(13238) | SlotId(13242) | SlotId(13246) | SlotId(13250) | SlotId(13254)
+            | SlotId(13258) | SlotId(13262) | SlotId(13266) | SlotId(13270) | SlotId(13274)
+            | SlotId(13278) | SlotId(13282) | SlotId(13286) | SlotId(13290) | SlotId(13294)
+            | SlotId(13298) | SlotId(13302) | SlotId(13306) | SlotId(13310) | SlotId(13314)
+            | SlotId(13318) | SlotId(13322) | SlotId(13326) | SlotId(13330) | SlotId(13334)
+            | SlotId(13338) | SlotId(13342) | SlotId(13346) | SlotId(13350) | SlotId(13354)
+            | SlotId(13358) | SlotId(13362) | SlotId(13366) | SlotId(13370) | SlotId(13374)
+            | SlotId(13378) | SlotId(13382) | SlotId(13386) | SlotId(13390) | SlotId(13394)
+            | SlotId(13398) | SlotId(13402) | SlotId(13406) | SlotId(13410) | SlotId(13414)
+            | SlotId(13418) | SlotId(13422) | SlotId(13426) | SlotId(13430) | SlotId(13434)
+            | SlotId(13438) | SlotId(13442) | SlotId(13446) | SlotId(13450) | SlotId(13454)
+            | SlotId(13458) | SlotId(13462) | SlotId(13466) | SlotId(13470) | SlotId(13474)
+            | SlotId(13478) | SlotId(13482) | SlotId(13486) | SlotId(13490) | SlotId(13494)
+            | SlotId(13498) | SlotId(13502) | SlotId(13506) | SlotId(13510) | SlotId(13514)
+            | SlotId(13518) | SlotId(13522) | SlotId(13526) | SlotId(13530) | SlotId(13534)
+            | SlotId(13538) | SlotId(13542) | SlotId(13546) | SlotId(13550) | SlotId(13554)
+            | SlotId(13558) | SlotId(13562) | SlotId(13566) | SlotId(13570) | SlotId(13574)
+            | SlotId(13578) | SlotId(13582) | SlotId(13586) | SlotId(13590) | SlotId(13594)
+            | SlotId(13598) | SlotId(13602) | SlotId(13606) | SlotId(13610) | SlotId(13614)
+            | SlotId(13618) | SlotId(13622) | SlotId(13626) | SlotId(13630) | SlotId(13634)
+            | SlotId(13638) | SlotId(13642) | SlotId(13646) | SlotId(13650) | SlotId(13654)
+            | SlotId(13658) | SlotId(13662) | SlotId(13666) | SlotId(13670) | SlotId(13674)
+            | SlotId(13678) | SlotId(13682) | SlotId(13686) | SlotId(13690) | SlotId(13694)
+            | SlotId(13698) | SlotId(13702) | SlotId(13706) | SlotId(13710) | SlotId(13714)
+            | SlotId(13718) | SlotId(13722) | SlotId(13726) | SlotId(13730) | SlotId(13734)
+            | SlotId(13738) | SlotId(13742) | SlotId(13746) | SlotId(13750) | SlotId(13754)
+            | SlotId(13758) | SlotId(13762) | SlotId(13766) | SlotId(13770) | SlotId(13774)
+            | SlotId(13778) | SlotId(13782) | SlotId(13786) | SlotId(13790) | SlotId(13794)
+            | SlotId(13798) | SlotId(13802) | SlotId(13806) | SlotId(13810) | SlotId(13814)
+            | SlotId(13818) | SlotId(13822) | SlotId(13826) | SlotId(13830) | SlotId(13834)
+            | SlotId(13838) | SlotId(13842) | SlotId(13846) | SlotId(13850) | SlotId(13854)
+            | SlotId(13858) | SlotId(13862) | SlotId(13866) | SlotId(13870) | SlotId(13874)
+            | SlotId(13878) | SlotId(13882) | SlotId(13886) | SlotId(13890) | SlotId(13894)
+            | SlotId(13898) | SlotId(13902) | SlotId(13906) | SlotId(13910) | SlotId(13914)
+            | SlotId(13918) | SlotId(13922) | SlotId(13926) | SlotId(13930) | SlotId(13934)
+            | SlotId(13938) | SlotId(13942) | SlotId(13946) | SlotId(13950) | SlotId(13954)
+            | SlotId(13958) | SlotId(13962) | SlotId(13966) | SlotId(13970) | SlotId(13974)
+            | SlotId(13978) | SlotId(13982) | SlotId(13986) | SlotId(13990) | SlotId(13994)
+            | SlotId(13998) | SlotId(14002) | SlotId(14006) | SlotId(14010) | SlotId(14014)
+            | SlotId(14018) | SlotId(14022) | SlotId(14026) | SlotId(14030) | SlotId(14034)
+            | SlotId(14038) | SlotId(14042) | SlotId(14046) | SlotId(14050) | SlotId(14054)
+            | SlotId(14058) | SlotId(14062) | SlotId(14066) | SlotId(14070) | SlotId(14074)
+            | SlotId(14078) | SlotId(14082) | SlotId(14086) | SlotId(14090) | SlotId(14094)
+            | SlotId(14098) | SlotId(14102) | SlotId(14106) | SlotId(14110) | SlotId(14114)
+            | SlotId(14118) | SlotId(14122) | SlotId(14126) | SlotId(14130) | SlotId(14134)
+            | SlotId(14138) | SlotId(14142) | SlotId(14146) | SlotId(14150) | SlotId(14154)
+            | SlotId(14158) | SlotId(14162) | SlotId(14166) | SlotId(14170) | SlotId(14174)
+            | SlotId(14178) | SlotId(14182) | SlotId(14186) | SlotId(14190) | SlotId(14194)
+            | SlotId(14198) | SlotId(14202) | SlotId(14206) | SlotId(14210) | SlotId(14214)
+            | SlotId(14218) | SlotId(14222) | SlotId(14226) | SlotId(14230) | SlotId(14234)
+            | SlotId(14238) | SlotId(14242) | SlotId(14246) | SlotId(14250) | SlotId(14254)
+            | SlotId(14258) | SlotId(14262) | SlotId(14266) | SlotId(14270) | SlotId(14274)
+            | SlotId(14278) | SlotId(14282) | SlotId(14286) | SlotId(14290) | SlotId(14294)
+            | SlotId(14298) | SlotId(14302) | SlotId(14306) | SlotId(14310) | SlotId(14314)
+            | SlotId(14318) | SlotId(14322) | SlotId(14326) | SlotId(14330) | SlotId(14334)
+            | SlotId(14338) | SlotId(14342) | SlotId(14346) | SlotId(14350) | SlotId(14354)
+            | SlotId(14358) | SlotId(14362) | SlotId(14366) | SlotId(14370) | SlotId(14374)
+            | SlotId(14378) | SlotId(14382) | SlotId(14386) | SlotId(14390) | SlotId(14394)
+            | SlotId(14398) | SlotId(14402) | SlotId(14406) | SlotId(14410) | SlotId(14414)
+            | SlotId(14418) | SlotId(14422) | SlotId(14426) | SlotId(14430) | SlotId(14434)
+            | SlotId(14438) | SlotId(14442) | SlotId(14446) | SlotId(14450) | SlotId(14454)
+            | SlotId(14458) | SlotId(14462) | SlotId(14466) | SlotId(14470) | SlotId(14474)
+            | SlotId(14478) | SlotId(14482) | SlotId(14486) | SlotId(14490) | SlotId(14494)
+            | SlotId(14498) | SlotId(14502) | SlotId(14506) | SlotId(14510) | SlotId(14514)
+            | SlotId(14518) | SlotId(14522) | SlotId(14526) | SlotId(14530) | SlotId(14534)
+            | SlotId(14538) | SlotId(14542) | SlotId(14546) | SlotId(14550) | SlotId(14554)
+            | SlotId(14558) | SlotId(14562) | SlotId(14566) | SlotId(14570) | SlotId(14574)
+            | SlotId(14578) | SlotId(14582) | SlotId(14586) | SlotId(14590) | SlotId(14594)
+            | SlotId(14598) | SlotId(14602) | SlotId(14606) | SlotId(14610) | SlotId(14614)
+            | SlotId(14618) | SlotId(14622) | SlotId(14626) | SlotId(14630) | SlotId(14634)
+            | SlotId(14638) | SlotId(14642) | SlotId(14646) | SlotId(14650) | SlotId(14654)
+            | SlotId(14658) | SlotId(14662) | SlotId(14666) | SlotId(14670) | SlotId(14674)
+            | SlotId(14678) | SlotId(14682) | SlotId(14686) | SlotId(14690) | SlotId(14694)
+            | SlotId(14698) | SlotId(14702) | SlotId(14706) | SlotId(14710) | SlotId(14714)
+            | SlotId(14718) | SlotId(14722) | SlotId(14726) | SlotId(14730) | SlotId(14734)
+            | SlotId(14738) | SlotId(14742) | SlotId(14746) | SlotId(14750) | SlotId(14754)
+            | SlotId(14758) | SlotId(14762) | SlotId(14766) | SlotId(14770) | SlotId(14774)
+            | SlotId(14778) | SlotId(14782) | SlotId(14786) | SlotId(14790) | SlotId(14794)
+            | SlotId(14798) | SlotId(14802) | SlotId(14806) | SlotId(14810) | SlotId(14814)
+            | SlotId(14818) | SlotId(14822) | SlotId(14826) | SlotId(14832) => {
                 let &[after, node, before] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -201668,7 +201655,7 @@ impl<'a> parse_tree::ParseTreeBuilder<ParseTree<'a>> for MySqlParseTreeBuilder<'
                 }))
             }
             // The start nonterminals without layout
-            SlotId(14830) => {
+            SlotId(14828) => {
                 let &[node] = children else {
                     ParseTree::unexpected_node()
                 };
@@ -204001,9 +203988,6 @@ pub fn create_parse_tree<'a>(
         grammar::UNQUOTED_IDENTIFIER => ParseTree::UnquotedIdentifier(
             visit_sppf(root_id, parser, builder).unwrap_unquoted_identifier(),
         ),
-        grammar::IDENTIFIER_CONTEXT_GUARD => ParseTree::IdentifierContextGuard(
-            visit_sppf(root_id, parser, builder).unwrap_identifier_context_guard(),
-        ),
         grammar::PLUS_0 => ParseTree::Plus0(visit_sppf(root_id, parser, builder).unwrap_plus_0()),
         grammar::STAR_0 => ParseTree::Star0(visit_sppf(root_id, parser, builder).unwrap_star_0()),
         grammar::OPT_0 => ParseTree::Opt0(visit_sppf(root_id, parser, builder).unwrap_opt_0()),
@@ -206307,8 +206291,7 @@ pub fn create_parse_tree<'a>(
         | grammar::START_ALTER_ALGORITHM_NAME
         | grammar::START_ALTER_LOCK_NAME
         | grammar::START_LAYOUT
-        | grammar::START_UNQUOTED_IDENTIFIER
-        | grammar::START_IDENTIFIER_CONTEXT_GUARD => {
+        | grammar::START_UNQUOTED_IDENTIFIER => {
             ParseTree::Start(visit_sppf(root_id, parser, builder).unwrap_start())
         }
         _ => panic!(),

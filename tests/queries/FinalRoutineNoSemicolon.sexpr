@@ -7,7 +7,7 @@
           i"procedure"
           (ProcedureName
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           "("
           ")"
           RoutineCreateOptions

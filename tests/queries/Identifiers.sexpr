@@ -18,7 +18,7 @@
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            (Identifier IdentifierWordToken))))
                       ","
                       (SelectItem
                         (Expression
@@ -28,7 +28,7 @@
                         (Expression
                           (ExpressionColumnRef
                             (QualifiedPair
-                              (Identifier IdentifierContextGuard IdentifierWordToken)
+                              (Identifier IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier)))))
                       ","
                       (SelectItem
@@ -40,7 +40,7 @@
                         (Expression
                           (ExpressionColumnRef
                             (QualifiedPair
-                              (Identifier IdentifierContextGuard IdentifierWordToken)
+                              (Identifier IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier))
                             (DotIdentifier DotWordIdentifier))))))
                   (FromClause
@@ -55,7 +55,7 @@
                                   (Identifier BacktickIdentifier)))
                               (TableAlias
                                 i"as"
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                                (Identifier IdentifierWordToken))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -70,7 +70,7 @@
                       (Expression
                         (ExpressionColumnRef
                           (QualifiedPair
-                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                            (Identifier IdentifierWordToken)
                             (DotIdentifier DotWordIdentifier)))))
                     (("," SelectItem)*
                       ","
@@ -78,7 +78,7 @@
                         (Expression
                           (ExpressionColumnRef
                             (QualifiedPair
-                              (Identifier IdentifierContextGuard IdentifierWordToken)
+                              (Identifier IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier)))))
                       ","
                       (SelectItem
@@ -99,7 +99,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -119,12 +119,12 @@
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            (Identifier IdentifierWordToken))))
                       ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (Identifier IdentifierWordToken))))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -134,7 +134,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -144,7 +144,7 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
@@ -158,14 +158,14 @@
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT))))))
             ")")))

@@ -10,13 +10,13 @@
               (LockItem
                 (TableRef
                   (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    (Identifier IdentifierWordToken)))
                 (LockOption i"read"))
               ","
               (LockItem
                 (TableRef
                   (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    (Identifier IdentifierWordToken)))
                 (LockOption i"write"))))))
       ";")
     (Query

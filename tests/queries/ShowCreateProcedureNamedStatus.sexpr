@@ -8,5 +8,5 @@
           i"procedure"
           (ProcedureRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")))

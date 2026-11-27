@@ -7,9 +7,9 @@
           (CreateLibrary
             i"library"
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"language"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             i"as"
             (LibraryString
               (RoutineString
@@ -27,13 +27,13 @@
               i"exists")
             (QualifiedIdentifier
               (QualifiedPair
-                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (Identifier IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier)))
             ((i"comment" TextStringLiteral)*
               i"comment"
               (TextStringLiteral SingleQuotedText))
             i"language"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             i"as"
             (LibraryString
               (RoutineString DollarQuotedText)))))
@@ -45,9 +45,9 @@
           (CreateLibrary
             i"library"
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"language"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             i"as"
             (LibraryString
               (HexLiteral UnquotedHexLiteral)))))
@@ -59,9 +59,9 @@
           (CreateLibrary
             i"library"
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"language"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             i"as"
             (LibraryString
               CharsetIntroducer
@@ -74,19 +74,19 @@
           (CreateLibrary
             i"library"
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             ((i"comment" TextStringLiteral)*
               i"comment"
               (TextStringLiteral SingleQuotedText))
             i"language"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             (LibraryOption*
               (LibraryOption
                 i"comment"
                 (TextStringLiteral SingleQuotedText))
               (LibraryOption
                 i"language"
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"as"
             (LibraryString
               (RoutineString
@@ -98,7 +98,7 @@
           i"alter"
           i"library"
           (QualifiedIdentifier
-            (Identifier IdentifierContextGuard IdentifierWordToken))
+            (Identifier IdentifierWordToken))
           i"comment"
           (TextStringLiteral SingleQuotedText)))
       ";")
@@ -111,7 +111,7 @@
             (IfExists i"if" i"exists")
             (QualifiedIdentifier
               (QualifiedPair
-                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (Identifier IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier))))))
       ";")
     (Query
@@ -121,7 +121,7 @@
           i"create"
           i"library"
           (QualifiedIdentifier
-            (Identifier IdentifierContextGuard IdentifierWordToken))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -146,7 +146,7 @@
             (AclType i"library")
             (GrantIdentifier
               (QualifiedPair
-                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (Identifier IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier)))
             i"to"
             (GrantTargetList
@@ -155,5 +155,5 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")))

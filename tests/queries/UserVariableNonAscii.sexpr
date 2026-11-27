@@ -40,7 +40,7 @@
                           (RvalueSystemOrUserVariable
                             (UserVariable AtTextSuffix)))
                         (SelectAlias
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          (Identifier IdentifierWordToken)))
                       ","
                       (SelectItem
                         (Expression
@@ -69,7 +69,7 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       (UserVariable AtTextSuffix))))))
             CreateUserTail)))
       ";")
@@ -82,7 +82,7 @@
               ({RoleOrPrivilege ","}+
                 (RoleOrPrivilege
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
+                    (RoleIdentifier RoleIdentifierWordToken))
                   (UserVariable AtTextSuffix))))
             i"to"
             (UserList
@@ -90,7 +90,7 @@
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -103,7 +103,7 @@
           i"table"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (LoadDataFileTail
             (LoadDataFileTargetList
               "("

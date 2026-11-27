@@ -12,12 +12,12 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   (IdentifiedWithPluginAsAuth
                     i"identified"
                     i"with"
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     i"as"
                     (TextStringHash
                       (TextStringLiteral SingleQuotedText))))))

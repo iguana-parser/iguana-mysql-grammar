@@ -7,7 +7,7 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               (LvalueVariable
-                (Identifier IdentifierContextGuard IdentifierWordToken))
+                (Identifier IdentifierWordToken))
               (Equal "=")
               (SetExprOrDefault
                 (Expression

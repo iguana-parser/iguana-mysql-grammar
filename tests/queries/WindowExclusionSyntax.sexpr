@@ -16,7 +16,7 @@
                           (InSumExpr
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ")"
                           (WindowingClause
                             i"over"
@@ -31,7 +31,7 @@
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                            (Identifier IdentifierWordToken)))))))
                                 (WindowFrameClause
                                   (WindowFrameUnits i"rows")
                                   (WindowFrameExtent
@@ -53,7 +53,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -71,7 +71,7 @@
                           (InSumExpr
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ")"
                           (WindowingClause
                             i"over"
@@ -86,7 +86,7 @@
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                            (Identifier IdentifierWordToken)))))))
                                 (WindowFrameClause
                                   (WindowFrameUnits i"rows")
                                   (WindowFrameExtent
@@ -104,7 +104,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -122,7 +122,7 @@
                           (InSumExpr
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ")"
                           (WindowingClause
                             i"over"
@@ -137,7 +137,7 @@
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                            (Identifier IdentifierWordToken)))))))
                                 (WindowFrameClause
                                   (WindowFrameUnits i"range")
                                   (WindowFrameExtent
@@ -153,7 +153,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -171,7 +171,7 @@
                           (InSumExpr
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ")"
                           (WindowingClause
                             i"over"
@@ -186,7 +186,7 @@
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                            (Identifier IdentifierWordToken)))))))
                                 (WindowFrameClause
                                   (WindowFrameUnits i"groups")
                                   (WindowFrameExtent
@@ -211,5 +211,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

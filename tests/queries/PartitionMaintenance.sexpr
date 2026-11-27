@@ -8,7 +8,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -25,7 +25,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -34,9 +34,9 @@
                   (AllOrPartitionNameList
                     (IdentifierList
                       ({Identifier ","}+
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         ","
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -46,7 +46,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -62,7 +62,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -71,7 +71,7 @@
                   (AllOrPartitionNameList
                     (IdentifierList
                       ({Identifier ","}+
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -81,7 +81,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -99,7 +99,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -108,7 +108,7 @@
                   (AllOrPartitionNameList
                     (IdentifierList
                       ({Identifier ","}+
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   (RepairType*
                     (RepairType i"quick"))))))))
       ";")
@@ -120,7 +120,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -136,7 +136,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -145,7 +145,7 @@
                   (AllOrPartitionNameList
                     (IdentifierList
                       ({Identifier ","}+
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -155,18 +155,18 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
                   i"exchange"
                   i"partition"
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                  (Identifier IdentifierWordToken)
                   i"with"
                   i"table"
                   (TableRef
                     (QualifiedIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   (WithValidation i"without" i"validation")))))))
       ";")
     (Query
@@ -177,7 +177,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -186,7 +186,7 @@
                   (AllOrPartitionNameList
                     (IdentifierList
                       ({Identifier ","}+
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   i"tablespace"))))))
       ";")
     (Query
@@ -197,7 +197,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -206,7 +206,7 @@
                   (AllOrPartitionNameList
                     (IdentifierList
                       ({Identifier ","}+
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   i"tablespace"))))))
       ";")
     (Query
@@ -217,7 +217,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (RemovePartitioning i"remove" i"partitioning")))))
       ";")
@@ -230,13 +230,13 @@
             (AssignToKeycachePartition
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  (Identifier IdentifierWordToken)))
               i"partition"
               "("
               (AllOrPartitionNameList
                 (IdentifierList
                   ({Identifier ","}+
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                    (Identifier IdentifierWordToken))))
               ")"
               (CacheKeyList
                 (KeyOrIndex KEY)
@@ -246,10 +246,10 @@
                     (KeyUsageElement i"primary")
                     ","
                     (KeyUsageElement
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      (Identifier IdentifierWordToken))))
                 ")")))
           i"in"
-          (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (Identifier IdentifierWordToken)))
       ";")
     (Query
       (SimpleStatement
@@ -261,7 +261,7 @@
           (PreloadTail
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AdminPartition
               i"partition"
               "("

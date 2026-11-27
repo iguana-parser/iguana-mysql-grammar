@@ -40,7 +40,7 @@ tests/data/lexer/lexKeyword2.in	ok
 tests/data/lexer/lexLabel1.in	ok
 tests/data/lexer/lexLabel2.in	ok
 tests/data/lexer/lexNoLabel.in	ok
-tests/data/lexer/lexNumber.in	error	Parse error at line 3, column 16: Forbidden follow: IdentifierInvalidStart
+tests/data/lexer/lexNumber.in	error	Parse error at line 3, column 17: Expected one of "(", ".", DotWordIdentifier, DotDigitIdentifier, EOF
 tests/data/lexer/lexOperator.in	ok
 tests/data/lexer/lexOperatorStarIsArithmetic.in	error	Parse error at line 2, column 1: Expected one of ";", "=", i"on", i"not", i"group", ",", i"with", ")", i"as", i"order", i"like", i"or", i"for", i"from", "<", ">", "<=", ">=", i"in", i"limit", i"having", i"qualify", i"window", i"between", i"and", i"lock", "*", i"where", i"except", "-", "<=>", i"mod", i"union", i"collate", "+", "^", "/", "%", i"div", "<<", ">>", "&", "|", i"member", i"sounds", i"is", "&&", i"xor", "||", i"intersect", BacktickIdentifier, SingleQuotedText, DoubleQuotedText, NOT_EQUAL, INTO, REGEXP, IdentifierWordToken, EOF
 tests/data/lexer/lexOperatorStarIsWildcard.in	error	Parse error at line 2, column 1: Expected one of "(", i"dual", i"lateral", i"json_table", "{", KeywordQualifiedPair, BacktickIdentifier, IdentifierWordToken

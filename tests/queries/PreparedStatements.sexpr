@@ -4,7 +4,7 @@
       (SimpleStatement
         (PreparedStatement
           i"prepare"
-          (Identifier IdentifierContextGuard IdentifierWordToken)
+          (Identifier IdentifierWordToken)
           i"from"
           (TextLiteral
             (TextLiteralHead
@@ -15,7 +15,7 @@
         (PreparedStatement
           (ExecuteStatement
             i"execute"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             i"using"
             (ExecuteVarList
               ({UserVariable ","}+
@@ -26,5 +26,5 @@
         (PreparedStatement
           i"deallocate"
           i"prepare"
-          (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (Identifier IdentifierWordToken)))
       ";")))

@@ -13,7 +13,7 @@
                       (Expression
                         (ExpressionColumnRef
                           (QualifiedPair
-                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                            (Identifier IdentifierWordToken)
                             (DotIdentifier DotWordIdentifier))))))
                   (FromClause
                     i"from"
@@ -24,8 +24,8 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                  (Identifier IdentifierWordToken)))
                               (TableAlias
                                 i"as"
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                                (Identifier IdentifierWordToken))))))))))))))
       ";")))

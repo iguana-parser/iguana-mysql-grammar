@@ -8,7 +8,7 @@
             i"logfile"
             i"group"
             (LogfileGroupName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"add"
             i"undofile"
             (TextLiteral
@@ -27,7 +27,7 @@
                     "="
                     (EngineRef
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -37,7 +37,7 @@
             i"logfile"
             i"group"
             (LogfileGroupRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"add"
             i"undofile"
             (TextLiteral
@@ -51,7 +51,7 @@
                     "="
                     (EngineRef
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -61,7 +61,7 @@
             i"logfile"
             i"group"
             (LogfileGroupRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             ({DropLogfileGroupOption ","?}*
               (DropLogfileGroupOption
                 (TsOptionEngine
@@ -69,5 +69,5 @@
                   "="
                   (EngineRef
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")))

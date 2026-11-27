@@ -8,14 +8,14 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT))))))
             ")"
@@ -30,14 +30,14 @@
                     (BitExpression
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          (Identifier IdentifierWordToken))))
                     ")")
                   (PartitionDefinitions
                     "("
                     ({PartitionDefinition ","}+
                       (PartitionDefinition
                         i"partition"
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (PartitionValues
                           i"values"
                           i"less"
@@ -55,7 +55,7 @@
                       ","
                       (PartitionDefinition
                         i"partition"
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (PartitionValues i"values" i"less" i"than" i"maxvalue")))
                     ")")))))))
       ";")
@@ -67,14 +67,14 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT))))))
             ")"
@@ -89,7 +89,7 @@
                     (BitExpression
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          (Identifier IdentifierWordToken))))
                     ")")
                   i"partitions"
                   (RealUlongNumber IntegerLiteral)))))))
@@ -102,7 +102,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 (AlterPartition
@@ -110,14 +110,14 @@
                   i"partition"
                   (IdentifierList
                     ({Identifier ","}+
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   INTO
                   (PartitionDefinitions
                     "("
                     ({PartitionDefinition ","}+
                       (PartitionDefinition
                         i"partition"
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (PartitionValues
                           i"values"
                           i"less"
@@ -135,7 +135,7 @@
                       ","
                       (PartitionDefinition
                         i"partition"
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (PartitionValues
                           i"values"
                           i"less"

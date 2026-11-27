@@ -8,21 +8,21 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT)
                       i"generated"
@@ -33,7 +33,7 @@
                         (Expression
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                              (Identifier IdentifierWordToken)))
                           "+"
                           (Expression
                             (Literal
@@ -55,7 +55,7 @@
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT)
                       i"as"
@@ -64,7 +64,7 @@
                         (Expression
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                              (Identifier IdentifierWordToken)))
                           "*"
                           (Expression
                             (Literal

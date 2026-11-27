@@ -29,14 +29,14 @@
                                               (SingleTable
                                                 (TableRef
                                                   (QualifiedIdentifier
-                                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                                    (Identifier IdentifierWordToken))))))))
                                       ","
                                       (TableReference
                                         (TableFactor
                                           (SingleTable
                                             (TableRef
                                               (QualifiedIdentifier
-                                                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                                (Identifier IdentifierWordToken))))))
                                       ")")))
                                 (InnerJoinType i"join")
                                 (TableReference
@@ -52,14 +52,14 @@
                                                 (SingleTable
                                                   (TableRef
                                                     (QualifiedIdentifier
-                                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                                      (Identifier IdentifierWordToken))))))))
                                         ","
                                         (TableReference
                                           (TableFactor
                                             (SingleTable
                                               (TableRef
                                                 (QualifiedIdentifier
-                                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                                  (Identifier IdentifierWordToken))))))
                                         ")")
                                       ")")))
                                 (JoinSpecification
@@ -69,14 +69,14 @@
                                       (Expression
                                         (ExpressionColumnRef
                                           (QualifiedPair
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                                            (Identifier IdentifierWordToken)
                                             (DotIdentifier DotWordIdentifier)))))
                                     (CompOp "=")
                                     (Predicate
                                       (Expression
                                         (ExpressionColumnRef
                                           (QualifiedPair
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                                            (Identifier IdentifierWordToken)
                                             (DotIdentifier DotWordIdentifier))))))))
                               ")"))))))))))))
       ";")))

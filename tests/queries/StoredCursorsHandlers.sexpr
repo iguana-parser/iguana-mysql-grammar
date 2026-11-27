@@ -8,7 +8,7 @@
             i"procedure"
             (ProcedureName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             ")"
             RoutineCreateOptions
@@ -24,7 +24,7 @@
                             i"declare"
                             (IdentifierList
                               ({Identifier ","}+
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             (DataType INT)
                             i"default"
                             (Expression
@@ -37,13 +37,13 @@
                             i"declare"
                             (IdentifierList
                               ({Identifier ","}+
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             (DataType INT)))
                         ";"
                         (SpDeclaration
                           (CursorDeclaration
                             i"declare"
-                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                            (Identifier IdentifierWordToken)
                             i"cursor"
                             i"for"
                             (SelectStatement
@@ -56,7 +56,7 @@
                                         (SelectItem
                                           (Expression
                                             (ExpressionColumnRef
-                                              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                              (Identifier IdentifierWordToken)))))
                                       (FromClause
                                         i"from"
                                         (TableReferenceList
@@ -66,7 +66,7 @@
                                                 (SingleTable
                                                   (TableRef
                                                     (QualifiedIdentifier
-                                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))
+                                                      (Identifier IdentifierWordToken))))))))))))))))
                         ";"
                         (SpDeclaration
                           (HandlerDeclaration
@@ -85,7 +85,7 @@
                                   (StartOptionValueList
                                     (OptionValueNoOptionType
                                       (LvalueVariable
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                                        (Identifier IdentifierWordToken))
                                       (Equal "=")
                                       (SetExprOrDefault
                                         (Expression
@@ -99,21 +99,21 @@
                         (CompoundStatement
                           (CursorOpen
                             i"open"
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            (Identifier IdentifierWordToken)))
                         ";"
                         (CompoundStatement
                           (CursorFetch
                             i"fetch"
-                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                            (Identifier IdentifierWordToken)
                             INTO
                             (IdentifierList
                               ({Identifier ","}+
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                (Identifier IdentifierWordToken)))))
                         ";"
                         (CompoundStatement
                           (CursorClose
                             i"close"
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            (Identifier IdentifierWordToken)))
                         ";"))
                     i"end")))))))
       ";")))

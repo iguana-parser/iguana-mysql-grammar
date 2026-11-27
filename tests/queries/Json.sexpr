@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken))
+                          (Identifier IdentifierWordToken))
                         (JsonOperator
                           "->"
                           (TextStringLiteral SingleQuotedText))))
@@ -21,7 +21,7 @@
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))
+                            (Identifier IdentifierWordToken))
                           (JsonOperator
                             "->>"
                             (TextStringLiteral SingleQuotedText))))
@@ -34,7 +34,7 @@
                             (SimpleExpression
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ","
                             (TextLiteral
                               (TextLiteralHead
@@ -49,7 +49,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -68,7 +68,7 @@
                           (SimpleExpression
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ","
                           (TextLiteral
                             (TextLiteralHead
@@ -95,7 +95,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -127,12 +127,12 @@
                                 "("
                                 ({JtColumn ","}+
                                   (JtColumn
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                                    (Identifier IdentifierWordToken)
                                     i"for"
                                     i"ordinality")
                                   ","
                                   (JtColumn
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                                    (Identifier IdentifierWordToken)
                                     (DataType INT)
                                     i"path"
                                     (TextStringLiteral SingleQuotedText)
@@ -146,7 +146,7 @@
                               ")"
                               (TableAlias
                                 i"as"
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                                (Identifier IdentifierWordToken))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -156,21 +156,21 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType i"json"))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT)
                       i"generated"
@@ -185,7 +185,7 @@
                             (SimpleExpression
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ","
                             (TextLiteral
                               (TextLiteralHead

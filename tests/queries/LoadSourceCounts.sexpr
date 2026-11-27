@@ -15,7 +15,7 @@
           i"table"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           LoadDataFileTail))
       ";")
     (Query
@@ -32,6 +32,6 @@
           i"table"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           LoadDataFileTail))
       ";")))

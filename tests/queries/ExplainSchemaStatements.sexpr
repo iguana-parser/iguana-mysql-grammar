@@ -8,7 +8,7 @@
             i"for"
             DATABASE
             (TextOrIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (ExplainableStatement
               (SelectStatement
                 (QueryExpression
@@ -20,7 +20,7 @@
                           (SelectItem
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                (Identifier IdentifierWordToken)))))
                         (FromClause
                           i"from"
                           (TableReferenceList
@@ -30,7 +30,7 @@
                                   (SingleTable
                                     (TableRef
                                       (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+                                        (Identifier IdentifierWordToken))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -52,7 +52,7 @@
                 INTO
                 (TableRef
                   (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    (Identifier IdentifierWordToken)))
                 (InsertSource
                   (InsertFromConstructor
                     (InsertValues
@@ -86,14 +86,14 @@
                         (SingleTable
                           (TableRef
                             (QualifiedIdentifier
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                              (Identifier IdentifierWordToken))))))))
                 i"set"
                 (UpdateList
                   ({UpdateElement ","}+
                     (UpdateElement
                       (ColumnRef
                         (FieldIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          (Identifier IdentifierWordToken)))
                       "="
                       (Expression
                         (Literal
@@ -108,14 +108,14 @@
             i"for"
             DATABASE
             (TextOrIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (ExplainableStatement
               (DeleteStatement
                 i"delete"
                 i"from"
                 (TableRef
                   (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                    (Identifier IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -125,14 +125,14 @@
             i"for"
             DATABASE
             (TextOrIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (ExplainableStatement
               (ReplaceStatement
                 i"replace"
                 INTO
                 (TableRef
                   (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    (Identifier IdentifierWordToken)))
                 (ReplaceSource
                   (InsertFromConstructor
                     (InsertValues

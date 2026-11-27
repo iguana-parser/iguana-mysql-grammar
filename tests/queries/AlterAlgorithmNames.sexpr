@@ -8,7 +8,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
@@ -24,7 +24,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
@@ -43,7 +43,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
@@ -61,7 +61,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
@@ -80,7 +80,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList

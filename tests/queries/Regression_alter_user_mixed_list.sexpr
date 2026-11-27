@@ -12,18 +12,18 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   (IdentifiedWithPlugin
                     i"identified"
                     i"with"
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      (Identifier IdentifierWordToken))))
                 ","
                 (AlterUser
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   (DiscardOldPassword i"discard" i"old" i"password"))))
             CreateUserTail)))
       ";")))

@@ -18,7 +18,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                  (Identifier IdentifierWordToken)))
                               (IndexHintList
                                 (IndexHint+
                                   (IndexHint
@@ -28,7 +28,7 @@
                                     (IndexList
                                       ({IndexListElement ","}+
                                         (IndexListElement
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                          (Identifier IdentifierWordToken))))
                                     ")")))))))))
                   (WhereClause
                     i"where"
@@ -36,7 +36,7 @@
                       (BooleanPrimary
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            (Identifier IdentifierWordToken))))
                       (CompOp "=")
                       (Predicate
                         (Expression
@@ -63,7 +63,7 @@
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                    (Identifier IdentifierWordToken)))
                                 (IndexHintList
                                   (IndexHint+
                                     (IndexHint
@@ -81,7 +81,7 @@
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                    (Identifier IdentifierWordToken)))
                                 (IndexHintList
                                   (IndexHint+
                                     (IndexHint
@@ -91,7 +91,7 @@
                                       (IndexList
                                         ({IndexListElement ","}+
                                           (IndexListElement
-                                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                            (Identifier IdentifierWordToken))))
                                       ")"))))))
                           (JoinSpecification
                             i"on"
@@ -100,13 +100,13 @@
                                 (Expression
                                   (ExpressionColumnRef
                                     (QualifiedPair
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                                      (Identifier IdentifierWordToken)
                                       (DotIdentifier DotWordIdentifier)))))
                               (CompOp "=")
                               (Predicate
                                 (Expression
                                   (ExpressionColumnRef
                                     (QualifiedPair
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                                      (Identifier IdentifierWordToken)
                                       (DotIdentifier DotWordIdentifier)))))))))))))))))
       ";")))

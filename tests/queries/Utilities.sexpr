@@ -7,7 +7,7 @@
             i"describe"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
@@ -36,7 +36,7 @@
                                   (SingleTable
                                     (TableRef
                                       (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+                                        (Identifier IdentifierWordToken))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -61,7 +61,7 @@
                                   (SingleTable
                                     (TableRef
                                       (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+                                        (Identifier IdentifierWordToken))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -77,7 +77,7 @@
           (UseCommand
             i"use"
             (SchemaRef
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement

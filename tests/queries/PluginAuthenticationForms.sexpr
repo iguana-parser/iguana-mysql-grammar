@@ -18,7 +18,7 @@
                       i"identified"
                       i"with"
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       i"as"
                       (TextStringHash
                         (TextStringLiteral SingleQuotedText)))))))
@@ -42,7 +42,7 @@
                       i"identified"
                       i"with"
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       i"by"
                       i"random"
                       i"password")))))
@@ -65,7 +65,7 @@
                     i"identified"
                     i"with"
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     i"as"
                     (TextStringHash
                       (TextStringLiteral SingleQuotedText)))
@@ -89,7 +89,7 @@
                     i"identified"
                     i"with"
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     i"by"
                     i"random"
                     i"password"))))

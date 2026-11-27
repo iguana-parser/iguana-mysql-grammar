@@ -11,11 +11,11 @@
               ({TableRef ","}+
                 (TableRef
                   (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    (Identifier IdentifierWordToken)))
                 ","
                 (TableRef
                   (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                    (Identifier IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -28,7 +28,7 @@
               ({ViewRef ","}+
                 (ViewRef
                   (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                    (Identifier IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -38,7 +38,7 @@
             DATABASE
             (IfExists i"if" i"exists")
             (SchemaRef
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -49,7 +49,7 @@
             (IfExists i"if" i"exists")
             (ProcedureRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
@@ -60,7 +60,7 @@
             (IfExists i"if" i"exists")
             (FunctionRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
@@ -71,7 +71,7 @@
             (IfExists i"if" i"exists")
             (TriggerRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
@@ -82,5 +82,5 @@
             (IfExists i"if" i"exists")
             (EventRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")))

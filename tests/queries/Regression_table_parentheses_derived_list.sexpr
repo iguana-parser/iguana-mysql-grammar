@@ -41,14 +41,14 @@
                                             ")")
                                           (TableAlias
                                             i"as"
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                            (Identifier IdentifierWordToken)))))))
                                 ","
                                 (TableReference
                                   (TableFactor
                                     (SingleTable
                                       (TableRef
                                         (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                          (Identifier IdentifierWordToken))))))
                                 ")")
                               ")"))))))))))))
       ";")))

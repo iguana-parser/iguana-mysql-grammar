@@ -25,14 +25,14 @@
                     "("
                     ({ColumnInternalRef ","}+
                       (ColumnInternalRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        (Identifier IdentifierWordToken)))
                     ")"))
                 ","
                 (RoleOrPrivilege i"update")))
             i"on"
             (GrantIdentifier
               (QualifiedPair
-                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (Identifier IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier)))
             i"to"
             (GrantTargetList
@@ -90,7 +90,7 @@
             i"on"
             (GrantIdentifier
               (QualifiedPair
-                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (Identifier IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier)))
             i"from"
             (UserList

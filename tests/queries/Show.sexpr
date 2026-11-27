@@ -12,7 +12,7 @@
           i"tables"
           (InDb
             (FromOrIn i"from")
-            (Identifier IdentifierContextGuard IdentifierWordToken))
+            (Identifier IdentifierWordToken))
           (LikeOrWhere
             (LikeClause
               i"like"
@@ -65,7 +65,7 @@
           (EngineOrAll
             (EngineRef
               (TextOrIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                (Identifier IdentifierWordToken))))
           i"logs"))
       ";")
     (Query
@@ -76,7 +76,7 @@
           (EngineOrAll
             (EngineRef
               (TextOrIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                (Identifier IdentifierWordToken))))
           i"mutex"))
       ";")
     (Query
@@ -87,7 +87,7 @@
           (EngineOrAll
             (EngineRef
               (TextOrIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                (Identifier IdentifierWordToken))))
           i"status"))
       ";")
     (Query
@@ -99,7 +99,7 @@
           i"from"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -141,7 +141,7 @@
           (FromOrIn i"from")
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -235,7 +235,7 @@
           i"create"
           DATABASE
           (SchemaRef
-            (Identifier IdentifierContextGuard IdentifierWordToken))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -245,7 +245,7 @@
           i"table"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -255,7 +255,7 @@
           i"view"
           (ViewRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -269,7 +269,7 @@
           i"procedure"
           (ProcedureRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -279,7 +279,7 @@
           i"function"
           (FunctionRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -289,7 +289,7 @@
           i"trigger"
           (TriggerRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -299,7 +299,7 @@
           i"event"
           (EventRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement

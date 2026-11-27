@@ -14,7 +14,7 @@
                         (BitExpression
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))
+                              (Identifier IdentifierWordToken))))
                         i"member"
                         i"of"
                         (SimpleExprWithParentheses
@@ -22,7 +22,7 @@
                           (SimpleExpression
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ")"))))
                   (FromClause
                     i"from"
@@ -33,7 +33,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -42,12 +42,12 @@
           (CreateIndex
             i"index"
             (IndexName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (CreateIndexTarget
               i"on"
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  (Identifier IdentifierWordToken)))
               (KeyListWithExpression
                 "("
                 ({KeyPartOrExpression ","}+
@@ -58,7 +58,7 @@
                         i"cast("
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))
+                            (Identifier IdentifierWordToken))
                           (JsonOperator
                             "->"
                             (TextStringLiteral SingleQuotedText)))

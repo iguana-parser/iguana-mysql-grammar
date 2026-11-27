@@ -8,14 +8,14 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterList
                   (AlterListItem
                     i"add"
                     i"column"
-                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType INT)))
                   (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
@@ -24,7 +24,7 @@
                       i"modify"
                       i"column"
                       (ColumnInternalRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       (FieldDefinition
                         (DataType
                           VARCHAR
@@ -37,7 +37,7 @@
                       i"drop"
                       i"column"
                       (ColumnInternalRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -47,7 +47,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterList
@@ -55,9 +55,9 @@
                     i"rename"
                     i"column"
                     (ColumnInternalRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     i"to"
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                    (Identifier IdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -67,7 +67,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterList
@@ -77,13 +77,13 @@
                       i"index"
                       (IndexNameAndType
                         (IndexName
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          (Identifier IdentifierWordToken)))
                       (KeyListWithExpression
                         "("
                         ({KeyPartOrExpression ","}+
                           (KeyPartOrExpression
                             (KeyPart
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))
+                              (Identifier IdentifierWordToken))))
                         ")")))
                   (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
                     ","
@@ -107,7 +107,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterList
@@ -116,5 +116,5 @@
                     i"to"
                     (TableName
                       (QualifiedIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")))

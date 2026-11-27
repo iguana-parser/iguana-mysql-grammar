@@ -49,7 +49,7 @@
           INTO
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (InsertSource
             (InsertFromConstructor
               (InsertValues

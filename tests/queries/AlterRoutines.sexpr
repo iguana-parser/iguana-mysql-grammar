@@ -7,7 +7,7 @@
           i"procedure"
           (ProcedureRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (RoutineAlterOptions
             (RoutineOption+
               (RoutineOption
@@ -23,7 +23,7 @@
           i"function"
           (FunctionRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (RoutineAlterOptions
             (RoutineOption+
               (RoutineOption i"sql" i"security" i"invoker")))))
@@ -36,7 +36,7 @@
             i"event"
             (EventRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterEventChanges
               (AlterEventSchedule
                 i"on"

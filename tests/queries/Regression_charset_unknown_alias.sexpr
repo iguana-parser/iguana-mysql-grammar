@@ -14,14 +14,14 @@
                         (FunctionCall
                           (UnqualifiedFunctionName
                             (PureIdentifier
-                              (UnquotedIdentifier IdentifierContextGuard UnquotedIdentifierWordToken)))
+                              (UnquotedIdentifier UnquotedIdentifierWordToken)))
                           "("
                           (UdfExprList
                             ({UdfExpr ","}+
                               (UdfExpr
                                 (Expression
                                   (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                    (Identifier IdentifierWordToken)))
                                 (SelectAlias
                                   (TextStringLiteral SingleQuotedText)))))
                           ")"))))))))))

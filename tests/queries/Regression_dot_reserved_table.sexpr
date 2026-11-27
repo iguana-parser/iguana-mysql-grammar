@@ -19,6 +19,6 @@
                               (TableRef
                                 (QualifiedIdentifier
                                   (QualifiedPair
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                                    (Identifier IdentifierWordToken)
                                     (DotIdentifier DotWordIdentifier))))))))))))))))
       ";")))

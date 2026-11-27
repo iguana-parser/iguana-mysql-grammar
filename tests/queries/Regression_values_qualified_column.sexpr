@@ -15,7 +15,7 @@
                         "("
                         (SimpleIdentifier
                           (QualifiedPair
-                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                            (Identifier IdentifierWordToken)
                             (DotIdentifier DotWordIdentifier)))
                         ")")))
                   (FromClause
@@ -27,5 +27,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

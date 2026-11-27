@@ -7,7 +7,7 @@
           INTO
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (InsertSource
             (InsertQueryExpression
               "("
@@ -16,7 +16,7 @@
                   (InsertIdentifier
                     (ColumnRef
                       (FieldIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                        (Identifier IdentifierWordToken))))))
               ")"
               (QueryExpressionWithOptLockingClauses
                 (QueryExpression

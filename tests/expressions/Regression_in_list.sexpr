@@ -2,18 +2,18 @@
   (BitExpression
     (Expression
       (ExpressionColumnRef
-        (Identifier IdentifierContextGuard IdentifierWordToken))))
+        (Identifier IdentifierWordToken))))
   (NotRule i"not")
   i"in"
   "("
   (InListExpressions
     (Expression
       (ExpressionColumnRef
-        (Identifier IdentifierContextGuard IdentifierWordToken)))
+        (Identifier IdentifierWordToken)))
     ","
     (ExprList
       ({Expression ","}+
         (Expression
           (ExpressionColumnRef
-            (Identifier IdentifierContextGuard IdentifierWordToken))))))
+            (Identifier IdentifierWordToken))))))
   ")")

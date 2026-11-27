@@ -12,7 +12,7 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   (IdentifiedWithPlugin
                     i"identified"
                     i"with"
@@ -32,7 +32,7 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   i"add"
                   (Factor
                     (NumLiteral
@@ -43,7 +43,7 @@
                       i"identified"
                       i"with"
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       i"by"
                       (TextStringLiteral SingleQuotedText))))))
             CreateUserTail)))
@@ -57,7 +57,7 @@
             (User
               (UserIdentifierOrText
                 (TextOrIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                  (Identifier IdentifierWordToken))))
             (UserRegistration
               (Factor
                 (NumLiteral
@@ -100,7 +100,7 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   (Identification
                     (IdentifiedByPassword
                       i"identified"
@@ -113,7 +113,7 @@
                         i"identified"
                         i"with"
                         (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                          (Identifier IdentifierWordToken))))))))
             CreateUserTail)))
       ";")
     (Query
@@ -128,12 +128,12 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   (IdentifiedWithPlugin
                     i"identified"
                     i"with"
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   (InitialAuth
                     i"initial"
                     i"authentication"
@@ -155,12 +155,12 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   (IdentifiedWithPlugin
                     i"identified"
                     i"with"
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   (InitialAuth
                     i"initial"
                     i"authentication"

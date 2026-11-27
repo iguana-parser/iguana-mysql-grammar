@@ -8,5 +8,5 @@
           i"code"
           (FunctionRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")))

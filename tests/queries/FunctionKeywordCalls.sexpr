@@ -52,7 +52,7 @@
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                    (Identifier IdentifierWordToken))))
                               ")"))))
                       ","
                       (SelectItem
@@ -63,12 +63,12 @@
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                    (Identifier IdentifierWordToken))))
                               ","
                               (InSumExpr
                                 (Expression
                                   (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                    (Identifier IdentifierWordToken))))
                               ")"))))
                       ","
                       (SelectItem
@@ -78,7 +78,7 @@
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")")))
                       ","
                       (SelectItem
@@ -91,7 +91,7 @@
                                 (UdfExpr
                                   (Expression
                                     (ExpressionColumnRef
-                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                      (Identifier IdentifierWordToken))))))
                             ")")))))
                   (FromClause
                     i"from"
@@ -102,5 +102,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

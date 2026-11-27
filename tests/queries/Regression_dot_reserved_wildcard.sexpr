@@ -12,7 +12,7 @@
                     (SelectItem
                       (TableWild
                         (QualifiedPair
-                          (Identifier IdentifierContextGuard IdentifierWordToken)
+                          (Identifier IdentifierWordToken)
                           (DotIdentifier DotWordIdentifier))
                         "."
                         "*")))
@@ -25,5 +25,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

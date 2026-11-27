@@ -16,7 +16,7 @@
                           (InSumExpr
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ")")))
                     (("," SelectItem)*
                       ","
@@ -27,7 +27,7 @@
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")")))
                       ","
                       (SelectItem
@@ -37,7 +37,7 @@
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")")))
                       ","
                       (SelectItem
@@ -47,7 +47,7 @@
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")")))
                       ","
                       (SelectItem
@@ -57,7 +57,7 @@
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")")))
                       ","
                       (SelectItem
@@ -67,7 +67,7 @@
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")")))
                       ","
                       (SelectItem
@@ -77,7 +77,7 @@
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")")))))
                   (FromClause
                     i"from"
@@ -88,5 +88,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

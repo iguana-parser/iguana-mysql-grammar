@@ -16,7 +16,7 @@
           i"table"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           LoadDataFileTail
           (LoadParallel i"parallel" "=" IntegerLiteral)
           (LoadMemory

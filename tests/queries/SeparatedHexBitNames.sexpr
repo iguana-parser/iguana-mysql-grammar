@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          (Identifier IdentifierWordToken)))
                       (SelectAlias
                         (TextStringLiteral SingleQuotedText)))
                     (("," SelectItem)*
@@ -20,21 +20,21 @@
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            (Identifier IdentifierWordToken)))
                         (SelectAlias
                           (TextStringLiteral SingleQuotedText)))
                       ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            (Identifier IdentifierWordToken)))
                         (SelectAlias
                           (TextStringLiteral SingleQuotedText)))
                       ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            (Identifier IdentifierWordToken)))
                         (SelectAlias
                           (TextStringLiteral SingleQuotedText)))))))))))
       ";")))

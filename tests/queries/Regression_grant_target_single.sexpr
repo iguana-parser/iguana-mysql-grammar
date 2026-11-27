@@ -10,7 +10,7 @@
                 (RoleOrPrivilege i"select")))
             i"on"
             (GrantIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"to"
             (GrantTargetList
               (UserList

@@ -8,20 +8,20 @@
             i"trigger"
             (TriggerName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"before"
             i"insert"
             i"on"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"for"
             i"each"
             i"row"
             (TriggerFollowsPrecedesClause
               i"follows"
               (TextOrIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (CompoundStatement
               (SimpleStatement
                 (SetStatement
@@ -29,7 +29,7 @@
                   (StartOptionValueList
                     (OptionValueNoOptionType
                       (LvalueVariable
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (DotIdentifier DotWordIdentifier))
                       (Equal "=")
                       (SetExprOrDefault
@@ -47,13 +47,13 @@
             i"trigger"
             (TriggerName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"before"
             i"insert"
             i"on"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"for"
             i"each"
             i"row"
@@ -68,7 +68,7 @@
                   (StartOptionValueList
                     (OptionValueNoOptionType
                       (LvalueVariable
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (DotIdentifier DotWordIdentifier))
                       (Equal "=")
                       (SetExprOrDefault
@@ -86,13 +86,13 @@
             i"trigger"
             (TriggerName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"before"
             i"insert"
             i"on"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"for"
             i"each"
             i"row"
@@ -107,7 +107,7 @@
                   (StartOptionValueList
                     (OptionValueNoOptionType
                       (LvalueVariable
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (DotIdentifier DotWordIdentifier))
                       (Equal "=")
                       (SetExprOrDefault

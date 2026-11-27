@@ -14,7 +14,7 @@
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -25,14 +25,14 @@
               ({RoleOrPrivilege ","}+
                 (RoleOrPrivilege
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
+                    (RoleIdentifier RoleIdentifierWordToken)))))
             i"to"
             (UserList
               ({User ","}+
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -48,7 +48,7 @@
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -59,14 +59,14 @@
               ({RoleOrPrivilege ","}+
                 (RoleOrPrivilege
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
+                    (RoleIdentifier RoleIdentifierWordToken)))))
             i"to"
             (UserList
               ({User ","}+
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -82,7 +82,7 @@
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -93,14 +93,14 @@
               ({RoleOrPrivilege ","}+
                 (RoleOrPrivilege
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
+                    (RoleIdentifier RoleIdentifierWordToken)))))
             i"to"
             (UserList
               ({User ","}+
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -111,14 +111,14 @@
               ({RoleOrPrivilege ","}+
                 (RoleOrPrivilege
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
+                    (RoleIdentifier RoleIdentifierWordToken)))))
             i"to"
             (UserList
               ({User ","}+
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -129,12 +129,12 @@
               ({RoleOrPrivilege ","}+
                 (RoleOrPrivilege
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken)))))
+                    (RoleIdentifier RoleIdentifierWordToken)))))
             i"to"
             (UserList
               ({User ","}+
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")))

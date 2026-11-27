@@ -22,7 +22,7 @@
                                 (SingleTable
                                   (TableRef
                                     (QualifiedIdentifier
-                                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                      (Identifier IdentifierWordToken))))
                                 ")")
                               ")"))))))))))))
       ";")))

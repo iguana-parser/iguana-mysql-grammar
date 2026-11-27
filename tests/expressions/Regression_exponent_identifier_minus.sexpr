@@ -1,8 +1,8 @@
 (Expression
   (Expression
     (ExpressionColumnRef
-      (Identifier IdentifierContextGuard IdentifierWordToken)))
+      (Identifier IdentifierWordToken)))
   "-"
   (Expression
     (ExpressionColumnRef
-      (Identifier IdentifierContextGuard IdentifierWordToken))))
+      (Identifier IdentifierWordToken))))

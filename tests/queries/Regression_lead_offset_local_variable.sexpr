@@ -8,13 +8,13 @@
             i"procedure"
             (ProcedureName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             ({ProcedureParameter ","}*
               (ProcedureParameter
                 (FunctionParameter
                   (ParameterName
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (Identifier IdentifierWordToken))
                   (TypeWithOptCollate
                     (DataType INT)))))
             ")"
@@ -36,12 +36,12 @@
                                     "("
                                     (Expression
                                       (ExpressionColumnRef
-                                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                        (Identifier IdentifierWordToken)))
                                     (LeadLagInfo
                                       ","
                                       (StableInteger
                                         (ParamOrVar
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                          (Identifier IdentifierWordToken))))
                                     ")"
                                     (WindowingClause
                                       i"over"
@@ -55,5 +55,5 @@
                                       (SingleTable
                                         (TableRef
                                           (QualifiedIdentifier
-                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))))
+                                            (Identifier IdentifierWordToken))))))))))))))))))))
       ";")))

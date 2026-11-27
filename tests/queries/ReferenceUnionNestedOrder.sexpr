@@ -23,14 +23,14 @@
                                     (SingleTable
                                       (TableRef
                                         (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                                          (Identifier IdentifierWordToken)))))))))
                           (WhereClause
                             i"where"
                             (Expression
                               (BitExpression
                                 (Expression
                                   (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                    (Identifier IdentifierWordToken))))
                               i"in"
                               (Subquery
                                 "("
@@ -45,7 +45,7 @@
                                               (SelectItem
                                                 (Expression
                                                   (ExpressionColumnRef
-                                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                                    (Identifier IdentifierWordToken)))))
                                             (FromClause
                                               i"from"
                                               (TableReferenceList
@@ -55,7 +55,7 @@
                                                       (SingleTable
                                                         (TableRef
                                                           (QualifiedIdentifier
-                                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
+                                                            (Identifier IdentifierWordToken))))))))))))
                                       i"union"
                                       (QueryExpressionBody
                                         (QueryPrimary
@@ -65,7 +65,7 @@
                                               (SelectItem
                                                 (Expression
                                                   (ExpressionColumnRef
-                                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                                    (Identifier IdentifierWordToken)))))
                                             (FromClause
                                               i"from"
                                               (TableReferenceList
@@ -75,7 +75,7 @@
                                                       (SingleTable
                                                         (TableRef
                                                           (QualifiedIdentifier
-                                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                                                            (Identifier IdentifierWordToken)))))))))))))
                                     (OrderClause
                                       i"order"
                                       i"by"
@@ -95,7 +95,7 @@
                                                             (SelectItem
                                                               (Expression
                                                                 (ExpressionColumnRef
-                                                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                                                                  (Identifier IdentifierWordToken))))))))))
                                                 ")"))))))))
                                 ")"))))))
                     i"union"
@@ -113,7 +113,7 @@
                                     (SingleTable
                                       (TableRef
                                         (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                                          (Identifier IdentifierWordToken)))))))))))))
                   (OrderClause
                     i"order"
                     i"by"
@@ -133,6 +133,6 @@
                                           (SelectItem
                                             (Expression
                                               (ExpressionColumnRef
-                                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                                                (Identifier IdentifierWordToken))))))))))
                               ")"))))))))))))
       ";")))

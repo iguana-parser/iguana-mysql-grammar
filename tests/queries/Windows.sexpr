@@ -26,7 +26,7 @@
                                     (OrderExpression
                                       (Expression
                                         (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                          (Identifier IdentifierWordToken))))))
                                 (OrderClause
                                   i"order"
                                   i"by"
@@ -35,7 +35,7 @@
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                            (Identifier IdentifierWordToken))))))))
                               ")")))))
                     (("," SelectItem)*
                       ","
@@ -46,12 +46,12 @@
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")"
                             (WindowingClause
                               i"over"
                               (WindowName
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                (Identifier IdentifierWordToken))))))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -61,13 +61,13 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                                  (Identifier IdentifierWordToken)))))))))
                   (WindowClause
                     i"window"
                     ({WindowDefinition ","}+
                       (WindowDefinition
                         (WindowName
-                          (Identifier IdentifierContextGuard IdentifierWordToken))
+                          (Identifier IdentifierWordToken))
                         i"as"
                         (WindowSpec
                           "("
@@ -80,7 +80,7 @@
                                   (OrderExpression
                                     (Expression
                                       (ExpressionColumnRef
-                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                        (Identifier IdentifierWordToken)))))))
                             (WindowFrameClause
                               (WindowFrameUnits i"rows")
                               (WindowFrameExtent
@@ -111,7 +111,7 @@
                           "("
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))
+                              (Identifier IdentifierWordToken)))
                           (LeadLagInfo
                             ","
                             (StableInteger
@@ -135,7 +135,7 @@
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                            (Identifier IdentifierWordToken))))))))
                               ")")))))
                     (("," SelectItem)*
                       ","
@@ -146,7 +146,7 @@
                             "("
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             (LeadLagInfo
                               ","
                               (StableInteger
@@ -170,7 +170,7 @@
                                         (OrderExpression
                                           (Expression
                                             (ExpressionColumnRef
-                                              (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                              (Identifier IdentifierWordToken))))))))
                                 ")")))))))
                   (FromClause
                     i"from"
@@ -181,7 +181,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -200,7 +200,7 @@
                             "("
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             ")")
                           (WindowingClause
                             i"over"
@@ -215,7 +215,7 @@
                                       (OrderExpression
                                         (Expression
                                           (ExpressionColumnRef
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                            (Identifier IdentifierWordToken)))))))
                                 (WindowFrameClause
                                   (WindowFrameUnits i"range")
                                   (WindowFrameExtent
@@ -250,7 +250,7 @@
                                         (OrderExpression
                                           (Expression
                                             (ExpressionColumnRef
-                                              (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                              (Identifier IdentifierWordToken))))))))
                                 ")")))))))
                   (FromClause
                     i"from"
@@ -261,5 +261,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

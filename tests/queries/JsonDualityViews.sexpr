@@ -9,7 +9,7 @@
             i"view"
             (ViewName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ViewTail
               i"as"
               (ViewQueryBlock
@@ -30,7 +30,7 @@
                                       ":"
                                       (Expression
                                         (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                          (Identifier IdentifierWordToken)))))
                                   ")"))))
                           (FromClause
                             i"from"
@@ -41,7 +41,7 @@
                                     (SingleTable
                                       (TableRef
                                         (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
+                                          (Identifier IdentifierWordToken)))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -52,7 +52,7 @@
             i"view"
             (ViewName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ViewTail
               i"as"
               (ViewQueryBlock
@@ -81,14 +81,14 @@
                                       ":"
                                       (Expression
                                         (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                          (Identifier IdentifierWordToken))))
                                     ","
                                     (JdvNameValue
                                       (TextStringLiteral SingleQuotedText)
                                       ":"
                                       (Expression
                                         (ExpressionColumnRef
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                          (Identifier IdentifierWordToken)))))
                                   ")"))))
                           (FromClause
                             i"from"
@@ -99,7 +99,7 @@
                                     (SingleTable
                                       (TableRef
                                         (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))))))
+                                          (Identifier IdentifierWordToken)))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -123,7 +123,7 @@
                               ":"
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                  (Identifier IdentifierWordToken)))))
                           ")"))))
                   (FromClause
                     i"from"
@@ -134,7 +134,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -158,7 +158,7 @@
                               ":"
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ","
                             (JdvNameValue
                               (TextStringLiteral SingleQuotedText)
@@ -188,7 +188,7 @@
                                                                 ":"
                                                                 (Expression
                                                                   (ExpressionColumnRef
-                                                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                                                    (Identifier IdentifierWordToken)))))
                                                             ")")))
                                                       ")")))))
                                             (FromClause
@@ -200,7 +200,7 @@
                                                       (SingleTable
                                                         (TableRef
                                                           (QualifiedIdentifier
-                                                            (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                                                            (Identifier IdentifierWordToken))))))))))))))
                                   ")"))))
                           ")"))))
                   (FromClause
@@ -212,7 +212,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -226,7 +226,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -236,5 +236,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

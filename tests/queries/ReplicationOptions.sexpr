@@ -115,10 +115,10 @@
                     (SchemaIdentifierPair
                       "("
                       (SchemaRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       ","
                       (SchemaRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       ")")))
                 ")")
               ","

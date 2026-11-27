@@ -26,7 +26,7 @@
                     (Charset CHAR i"set")
                     (CharsetName
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -41,5 +41,5 @@
                     i"collate"
                     (CollationName
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")))

@@ -36,6 +36,6 @@
                                 (Charset CHAR i"set")
                                 (CharsetName
                                   (TextOrIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                    (Identifier IdentifierWordToken))))))
                           ")"))))))))))
       ";")))

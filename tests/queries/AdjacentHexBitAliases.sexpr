@@ -14,7 +14,7 @@
                         (Literal
                           (HexLiteral QuotedHexLiteral)))
                       (SelectAlias
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        (Identifier IdentifierWordToken)))
                     (("," SelectItem)*
                       ","
                       (SelectItem
@@ -22,19 +22,19 @@
                           (Literal
                             (HexLiteral QuotedHexLiteral)))
                         (SelectAlias
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          (Identifier IdentifierWordToken)))
                       ","
                       (SelectItem
                         (Expression
                           (Literal
                             (BinaryLiteral QuotedBinaryLiteral)))
                         (SelectAlias
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          (Identifier IdentifierWordToken)))
                       ","
                       (SelectItem
                         (Expression
                           (Literal
                             (BinaryLiteral QuotedBinaryLiteral)))
                         (SelectAlias
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+                          (Identifier IdentifierWordToken)))))))))))
       ";")))

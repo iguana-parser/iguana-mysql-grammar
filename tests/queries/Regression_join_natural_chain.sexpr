@@ -20,17 +20,17 @@
                                 (SingleTable
                                   (TableRef
                                     (QualifiedIdentifier
-                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                      (Identifier IdentifierWordToken))))))
                             (NaturalJoinType i"natural" i"join")
                             (TableFactor
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                    (Identifier IdentifierWordToken))))))
                           (NaturalJoinType i"natural" i"left" i"join")
                           (TableFactor
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

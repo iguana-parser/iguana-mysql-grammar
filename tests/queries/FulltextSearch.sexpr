@@ -17,10 +17,10 @@
                           (IdentList
                             ({SimpleIdentifier ","}+
                               (SimpleIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))
+                                (Identifier IdentifierWordToken))
                               ","
                               (SimpleIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ")")
                         i"against"
                         "("
@@ -49,7 +49,7 @@
                           (IdentList
                             ({SimpleIdentifier ","}+
                               (SimpleIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ")")
                         i"against"
                         "("
@@ -79,7 +79,7 @@
                           (IdentList
                             ({SimpleIdentifier ","}+
                               (SimpleIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ")")
                         i"against"
                         "("
@@ -109,7 +109,7 @@
                           (IdentList
                             ({SimpleIdentifier ","}+
                               (SimpleIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                (Identifier IdentifierWordToken))))
                           ")")
                         i"against"
                         "("
@@ -139,7 +139,7 @@
                             ({SimpleIdentifier ","}+
                               (SimpleIdentifier
                                 (QualifiedPair
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                                  (Identifier IdentifierWordToken)
                                   (DotIdentifier DotWordIdentifier))))))
                         i"against"
                         "("
@@ -160,5 +160,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

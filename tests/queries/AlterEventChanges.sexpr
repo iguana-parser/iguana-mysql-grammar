@@ -8,7 +8,7 @@
             i"event"
             (EventRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterEventChanges
               (AlterEventSchedule
                 i"on"
@@ -30,7 +30,7 @@
             i"event"
             (EventRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterEventChanges
               (AlterEventSchedule i"on" i"completion" i"not" i"preserve")))))
       ";")
@@ -42,12 +42,12 @@
             i"event"
             (EventRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterEventChanges
               i"rename"
               i"to"
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
@@ -57,7 +57,7 @@
             i"event"
             (EventRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterEventChanges
               (EventStatus i"enable")))))
       ";")
@@ -69,7 +69,7 @@
             i"event"
             (EventRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterEventChanges
               (EventStatus
                 i"disable"
@@ -84,7 +84,7 @@
             i"event"
             (EventRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterEventChanges
               i"comment"
               (TextLiteral
@@ -99,7 +99,7 @@
             i"event"
             (EventRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterEventChanges
               i"do"
               (CompoundStatement

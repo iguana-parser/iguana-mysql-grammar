@@ -8,7 +8,7 @@
             i"function"
             (FunctionName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             ")"
             i"returns"
@@ -19,27 +19,27 @@
                 (RoutineCreateOption
                   (RoutineOption
                     i"language"
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                    (Identifier IdentifierWordToken))))
               i"using"
               "("
               (LibraryList
                 ({LibraryName ","}+
                   (LibraryName
                     (QualifiedIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   ","
                   (LibraryName
                     (QualifiedIdentifier
                       (QualifiedPair
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (DotIdentifier DotWordIdentifier)))
                     i"as"
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (Identifier IdentifierWordToken))
                   ","
                   (LibraryName
                     (QualifiedIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      (Identifier IdentifierWordToken))
+                    (Identifier IdentifierWordToken))))
               ")")
             (StoredRoutineBody
               i"as"
@@ -54,7 +54,7 @@
             i"function"
             (FunctionName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             ")"
             i"returns"
@@ -69,13 +69,13 @@
                 ({LibraryName ","}+
                   (LibraryName
                     (QualifiedIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                      (Identifier IdentifierWordToken)))))
               ")"
               (RoutineCreateOption*
                 (RoutineCreateOption
                   (RoutineOption
                     i"language"
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                    (Identifier IdentifierWordToken)))))
             (StoredRoutineBody
               i"as"
               (RoutineString
@@ -88,7 +88,7 @@
           i"function"
           (FunctionRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (RoutineAlterOptions i"using" "(" ")")))
       ";")
     (Query
@@ -98,7 +98,7 @@
           i"procedure"
           (ProcedureRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (RoutineAlterOptions
             i"using"
             "("
@@ -106,7 +106,7 @@
               ({LibraryName ","}+
                 (LibraryName
                   (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                    (Identifier IdentifierWordToken)))))
             ")"
             (RoutineOption*
               (RoutineOption
@@ -122,7 +122,7 @@
           i"function"
           (FunctionRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (RoutineAlterOptions
             (RoutineOption*
               (RoutineOption
@@ -136,7 +136,7 @@
               ({LibraryName ","}+
                 (LibraryName
                   (QualifiedIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                    (Identifier IdentifierWordToken)))))
             ")"
             (RoutineOption*
               (RoutineOption i"language" i"sql")))))

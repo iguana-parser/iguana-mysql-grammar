@@ -9,7 +9,7 @@
             ({TableRef ","}+
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                  (Identifier IdentifierWordToken)))))))
       ";")
     (Query
       (SimpleStatement
@@ -20,14 +20,14 @@
             ({TableRef ","}+
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (Identifier IdentifierWordToken)))))
           (Histogram
             i"update"
             i"histogram"
             i"on"
             (IdentifierList
               ({Identifier ","}+
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (HistogramUpdateParam
               (HistogramNumBuckets i"with" IntegerLiteral i"buckets")))))
       ";")
@@ -40,7 +40,7 @@
             ({TableRef ","}+
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (Identifier IdentifierWordToken)))))
           (CheckOption*
             (CheckOption i"quick"))))
       ";")
@@ -53,7 +53,7 @@
             ({TableRef ","}+
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (Identifier IdentifierWordToken)))))
           i"extended"))
       ";")
     (Query
@@ -65,7 +65,7 @@
             ({TableRef ","}+
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                  (Identifier IdentifierWordToken)))))))
       ";")
     (Query
       (SimpleStatement
@@ -76,7 +76,7 @@
             ({TableRef ","}+
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                  (Identifier IdentifierWordToken)))))
           (RepairType*
             (RepairType i"quick"))))
       ";")))

@@ -7,7 +7,7 @@
           (CreateIndex
             i"index"
             (IndexName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (IndexTypeClause
               i"using"
               (IndexType i"btree"))
@@ -15,13 +15,13 @@
               i"on"
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  (Identifier IdentifierWordToken)))
               (KeyListWithExpression
                 "("
                 ({KeyPartOrExpression ","}+
                   (KeyPartOrExpression
                     (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      (Identifier IdentifierWordToken))))
                 ")"))
             (IndexOption*
               (IndexOption
@@ -68,24 +68,24 @@
             i"fulltext"
             i"index"
             (IndexName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (CreateIndexTarget
               i"on"
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  (Identifier IdentifierWordToken)))
               (KeyListWithExpression
                 "("
                 ({KeyPartOrExpression ","}+
                   (KeyPartOrExpression
                     (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      (Identifier IdentifierWordToken))))
                 ")"))
             (FulltextIndexOption*
               (FulltextIndexOption
                 i"with"
                 i"parser"
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
@@ -95,18 +95,18 @@
             i"spatial"
             i"index"
             (IndexName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (CreateIndexTarget
               i"on"
               (TableRef
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  (Identifier IdentifierWordToken)))
               (KeyListWithExpression
                 "("
                 ({KeyPartOrExpression ","}+
                   (KeyPartOrExpression
                     (KeyPart
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      (Identifier IdentifierWordToken))))
                 ")"))
             (SpatialIndexOption*
               (SpatialIndexOption
@@ -124,7 +124,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterList
@@ -133,6 +133,6 @@
                     i"index"
                     (IndexRef
                       (FieldIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        (Identifier IdentifierWordToken)))
                     (Visibility i"visible"))))))))
       ";")))

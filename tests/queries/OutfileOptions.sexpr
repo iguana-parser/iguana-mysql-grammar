@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (IntoClause
                     INTO
                     (IntoDestination
@@ -29,7 +29,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -43,7 +43,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (IntoClause
                     INTO
                     (IntoDestination
@@ -55,7 +55,7 @@
                         (OutfileFileInfo
                           i"format"
                           (TextOrIdentifier
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            (Identifier IdentifierWordToken)))
                         (OutfileFileInfo i"header" i"on"))))
                   (FromClause
                     i"from"
@@ -66,7 +66,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -80,7 +80,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (IntoClause
                     INTO
                     (IntoDestination
@@ -92,11 +92,11 @@
                             (Charset CHAR i"set")
                             (CharsetName
                               (TextOrIdentifier
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                (Identifier IdentifierWordToken)))))
                         (OutfileFileInfo
                           i"compression"
                           (TextOrIdentifier
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            (Identifier IdentifierWordToken))))
                       (FieldsClause
                         COLUMNS
                         (FieldTerm+
@@ -114,7 +114,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -128,7 +128,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (IntoClause
                     INTO
                     (IntoDestination
@@ -146,7 +146,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -161,7 +161,7 @@
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                            (Identifier IdentifierWordToken)))))
                     (FromClause
                       i"from"
                       (TableReferenceList
@@ -171,7 +171,7 @@
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                                    (Identifier IdentifierWordToken)))))))))))))
             (IntoClause
               INTO
               (IntoDestination

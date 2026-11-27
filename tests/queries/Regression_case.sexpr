@@ -19,7 +19,7 @@
                               (BooleanPrimary
                                 (Expression
                                   (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                    (Identifier IdentifierWordToken))))
                               (CompOp ">")
                               (Predicate
                                 (Expression
@@ -30,7 +30,7 @@
                             i"then"
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                (Identifier IdentifierWordToken)))))
                         (ElseExpression
                           i"else"
                           (Expression
@@ -47,5 +47,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

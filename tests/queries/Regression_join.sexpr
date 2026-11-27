@@ -13,7 +13,7 @@
                       (Expression
                         (ExpressionColumnRef
                           (QualifiedPair
-                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                            (Identifier IdentifierWordToken)
                             (DotIdentifier DotWordIdentifier))))))
                   (FromClause
                     i"from"
@@ -25,14 +25,14 @@
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                    (Identifier IdentifierWordToken))))))
                           (OuterJoinType i"left" i"join")
                           (TableReference
                             (TableFactor
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                    (Identifier IdentifierWordToken))))))
                           (JoinSpecification
                             i"on"
                             (Expression
@@ -40,14 +40,14 @@
                                 (Expression
                                   (ExpressionColumnRef
                                     (QualifiedPair
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                                      (Identifier IdentifierWordToken)
                                       (DotIdentifier DotWordIdentifier)))))
                               (CompOp "=")
                               (Predicate
                                 (Expression
                                   (ExpressionColumnRef
                                     (QualifiedPair
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)
+                                      (Identifier IdentifierWordToken)
                                       (DotIdentifier DotWordIdentifier)))))))))))
                   (WhereClause
                     i"where"
@@ -56,7 +56,7 @@
                         (Expression
                           (ExpressionColumnRef
                             (QualifiedPair
-                              (Identifier IdentifierContextGuard IdentifierWordToken)
+                              (Identifier IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier)))))
                       i"is"
                       i"null"))))))))

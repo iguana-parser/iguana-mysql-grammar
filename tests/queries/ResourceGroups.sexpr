@@ -7,7 +7,7 @@
             i"create"
             i"resource"
             i"group"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             i"type"
             (Equal "=")
             i"user"
@@ -30,7 +30,7 @@
             i"resource"
             i"group"
             (ResourceGroupRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (ResourceGroupEnableDisable i"disable")
             i"force")))
       ";")
@@ -41,7 +41,7 @@
             i"set"
             i"resource"
             i"group"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             i"for"
             (ThreadIdList
               ({RealUlongNumber ","?}+
@@ -57,6 +57,6 @@
             i"resource"
             i"group"
             (ResourceGroupRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"force")))
       ";")))

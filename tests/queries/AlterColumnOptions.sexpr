@@ -8,7 +8,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterCommandsModifierList
@@ -29,7 +29,7 @@
                   (AlterListItem
                     i"add"
                     i"column"
-                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType INT))
                     (Place i"first"))
@@ -39,7 +39,7 @@
                       i"modify"
                       i"column"
                       (ColumnInternalRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       (FieldDefinition
                         (DataType
                           VARCHAR
@@ -49,7 +49,7 @@
                             ")")))
                       (Place
                         i"after"
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -59,7 +59,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterList
@@ -67,7 +67,7 @@
                     i"alter"
                     i"column"
                     (ColumnInternalRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (AlterColumnAction
                       i"set"
                       i"default"
@@ -85,7 +85,7 @@
                       i"alter"
                       i"column"
                       (ColumnInternalRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       (AlterColumnAction i"drop" i"default")))))))))
       ";")
     (Query
@@ -96,7 +96,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterList
@@ -105,10 +105,10 @@
                     i"by"
                     (AlterOrderList
                       ({(Identifier Direction?) ","}+
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (Direction i"desc")
                         ","
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (Direction i"asc"))))))))))
       ";")
     (Query
@@ -119,7 +119,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterList
@@ -127,6 +127,6 @@
                     i"drop"
                     i"column"
                     (ColumnInternalRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (Restrict i"restrict"))))))))
       ";")))

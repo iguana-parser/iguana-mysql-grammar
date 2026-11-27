@@ -19,6 +19,6 @@
                               (UdfExpr
                                 (Expression
                                   (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                    (Identifier IdentifierWordToken))))))
                           ")"))))))))))
       ";")))

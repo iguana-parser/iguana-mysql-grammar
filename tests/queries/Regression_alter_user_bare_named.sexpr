@@ -12,6 +12,6 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                        (Identifier IdentifierWordToken)))))))
             CreateUserTail)))
       ";")))

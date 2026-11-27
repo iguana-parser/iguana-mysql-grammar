@@ -7,7 +7,7 @@
           INTO
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (InsertSource
             (InsertQueryExpression
               (QueryExpressionWithOptLockingClauses
@@ -20,7 +20,7 @@
                           (SelectItem
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                (Identifier IdentifierWordToken)))))
                         (FromClause
                           i"from"
                           (TableReferenceList
@@ -30,7 +30,7 @@
                                   (SingleTable
                                     (TableRef
                                       (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                                        (Identifier IdentifierWordToken)))))))))))))
                 (LockingClauseList
                   (LockingClause+
                     (LockingClause

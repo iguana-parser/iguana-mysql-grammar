@@ -6,17 +6,17 @@
           i"handler"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           i"open"
           (TableAlias
             i"as"
-            (Identifier IdentifierContextGuard IdentifierWordToken))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
         (HandlerStatement
           i"handler"
-          (Identifier IdentifierContextGuard IdentifierWordToken)
+          (Identifier IdentifierWordToken)
           i"read"
           (HandlerReadOrScan i"first")
           (LimitClause
@@ -28,6 +28,6 @@
       (SimpleStatement
         (HandlerStatement
           i"handler"
-          (Identifier IdentifierContextGuard IdentifierWordToken)
+          (Identifier IdentifierWordToken)
           i"close"))
       ";")))

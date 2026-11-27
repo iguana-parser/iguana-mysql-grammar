@@ -27,7 +27,7 @@
                                       (SingleTable
                                         (TableRef
                                           (QualifiedIdentifier
-                                            (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                                            (Identifier IdentifierWordToken)))))))
                                 "}")
                               (InnerJoinType i"join")
                               (TableReference
@@ -35,6 +35,6 @@
                                   (SingleTable
                                     (TableRef
                                       (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                                        (Identifier IdentifierWordToken))))))))
                           "}"))))))))))
       ";")))

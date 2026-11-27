@@ -10,7 +10,7 @@
               ({Role ","}+
                 (Role
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))
+                    (RoleIdentifier RoleIdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -22,7 +22,7 @@
               ({Role ","}+
                 (Role
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))
+                    (RoleIdentifier RoleIdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -34,7 +34,7 @@
               ({Role ","}+
                 (Role
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))
+                    (RoleIdentifier RoleIdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -46,7 +46,7 @@
               ({Role ","}+
                 (Role
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))
+                    (RoleIdentifier RoleIdentifierWordToken))))))))
       ";")
     (Query
       (SimpleStatement
@@ -58,5 +58,5 @@
               ({Role ","}+
                 (Role
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))))))))
+                    (RoleIdentifier RoleIdentifierWordToken))))))))
       ";")))

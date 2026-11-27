@@ -3,12 +3,12 @@
     (BitExpression
       (Expression
         (ExpressionColumnRef
-          (Identifier IdentifierContextGuard IdentifierWordToken))))
+          (Identifier IdentifierWordToken))))
     i"like"
     (SimpleExpression
       (Expression
         (ExpressionColumnRef
-          (Identifier IdentifierContextGuard IdentifierWordToken))))
+          (Identifier IdentifierWordToken))))
     i"escape"
     (SimpleExpression
       (Expression
@@ -19,4 +19,4 @@
   i"and"
   (Expression
     (ExpressionColumnRef
-      (Identifier IdentifierContextGuard IdentifierWordToken))))
+      (Identifier IdentifierWordToken))))

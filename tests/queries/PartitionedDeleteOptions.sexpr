@@ -11,13 +11,13 @@
           i"from"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (PartitionDelete
             i"partition"
             "("
             (IdentifierList
               ({Identifier ","}+
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             ")")
           (WhereClause
             i"where"
@@ -25,7 +25,7 @@
               (BooleanPrimary
                 (Expression
                   (ExpressionColumnRef
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                    (Identifier IdentifierWordToken))))
               (CompOp "=")
               (Predicate
                 (Expression
@@ -40,7 +40,7 @@
                 (OrderExpression
                   (Expression
                     (ExpressionColumnRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                      (Identifier IdentifierWordToken)))))))
           (SimpleLimitClause
             i"limit"
             (LimitOption IntegerLiteral))))

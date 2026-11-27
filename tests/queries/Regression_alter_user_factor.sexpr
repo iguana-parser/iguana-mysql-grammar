@@ -12,7 +12,7 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   i"add"
                   (Factor
                     (NumLiteral
@@ -23,7 +23,7 @@
                       i"identified"
                       i"with"
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       i"by"
                       (TextStringLiteral SingleQuotedText))))))
             CreateUserTail)))

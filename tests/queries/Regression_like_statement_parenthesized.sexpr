@@ -14,7 +14,7 @@
                         (BitExpression
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))
+                              (Identifier IdentifierWordToken))))
                         i"like"
                         (SimpleExpression
                           (Expression
@@ -22,10 +22,10 @@
                             (Expression
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                  (Identifier IdentifierWordToken)))
                               "+"
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")")))))))))))
       ";")))

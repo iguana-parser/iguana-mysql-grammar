@@ -38,14 +38,14 @@
                                         ")")
                                       (TableAlias
                                         i"as"
-                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                        (Identifier IdentifierWordToken)))))
                                 (InnerJoinType i"join")
                                 (TableReference
                                   (TableFactor
                                     (SingleTable
                                       (TableRef
                                         (QualifiedIdentifier
-                                          (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                          (Identifier IdentifierWordToken))))))
                                 (JoinSpecification
                                   i"on"
                                   (Expression

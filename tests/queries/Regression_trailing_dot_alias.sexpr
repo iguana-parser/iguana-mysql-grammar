@@ -15,7 +15,7 @@
                           (NumLiteral DecimalLiteral)))
                       (SelectAlias
                         i"as"
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        (Identifier IdentifierWordToken)))
                     (("," SelectItem)*
                       ","
                       (SelectItem
@@ -23,5 +23,5 @@
                           (Literal
                             (NumLiteral FloatLiteral)))
                         (SelectAlias
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))
+                          (Identifier IdentifierWordToken)))))))))))
       ";")))

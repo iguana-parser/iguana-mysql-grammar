@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -22,14 +22,14 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                                  (Identifier IdentifierWordToken)))))))))
                   (WhereClause
                     i"where"
                     (Expression
                       (BooleanPrimary
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            (Identifier IdentifierWordToken))))
                       (CompOp ">=")
                       (Predicate
                         (Expression

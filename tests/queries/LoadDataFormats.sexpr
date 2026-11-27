@@ -11,7 +11,7 @@
           i"table"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (FieldsClause
             COLUMNS
             (FieldTerm+
@@ -60,7 +60,7 @@
           i"table"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           LoadDataFileTail))
       ";")
     (Query
@@ -74,12 +74,12 @@
           i"table"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (CharsetClause
             (Charset CHAR i"set")
             (CharsetName
               (TextOrIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))
+                (Identifier IdentifierWordToken))))
           i"compression"
           "="
           (TextStringLiteral SingleQuotedText)

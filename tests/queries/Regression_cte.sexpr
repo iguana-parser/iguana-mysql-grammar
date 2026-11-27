@@ -8,7 +8,7 @@
               i"with"
               ({CommonTableExpression ","}+
                 (CommonTableExpression
-                  (Identifier IdentifierContextGuard IdentifierWordToken)
+                  (Identifier IdentifierWordToken)
                   i"as"
                   (Subquery
                     "("
@@ -22,7 +22,7 @@
                                 (SelectItem
                                   (Expression
                                     (ExpressionColumnRef
-                                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                      (Identifier IdentifierWordToken)))))
                               (FromClause
                                 i"from"
                                 (TableReferenceList
@@ -32,7 +32,7 @@
                                         (SingleTable
                                           (TableRef
                                             (QualifiedIdentifier
-                                              (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))
+                                              (Identifier IdentifierWordToken))))))))))))))
                     ")"))))
             (QueryExpressionBody
               (QueryPrimary
@@ -42,7 +42,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -52,5 +52,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

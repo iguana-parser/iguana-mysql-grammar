@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (IntoClause
                     INTO
                     (IntoDestination
@@ -27,7 +27,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -42,7 +42,7 @@
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                            (Identifier IdentifierWordToken)))))
                     (FromClause
                       i"from"
                       (TableReferenceList
@@ -52,7 +52,7 @@
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                                    (Identifier IdentifierWordToken)))))))))))))
             (IntoClause
               INTO
               (IntoDestination
@@ -72,7 +72,7 @@
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                            (Identifier IdentifierWordToken)))))
                     (FromClause
                       i"from"
                       (TableReferenceList
@@ -82,7 +82,7 @@
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))
+                                    (Identifier IdentifierWordToken)))))))))))))
             (IntoClause
               INTO
               (IntoDestination
@@ -109,7 +109,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (IntoClause
                     INTO
                     (IntoDestination
@@ -124,5 +124,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

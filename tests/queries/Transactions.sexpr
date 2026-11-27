@@ -13,7 +13,7 @@
         (TransactionOrLockingStatement
           (SavepointStatement
             i"savepoint"
-            (Identifier IdentifierContextGuard IdentifierWordToken))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -22,7 +22,7 @@
             i"rollback"
             i"to"
             i"savepoint"
-            (Identifier IdentifierContextGuard IdentifierWordToken))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -30,7 +30,7 @@
           (SavepointStatement
             i"release"
             i"savepoint"
-            (Identifier IdentifierContextGuard IdentifierWordToken))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement

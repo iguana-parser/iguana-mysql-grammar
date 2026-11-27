@@ -7,7 +7,7 @@
           INTO
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (InsertSource
             (InsertFromConstructor
               (InsertValues
@@ -31,12 +31,12 @@
                 (UpdateElement
                   (ColumnRef
                     (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   "="
                   (Expression
                     i"values"
                     "("
                     (SimpleIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     ")")))))))
       ";")))

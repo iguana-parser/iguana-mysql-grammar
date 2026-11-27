@@ -16,5 +16,5 @@
                             (TextLiteralHead
                               (TextStringLiteral SingleQuotedText)))))
                       (SelectAlias
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")))

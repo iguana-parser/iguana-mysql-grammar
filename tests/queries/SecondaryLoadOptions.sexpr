@@ -8,7 +8,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 i"secondary_load"
@@ -18,7 +18,7 @@
                     "("
                     (IdentifierList
                       ({Identifier ","}+
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        (Identifier IdentifierWordToken)))
                     ")")))))))
       ";")
     (Query
@@ -29,7 +29,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands i"secondary_load" i"validate" i"only" i"guided" i"off")))))
       ";")
@@ -41,7 +41,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 i"secondary_load"
@@ -51,9 +51,9 @@
                     "("
                     (IdentifierList
                       ({Identifier ","}+
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         ","
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        (Identifier IdentifierWordToken)))
                     ")"))
                 i"validate"
                 i"all"
@@ -68,7 +68,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 i"secondary_load"
@@ -87,7 +87,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (StandaloneAlterCommands
                 i"secondary_unload"
@@ -97,6 +97,6 @@
                     "("
                     (IdentifierList
                       ({Identifier ","}+
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        (Identifier IdentifierWordToken)))
                     ")")))))))
       ";")))

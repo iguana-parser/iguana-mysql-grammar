@@ -7,7 +7,7 @@
           (CreateDatabase
             DATABASE
             (SchemaName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (CreateDatabaseOption*
               (CreateDatabaseOption
                 (DefaultEncryption
@@ -23,7 +23,7 @@
           (AlterDatabase
             DATABASE
             (SchemaRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (AlterDatabaseOption+
               (AlterDatabaseOption
                 (CreateDatabaseOption

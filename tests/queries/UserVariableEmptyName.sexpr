@@ -60,7 +60,7 @@
                         (RvalueSystemOrUserVariable
                           (UserVariable EmptyAtName)))
                       (SelectAlias
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        (Identifier IdentifierWordToken)))
                     (("," SelectItem)*
                       ","
                       (SelectItem
@@ -100,14 +100,14 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                                  (Identifier IdentifierWordToken)))))))))
                   (WhereClause
                     i"where"
                     (Expression
                       (BooleanPrimary
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))
+                            (Identifier IdentifierWordToken))))
                       (CompOp "=")
                       (Predicate
                         (Expression
@@ -170,7 +170,7 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))
+                        (Identifier IdentifierWordToken))
                       (UserVariable EmptyAtName))))))
             CreateUserTail)))
       ";")
@@ -183,7 +183,7 @@
               ({RoleOrPrivilege ","}+
                 (RoleOrPrivilege
                   (RoleIdentifierOrText
-                    (RoleIdentifier IdentifierContextGuard RoleIdentifierWordToken))
+                    (RoleIdentifier RoleIdentifierWordToken))
                   (UserVariable EmptyAtName))))
             i"to"
             (UserList
@@ -191,5 +191,5 @@
                 (User
                   (UserIdentifierOrText
                     (TextOrIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")))

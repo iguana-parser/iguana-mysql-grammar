@@ -8,14 +8,14 @@
             i"table"
             (TableName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             (TableElementList
               ({TableElement ","}+
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType i"date")
                       (ColumnAttribute*
@@ -26,14 +26,14 @@
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType INT)
                       (ColumnAttribute*
                         (ColumnAttribute
                           i"masking"
                           i"policy"
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                          (Identifier IdentifierWordToken))))))))
             ")")))
       ";")
     (Query
@@ -44,7 +44,7 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterList
@@ -52,12 +52,12 @@
                     i"alter"
                     i"column"
                     (ColumnInternalRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (AlterColumnAction
                       i"set"
                       i"masking"
                       i"policy"
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -67,14 +67,14 @@
             i"table"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (AlterTableActions
               (AlterCommandList
                 (AlterList
                   (AlterListItem
                     i"alter"
                     (ColumnInternalRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     (AlterColumnAction i"drop" i"masking" i"policy"))))))))
       ";")
     (Query
@@ -84,13 +84,13 @@
           (CreateMaskingPolicy
             i"masking"
             i"policy"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             "("
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             ")"
             (Expression
               (ExpressionColumnRef
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
@@ -103,9 +103,9 @@
               i"if"
               (NotRule i"not")
               i"exists")
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             "("
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             ")"
             (Expression
               i"case"
@@ -129,7 +129,7 @@
                   i"then"
                   (Expression
                     (ExpressionColumnRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                      (Identifier IdentifierWordToken)))))
               (ElseExpression
                 i"else"
                 (Expression
@@ -147,7 +147,7 @@
             i"masking"
             i"policy"
             (IfExists i"if" i"exists")
-            (Identifier IdentifierContextGuard IdentifierWordToken))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -156,5 +156,5 @@
           i"create"
           i"masking"
           i"policy"
-          (Identifier IdentifierContextGuard IdentifierWordToken)))
+          (Identifier IdentifierWordToken)))
       ";")))

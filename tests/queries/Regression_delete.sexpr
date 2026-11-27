@@ -7,14 +7,14 @@
           i"from"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (WhereClause
             i"where"
             (Expression
               (BitExpression
                 (Expression
                   (ExpressionColumnRef
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                    (Identifier IdentifierWordToken))))
               i"in"
               "("
               (InListExpressions

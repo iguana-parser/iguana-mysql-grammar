@@ -22,7 +22,7 @@
             i"tls"
             i"for"
             i"channel"
-            (Identifier IdentifierContextGuard IdentifierWordToken))))
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -34,7 +34,7 @@
             i"tls"
             i"for"
             i"channel"
-            (Identifier IdentifierContextGuard IdentifierWordToken)
+            (Identifier IdentifierWordToken)
             i"no"
             i"rollback"
             i"on"

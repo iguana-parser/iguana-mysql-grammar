@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -22,7 +22,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                                  (Identifier IdentifierWordToken)))))))))
                   (GroupByClause
                     i"group"
                     i"by"
@@ -37,7 +37,7 @@
                             (GroupingExpression
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                  (Identifier IdentifierWordToken))))))
                         ")")
                       ","
                       (GroupingSet "(" ")"))
@@ -55,7 +55,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -65,7 +65,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                                  (Identifier IdentifierWordToken)))))))))
                   (GroupByClause
                     i"group"
                     i"by"
@@ -80,12 +80,12 @@
                             (GroupingExpression
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ","
                             (GroupingExpression
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                  (Identifier IdentifierWordToken))))))
                         ")")
                       ","
                       (GroupingSet
@@ -95,7 +95,7 @@
                             (GroupingExpression
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                  (Identifier IdentifierWordToken))))))
                         ")")
                       ","
                       (GroupingSet "(" ")"))
@@ -113,7 +113,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -123,7 +123,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                                  (Identifier IdentifierWordToken)))))))))
                   (GroupByClause
                     i"group"
                     i"by"
@@ -134,11 +134,11 @@
                         (GroupingExpression
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))
+                              (Identifier IdentifierWordToken))))
                         ","
                         (GroupingExpression
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                              (Identifier IdentifierWordToken))))))
                     ")")))))))
       ";")))

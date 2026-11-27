@@ -8,14 +8,14 @@
             i"procedure"
             (ProcedureName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             ({ProcedureParameter ","}*
               (ProcedureParameter
                 i"in"
                 (FunctionParameter
                   (ParameterName
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (Identifier IdentifierWordToken))
                   (TypeWithOptCollate
                     (DataType INT))))
               ","
@@ -23,7 +23,7 @@
                 i"out"
                 (FunctionParameter
                   (ParameterName
-                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                    (Identifier IdentifierWordToken))
                   (TypeWithOptCollate
                     (DataType INT)))))
             ")"
@@ -40,13 +40,13 @@
                             i"declare"
                             (IdentifierList
                               ({Identifier ","}+
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             (DataType INT)
                             i"default"
                             (Expression
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                  (Identifier IdentifierWordToken)))
                               "+"
                               (Expression
                                 (Literal
@@ -62,12 +62,12 @@
                               (StartOptionValueList
                                 (OptionValueNoOptionType
                                   (LvalueVariable
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))
+                                    (Identifier IdentifierWordToken))
                                   (Equal "=")
                                   (SetExprOrDefault
                                     (Expression
                                       (ExpressionColumnRef
-                                        (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                        (Identifier IdentifierWordToken)))))
                                 OptionValueListContinued))))
                         ";"))
                     i"end")))))))
@@ -80,12 +80,12 @@
             i"function"
             (FunctionName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             ({FunctionParameter ","}*
               (FunctionParameter
                 (ParameterName
-                  (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (Identifier IdentifierWordToken))
                 (TypeWithOptCollate
                   (DataType INT))))
             ")"
@@ -102,7 +102,7 @@
                   (Expression
                     (Expression
                       (ExpressionColumnRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))
+                        (Identifier IdentifierWordToken)))
                     "+"
                     (Expression
                       (Literal
@@ -117,13 +117,13 @@
             i"trigger"
             (TriggerName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"before"
             i"insert"
             i"on"
             (TableRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"for"
             i"each"
             i"row"
@@ -134,7 +134,7 @@
                   (StartOptionValueList
                     (OptionValueNoOptionType
                       (LvalueVariable
-                        (Identifier IdentifierContextGuard IdentifierWordToken)
+                        (Identifier IdentifierWordToken)
                         (DotIdentifier DotWordIdentifier))
                       (Equal "=")
                       (SetExprOrDefault
@@ -152,7 +152,7 @@
             i"event"
             (EventName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"on"
             i"schedule"
             (Schedule
@@ -171,7 +171,7 @@
                   INTO
                   (TableRef
                     (QualifiedIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   (InsertSource
                     (InsertFromConstructor
                       (InsertValues
@@ -192,7 +192,7 @@
           i"call"
           (ProcedureRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           "("
           (ExprList
             ({Expression ","}+

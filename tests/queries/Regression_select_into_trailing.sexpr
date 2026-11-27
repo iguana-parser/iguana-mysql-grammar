@@ -13,7 +13,7 @@
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                            (Identifier IdentifierWordToken)))))
                     (FromClause
                       i"from"
                       (TableReferenceList
@@ -23,7 +23,7 @@
                               (SingleTable
                                 (TableRef
                                   (QualifiedIdentifier
-                                    (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))
+                                    (Identifier IdentifierWordToken))))))))))))
               (OrderClause
                 i"order"
                 i"by"
@@ -32,7 +32,7 @@
                     (OrderExpression
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                          (Identifier IdentifierWordToken)))))))
               (LimitClause
                 i"limit"
                 (LimitOptions

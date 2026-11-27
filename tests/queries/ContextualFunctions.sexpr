@@ -12,21 +12,21 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          (Identifier IdentifierWordToken))))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken)))
+                            (Identifier IdentifierWordToken)))
                         (SelectAlias
                           i"as"
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          (Identifier IdentifierWordToken)))
                       ","
                       (SelectItem
                         (Expression
                           (ExpressionColumnRef
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (Identifier IdentifierWordToken))))))
                   (FromClause
                     i"from"
                     (TableReferenceList
@@ -36,7 +36,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -59,7 +59,7 @@
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")")))
                       ","
                       (SelectItem
@@ -72,7 +72,7 @@
                                 (UdfExpr
                                   (Expression
                                     (ExpressionColumnRef
-                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                      (Identifier IdentifierWordToken))))))
                             ")")))
                       ","
                       (SelectItem
@@ -91,7 +91,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -106,7 +106,7 @@
                       (Expression
                         (ExpressionColumnRef
                           (QualifiedPair
-                            (Identifier IdentifierContextGuard IdentifierWordToken)
+                            (Identifier IdentifierWordToken)
                             (DotIdentifier DotWordIdentifier)))))
                     (("," SelectItem)*
                       ","
@@ -114,14 +114,14 @@
                         (Expression
                           (FunctionCall
                             (QualifiedPair
-                              (Identifier IdentifierContextGuard IdentifierWordToken)
+                              (Identifier IdentifierWordToken)
                               (DotIdentifier DotWordIdentifier))
                             "("
                             (ExprList
                               ({Expression ","}+
                                 (Expression
                                   (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                    (Identifier IdentifierWordToken)))))
                             ")")))
                       ","
                       (SelectItem
@@ -135,7 +135,7 @@
                                 (UdfExpr
                                   (Expression
                                     (ExpressionColumnRef
-                                      (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                                      (Identifier IdentifierWordToken))))))
                             ")")))
                       ","
                       (SelectItem
@@ -144,7 +144,7 @@
                             i"adddate("
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             ","
                             (Expression
                               (Literal
@@ -158,7 +158,7 @@
                             i"date_add("
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             ","
                             i"interval"
                             (Expression
@@ -177,5 +177,5 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))))))))
+                                  (Identifier IdentifierWordToken)))))))))))))))
       ";")))

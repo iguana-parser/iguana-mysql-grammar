@@ -14,7 +14,7 @@
                         (FunctionCall
                           (UnqualifiedFunctionName
                             (PureIdentifier
-                              (UnquotedIdentifier IdentifierContextGuard UnquotedIdentifierWordToken)))
+                              (UnquotedIdentifier UnquotedIdentifierWordToken)))
                           "("
                           (UdfExprList
                             ({UdfExpr ","}+

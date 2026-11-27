@@ -40,7 +40,7 @@
             (StartOptionValueListFollowingOptionType
               (OptionValueFollowingOptionType
                 (LvalueVariable
-                  (Identifier IdentifierContextGuard IdentifierWordToken))
+                  (Identifier IdentifierWordToken))
                 (Equal "=")
                 (SetExprOrDefault
                   (Expression
@@ -59,12 +59,12 @@
               i"names"
               (CharsetName
                 (TextOrIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken)))
+                  (Identifier IdentifierWordToken)))
               (Collate
                 i"collate"
                 (CollationName
                   (TextOrIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                    (Identifier IdentifierWordToken)))))
             OptionValueListContinued)))
       ";")
     (Query

@@ -24,7 +24,7 @@
                 (BooleanPrimary
                   (Expression
                     (ExpressionColumnRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                      (Identifier IdentifierWordToken))))
                 (CompOp "=")
                 (Predicate
                   (Expression
@@ -42,7 +42,7 @@
           (ProcedureRef
             (QualifiedIdentifier
               (QualifiedPair
-                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (Identifier IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier))))))
       ";")
     (Query
@@ -68,7 +68,7 @@
           i"procedure"
           (ProcedureRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -78,5 +78,5 @@
           i"function"
           (FunctionRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))))
+              (Identifier IdentifierWordToken)))))
       ";")))

@@ -7,7 +7,7 @@
           (CreateUdf
             i"function"
             (UdfName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"returns"
             i"string"
             i"soname"
@@ -23,7 +23,7 @@
             i"aggregate"
             i"function"
             (UdfName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"returns"
             i"real"
             i"soname"
@@ -39,7 +39,7 @@
             i"function"
             (FunctionRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")
     (Query
       (SimpleStatement
@@ -49,5 +49,5 @@
             i"function"
             (FunctionRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")))

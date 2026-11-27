@@ -12,12 +12,12 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                        (Identifier IdentifierWordToken)))))
                 ","
                 (AlterUser
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                        (Identifier IdentifierWordToken)))))))
             CreateUserTail)))
       ";")))

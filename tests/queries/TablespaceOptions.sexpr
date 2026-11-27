@@ -7,7 +7,7 @@
           (CreateTablespace
             i"tablespace"
             (TablespaceName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (TsDataFileName
               i"add"
               (TsDataFile
@@ -48,7 +48,7 @@
                     "="
                     (EngineRef
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                        (Identifier IdentifierWordToken)))))
                 (TablespaceOption
                   (TsOptionWait i"wait"))
                 (TablespaceOption
@@ -76,7 +76,7 @@
           (AlterTablespace
             i"tablespace"
             (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (AlterTablespaceAction
               i"add"
               i"datafile"
@@ -102,7 +102,7 @@
                       "="
                       (EngineRef
                         (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                          (Identifier IdentifierWordToken)))))
                   ","
                   (AlterTablespaceOption
                     (TsOptionWait i"no_wait"))))))))
@@ -114,7 +114,7 @@
           (AlterTablespace
             i"tablespace"
             (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (AlterTablespaceAction
               (AlterTablespaceOptions
                 ({AlterTablespaceOption ","?}+
@@ -132,7 +132,7 @@
             i"undo"
             i"tablespace"
             (TablespaceName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"add"
             (TsDataFile
               i"datafile"
@@ -147,7 +147,7 @@
                     "="
                     (EngineRef
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -157,7 +157,7 @@
             i"undo"
             i"tablespace"
             (TablespaceRef
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             i"set"
             i"inactive"
             (UndoTableSpaceOptions
@@ -168,5 +168,5 @@
                     "="
                     (EngineRef
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")))

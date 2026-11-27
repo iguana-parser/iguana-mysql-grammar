@@ -4,9 +4,9 @@
       "!"
       (Expression
         (ExpressionColumnRef
-          (Identifier IdentifierContextGuard IdentifierWordToken)))))
+          (Identifier IdentifierWordToken)))))
   (CompOp "=")
   (Predicate
     (Expression
       (ExpressionColumnRef
-        (Identifier IdentifierContextGuard IdentifierWordToken)))))
+        (Identifier IdentifierWordToken)))))

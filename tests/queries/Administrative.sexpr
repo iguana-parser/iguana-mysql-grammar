@@ -19,7 +19,7 @@
                 (AssignToKeycache
                   (TableRef
                     (QualifiedIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                      (Identifier IdentifierWordToken)))))))
           i"in"
           i"default"))
       ";")
@@ -36,7 +36,7 @@
                 (PreloadKeys
                   (TableRef
                     (QualifiedIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -47,7 +47,7 @@
             (FlushTableList
               ({QualifiedIdentifier ","}+
                 (QualifiedIdentifier
-                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                  (Identifier IdentifierWordToken))))
             (FlushTablesOptions i"with" i"read" i"lock"))))
       ";")
     (Query

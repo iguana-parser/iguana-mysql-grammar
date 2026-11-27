@@ -1,3 +1,22 @@
-Parse error at line 1, column 14: Forbidden follow: IdentifierInvalidStart
-CREATE TABLE count(i INT);
-             ^^^^^^
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (CreateStatement
+          i"create"
+          (CreateTable
+            i"table"
+            (TableName
+              (QualifiedIdentifier
+                (Identifier IdentifierWordToken)))
+            "("
+            (TableElementList
+              ({TableElement ","}+
+                (TableElement
+                  (ColumnDefinition
+                    (ColumnName
+                      (Identifier IdentifierWordToken))
+                    (FieldDefinition
+                      (DataType INT))))))
+            ")")))
+      ";")))

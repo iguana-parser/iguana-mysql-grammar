@@ -11,7 +11,7 @@
           i"table"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (LoadDataFileTail
             (LoadDataFileTargetList
               "("
@@ -20,7 +20,7 @@
                   (FieldOrVariable
                     (ColumnRef
                       (FieldIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   ","
                   (FieldOrVariable
                     (UserVariable AtTextSuffix))))

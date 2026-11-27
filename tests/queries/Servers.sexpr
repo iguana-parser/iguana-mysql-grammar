@@ -8,12 +8,12 @@
             i"server"
             (ServerName
               (TextOrIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             i"foreign"
             i"data"
             i"wrapper"
             (TextOrIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (ServerOptions
               i"options"
               "("
@@ -45,7 +45,7 @@
             i"server"
             (ServerRef
               (TextOrIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ServerOptions
               i"options"
               "("
@@ -66,5 +66,5 @@
             (IfExists i"if" i"exists")
             (ServerRef
               (TextOrIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                (Identifier IdentifierWordToken))))))
       ";")))

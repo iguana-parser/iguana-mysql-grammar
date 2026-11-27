@@ -15,5 +15,5 @@
                           (NumLiteral
                             (Int64Literal IntegerLiteral))))
                       (SelectAlias
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))
+                        (Identifier IdentifierWordToken))))))))))
       ";")))

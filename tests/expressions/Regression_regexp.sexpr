@@ -2,10 +2,10 @@
   (BitExpression
     (Expression
       (ExpressionColumnRef
-        (Identifier IdentifierContextGuard IdentifierWordToken))))
+        (Identifier IdentifierWordToken))))
   (NotRule i"not")
   REGEXP
   (BitExpression
     (Expression
       (ExpressionColumnRef
-        (Identifier IdentifierContextGuard IdentifierWordToken)))))
+        (Identifier IdentifierWordToken)))))

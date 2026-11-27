@@ -12,7 +12,7 @@
               i"exists")
             (ViewName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ViewTail
               i"as"
               (ViewQueryBlock
@@ -43,7 +43,7 @@
               i"exists")
             (ViewName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ViewTail
               i"as"
               (ViewQueryBlock
@@ -73,7 +73,7 @@
               i"exists")
             (ViewName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ViewTail
               i"as"
               (ViewQueryBlock
@@ -99,7 +99,7 @@
             i"view"
             (ViewName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ViewTail
               i"as"
               (ViewQueryBlock
@@ -130,7 +130,7 @@
             i"view"
             (ViewName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ViewTail
               i"as"
               (ViewQueryBlock
@@ -159,12 +159,12 @@
               (User
                 (UserIdentifierOrText
                   (TextOrIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                    (Identifier IdentifierWordToken)))))
             (ViewSuid i"sql" i"security" i"invoker")
             i"view"
             (ViewName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ViewTail
               i"as"
               (ViewQueryBlock
@@ -190,7 +190,7 @@
             i"view"
             (ViewRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ViewTail
               i"as"
               (ViewQueryBlock
@@ -218,7 +218,7 @@
             i"view"
             (ViewRef
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             (ViewTail
               i"as"
               (ViewQueryBlock

@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          (Identifier IdentifierWordToken))))
                     (("," SelectItem)*
                       ","
                       (SelectItem
@@ -27,7 +27,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                                  (Identifier IdentifierWordToken)))))))))
                   (GroupByClause
                     i"group"
                     i"by"
@@ -36,7 +36,7 @@
                         (GroupingExpression
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                              (Identifier IdentifierWordToken)))))))
                   (HavingClause
                     i"having"
                     (Expression
@@ -57,7 +57,7 @@
                   (OrderExpression
                     (Expression
                       (ExpressionColumnRef
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                        (Identifier IdentifierWordToken)))))))
             (LimitClause
               i"limit"
               (LimitOptions

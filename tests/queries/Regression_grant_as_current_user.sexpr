@@ -17,7 +17,7 @@
                   (User
                     (UserIdentifierOrText
                       (TextOrIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken)))))))
+                        (Identifier IdentifierWordToken)))))))
             (GrantAs
               i"as"
               (User i"current_user")))))

@@ -18,7 +18,7 @@
                                 (TextStringLiteral SingleQuotedText)))))
                         i"collate"
                         (TextOrIdentifier
-                          (Identifier IdentifierContextGuard IdentifierWordToken)))
+                          (Identifier IdentifierWordToken)))
                       (SelectAlias
                         (TextStringLiteral SingleQuotedText))))))))))
       ";")))

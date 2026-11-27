@@ -8,7 +8,7 @@
             i"procedure"
             (ProcedureName
               (QualifiedIdentifier
-                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                (Identifier IdentifierWordToken)))
             "("
             ")"
             RoutineCreateOptions
@@ -24,7 +24,7 @@
                             i"declare"
                             (IdentifierList
                               ({Identifier ","}+
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             (DataType INT)
                             i"default"
                             (Expression
@@ -42,7 +42,7 @@
                                 (BooleanPrimary
                                   (Expression
                                     (ExpressionColumnRef
-                                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                      (Identifier IdentifierWordToken))))
                                 (CompOp "=")
                                 (Predicate
                                   (Expression
@@ -60,7 +60,7 @@
                                           (StartOptionValueList
                                             (OptionValueNoOptionType
                                               (LvalueVariable
-                                                (Identifier IdentifierContextGuard IdentifierWordToken))
+                                                (Identifier IdentifierWordToken))
                                               (Equal "=")
                                               (SetExprOrDefault
                                                 (Expression
@@ -75,7 +75,7 @@
                                   (BooleanPrimary
                                     (Expression
                                       (ExpressionColumnRef
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                        (Identifier IdentifierWordToken))))
                                   (CompOp "=")
                                   (Predicate
                                     (Expression
@@ -93,7 +93,7 @@
                                             (StartOptionValueList
                                               (OptionValueNoOptionType
                                                 (LvalueVariable
-                                                  (Identifier IdentifierContextGuard IdentifierWordToken))
+                                                  (Identifier IdentifierWordToken))
                                                 (Equal "=")
                                                 (SetExprOrDefault
                                                   (Expression
@@ -112,7 +112,7 @@
                                           (StartOptionValueList
                                             (OptionValueNoOptionType
                                               (LvalueVariable
-                                                (Identifier IdentifierContextGuard IdentifierWordToken))
+                                                (Identifier IdentifierWordToken))
                                               (Equal "=")
                                               (SetExprOrDefault
                                                 (Expression
@@ -129,7 +129,7 @@
                             i"case"
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                (Identifier IdentifierWordToken)))
                             ((WhenExpression ThenStatement)+
                               (WhenExpression
                                 i"when"
@@ -148,7 +148,7 @@
                                           (StartOptionValueList
                                             (OptionValueNoOptionType
                                               (LvalueVariable
-                                                (Identifier IdentifierContextGuard IdentifierWordToken))
+                                                (Identifier IdentifierWordToken))
                                               (Equal "=")
                                               (SetExprOrDefault
                                                 (Expression
@@ -168,7 +168,7 @@
                                         (StartOptionValueList
                                           (OptionValueNoOptionType
                                             (LvalueVariable
-                                              (Identifier IdentifierContextGuard IdentifierWordToken))
+                                              (Identifier IdentifierWordToken))
                                             (Equal "=")
                                             (SetExprOrDefault
                                               (Expression
@@ -188,7 +188,7 @@
                                 (BooleanPrimary
                                   (Expression
                                     (ExpressionColumnRef
-                                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                      (Identifier IdentifierWordToken))))
                                 (CompOp "<")
                                 (Predicate
                                   (Expression
@@ -205,13 +205,13 @@
                                         (StartOptionValueList
                                           (OptionValueNoOptionType
                                             (LvalueVariable
-                                              (Identifier IdentifierContextGuard IdentifierWordToken))
+                                              (Identifier IdentifierWordToken))
                                             (Equal "=")
                                             (SetExprOrDefault
                                               (Expression
                                                 (Expression
                                                   (ExpressionColumnRef
-                                                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                                    (Identifier IdentifierWordToken)))
                                                 "+"
                                                 (Expression
                                                   (Literal
@@ -235,13 +235,13 @@
                                         (StartOptionValueList
                                           (OptionValueNoOptionType
                                             (LvalueVariable
-                                              (Identifier IdentifierContextGuard IdentifierWordToken))
+                                              (Identifier IdentifierWordToken))
                                             (Equal "=")
                                             (SetExprOrDefault
                                               (Expression
                                                 (Expression
                                                   (ExpressionColumnRef
-                                                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                                    (Identifier IdentifierWordToken)))
                                                 "-"
                                                 (Expression
                                                   (Literal
@@ -254,7 +254,7 @@
                                 (BooleanPrimary
                                   (Expression
                                     (ExpressionColumnRef
-                                      (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                      (Identifier IdentifierWordToken))))
                                 (CompOp "=")
                                 (Predicate
                                   (Expression
@@ -267,7 +267,7 @@
                         (CompoundStatement
                           (LabeledControl
                             (Label
-                              (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken)
+                              (LabelIdentifier LabelIdentifierWordToken)
                               ":")
                             (UnlabeledControl
                               (LoopBlock
@@ -281,13 +281,13 @@
                                           (StartOptionValueList
                                             (OptionValueNoOptionType
                                               (LvalueVariable
-                                                (Identifier IdentifierContextGuard IdentifierWordToken))
+                                                (Identifier IdentifierWordToken))
                                               (Equal "=")
                                               (SetExprOrDefault
                                                 (Expression
                                                   (Expression
                                                     (ExpressionColumnRef
-                                                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                                                      (Identifier IdentifierWordToken)))
                                                   "+"
                                                   (Expression
                                                     (Literal
@@ -303,7 +303,7 @@
                                             (BooleanPrimary
                                               (Expression
                                                 (ExpressionColumnRef
-                                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                                  (Identifier IdentifierWordToken))))
                                             (CompOp "<")
                                             (Predicate
                                               (Expression
@@ -318,7 +318,7 @@
                                                   (IterateStatement
                                                     i"iterate"
                                                     (LabelRef
-                                                      (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken))))
+                                                      (LabelIdentifier LabelIdentifierWordToken))))
                                                 ";"))))
                                         i"end"
                                         i"if"))
@@ -327,12 +327,12 @@
                                       (LeaveStatement
                                         i"leave"
                                         (LabelRef
-                                          (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken))))
+                                          (LabelIdentifier LabelIdentifierWordToken))))
                                     ";"))
                                 i"end"
                                 i"loop"))
                             (LabelRef
-                              (LabelIdentifier IdentifierContextGuard LabelIdentifierWordToken))))
+                              (LabelIdentifier LabelIdentifierWordToken))))
                         ";"))
                     i"end")))))))
       ";")))

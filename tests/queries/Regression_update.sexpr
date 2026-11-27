@@ -11,19 +11,19 @@
                   (SingleTable
                     (TableRef
                       (QualifiedIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))
+                        (Identifier IdentifierWordToken))))))))
           i"set"
           (UpdateList
             ({UpdateElement ","}+
               (UpdateElement
                 (ColumnRef
                   (FieldIdentifier
-                    (Identifier IdentifierContextGuard IdentifierWordToken)))
+                    (Identifier IdentifierWordToken)))
                 "="
                 (Expression
                   (Expression
                     (ExpressionColumnRef
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   "+"
                   (Expression
                     (Literal
@@ -35,7 +35,7 @@
               (BooleanPrimary
                 (Expression
                   (ExpressionColumnRef
-                    (Identifier IdentifierContextGuard IdentifierWordToken))))
+                    (Identifier IdentifierWordToken))))
               (CompOp "=")
               (Predicate
                 (Expression

@@ -7,7 +7,7 @@
           INTO
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (InsertSource
             (InsertFromConstructor
               "("
@@ -16,12 +16,12 @@
                   (InsertIdentifier
                     (ColumnRef
                       (FieldIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   ","
                   (InsertIdentifier
                     (ColumnRef
                       (FieldIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                        (Identifier IdentifierWordToken))))))
               ")"
               (InsertValues
                 i"values"
@@ -59,13 +59,13 @@
                 (UpdateElement
                   (ColumnRef
                     (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   "="
                   (Expression
                     i"values"
                     "("
                     (SimpleIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken))
+                      (Identifier IdentifierWordToken))
                     ")")))))))
       ";")
     (Query
@@ -75,7 +75,7 @@
           INTO
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (InsertSource
             i"set"
             (UpdateList
@@ -83,7 +83,7 @@
                 (UpdateElement
                   (ColumnRef
                     (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   "="
                   (Expression
                     (Literal
@@ -93,7 +93,7 @@
                 (UpdateElement
                   (ColumnRef
                     (FieldIdentifier
-                      (Identifier IdentifierContextGuard IdentifierWordToken)))
+                      (Identifier IdentifierWordToken)))
                   "="
                   (Expression
                     (Literal
@@ -107,7 +107,7 @@
           INTO
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (InsertSource
             (InsertQueryExpression
               "("
@@ -116,7 +116,7 @@
                   (InsertIdentifier
                     (ColumnRef
                       (FieldIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                        (Identifier IdentifierWordToken))))))
               ")"
               (QueryExpressionWithOptLockingClauses
                 (QueryExpression
@@ -128,7 +128,7 @@
                           (SelectItem
                             (Expression
                               (ExpressionColumnRef
-                                (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                (Identifier IdentifierWordToken)))))
                         (FromClause
                           i"from"
                           (TableReferenceList
@@ -138,7 +138,7 @@
                                   (SingleTable
                                     (TableRef
                                       (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+                                        (Identifier IdentifierWordToken))))))))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -147,7 +147,7 @@
           INTO
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (ReplaceSource
             (InsertFromConstructor
               "("
@@ -156,12 +156,12 @@
                   (InsertIdentifier
                     (ColumnRef
                       (FieldIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))
+                        (Identifier IdentifierWordToken))))
                   ","
                   (InsertIdentifier
                     (ColumnRef
                       (FieldIdentifier
-                        (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                        (Identifier IdentifierWordToken))))))
               ")"
               (InsertValues
                 i"values"
@@ -188,7 +188,7 @@
           INTO
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           (ReplaceSource
             (InsertQueryExpression
               (QueryExpressionWithOptLockingClauses
@@ -207,5 +207,5 @@
                                   (SingleTable
                                     (TableRef
                                       (QualifiedIdentifier
-                                        (Identifier IdentifierContextGuard IdentifierWordToken))))))))))))))))))
+                                        (Identifier IdentifierWordToken))))))))))))))))))
       ";")))

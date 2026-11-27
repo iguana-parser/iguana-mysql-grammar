@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (ExpressionColumnRef
-                          (Identifier IdentifierContextGuard IdentifierWordToken))))
+                          (Identifier IdentifierWordToken))))
                     (("," SelectItem)*
                       ","
                       (SelectItem
@@ -22,7 +22,7 @@
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
-                                  (Identifier IdentifierContextGuard IdentifierWordToken))))
+                                  (Identifier IdentifierWordToken))))
                             ")")))
                       ","
                       (SelectItem
@@ -34,7 +34,7 @@
                               ({Expression ","}+
                                 (Expression
                                   (ExpressionColumnRef
-                                    (Identifier IdentifierContextGuard IdentifierWordToken)))))
+                                    (Identifier IdentifierWordToken)))))
                             ")")))))
                   (FromClause
                     i"from"
@@ -45,7 +45,7 @@
                             (SingleTable
                               (TableRef
                                 (QualifiedIdentifier
-                                  (Identifier IdentifierContextGuard IdentifierWordToken)))))))))
+                                  (Identifier IdentifierWordToken)))))))))
                   (GroupByClause
                     i"group"
                     i"by"
@@ -54,6 +54,6 @@
                         (GroupingExpression
                           (Expression
                             (ExpressionColumnRef
-                              (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                              (Identifier IdentifierWordToken))))))
                     (OlapOption i"with" i"rollup"))))))))
       ";")))

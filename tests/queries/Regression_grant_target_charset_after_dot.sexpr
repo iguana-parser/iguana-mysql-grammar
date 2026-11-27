@@ -11,7 +11,7 @@
             i"on"
             (GrantIdentifier
               (QualifiedPair
-                (Identifier IdentifierContextGuard IdentifierWordToken)
+                (Identifier IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier)))
             i"to"
             (GrantTargetList

@@ -14,7 +14,7 @@
                         i"table"
                         (TableRef
                           (QualifiedIdentifier
-                            (Identifier IdentifierContextGuard IdentifierWordToken))))))
+                            (Identifier IdentifierWordToken))))))
                   (OrderClause
                     i"order"
                     i"by"
@@ -24,7 +24,7 @@
                           (Expression
                             (ExpressionColumnRef
                               (QualifiedPair
-                                (Identifier IdentifierContextGuard IdentifierWordToken)
+                                (Identifier IdentifierWordToken)
                                 (DotIdentifier DotWordIdentifier))))
                           (Direction i"asc")))))))))))
       ";")))

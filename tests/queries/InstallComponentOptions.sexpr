@@ -14,7 +14,7 @@
               (InstallSetValue
                 (InstallLvalueVariable
                   (LvalueVariable
-                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (Identifier IdentifierWordToken)
                     (DotIdentifier DotWordIdentifier)))
                 (Equal "=")
                 (InstallSetRvalue
@@ -50,7 +50,7 @@
                 (InstallOptionType i"global")
                 (InstallLvalueVariable
                   (LvalueVariable
-                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (Identifier IdentifierWordToken)
                     (DotIdentifier DotWordIdentifier)))
                 (Equal "=")
                 (InstallSetRvalue i"on"))
@@ -59,7 +59,7 @@
                 (InstallOptionType i"persist")
                 (InstallLvalueVariable
                   (LvalueVariable
-                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (Identifier IdentifierWordToken)
                     (DotIdentifier DotWordIdentifier)))
                 (Equal "=")
                 (InstallSetRvalue
@@ -83,7 +83,7 @@
               (InstallSetValue
                 (InstallLvalueVariable
                   (LvalueVariable
-                    (Identifier IdentifierContextGuard IdentifierWordToken)
+                    (Identifier IdentifierWordToken)
                     (DotIdentifier DotWordIdentifier)))
                 (Equal "=")
                 (InstallSetRvalue

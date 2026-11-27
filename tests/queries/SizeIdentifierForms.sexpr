@@ -7,7 +7,7 @@
           (CreateTablespace
             i"tablespace"
             (TablespaceName
-              (Identifier IdentifierContextGuard IdentifierWordToken))
+              (Identifier IdentifierWordToken))
             (TsDataFileName
               i"add"
               (TsDataFile
@@ -44,7 +44,7 @@
           i"table"
           (TableRef
             (QualifiedIdentifier
-              (Identifier IdentifierContextGuard IdentifierWordToken)))
+              (Identifier IdentifierWordToken)))
           LoadDataFileTail
           (LoadMemory
             i"memory"
