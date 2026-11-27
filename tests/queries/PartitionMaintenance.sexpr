@@ -239,7 +239,7 @@
                     (Identifier IdentifierWordToken))))
               ")"
               (CacheKeyList
-                (KeyOrIndex KEY)
+                (KeyOrIndex Key)
                 "("
                 (KeyUsageList
                   ({KeyUsageElement ","}+
@@ -256,7 +256,7 @@
         (OtherAdministrativeStatement
           i"load"
           i"index"
-          INTO
+          Into
           i"cache"
           (PreloadTail
             (TableRef
@@ -268,7 +268,7 @@
               (AllOrPartitionNameList i"all")
               ")")
             (CacheKeyList
-              (KeyOrIndex KEY)
+              (KeyOrIndex Key)
               "("
               (KeyUsageList
                 ({KeyUsageElement ","}+

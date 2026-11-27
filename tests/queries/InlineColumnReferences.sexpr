@@ -17,7 +17,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))
+                      (DataType Int))
                     (CheckOrReferences
                       (References
                         i"references"
@@ -36,8 +36,6 @@
                           (DeleteOption i"cascade")
                           i"on"
                           i"delete"
-                          (DeleteOption
-                            i"set"
-                            (NullLiteral i"null")))))))))
+                          (DeleteOption i"set" i"null"))))))))
             ")")))
       ";")))

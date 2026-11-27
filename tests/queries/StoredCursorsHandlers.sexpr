@@ -25,7 +25,7 @@
                             (IdentifierList
                               ({Identifier ","}+
                                 (Identifier IdentifierWordToken)))
-                            (DataType INT)
+                            (DataType Int)
                             i"default"
                             (Expression
                               (Literal
@@ -38,7 +38,7 @@
                             (IdentifierList
                               ({Identifier ","}+
                                 (Identifier IdentifierWordToken)))
-                            (DataType INT)))
+                            (DataType Int)))
                         ";"
                         (SpDeclaration
                           (CursorDeclaration
@@ -75,9 +75,7 @@
                             i"handler"
                             i"for"
                             ({HandlerCondition ","}+
-                              (HandlerCondition
-                                (NotRule i"not")
-                                i"found"))
+                              (HandlerCondition i"not" i"found"))
                             (CompoundStatement
                               (SimpleStatement
                                 (SetStatement
@@ -105,7 +103,7 @@
                           (CursorFetch
                             i"fetch"
                             (Identifier IdentifierWordToken)
-                            INTO
+                            Into
                             (IdentifierList
                               ({Identifier ","}+
                                 (Identifier IdentifierWordToken)))))

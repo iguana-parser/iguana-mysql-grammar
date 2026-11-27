@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
-                          AT_AT_SIGN
+                          AtAtSign
                           (RvalueSystemVariableType
                             i"global"
                             (SystemScopeDot "."))
@@ -23,7 +23,7 @@
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
-                            AT_AT_SIGN
+                            AtAtSign
                             (RvalueSystemVariableType
                               i"global"
                               (SystemScopeDot "."))
@@ -33,7 +33,7 @@
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
-                            AT_AT_SIGN
+                            AtAtSign
                             (RvalueSystemVariableType
                               i"session"
                               (SystemScopeDot DigitScopeDot))
@@ -52,7 +52,7 @@
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
-                          AT_AT_SIGN
+                          AtAtSign
                           (RvalueSystemVariableType
                             i"global"
                             (SystemScopeDot "."))
@@ -62,7 +62,7 @@
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
-                            AT_AT_SIGN
+                            AtAtSign
                             (RvalueSystemVariableType
                               i"global"
                               (SystemScopeDot "."))
@@ -82,7 +82,7 @@
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
-                          AT_AT_SIGN
+                          AtAtSign
                           (RvalueSystemVariableType
                             i"global"
                             (SystemScopeDot "."))
@@ -95,7 +95,7 @@
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
-                            AT_AT_SIGN
+                            AtAtSign
                             (RvalueSystemVariableType
                               i"global"
                               (SystemScopeDot "."))
@@ -111,7 +111,7 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
-                AT_AT_SIGN
+                AtAtSign
                 (SetVarIdentType
                   i"global"
                   (SystemScopeDot "."))
@@ -129,7 +129,7 @@
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
-                      AT_AT_SIGN
+                      AtAtSign
                       (SetVarIdentType
                         i"global"
                         (SystemScopeDot "."))
@@ -145,7 +145,7 @@
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
-                      AT_AT_SIGN
+                      AtAtSign
                       (SetVarIdentType
                         i"global"
                         (SystemScopeDot DigitScopeDot))

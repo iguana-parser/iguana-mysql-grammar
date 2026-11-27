@@ -17,7 +17,7 @@
                   (ParameterName
                     (Identifier IdentifierWordToken))
                   (TypeWithOptCollate
-                    (DataType INT))))
+                    (DataType Int))))
               ","
               (ProcedureParameter
                 i"out"
@@ -25,7 +25,7 @@
                   (ParameterName
                     (Identifier IdentifierWordToken))
                   (TypeWithOptCollate
-                    (DataType INT)))))
+                    (DataType Int)))))
             ")"
             RoutineCreateOptions
             (StoredRoutineBody
@@ -41,7 +41,7 @@
                             (IdentifierList
                               ({Identifier ","}+
                                 (Identifier IdentifierWordToken)))
-                            (DataType INT)
+                            (DataType Int)
                             i"default"
                             (Expression
                               (Expression
@@ -87,11 +87,11 @@
                 (ParameterName
                   (Identifier IdentifierWordToken))
                 (TypeWithOptCollate
-                  (DataType INT))))
+                  (DataType Int))))
             ")"
             i"returns"
             (TypeWithOptCollate
-              (DataType INT))
+              (DataType Int))
             (RoutineCreateOptions
               (RoutineCreateOption*
                 (RoutineCreateOption i"deterministic")))
@@ -162,13 +162,13 @@
                   (NumLiteral
                     (Int64Literal IntegerLiteral))))
               (Interval
-                (IntervalTimeStamp DAY)))
+                (IntervalTimeStamp Day)))
             i"do"
             (CompoundStatement
               (SimpleStatement
                 (InsertStatement
                   i"insert"
-                  INTO
+                  Into
                   (TableRef
                     (QualifiedIdentifier
                       (Identifier IdentifierWordToken)))

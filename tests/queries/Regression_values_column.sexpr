@@ -4,7 +4,7 @@
       (SimpleStatement
         (InsertStatement
           i"insert"
-          INTO
+          Into
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierWordToken)))
@@ -24,7 +24,7 @@
           (InsertUpdateList
             i"on"
             i"duplicate"
-            KEY
+            Key
             i"update"
             (UpdateList
               ({UpdateElement ","}+

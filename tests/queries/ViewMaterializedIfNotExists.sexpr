@@ -6,10 +6,7 @@
           i"create"
           (CreateView
             i"view"
-            (IfNotExists
-              i"if"
-              (NotRule i"not")
-              i"exists")
+            (IfNotExists i"if" i"not" i"exists")
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
@@ -37,10 +34,7 @@
             (ViewAlgorithmOrMaterialization
               (ViewAlgorithm i"algorithm" "=" i"merge"))
             i"view"
-            (IfNotExists
-              i"if"
-              (NotRule i"not")
-              i"exists")
+            (IfNotExists i"if" i"not" i"exists")
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
@@ -67,10 +61,7 @@
           (CreateView
             (ViewAlgorithmOrMaterialization i"materialized")
             i"view"
-            (IfNotExists
-              i"if"
-              (NotRule i"not")
-              i"exists")
+            (IfNotExists i"if" i"not" i"exists")
             (ViewName
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))

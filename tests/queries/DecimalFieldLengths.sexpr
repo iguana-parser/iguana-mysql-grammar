@@ -18,7 +18,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        INT
+                        Int
                         (FieldLength "(" DecimalLiteral ")")))))
                 ","
                 (TableElement
@@ -27,7 +27,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        VARCHAR
+                        VarChar
                         (FieldLength "(" DecimalLiteral ")")))))
                 ","
                 (TableElement

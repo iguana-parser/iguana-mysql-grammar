@@ -21,10 +21,7 @@
           i"create"
           (CreateLibrary
             i"library"
-            (IfNotExists
-              i"if"
-              (NotRule i"not")
-              i"exists")
+            (IfNotExists i"if" i"not" i"exists")
             (QualifiedIdentifier
               (QualifiedPair
                 (Identifier IdentifierWordToken)

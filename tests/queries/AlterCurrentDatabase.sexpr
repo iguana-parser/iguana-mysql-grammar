@@ -5,7 +5,7 @@
         (AlterStatement
           i"alter"
           (AlterDatabase
-            DATABASE
+            Database
             (AlterDatabaseOption+
               (AlterDatabaseOption
                 i"read"
@@ -17,13 +17,13 @@
         (AlterStatement
           i"alter"
           (AlterDatabase
-            DATABASE
+            Database
             (AlterDatabaseOption+
               (AlterDatabaseOption
                 (CreateDatabaseOption
                   (DefaultCharset
                     i"default"
-                    (Charset CHAR i"set")
+                    (Charset Char i"set")
                     (CharsetName
                       (TextOrIdentifier
                         (Identifier IdentifierWordToken))))))))))
@@ -33,7 +33,7 @@
         (AlterStatement
           i"alter"
           (AlterDatabase
-            DATABASE
+            Database
             (AlterDatabaseOption+
               (AlterDatabaseOption
                 (CreateDatabaseOption

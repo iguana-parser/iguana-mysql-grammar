@@ -13,7 +13,7 @@
                 i"adddate("
                 (Expression
                   (RuntimeFunctionCall
-                    NOW
+                    CurrentTimestamp
                     (TimeFunctionParameters "(" ")")))
                 ","
                 i"interval"
@@ -24,6 +24,6 @@
                       (NumLiteral
                         (Int64Literal IntegerLiteral)))))
                 (Interval
-                  (IntervalTimeStamp DAY))
+                  (IntervalTimeStamp Day))
                 ")")))))
       ";")))

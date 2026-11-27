@@ -18,7 +18,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
@@ -52,7 +52,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
@@ -101,7 +101,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
@@ -122,12 +122,12 @@
                           (TextStringLiteral SingleQuotedText)))
                       (OutfileFileInfo
                         (CharsetClause
-                          (Charset CHAR i"set")
+                          (Charset Char i"set")
                           (CharsetName
                             (TextOrIdentifier
                               (Identifier IdentifierWordToken))))))
                     (FieldsClause
-                      COLUMNS
+                      Columns
                       (FieldTerm+
                         (FieldTerm
                           i"terminated"
@@ -180,7 +180,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
@@ -207,7 +207,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions

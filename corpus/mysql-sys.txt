@@ -93,7 +93,7 @@ views/p_s/memory_by_thread_by_current_bytes.sql	ok
 views/p_s/memory_by_user_by_current_bytes.sql	ok
 views/p_s/memory_global_by_current_bytes.sql	ok
 views/p_s/memory_global_total.sql	ok
-views/p_s/metrics.sql	error	Parse error at line 101, column 3: Expected one of ";", i"on", i"rows", i"with", ")", i"order", i"for", i"limit", i"range", i"groups", i"lock", i"except", i"separator", i"union", i"intersect", INTO, EOF
+views/p_s/metrics.sql	error	Parse error at line 101, column 3: Expected one of ";", i"on", i"rows", i"with", ")", i"order", i"for", i"limit", i"range", i"groups", i"lock", i"except", i"separator", i"union", i"intersect", Into, EOF
 views/p_s/metrics_56.sql	ok
 views/p_s/processlist.sql	ok
 views/p_s/processlist_57.sql	ok

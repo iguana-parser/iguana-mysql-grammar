@@ -25,7 +25,7 @@
                       (TextStringLiteral SingleQuotedText))))
                 ","
                 (ServerOption
-                  DATABASE
+                  Database
                   (TextLiteral
                     (TextLiteralHead
                       (TextStringLiteral SingleQuotedText))))

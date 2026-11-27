@@ -17,7 +17,7 @@
                     i"column"
                     (Identifier IdentifierWordToken)
                     (FieldDefinition
-                      (DataType INT)))
+                      (DataType Int)))
                   (("," (AlterListItem | AlterCommandsModifier | CreateTableOptionsSpaceSeparated))*
                     ","
                     (AlterListItem
@@ -27,7 +27,7 @@
                         (Identifier IdentifierWordToken))
                       (FieldDefinition
                         (DataType
-                          VARCHAR
+                          VarChar
                           (FieldLength
                             "("
                             (RealUlonglongNumber IntegerLiteral)

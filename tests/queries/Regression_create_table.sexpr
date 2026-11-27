@@ -17,9 +17,9 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       (ColumnAttribute*
-                        (ColumnAttribute i"primary" KEY)))))
+                        (ColumnAttribute i"primary" Key)))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -27,15 +27,13 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        VARCHAR
+                        VarChar
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)
                           ")"))
                       (ColumnAttribute*
-                        (ColumnAttribute
-                          i"not"
-                          (NullLiteral i"null"))))))
+                        (ColumnAttribute i"not" i"null")))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -43,7 +41,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        DECIMAL
+                        Decimal
                         (FloatOptions
                           (Precision "(" IntegerLiteral "," IntegerLiteral ")")))
                       (ColumnAttribute*

@@ -8,13 +8,13 @@
           i"local"
           (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
-          INTO
+          Into
           i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierWordToken)))
           (FieldsClause
-            COLUMNS
+            Columns
             (FieldTerm+
               (FieldTerm
                 i"terminated"
@@ -69,7 +69,7 @@
           (DataOrXml i"xml")
           (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
-          INTO
+          Into
           i"table"
           (TableRef
             (QualifiedIdentifier

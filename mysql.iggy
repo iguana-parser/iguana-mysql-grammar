@@ -110,7 +110,7 @@ AlterStatement
   | "alter" "library" QualifiedIdentifier "comment" TextStringLiteral
 
 AlterDatabase
-  = DATABASE SchemaRef? AlterDatabaseOption+
+  = Database SchemaRef? AlterDatabaseOption+
 
 AlterDatabaseOption
   = CreateDatabaseOption
@@ -179,7 +179,7 @@ AlterPartition
   | "repair" "partition" NoWriteToBinLog? AllOrPartitionNameList RepairType*
   | "coalesce" "partition" NoWriteToBinLog? RealUlongNumber
   | "truncate" "partition" AllOrPartitionNameList
-  | "reorganize" "partition" NoWriteToBinLog? (IdentifierList INTO PartitionDefinitions)?
+  | "reorganize" "partition" NoWriteToBinLog? (IdentifierList Into PartitionDefinitions)?
   | "exchange" "partition" Identifier "with" "table" TableRef WithValidation?
   | "discard" "partition" AllOrPartitionNameList "tablespace"
   | "import" "partition" AllOrPartitionNameList "tablespace"
@@ -199,8 +199,8 @@ AlterListItem
   | "change" "column"? ColumnInternalRef Identifier FieldDefinition Place?
   | "modify" "column"? ColumnInternalRef FieldDefinition Place?
   | "drop" "column"? ColumnInternalRef Restrict?
-  | "drop" "foreign" KEY ColumnInternalRef
-  | "drop" "primary" KEY
+  | "drop" "foreign" Key ColumnInternalRef
+  | "drop" "primary" Key
   | "drop" KeyOrIndex IndexRef
   | "drop" "check" Identifier
   | "drop" "constraint" Identifier
@@ -298,7 +298,7 @@ CreateStatement
   = "create" (CreateDatabase | CreateTable | CreateFunction | CreateProcedure | CreateUdf | CreateLogfileGroup | CreateView | CreateTrigger | CreateIndex | CreateServer | CreateTablespace | CreateEvent | CreateRole | CreateSpatialReference | CreateUndoTablespace | CreateLibrary | CreateMaskingPolicy)
 
 CreateDatabase
-  = DATABASE IfNotExists? SchemaName CreateDatabaseOption*
+  = Database IfNotExists? SchemaName CreateDatabaseOption*
 
 CreateDatabaseOption
   = DefaultCharset
@@ -362,7 +362,7 @@ CreateFunction
   = DefinerClause? "function" IfNotExists? FunctionName "(" { FunctionParameter "," }* ")" "returns" TypeWithOptCollate RoutineCreateOptions StoredRoutineBody
 
 CreateUdf
-  = "aggregate"? "function" IfNotExists? UdfName "returns" ("string" | INT | "real" | DECIMAL) "soname" TextLiteral
+  = "aggregate"? "function" IfNotExists? UdfName "returns" ("string" | Int | "real" | Decimal) "soname" TextLiteral
 
 RoutineCreateOption
   = RoutineOption
@@ -421,7 +421,7 @@ ServerOptions
 
 ServerOption
   = "host" TextLiteral
-  | DATABASE TextLiteral
+  | Database TextLiteral
   | "user" TextLiteral
   | "password" TextLiteral
   | "socket" TextLiteral
@@ -537,7 +537,7 @@ DropStatement
   = "drop" (DropDatabase | DropEvent | DropFunction | DropProcedure | DropIndex | DropLogfileGroup | DropServer | DropTable | DropTableSpace | DropTrigger | DropView | DropRole | DropSpatialReference | DropUndoTablespace | DropLibrary | DropMaskingPolicy)
 
 DropDatabase
-  = DATABASE IfExists? SchemaRef
+  = Database IfExists? SchemaRef
 
 DropEvent
   = "event" IfExists? EventRef
@@ -630,7 +630,7 @@ HandlerReadOrScan
   | Identifier ("=" | "<" | ">" | "<=" | ">=") "(" Values ")"
 
 InsertStatement
-  = "insert" InsertLockOption? "ignore"? INTO? TableRef UsePartition? InsertSource InsertUpdateList?
+  = "insert" InsertLockOption? "ignore"? Into? TableRef UsePartition? InsertSource InsertUpdateList?
 
 InsertSource
   = InsertFromConstructor ValuesReference?
@@ -661,7 +661,7 @@ ValuesReference
   = "as" Identifier ColumnInternalRefList?
 
 InsertUpdateList
-  = "on" "duplicate" KEY "update" UpdateList
+  = "on" "duplicate" Key "update" UpdateList
 
 DataOrXml
   = "data"
@@ -679,7 +679,7 @@ LoadSourceType
   | ("url" | "uri" | "s3")
 
 SourceOrder
-  = "in" "primary" KEY "order"
+  = "in" "primary" Key "order"
 
 XmlRowsIdentifiedBy
   = "rows" "identified" "by" TextString
@@ -700,7 +700,7 @@ LoadMemory
   = "memory" "=" SizeNumber
 
 ReplaceStatement
-  = "replace" ("low_priority" | "delayed")? INTO? TableRef UsePartition? ReplaceSource
+  = "replace" ("low_priority" | "delayed")? Into? TableRef UsePartition? ReplaceSource
 
 ReplaceSource
   = InsertFromConstructor
@@ -726,7 +726,7 @@ QueryPrimary
 
 QuerySpecOption
   = "all"
-  | DISTINCT
+  | Distinct
   | "straight_join"
   | "high_priority"
   | "sql_small_result"
@@ -748,7 +748,7 @@ LimitOption
   | ("?" | UnsignedLongLiteral | LongLiteral | IntegerLiteral)
 
 IntoClause
-  = INTO IntoDestination
+  = Into IntoDestination
 
 IntoDestination
   = "outfile" (TextStringLiteral | ("uri" | "url") TextString) OutfileFileInfo* FieldsClause? LinesClause?
@@ -907,7 +907,7 @@ TableFunction
   = "json_table" "(" Expression "," TextStringLiteral ColumnsClause ")" TableAlias?
 
 ColumnsClause
-  = COLUMNS "(" { JtColumn "," }+ ")"
+  = Columns "(" { JtColumn "," }+ ")"
 
 JtColumn
   = Identifier "for" "ordinality"
@@ -934,7 +934,7 @@ JsonOnResponse
   | "default" TextStringLiteral
 
 UnionOption
-  = DISTINCT
+  = Distinct
   | "all"
 
 TableAlias
@@ -949,7 +949,7 @@ IndexHintType
   | "ignore"
 
 KeyOrIndex
-  = KEY
+  = Key
   | "index"
 
 IndexHintClause
@@ -1154,7 +1154,7 @@ ReplicaThreadOptions
 
 ReplicaThreadOption
   = "sql_thread"
-  | RELAY_THREAD
+  | RelayThread
 
 GroupReplicationStartOptions
   = { GroupReplicationStartOption "," }+
@@ -1264,9 +1264,9 @@ ConnectOptions
 
 AccountLockPasswordExpireOptions
   = "account" ("lock" | "unlock")
-  | "password" "expire" ("interval" RealUlongNumber DAY | "never" | "default")?
+  | "password" "expire" ("interval" RealUlongNumber Day | "never" | "default")?
   | "password" "history" (RealUlongNumber | "default")
-  | "password" "reuse" "interval" (RealUlongNumber DAY | "default")
+  | "password" "reuse" "interval" (RealUlongNumber Day | "default")
   | "password" "require" "current" ("default" | "optional")?
   | "failed_login_attempts" RealUlongNumber
   | "password_lock_time" (RealUlongNumber | "unbounded")
@@ -1322,7 +1322,7 @@ RoleOrPrivilege
   | ("select" | "insert" | "update" | "references") ColumnInternalRefList?
   | ("delete" | "usage" | "index" | "drop" | "execute" | "reload" | "shutdown" | "process" | "file" | "proxy" | "super" | "event" | "trigger")
   | "grant" "option"
-  | "show" DATABASES
+  | "show" Databases
   | "create" ("temporary" "tables" | ("routine" | "tablespace" | "user" | "view"))?
   | "lock" "tables"
   | "replication" ("client" | "slave")
@@ -1451,7 +1451,7 @@ SetExprOrDefault
   | "system"
 
 ShowDatabasesStatement
-  = "show" DATABASES LikeOrWhere?
+  = "show" Databases LikeOrWhere?
 
 ShowTablesStatement
   = "show" ShowCommandType? "tables" InDb? LikeOrWhere?
@@ -1484,7 +1484,7 @@ ShowEngineStatusStatement
   = "show" "engine" EngineOrAll "status"
 
 ShowColumnsStatement
-  = "show" ShowCommandType? COLUMNS ("from" | "in") TableRef InDb? LikeOrWhere?
+  = "show" ShowCommandType? Columns ("from" | "in") TableRef InDb? LikeOrWhere?
 
 ShowBinaryLogsStatement
   = "show" "binary" "logs"
@@ -1547,7 +1547,7 @@ ShowGrantsStatement
   = "show" "grants" ("for" User ("using" UserList)?)?
 
 ShowCreateDatabaseStatement
-  = "show" "create" DATABASE IfNotExists? SchemaRef
+  = "show" "create" Database IfNotExists? SchemaRef
 
 ShowCreateTableStatement
   = "show" "create" "table" TableRef
@@ -1623,7 +1623,7 @@ OtherAdministrativeStatement
   | "cache" "index" KeyCacheListOrParts "in" (Identifier | "default")
   | "flush" NoWriteToBinLog? (FlushTables | { FlushOption "," }+)
   | "kill" ("connection" | "query")? Expression
-  | "load" "index" INTO "cache" PreloadTail
+  | "load" "index" Into "cache" PreloadTail
   | "shutdown"
 
 KeyCacheListOrParts
@@ -1727,7 +1727,7 @@ DescribeStatement
   = ("explain" | "describe" | "desc") TableRef ((TextString | ColumnRef))?
 
 ExplainInto
-  = INTO UserVariable
+  = Into UserVariable
 
 HelpCommand
   = "help" TextOrIdentifier
@@ -1745,7 +1745,7 @@ CompOp
   | ">"
   | "<="
   | "<"
-  | NOT_EQUAL
+  | NotEqual
 
 ArrayCast
   = "array"
@@ -1755,24 +1755,24 @@ JsonOperator
   | "->>" TextStringLiteral
 
 SumExpr
-  = "avg" "(" DISTINCT? InSumExpr ")" WindowingClause?
+  = "avg" "(" Distinct? InSumExpr ")" WindowingClause?
   | "bit_and(" InSumExpr ")" WindowingClause?
   | "bit_or(" InSumExpr ")" WindowingClause?
   | "bit_xor(" InSumExpr ")" WindowingClause?
   | JsonFunction
-  | "st_collect(" DISTINCT? InSumExpr ")" WindowingClause?
+  | "st_collect(" Distinct? InSumExpr ")" WindowingClause?
   | "count(" "all"? "*" ")" WindowingClause?
   | "count(" InSumExpr ")" WindowingClause?
-  | "count(" DISTINCT ExprList ")" WindowingClause?
-  | "min(" DISTINCT? InSumExpr ")" WindowingClause?
-  | "max(" DISTINCT? InSumExpr ")" WindowingClause?
+  | "count(" Distinct ExprList ")" WindowingClause?
+  | "min(" Distinct? InSumExpr ")" WindowingClause?
+  | "max(" Distinct? InSumExpr ")" WindowingClause?
   | ("stddev(" | "stddev_pop(" | "std(") InSumExpr ")" WindowingClause?
   | ("variance(" | "var_pop(") InSumExpr ")" WindowingClause?
   | "stddev_samp(" InSumExpr ")" WindowingClause?
   | "var_samp(" InSumExpr ")" WindowingClause?
   | "sum(" InSumExpr ")" WindowingClause?
-  | "sum(" DISTINCT InSumExpr ")" WindowingClause?
-  | "group_concat(" DISTINCT? ExprList OrderClause? ("separator" TextString)? ")" WindowingClause?
+  | "sum(" Distinct InSumExpr ")" WindowingClause?
+  | "group_concat(" Distinct? ExprList OrderClause? ("separator" TextString)? ")" WindowingClause?
 
 GroupingOperation
   = "grouping" "(" ExprList ")"
@@ -1831,24 +1831,24 @@ FulltextOptions
   | "with" "query" "expansion"
 
 RuntimeFunctionCall
-  = CHAR "(" ExprList ("using" CharsetName)? ")"
+  = Char "(" ExprList ("using" CharsetName)? ")"
   | "current_user" ("(" ")")?
   | "date" ExprWithParentheses
-  | DAY ExprWithParentheses
-  | HOUR ExprWithParentheses
+  | Day ExprWithParentheses
+  | Hour ExprWithParentheses
   | "insert" "(" Expression "," Expression "," Expression "," Expression ")"
   | "interval" "(" Expression ("," Expression)+ ")"
   | "json_value" "(" SimpleExpression "," TextLiteral ReturningType? OnEmptyOrError? ")"
   | "left" "(" Expression "," Expression ")"
-  | MINUTE ExprWithParentheses
-  | MONTH ExprWithParentheses
+  | Minute ExprWithParentheses
+  | Month ExprWithParentheses
   | "right" "(" Expression "," Expression ")"
-  | SECOND ExprWithParentheses
+  | Second ExprWithParentheses
   | "time" ExprWithParentheses
   | "timestamp" "(" Expression ("," Expression)? ")"
   | TrimFunction
   | UserFunction
-  | YEAR ExprWithParentheses
+  | Year ExprWithParentheses
   | "adddate(" Expression "," (Expression | "interval" Expression Interval) ")"
   | "subdate(" Expression "," (Expression | "interval" Expression Interval) ")"
   | "curdate(" ")"
@@ -1860,7 +1860,7 @@ RuntimeFunctionCall
   | "extract(" Interval "from" Expression ")"
   | "get_format" "(" DateTimeTtype "," Expression ")"
   | "log" "(" Expression ("," Expression)? ")"
-  | NOW TimeFunctionParameters?
+  | CurrentTimestamp TimeFunctionParameters?
   | "now(" FractionalPrecision? ")"
   | "position(" BitExpression "in" Expression ")"
   | SubstringFunction
@@ -1874,19 +1874,19 @@ RuntimeFunctionCall
   | "charset" ExprWithParentheses
   | "coalesce" ExprListWithParentheses
   | "collation" ExprWithParentheses
-  | DATABASE "(" ")"
+  | Database "(" ")"
   | "if" "(" Expression "," Expression "," Expression ")"
   | "format" "(" Expression "," Expression ("," Expression)? ")"
   | "microsecond" ExprWithParentheses
   | "mod" "(" Expression "," Expression ")"
-  | QUARTER ExprWithParentheses
+  | Quarter ExprWithParentheses
   | "repeat" "(" Expression "," Expression ")"
   | "replace" "(" Expression "," Expression "," Expression ")"
   | "reverse" ExprWithParentheses
   | "row_count" "(" ")"
   | "truncate" "(" Expression "," Expression ")"
-  | WEEK "(" Expression ("," Expression)? ")"
-  | "weight_string" "(" Expression ("as" CHAR WsNumCodepoints)? ")"
+  | Week "(" Expression ("," Expression)? ")"
+  | "weight_string" "(" Expression ("as" Char WsNumCodepoints)? ")"
   | "weight_string" "(" Expression "as" "binary" WsNumCodepoints ")"
   | "weight_string" "(" Expression "," UlongNumber "," UlongNumber "," UlongNumber ")"
   | GeometryFunction
@@ -1895,7 +1895,7 @@ ReturningType
   = "returning" CastType
 
 GeometryFunction
-  = GEOMETRYCOLLECTION "(" ExprList? ")"
+  = GeometryCollection "(" ExprList? ")"
   | "linestring" ExprListWithParentheses
   | "multilinestring" ExprListWithParentheses
   | "multipoint" ExprListWithParentheses
@@ -1945,29 +1945,26 @@ ElseExpression
 
 CastType
   = "binary" FieldLength?
-  | CHAR FieldLength? CharsetWithOptBinary?
+  | Char FieldLength? CharsetWithOptBinary?
   | Nchar FieldLength?
-  | "signed" INT?
-  | "unsigned" INT?
+  | "signed" Int?
+  | "unsigned" Int?
   | "date"
-  | YEAR
+  | Year
   | "time" TypeDatetimePrecision?
   | "datetime" TypeDatetimePrecision?
-  | DECIMAL FloatOptions?
+  | Decimal FloatOptions?
   | "json"
   | RealType
-  | FLOAT StandardFloatOptions?
-  | ("point" | "linestring" | "polygon" | "multipoint" | "multilinestring" | "multipolygon" | GEOMETRYCOLLECTION)
+  | Float StandardFloatOptions?
+  | ("point" | "linestring" | "polygon" | "multipoint" | "multilinestring" | "multipolygon" | GeometryCollection)
 
 ExprList
   = { Expression "," }+
 
 Charset
-  = CHAR "set"
+  = Char "set"
   | "charset"
-
-NotRule
-  = "not"
 
 Interval
   = IntervalTimeStamp
@@ -1975,14 +1972,14 @@ Interval
 
 IntervalTimeStamp
   = "microsecond"
-  | SECOND
-  | MINUTE
-  | HOUR
-  | DAY
-  | WEEK
-  | MONTH
-  | QUARTER
-  | YEAR
+  | Second
+  | Minute
+  | Hour
+  | Day
+  | Week
+  | Month
+  | Quarter
+  | Year
 
 ExprListWithParentheses
   = "(" ExprList ")"
@@ -2115,7 +2112,7 @@ HandlerCondition
   = SpCondition
   | Identifier
   | "sqlwarning"
-  | NotRule "found"
+  | "not" "found"
   | "sqlexception"
 
 CursorDeclaration
@@ -2175,7 +2172,7 @@ CursorClose
   = "close" Identifier
 
 CursorFetch
-  = "fetch" ("next"? "from")? Identifier INTO IdentifierList
+  = "fetch" ("next"? "from")? Identifier Into IdentifierList
 
 Schedule
   = "at" Expression
@@ -2194,12 +2191,12 @@ ConstraintEnforcement
   = "not"? "enforced"
 
 TableConstraintDef
-  = (KEY | "index") IndexNameAndType? KeyListWithExpression IndexOption*
+  = (Key | "index") IndexNameAndType? KeyListWithExpression IndexOption*
   | "fulltext" KeyOrIndex? IndexName? KeyListWithExpression FulltextIndexOption*
   | "spatial" KeyOrIndex? IndexName? KeyListWithExpression SpatialIndexOption*
-  | ConstraintName? "primary" KEY IndexNameAndType? KeyListWithExpression IndexOption*
+  | ConstraintName? "primary" Key IndexNameAndType? KeyListWithExpression IndexOption*
   | ConstraintName? "unique" KeyOrIndex? IndexNameAndType? KeyListWithExpression IndexOption*
-  | ConstraintName? "foreign" KEY IndexName? KeyList References
+  | ConstraintName? "foreign" Key IndexName? KeyList References
   | ConstraintName? CheckConstraint ConstraintEnforcement?
 
 ConstraintName
@@ -2210,16 +2207,16 @@ FieldDefinition
   | DataType Collate? ("generated" "always")? "as" ExprWithParentheses ("virtual" | "stored")? ColumnAttribute*
 
 ColumnAttribute
-  = "not"? NullLiteral
+  = "not"? "null"
   | "not" "secondary"
   | "default" (NowOrSignedLiteral | ExprWithParentheses)
-  | "on" "update" NOW TimeFunctionParameters?
+  | "on" "update" CurrentTimestamp TimeFunctionParameters?
   | "on" "update" "now(" FractionalPrecision? ")"
   | "auto_increment"
   | "serial" "default" "value"
-  | "primary"? KEY
-  | "unique" KEY
-  | "unique" !>>> KEY
+  | "primary"? Key
+  | "unique" Key
+  | "unique" !>>> Key
   | "comment" TextLiteral
   | Collate
   | "column_format" ColumnFormat
@@ -2243,7 +2240,7 @@ StorageMedia
   | "default"
 
 Now
-  = NOW FunctionDatetimePrecision
+  = CurrentTimestamp FunctionDatetimePrecision
   | "now(" ")"
   | "now(" IntegerLiteral ")"
 
@@ -2256,7 +2253,7 @@ References
 
 DeleteOption
   = ("restrict" | "cascade")
-  | "set" NullLiteral
+  | "set" "null"
   | "set" "default"
   | "no" "action"
 
@@ -2302,24 +2299,24 @@ SpatialIndexOption
   = CommonIndexOption
 
 DataType
-  = (INT | TINYINT | SMALLINT | MEDIUMINT | BIGINT) FieldLength? FieldOptions?
+  = (Int | TinyInt | SmallInt | MediumInt | BigInt) FieldLength? FieldOptions?
   | "real" Precision? FieldOptions?
-  | DOUBLE "precision"? Precision? FieldOptions?
-  | (FLOAT | DECIMAL | "numeric" | "fixed") FloatOptions? FieldOptions?
+  | Double "precision"? Precision? FieldOptions?
+  | (Float | Decimal | "numeric" | "fixed") FloatOptions? FieldOptions?
   | "bit" FieldLength?
   | ("bool" | "boolean")
-  | CHAR FieldLength? CharsetWithOptBinary?
+  | Char FieldLength? CharsetWithOptBinary?
   | Nchar FieldLength? "binary"?
   | "binary" FieldLength?
-  | CHAR "varying" FieldLength CharsetWithOptBinary?
-  | VARCHAR FieldLength CharsetWithOptBinary?
-  | "national" VARCHAR FieldLength "binary"?
+  | Char "varying" FieldLength CharsetWithOptBinary?
+  | VarChar FieldLength CharsetWithOptBinary?
+  | "national" VarChar FieldLength "binary"?
   | "nvarchar" FieldLength "binary"?
-  | "nchar" VARCHAR FieldLength "binary"?
-  | "national" CHAR "varying" FieldLength "binary"?
+  | "nchar" VarChar FieldLength "binary"?
+  | "national" Char "varying" FieldLength "binary"?
   | "nchar" "varying" FieldLength "binary"?
   | "varbinary" FieldLength
-  | YEAR YearFieldLength? FieldOptions?
+  | Year YearFieldLength? FieldOptions?
   | "date"
   | "time" TypeDatetimePrecision?
   | "timestamp" TypeDatetimePrecision?
@@ -2328,7 +2325,7 @@ DataType
   | "blob" FieldLength?
   | ("mediumblob" | "longblob")
   | "long" "varbinary"
-  | "long" (CHAR "varying" | VARCHAR)? CharsetWithOptBinary?
+  | "long" (Char "varying" | VarChar)? CharsetWithOptBinary?
   | "tinytext" CharsetWithOptBinary?
   | "text" FieldLength? CharsetWithOptBinary?
   | "mediumtext" CharsetWithOptBinary?
@@ -2338,15 +2335,15 @@ DataType
   | "serial"
   | "json"
   | "vector" FieldLength?
-  | ("geometry" | GEOMETRYCOLLECTION | "point" | "multipoint" | "linestring" | "multilinestring" | "polygon" | "multipolygon")
+  | ("geometry" | GeometryCollection | "point" | "multipoint" | "linestring" | "multilinestring" | "polygon" | "multipolygon")
 
 Nchar
   = "nchar"
-  | "national" CHAR
+  | "national" Char
 
 RealType
   = "real"
-  | DOUBLE "precision"?
+  | Double "precision"?
 
 FieldOptions
   = ("signed" | "unsigned" | "zerofill")+
@@ -2466,13 +2463,13 @@ PartitionClause
   = "partition" "by" PartitionTypeDef ("partitions" RealUlongNumber)? SubPartitions? PartitionDefinitions?
 
 PartitionTypeDef
-  = "linear"? KEY PartitionKeyAlgorithm? "(" IdentifierList? ")"
+  = "linear"? Key PartitionKeyAlgorithm? "(" IdentifierList? ")"
   | "linear"? "hash" "(" BitExpression ")"
-  | ("range" | "list") ("(" BitExpression ")" | COLUMNS "(" IdentifierList? ")")
+  | ("range" | "list") ("(" BitExpression ")" | Columns "(" IdentifierList? ")")
 
 SubPartitions
   = "subpartition" "by" "linear"? "hash" "(" BitExpression ")" ("subpartitions" RealUlongNumber)?
-  | "subpartition" "by" "linear"? KEY PartitionKeyAlgorithm? IdentifierListWithParentheses ("subpartitions" RealUlongNumber)?
+  | "subpartition" "by" "linear"? Key PartitionKeyAlgorithm? IdentifierListWithParentheses ("subpartitions" RealUlongNumber)?
 
 PartitionKeyAlgorithm
   = "algorithm" "=" RealUlongNumber
@@ -2515,7 +2512,7 @@ IfExistsIdentifier
   = IfExists? PersistedVariableIdentifier
 
 IfNotExists
-  = "if" NotRule "exists"
+  = "if" "not" "exists"
 
 IgnoreUnknownUser
   = "ignore" "unknown" "user"
@@ -2557,7 +2554,7 @@ IgnoreLines
   = "ignore" IntegerLiteral ("lines" | "rows")
 
 FieldsClause
-  = COLUMNS FieldTerm+
+  = Columns FieldTerm+
 
 FieldTerm
   = "terminated" "by" TextString
@@ -2977,18 +2974,18 @@ Expression
   > left Expression ("<<" | ">>") Expression                       #Shift
   > left Expression "&" Expression                                     #BitAnd
   > left Expression "|" Expression                                      #BitOr
-  > left BitExpression NotRule? "in" Subquery                                     #InQuery
-  | BitExpression NotRule? "in" "(" InListExpressions ")"              #InList
+  > left BitExpression "not"? "in" Subquery                                     #InQuery
+  | BitExpression "not"? "in" "(" InListExpressions ")"              #InList
   | BitExpression "member" "of"? SimpleExprWithParentheses                          #Member
   | BitExpression "sounds" "like" BitExpression                                    #SoundsLike
-  | BitExpression NotRule? "like" SimpleExpression                               #Like
-  | BitExpression NotRule? "like" SimpleExpression "escape" SimpleExpression        #LikeEscape
-  | BitExpression NotRule? REGEXP BitExpression                                 #Regexp
-  | BitExpression NotRule? "between" BitExpression "and" Predicate                  #Between
+  | BitExpression "not"? "like" SimpleExpression                               #Like
+  | BitExpression "not"? "like" SimpleExpression "escape" SimpleExpression        #LikeEscape
+  | BitExpression "not"? Regexp BitExpression                                 #Regexp
+  | BitExpression "not"? "between" BitExpression "and" Predicate                  #Between
   > left BooleanPrimary CompOp Predicate                                       #Compare
-  | BooleanPrimary CompOp ("all" | ANY) Subquery                                  #QuantifiedCompare
-  | BooleanPrimary "is" NotRule? "null"                                            #IsNull
-  > BooleanPrimary "is" NotRule? ("true" | "false" | "unknown")                          #IsTruth
+  | BooleanPrimary CompOp ("all" | Any) Subquery                                  #QuantifiedCompare
+  | BooleanPrimary "is" "not"? "null"                                            #IsNull
+  > BooleanPrimary "is" "not"? ("true" | "false" | "unknown")                          #IsTruth
   > "not" Expression                                                             #Not
   > left Expression ("and" | "&&") Expression                              #And
   > left Expression "xor" Expression                                             #Xor
@@ -3166,8 +3163,8 @@ OptionValueNoOptionType
 // Scoped name rules separate adjacent raw words from ordinary classification
 // after layout, using lexical precede restrictions on the name itself.
 SetSystemVariable
-  = AT_AT_SIGN SetVarIdentType ScopedSetVariable
-  | AT_AT_SIGN UnscopedSetVariable
+  = AtAtSign SetVarIdentType ScopedSetVariable
+  | AtAtSign UnscopedSetVariable
 
 ScopedSetVariable
   = ScopedLvalueIdentifier
@@ -3229,8 +3226,8 @@ FieldOrVariableList
 // exclusion selects the explicit scope interpretation for @@session.name.
 RvalueSystemOrUserVariable
   = UserVariable
-  | AT_AT_SIGN RvalueSystemVariableType RvalueSystemVariable
-  | AT_AT_SIGN UnscopedSystemVariable
+  | AtAtSign RvalueSystemVariableType RvalueSystemVariable
+  | AtAtSign UnscopedSystemVariable
 
 UnscopedSystemVariable
   = SystemVariableIdentifier
@@ -3295,7 +3292,7 @@ GrantAs
 // implemented here); successful parsing alone does not establish MySQL validity.
 QuerySpecification
   = "select" SelectOption* !>>> SelectOptionBoundaryKeyword SelectItemList IntoClause FromClause? WhereClause? GroupByClause? HavingClause? WindowClause? QualifyClause?
-  | "select" SelectOption* !>>> SelectOptionBoundaryKeyword SelectItemList !>>> INTO FromClause? WhereClause? GroupByClause? HavingClause? WindowClause? QualifyClause?
+  | "select" SelectOption* !>>> SelectOptionBoundaryKeyword SelectItemList !>>> Into FromClause? WhereClause? GroupByClause? HavingClause? WindowClause? QualifyClause?
 
 // MySQL 9.7.4 shifts these nonreserved keywords into the SELECT option list,
 // rather than ending that list and treating the word as a column. Restrict
@@ -3379,7 +3376,7 @@ IndexHintList = IndexHint+
 // MySQL 9.7.4 sql_yacc.yy:14979 requires INFILE, URL, URI or S3 even when FROM
 // is present. Oracle's optional LoadSourceType overaccepts a bare filename.
 LoadStatement
-  = "load" DataOrXml LoadDataLock? LoadFrom? "local"? LoadSourceType TextStringLiteral SourceCount? SourceOrder? ("replace" | "ignore")? INTO "table" TableRef UsePartition? CharsetClause? ("compression" "=" TextStringLiteral)? XmlRowsIdentifiedBy? FieldsClause? LinesClause? LoadDataFileTail LoadParallel? LoadMemory? LoadAlgorithm?
+  = "load" DataOrXml LoadDataLock? LoadFrom? "local"? LoadSourceType TextStringLiteral SourceCount? SourceOrder? ("replace" | "ignore")? Into "table" TableRef UsePartition? CharsetClause? ("compression" "=" TextStringLiteral)? XmlRowsIdentifiedBy? FieldsClause? LinesClause? LoadDataFileTail LoadParallel? LoadMemory? LoadAlgorithm?
 
 // MySQL 9.7.4 sql_yacc.yy:15060 explicitly raises a syntax error unless the
 // identifier spells COUNT, or when the count is zero. A quoted COUNT remains an
@@ -3440,7 +3437,7 @@ GroupReplication
 // permits neither, either, or both optional clauses, with FOR CHANNEL before
 // NO. The imported Oracle alternatives omit INSTANCE and require a TLS option.
 AlterInstanceStatement
-  = "instance" "rotate" RotationEngine "master" KEY
+  = "instance" "rotate" RotationEngine "master" Key
   | "instance" "reload" "tls" ("no" "rollback" "on" "error")?
   | "instance" "reload" "tls" "for" "channel" Identifier ("no" "rollback" "on" "error")?
   | "instance" ("enable" | "disable") InnodbName RedoLogName
@@ -3486,7 +3483,7 @@ BacktickCharacter = "`"
 // present.
 ExplainStatement
   = ("explain" | "describe" | "desc") ExplainOptions? ExplainableStatement
-  | ("explain" | "describe" | "desc") ExplainOptions? "for" DATABASE TextOrIdentifier ExplainableStatement!Connection
+  | ("explain" | "describe" | "desc") ExplainOptions? "for" Database TextOrIdentifier ExplainableStatement!Connection
 
 ExplainableStatement
   = SelectStatement
@@ -3514,7 +3511,7 @@ JsonExplainFormat = JsonFormatWord | QuotedJsonFormat
 
 OtherExplainFormat = OtherFormatWord | QuotedOtherFormat
 
-EmptyExplainInto = INTO EmptyExplainTarget
+EmptyExplainInto = Into EmptyExplainTarget
 
 @NoLayout
 EmptyExplainTarget = EmptyAtName | "@" EmptyQuotedExplainTarget
@@ -3824,7 +3821,7 @@ NonDotCharacter = ![.]
 // MY_LEX_IDENT_OR_KEYWORD starts immediately after @@ and does not skip
 // whitespace/comments. It applies keyword lookup with function=false.
 @Regex
-AT_AT_SIGN = "@@" !>> WhiteSpace !>> BlockComment !>> HashComment !>> DashComment
+AtAtSign = "@@" !>> WhiteSpace !>> BlockComment !>> HashComment !>> DashComment
 
 @Regex
 SystemVariableWord = IdentifierPart+ \ ReservedWord
@@ -3882,94 +3879,94 @@ NonDigitCharacter = ![0-9]
 DigitScopeDot = NonIdentifierPart !<< "." !>> NonDigitCharacter
 
 @Regex
-NOT_EQUAL = "!=" | "<>"
+NotEqual = "!=" | "<>"
 
 @Regex
-ANY = "any" | "some"
+Any = "any" | "some"
 
 @Regex
-BIGINT = "bigint" | "int8"
+BigInt = "bigint" | "int8"
 
 @Regex
-CHAR = "character" | "char"
+Char = "character" | "char"
 
 @Regex
-COLUMNS = "columns" | "fields"
+Columns = "columns" | "fields"
 
 @Regex
-NOW = "current_timestamp" | "localtime" | "localtimestamp"
+CurrentTimestamp = "current_timestamp" | "localtime" | "localtimestamp"
 
 @Regex
-DATABASE = "database" | "schema"
+Database = "database" | "schema"
 
 @Regex
-DATABASES = "databases" | "schemas"
+Databases = "databases" | "schemas"
 
 @Regex
-DAY = "day" | "sql_tsi_day"
+Day = "day" | "sql_tsi_day"
 
 @Regex
-DECIMAL = "dec" | "decimal"
+Decimal = "dec" | "decimal"
 
 @Regex
-DISTINCT = "distinct" | "distinctrow"
+Distinct = "distinct" | "distinctrow"
 
 @Regex
-DOUBLE = "double" | "float8"
+Double = "double" | "float8"
 
 @Regex
-FLOAT = "float4" | "float"
+Float = "float4" | "float"
 
 @Regex
-GEOMETRYCOLLECTION = "geometrycollection" | "geomcollection"
+GeometryCollection = "geometrycollection" | "geomcollection"
 
 @Regex
-HOUR = "hour" | "sql_tsi_hour"
+Hour = "hour" | "sql_tsi_hour"
 
 @Regex
-INT = "integer" | "int" | "int4"
+Int = "integer" | "int" | "int4"
 
 @Regex
-INTO = "into" !>> IdentifierPart
+Into = "into" !>> IdentifierPart
 
 @Regex
-RELAY_THREAD = "io_thread" | "relay_thread"
+RelayThread = "io_thread" | "relay_thread"
 
 @Regex
-KEY = "key" !>> IdentifierPart
+Key = "key" !>> IdentifierPart
 
 @Regex
-MEDIUMINT = "mediumint" | "middleint" | "int3"
+MediumInt = "mediumint" | "middleint" | "int3"
 
 @Regex
-MINUTE = "minute" | "sql_tsi_minute"
+Minute = "minute" | "sql_tsi_minute"
 
 @Regex
-MONTH = "month" | "sql_tsi_month"
+Month = "month" | "sql_tsi_month"
 
 @Regex
-QUARTER = "quarter" | "sql_tsi_quarter"
+Quarter = "quarter" | "sql_tsi_quarter"
 
 @Regex
-REGEXP = "regexp" | "rlike"
+Regexp = "regexp" | "rlike"
 
 @Regex
-SECOND = "second" | "sql_tsi_second"
+Second = "second" | "sql_tsi_second"
 
 @Regex
-SMALLINT = "smallint" | "int2"
+SmallInt = "smallint" | "int2"
 
 @Regex
-TINYINT = "tinyint" | "int1"
+TinyInt = "tinyint" | "int1"
 
 @Regex
-VARCHAR = "varchar" | "varcharacter"
+VarChar = "varchar" | "varcharacter"
 
 @Regex
-WEEK = "week" | "sql_tsi_week"
+Week = "week" | "sql_tsi_week"
 
 @Regex
-YEAR = "year" | "sql_tsi_year"
+Year = "year" | "sql_tsi_year"
 
 @Regex
 ContextualFunctionWord = FunctionOnlyWord | ContextualKeywordWord

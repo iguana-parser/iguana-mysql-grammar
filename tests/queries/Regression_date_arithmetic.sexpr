@@ -21,7 +21,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))
                         (Interval
-                          (IntervalTimeStamp DAY))))
+                          (IntervalTimeStamp Day))))
                     (("," SelectItem)*
                       ","
                       (SelectItem
@@ -32,7 +32,7 @@
                               (NumLiteral
                                 (Int64Literal IntegerLiteral))))
                           (Interval
-                            (IntervalTimeStamp DAY))
+                            (IntervalTimeStamp Day))
                           "+"
                           (Expression
                             (ExpressionColumnRef

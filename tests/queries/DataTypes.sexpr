@@ -18,7 +18,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        TINYINT
+                        TinyInt
                         (FieldOptions
                           ((i"signed" | i"unsigned" | i"zerofill")+ i"unsigned"))))))
                 ","
@@ -27,7 +27,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType BIGINT))))
+                      (DataType BigInt))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -35,7 +35,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        DECIMAL
+                        Decimal
                         (FloatOptions
                           (Precision "(" IntegerLiteral "," IntegerLiteral ")"))))))
                 ","
@@ -44,7 +44,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType DOUBLE))))
+                      (DataType Double))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -52,7 +52,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        CHAR
+                        Char
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)
@@ -64,7 +64,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        VARCHAR
+                        VarChar
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)

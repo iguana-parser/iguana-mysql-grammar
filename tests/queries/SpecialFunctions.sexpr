@@ -33,7 +33,7 @@
                                   (TextLiteralHead
                                     (TextStringLiteral SingleQuotedText)))))
                             i"as"
-                            CHAR
+                            Char
                             (WsNumCodepoints
                               "("
                               (RealUlongNumber IntegerLiteral)
@@ -194,7 +194,7 @@
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            (GeometryFunction GEOMETRYCOLLECTION "(" ")"))))))))))))
+                            (GeometryFunction GeometryCollection "(" ")"))))))))))))
       ";")
     (Query
       (SimpleStatement
@@ -208,7 +208,7 @@
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
-                          AT_AT_SIGN
+                          AtAtSign
                           (UnscopedSystemVariable
                             (SystemVariableIdentifier SystemVariableWord)))))
                     (("," SelectItem)*
@@ -216,7 +216,7 @@
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
-                            AT_AT_SIGN
+                            AtAtSign
                             (RvalueSystemVariableType
                               i"session"
                               (SystemScopeDot "."))

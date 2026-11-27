@@ -18,7 +18,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        VARCHAR
+                        VarChar
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)

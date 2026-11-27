@@ -10,7 +10,7 @@
             (RotationEngine
               (InnodbName InnodbNameWord))
             i"master"
-            KEY)))
+            Key)))
       ";")
     (Query
       (SimpleStatement

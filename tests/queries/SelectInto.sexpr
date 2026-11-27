@@ -14,7 +14,7 @@
                         (ExpressionColumnRef
                           (Identifier IdentifierWordToken)))))
                   (IntoClause
-                    INTO
+                    Into
                     (IntoDestination
                       ({(TextOrIdentifier | UserVariable) ","}+
                         (UserVariable AtTextSuffix))))
@@ -54,7 +54,7 @@
                                   (QualifiedIdentifier
                                     (Identifier IdentifierWordToken)))))))))))))
             (IntoClause
-              INTO
+              Into
               (IntoDestination
                 ({(TextOrIdentifier | UserVariable) ","}+
                   (UserVariable AtTextSuffix)))))))
@@ -84,12 +84,12 @@
                                   (QualifiedIdentifier
                                     (Identifier IdentifierWordToken)))))))))))))
             (IntoClause
-              INTO
+              Into
               (IntoDestination
                 i"outfile"
                 (TextStringLiteral SingleQuotedText)
                 (FieldsClause
-                  COLUMNS
+                  Columns
                   (FieldTerm+
                     (FieldTerm
                       i"terminated"
@@ -111,7 +111,7 @@
                         (ExpressionColumnRef
                           (Identifier IdentifierWordToken)))))
                   (IntoClause
-                    INTO
+                    Into
                     (IntoDestination
                       i"dumpfile"
                       (TextStringLiteral SingleQuotedText)))

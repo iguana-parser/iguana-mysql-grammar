@@ -27,13 +27,13 @@
                           (ReturningType
                             i"returning"
                             (CastType
-                              CHAR
+                              Char
                               (FieldLength
                                 "("
                                 (RealUlonglongNumber IntegerLiteral)
                                 ")")
                               (CharsetWithOptBinary
-                                (Charset CHAR i"set")
+                                (Charset Char i"set")
                                 (CharsetName
                                   (TextOrIdentifier
                                     (Identifier IdentifierWordToken))))))

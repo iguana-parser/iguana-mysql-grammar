@@ -4,7 +4,7 @@
       (Literal
         (NumLiteral
           (Int64Literal IntegerLiteral)))))
-  (NotRule i"not")
+  i"not"
   i"in"
   (Subquery
     "("

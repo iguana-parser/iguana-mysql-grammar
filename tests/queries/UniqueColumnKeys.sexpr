@@ -17,25 +17,25 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       (ColumnAttribute*
-                        (ColumnAttribute i"unique" KEY)))))
+                        (ColumnAttribute i"unique" Key)))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       (ColumnAttribute*
-                        (ColumnAttribute i"unique" KEY)))))
+                        (ColumnAttribute i"unique" Key)))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       i"as"
                       (ExprWithParentheses
                         "("
@@ -46,7 +46,7 @@
                         ")")
                       i"stored"
                       (ColumnAttribute*
-                        (ColumnAttribute i"unique" KEY)))))))
+                        (ColumnAttribute i"unique" Key)))))))
             ")")))
       ";")
     (Query
@@ -65,8 +65,8 @@
                     i"add"
                     (Identifier IdentifierWordToken)
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       (ColumnAttribute*
-                        (ColumnAttribute i"unique" KEY)
-                        (ColumnAttribute KEY))))))))))
+                        (ColumnAttribute i"unique" Key)
+                        (ColumnAttribute Key))))))))))
       ";")))

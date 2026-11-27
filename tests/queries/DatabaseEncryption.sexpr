@@ -5,7 +5,7 @@
         (CreateStatement
           i"create"
           (CreateDatabase
-            DATABASE
+            Database
             (SchemaName
               (Identifier IdentifierWordToken))
             (CreateDatabaseOption*
@@ -21,7 +21,7 @@
         (AlterStatement
           i"alter"
           (AlterDatabase
-            DATABASE
+            Database
             (SchemaRef
               (Identifier IdentifierWordToken))
             (AlterDatabaseOption+

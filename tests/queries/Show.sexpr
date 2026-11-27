@@ -2,7 +2,7 @@
   (Query*
     (Query
       (SimpleStatement
-        (ShowDatabasesStatement i"show" DATABASES))
+        (ShowDatabasesStatement i"show" Databases))
       ";")
     (Query
       (SimpleStatement
@@ -95,7 +95,7 @@
         (ShowColumnsStatement
           i"show"
           (ShowCommandType i"full")
-          COLUMNS
+          Columns
           i"from"
           (TableRef
             (QualifiedIdentifier
@@ -207,7 +207,7 @@
       (SimpleStatement
         (ShowCharacterSetStatement
           i"show"
-          (Charset CHAR i"set")))
+          (Charset Char i"set")))
       ";")
     (Query
       (SimpleStatement
@@ -233,7 +233,7 @@
         (ShowCreateDatabaseStatement
           i"show"
           i"create"
-          DATABASE
+          Database
           (SchemaRef
             (Identifier IdentifierWordToken))))
       ";")

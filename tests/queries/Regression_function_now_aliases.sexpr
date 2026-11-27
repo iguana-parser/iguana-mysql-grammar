@@ -11,13 +11,13 @@
                   (SelectItemList
                     (SelectItem
                       (Expression
-                        (RuntimeFunctionCall NOW)))
+                        (RuntimeFunctionCall CurrentTimestamp)))
                     (("," SelectItem)*
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            NOW
+                            CurrentTimestamp
                             (TimeFunctionParameters
                               "("
                               (FractionalPrecision IntegerLiteral)
@@ -25,11 +25,11 @@
                       ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall NOW)))
+                          (RuntimeFunctionCall CurrentTimestamp)))
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
-                            NOW
+                            CurrentTimestamp
                             (TimeFunctionParameters "(" ")"))))))))))))
       ";")))

@@ -10,7 +10,7 @@
                   i"select"
                   (SelectOption*
                     (SelectOption
-                      (QuerySpecOption DISTINCT)))
+                      (QuerySpecOption Distinct)))
                   (SelectItemList
                     (SelectItem
                       (Expression

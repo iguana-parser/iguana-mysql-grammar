@@ -10,7 +10,7 @@
             (RotationEngine
               (InnodbName InnodbNameWord))
             i"master"
-            KEY)))
+            Key)))
       ";")
     (Query
       (SimpleStatement
@@ -22,7 +22,7 @@
             (RotationEngine
               (BinlogName QuotedBinlogName))
             i"master"
-            KEY)))
+            Key)))
       ";")
     (Query
       (SimpleStatement
@@ -34,7 +34,7 @@
             (RotationEngine
               (TextStringLiteral SingleQuotedText))
             i"master"
-            KEY)))
+            Key)))
       ";")
     (Query
       (SimpleStatement

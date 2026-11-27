@@ -16,7 +16,7 @@
                   (ParameterName
                     (Identifier IdentifierWordToken))
                   (TypeWithOptCollate
-                    (DataType INT)))))
+                    (DataType Int)))))
             ")"
             RoutineCreateOptions
             (StoredRoutineBody

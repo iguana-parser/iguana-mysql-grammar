@@ -17,14 +17,14 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")")))
       ";")
     (Query
       (SimpleStatement
         (InsertStatement
           i"insert"
-          INTO
+          Into
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierWordToken)))

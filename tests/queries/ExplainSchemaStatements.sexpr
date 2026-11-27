@@ -6,7 +6,7 @@
           (ExplainStatement
             i"explain"
             i"for"
-            DATABASE
+            Database
             (TextOrIdentifier
               (Identifier IdentifierWordToken))
             (ExplainableStatement
@@ -43,13 +43,13 @@
                 "="
                 (JsonExplainFormat JsonFormatWord)))
             i"for"
-            DATABASE
+            Database
             (TextOrIdentifier
               (Identifier BacktickIdentifier))
             (ExplainableStatement
               (InsertStatement
                 i"insert"
-                INTO
+                Into
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierWordToken)))
@@ -73,7 +73,7 @@
           (ExplainStatement
             i"explain"
             i"for"
-            DATABASE
+            Database
             (TextOrIdentifier
               (TextStringLiteral SingleQuotedText))
             (ExplainableStatement
@@ -106,7 +106,7 @@
           (ExplainStatement
             i"explain"
             i"for"
-            DATABASE
+            Database
             (TextOrIdentifier
               (Identifier IdentifierWordToken))
             (ExplainableStatement
@@ -123,13 +123,13 @@
           (ExplainStatement
             i"explain"
             i"for"
-            DATABASE
+            Database
             (TextOrIdentifier
               (Identifier IdentifierWordToken))
             (ExplainableStatement
               (ReplaceStatement
                 i"replace"
-                INTO
+                Into
                 (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierWordToken)))

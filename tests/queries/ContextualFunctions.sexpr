@@ -77,7 +77,7 @@
                       ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall NOW)))
+                          (RuntimeFunctionCall CurrentTimestamp)))
                       ","
                       (SelectItem
                         (Expression
@@ -166,7 +166,7 @@
                                 (NumLiteral
                                   (Int64Literal IntegerLiteral))))
                             (Interval
-                              (IntervalTimeStamp DAY))
+                              (IntervalTimeStamp Day))
                             ")")))))
                   (FromClause
                     i"from"

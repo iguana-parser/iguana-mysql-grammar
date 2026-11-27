@@ -17,14 +17,14 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))
+                      (DataType Int))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreatePartitioningEtc
@@ -33,7 +33,7 @@
                   i"by"
                   (PartitionTypeDef
                     i"list"
-                    COLUMNS
+                    Columns
                     "("
                     (IdentifierList
                       ({Identifier ","}+
@@ -124,9 +124,9 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       (ColumnAttribute*
-                        (ColumnAttribute i"primary" KEY)))))))
+                        (ColumnAttribute i"primary" Key)))))))
             ")"
             (CreateTableOptionsEtc
               (CreatePartitioningEtc
@@ -135,7 +135,7 @@
                   i"by"
                   (PartitionTypeDef
                     i"linear"
-                    KEY
+                    Key
                     (PartitionKeyAlgorithm
                       i"algorithm"
                       "="
@@ -165,14 +165,14 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))
+                      (DataType Int))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreatePartitioningEtc

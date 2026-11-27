@@ -17,6 +17,6 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")")))
       ";")))

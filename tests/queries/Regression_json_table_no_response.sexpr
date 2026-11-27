@@ -26,12 +26,12 @@
                               ","
                               (TextStringLiteral SingleQuotedText)
                               (ColumnsClause
-                                COLUMNS
+                                Columns
                                 "("
                                 ({JtColumn ","}+
                                   (JtColumn
                                     (Identifier IdentifierWordToken)
-                                    (DataType INT)
+                                    (DataType Int)
                                     i"path"
                                     (TextStringLiteral SingleQuotedText)))
                                 ")")

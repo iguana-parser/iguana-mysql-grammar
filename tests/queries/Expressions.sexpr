@@ -167,7 +167,7 @@
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierWordToken))))
-                          (NotRule i"not")
+                          i"not"
                           i"in"
                           "("
                           (InListExpressions
@@ -237,7 +237,7 @@
                             (Expression
                               (ExpressionColumnRef
                                 (Identifier IdentifierWordToken))))
-                          REGEXP
+                          Regexp
                           (BitExpression
                             (Expression
                               (Literal
@@ -252,7 +252,7 @@
                               (ExpressionColumnRef
                                 (Identifier IdentifierWordToken))))
                           i"is"
-                          (NotRule i"not")
+                          i"not"
                           i"null"))
                       ","
                       (SelectItem
@@ -390,7 +390,7 @@
                               (NumLiteral
                                 (Int64Literal IntegerLiteral))))
                           (Interval
-                            (IntervalTimeStamp DAY))
+                            (IntervalTimeStamp Day))
                           "+"
                           (Expression
                             (ExpressionColumnRef

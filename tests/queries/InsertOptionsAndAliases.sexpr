@@ -6,7 +6,7 @@
           i"insert"
           (InsertLockOption i"low_priority")
           i"ignore"
-          INTO
+          Into
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierWordToken)))
@@ -67,7 +67,7 @@
           (InsertUpdateList
             i"on"
             i"duplicate"
-            KEY
+            Key
             i"update"
             (UpdateList
               ({UpdateElement ","}+
@@ -90,7 +90,7 @@
         (InsertStatement
           i"insert"
           (InsertLockOption i"high_priority")
-          INTO
+          Into
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierWordToken)))
@@ -123,7 +123,7 @@
           (InsertUpdateList
             i"on"
             i"duplicate"
-            KEY
+            Key
             i"update"
             (UpdateList
               ({UpdateElement ","}+

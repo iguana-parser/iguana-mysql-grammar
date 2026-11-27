@@ -7,13 +7,13 @@
           (DataOrXml i"data")
           (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
-          INTO
+          Into
           i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierWordToken)))
           (FieldsClause
-            COLUMNS
+            Columns
             (FieldTerm+
               (FieldTerm
                 i"terminated"
@@ -56,7 +56,7 @@
           (LoadFrom i"from")
           (LoadSourceType i"uri")
           (TextStringLiteral SingleQuotedText)
-          INTO
+          Into
           i"table"
           (TableRef
             (QualifiedIdentifier
@@ -70,13 +70,13 @@
           (DataOrXml i"data")
           (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
-          INTO
+          Into
           i"table"
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierWordToken)))
           (CharsetClause
-            (Charset CHAR i"set")
+            (Charset Char i"set")
             (CharsetName
               (TextOrIdentifier
                 (Identifier IdentifierWordToken))))
@@ -84,7 +84,7 @@
           "="
           (TextStringLiteral SingleQuotedText)
           (FieldsClause
-            COLUMNS
+            Columns
             (FieldTerm+
               (FieldTerm
                 i"terminated"

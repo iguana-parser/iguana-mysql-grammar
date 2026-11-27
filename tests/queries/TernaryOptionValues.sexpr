@@ -17,7 +17,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
@@ -54,7 +54,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
@@ -92,7 +92,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
@@ -133,7 +133,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
@@ -176,7 +176,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
@@ -220,7 +220,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreateTableOptions
@@ -235,7 +235,7 @@
         (AlterStatement
           i"alter"
           (AlterDatabase
-            DATABASE
+            Database
             (SchemaRef
               (Identifier IdentifierWordToken))
             (AlterDatabaseOption+

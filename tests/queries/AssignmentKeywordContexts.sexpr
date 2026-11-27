@@ -60,7 +60,7 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
-                AT_AT_SIGN
+                AtAtSign
                 (SetVarIdentType
                   i"global"
                   (SystemScopeDot "."))
@@ -78,7 +78,7 @@
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
-                      AT_AT_SIGN
+                      AtAtSign
                       (SetVarIdentType
                         i"global"
                         (SystemScopeDot "."))
@@ -95,7 +95,7 @@
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
-                      AT_AT_SIGN
+                      AtAtSign
                       (SetVarIdentType
                         i"global"
                         (SystemScopeDot "."))
@@ -116,7 +116,7 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
-                AT_AT_SIGN
+                AtAtSign
                 (SetVarIdentType
                   i"global"
                   (SystemScopeDot "."))
@@ -133,7 +133,7 @@
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
-                      AT_AT_SIGN
+                      AtAtSign
                       (SetVarIdentType
                         i"persist"
                         (SystemScopeDot "."))
@@ -154,7 +154,7 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
-                AT_AT_SIGN
+                AtAtSign
                 (SetVarIdentType
                   i"global"
                   (SystemScopeDot "."))
@@ -172,7 +172,7 @@
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
-                      AT_AT_SIGN
+                      AtAtSign
                       (SetVarIdentType
                         i"global"
                         (SystemScopeDot "."))

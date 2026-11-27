@@ -12,7 +12,7 @@
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
-                          AT_AT_SIGN
+                          AtAtSign
                           (UnscopedSystemVariable
                             (SystemVariableIdentifier SystemVariableWord)))))
                     (("," SelectItem)*
@@ -20,21 +20,21 @@
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
-                            AT_AT_SIGN
+                            AtAtSign
                             (UnscopedSystemVariable
                               (SystemVariableIdentifier SystemVariableWord)))))
                       ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
-                            AT_AT_SIGN
+                            AtAtSign
                             (UnscopedSystemVariable
                               (SystemVariableIdentifier SystemVariableWord)))))
                       ","
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
-                            AT_AT_SIGN
+                            AtAtSign
                             (UnscopedSystemVariable
                               (SystemVariableIdentifier SystemVariableWord)))))
                       ","
@@ -42,7 +42,7 @@
                         (Expression
                           (Expression
                             (RvalueSystemOrUserVariable
-                              AT_AT_SIGN
+                              AtAtSign
                               (UnscopedSystemVariable
                                 (SystemVariableIdentifier SystemVariableWord))))
                           "-"
@@ -63,7 +63,7 @@
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
-                          AT_AT_SIGN
+                          AtAtSign
                           (UnscopedSystemVariable
                             (SystemVariableIdentifier SystemVariableWord))))
                       (SelectAlias
@@ -73,7 +73,7 @@
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
-                            AT_AT_SIGN
+                            AtAtSign
                             (UnscopedSystemVariable
                               (SystemVariableIdentifier SystemVariableWord))))
                         (SelectAlias
@@ -86,7 +86,7 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
-                AT_AT_SIGN
+                AtAtSign
                 (UnscopedSetVariable
                   (SystemVariableIdentifier SystemVariableWord)))
               (Equal "=")
@@ -101,7 +101,7 @@
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
-                      AT_AT_SIGN
+                      AtAtSign
                       (UnscopedSetVariable
                         (SystemVariableIdentifier SystemVariableWord)))
                     (Equal "=")
@@ -114,7 +114,7 @@
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
-                      AT_AT_SIGN
+                      AtAtSign
                       (UnscopedSetVariable
                         (SystemVariableIdentifier SystemVariableWord)))
                     (Equal "=")

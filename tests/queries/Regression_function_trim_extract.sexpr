@@ -27,7 +27,7 @@
                           (RuntimeFunctionCall
                             i"extract("
                             (Interval
-                              (IntervalTimeStamp DAY))
+                              (IntervalTimeStamp Day))
                             i"from"
                             (Expression
                               (ExpressionColumnRef

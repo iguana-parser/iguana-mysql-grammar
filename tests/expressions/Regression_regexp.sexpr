@@ -3,8 +3,8 @@
     (Expression
       (ExpressionColumnRef
         (Identifier IdentifierWordToken))))
-  (NotRule i"not")
-  REGEXP
+  i"not"
+  Regexp
   (BitExpression
     (Expression
       (ExpressionColumnRef

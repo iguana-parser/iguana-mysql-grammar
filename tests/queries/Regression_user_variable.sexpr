@@ -27,7 +27,7 @@
                       (SelectItem
                         (Expression
                           (RvalueSystemOrUserVariable
-                            AT_AT_SIGN
+                            AtAtSign
                             (RvalueSystemVariableType
                               i"session"
                               (SystemScopeDot "."))

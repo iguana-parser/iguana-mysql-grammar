@@ -4,7 +4,7 @@
       (SimpleStatement
         (InsertStatement
           i"insert"
-          INTO
+          Into
           (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierWordToken)))

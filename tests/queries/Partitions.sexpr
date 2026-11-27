@@ -17,7 +17,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreatePartitioningEtc
@@ -76,7 +76,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")"
             (CreateTableOptionsEtc
               (CreatePartitioningEtc
@@ -111,7 +111,7 @@
                   (IdentifierList
                     ({Identifier ","}+
                       (Identifier IdentifierWordToken)))
-                  INTO
+                  Into
                   (PartitionDefinitions
                     "("
                     ({PartitionDefinition ","}+

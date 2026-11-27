@@ -11,7 +11,7 @@ use iguana_runtime::{
     utils::bit_set::BitSet,
 };
 const MATCH_MEMO_WORDS: usize = 15;
-static MATCH_ANY_FIRST_CHARS: [CharSet; 665] = [
+static MATCH_ANY_FIRST_CHARS: [CharSet; 663] = [
     CharSet::new(0xa00900003600, &[]),
     CharSet::new(0x1fd9bfe01fd9bfe0000a10900003600, &[]),
     CharSet::new(0x800a00900003600, &[]),
@@ -269,7 +269,6 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 665] = [
             end: '\u{ffff}',
         }],
     ),
-    CharSet::new(0x345264003452640000a00900003600, &[]),
     CharSet::new(
         0x37ffffffc7fffffe7bffbeff00003600,
         &[CharRange {
@@ -754,7 +753,7 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 665] = [
     ),
     CharSet::new(0x38000000380800a00900003600, &[]),
     CharSet::new(0x10000000100800a00900003600, &[]),
-    CharSet::new(0x14030000140300000a00900003600, &[]),
+    CharSet::new(0x355274003552740000a00900003600, &[]),
     CharSet::new(0x1fd6a7a01fd6a7a03ffa00900003600, &[]),
     CharSet::new(0x7daa7a007daa7a0000a00900003600, &[]),
     CharSet::new(0x40000000400000000a00900003600, &[]),
@@ -1014,7 +1013,6 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 665] = [
     CharSet::new(0x2ff76fe02ff76fe0800b20900003600, &[]),
     CharSet::new(0x80000000800000800b00900003600, &[]),
     CharSet::new(0x800040008000400800b00900003600, &[]),
-    CharSet::new(0x345244003452440000a00900003600, &[]),
     CharSet::new(
         0x37ffffffc7fffffe7bffbeff00003600,
         &[CharRange {
@@ -1464,7 +1462,7 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 665] = [
     CharSet::new(0x80112000801120000000000000000, &[]),
     CharSet::new(0x200240002002400000000000000000, &[]),
 ];
-static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 665] = [
+static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 663] = [
     BitSet::from_members(&[31, 32, 33, 34, 904]),
     BitSet::from_members(&[
         31, 32, 33, 34, 149, 158, 160, 172, 175, 185, 187, 188, 189, 190, 192, 195, 197, 199, 214,
@@ -1767,9 +1765,6 @@ static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 665] = [
     BitSet::from_members(&[31, 32, 33, 34, 198, 212, 248, 624, 904]),
     BitSet::from_members(&[
         31, 32, 33, 34, 52, 53, 54, 133, 148, 156, 210, 238, 383, 424, 904,
-    ]),
-    BitSet::from_members(&[
-        31, 32, 33, 34, 120, 238, 336, 360, 394, 399, 723, 835, 856, 857, 904,
     ]),
     BitSet::from_members(&[
         31, 32, 33, 34, 52, 53, 54, 97, 105, 111, 113, 117, 118, 119, 120, 121, 125, 126, 133, 148,
@@ -2590,7 +2585,9 @@ static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 665] = [
     ]),
     BitSet::from_members(&[31, 32, 33, 34, 148, 153, 160, 204, 206, 904]),
     BitSet::from_members(&[31, 32, 33, 34, 148, 160, 904]),
-    BitSet::from_members(&[31, 32, 33, 34, 165, 247, 399, 752, 904]),
+    BitSet::from_members(&[
+        31, 32, 33, 34, 120, 165, 238, 247, 336, 360, 399, 752, 835, 856, 857, 904,
+    ]),
     BitSet::from_members(&[
         31, 32, 33, 34, 64, 65, 70, 71, 72, 100, 153, 174, 207, 210, 229, 253, 266, 271, 272, 273,
         274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 410, 527, 587, 670, 758, 762, 774, 802,
@@ -2840,7 +2837,6 @@ static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 665] = [
     ]),
     BitSet::from_members(&[31, 32, 33, 34, 148, 170, 214, 904]),
     BitSet::from_members(&[31, 32, 33, 34, 148, 170, 195, 297, 904]),
-    BitSet::from_members(&[31, 32, 33, 34, 120, 238, 336, 360, 399, 835, 856, 857, 904]),
     BitSet::from_members(&[
         31, 32, 33, 34, 52, 53, 54, 97, 105, 111, 113, 117, 118, 119, 120, 121, 125, 126, 133, 148,
         153, 156, 158, 159, 160, 161, 164, 167, 170, 179, 183, 195, 198, 204, 206, 208, 212, 214,
@@ -15269,7 +15265,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     pub fn match_terminal_83(&self, input_index: u32) -> Option<u32> {
         self.scan_dfa_75(input_index, self.input.len())
     }
-    // AT_AT_SIGN = @@ !>> WhiteSpace !>> BlockComment !>> HashComment !>> DashComment
+    // AtAtSign = @@ !>> WhiteSpace !>> BlockComment !>> HashComment !>> DashComment
     pub fn match_terminal_84(&self, input_index: u32) -> Option<u32> {
         let end = self.input.match_literal(input_index, b"@@")?;
         if self.match_terminal_31(end).is_some() {
@@ -15367,77 +15363,77 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // NOT_EQUAL = (!=|<>)
+    // NotEqual = (!=|<>)
     pub fn match_terminal_97(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match(self.input, input_index, &LITERAL_SET_88)
     }
-    // ANY = ([A a][N n][Y y]|[S s][O o][M m][E e])
+    // Any = ([A a][N n][Y y]|[S s][O o][M m][E e])
     pub fn match_terminal_98(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_89)
     }
-    // BIGINT = ([B b][I i][G g][I i][N n][T t]|[I i][N n][T t]8)
+    // BigInt = ([B b][I i][G g][I i][N n][T t]|[I i][N n][T t]8)
     pub fn match_terminal_99(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_90)
     }
-    // CHAR = ([C c][H h][A a][R r][A a][C c][T t][E e][R r]|[C c][H h][A a][R r])
+    // Char = ([C c][H h][A a][R r][A a][C c][T t][E e][R r]|[C c][H h][A a][R r])
     pub fn match_terminal_100(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_91)
     }
-    // COLUMNS = ([C c][O o][L l][U u][M m][N n][S s]|[F f][I i][E e][L l][D d][S s])
+    // Columns = ([C c][O o][L l][U u][M m][N n][S s]|[F f][I i][E e][L l][D d][S s])
     pub fn match_terminal_101(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_92)
     }
-    // NOW = ([C c][U u][R r][R r][E e][N n][T t]_[T t][I i][M m][E e][S s][T t][A a][M m][P
-    // p]|[L l][O o][C c][A a][L l][T t][I i][M m][E e]|[L l][O o][C c][A a][L l][T t][I i][M
-    // m][E e][S s][T t][A a][M m][P p])
+    // CurrentTimestamp = ([C c][U u][R r][R r][E e][N n][T t]_[T t][I i][M m][E e][S s][T t][A
+    // a][M m][P p]|[L l][O o][C c][A a][L l][T t][I i][M m][E e]|[L l][O o][C c][A a][L l][T
+    // t][I i][M m][E e][S s][T t][A a][M m][P p])
     pub fn match_terminal_102(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_93)
     }
-    // DATABASE = ([D d][A a][T t][A a][B b][A a][S s][E e]|[S s][C c][H h][E e][M m][A a])
+    // Database = ([D d][A a][T t][A a][B b][A a][S s][E e]|[S s][C c][H h][E e][M m][A a])
     pub fn match_terminal_103(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_94)
     }
-    // DATABASES = ([D d][A a][T t][A a][B b][A a][S s][E e][S s]|[S s][C c][H h][E e][M m][A
+    // Databases = ([D d][A a][T t][A a][B b][A a][S s][E e][S s]|[S s][C c][H h][E e][M m][A
     // a][S s])
     pub fn match_terminal_104(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_95)
     }
-    // DAY = ([D d][A a][Y y]|[S s][Q q][L l]_[T t][S s][I i]_[D d][A a][Y y])
+    // Day = ([D d][A a][Y y]|[S s][Q q][L l]_[T t][S s][I i]_[D d][A a][Y y])
     pub fn match_terminal_105(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_96)
     }
-    // DECIMAL = ([D d][E e][C c]|[D d][E e][C c][I i][M m][A a][L l])
+    // Decimal = ([D d][E e][C c]|[D d][E e][C c][I i][M m][A a][L l])
     pub fn match_terminal_106(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_97)
     }
-    // DISTINCT = ([D d][I i][S s][T t][I i][N n][C c][T t]|[D d][I i][S s][T t][I i][N n][C c][T
+    // Distinct = ([D d][I i][S s][T t][I i][N n][C c][T t]|[D d][I i][S s][T t][I i][N n][C c][T
     // t][R r][O o][W w])
     pub fn match_terminal_107(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_98)
     }
-    // DOUBLE = ([D d][O o][U u][B b][L l][E e]|[F f][L l][O o][A a][T t]8)
+    // Double = ([D d][O o][U u][B b][L l][E e]|[F f][L l][O o][A a][T t]8)
     pub fn match_terminal_108(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_99)
     }
-    // FLOAT = ([F f][L l][O o][A a][T t]4|[F f][L l][O o][A a][T t])
+    // Float = ([F f][L l][O o][A a][T t]4|[F f][L l][O o][A a][T t])
     pub fn match_terminal_109(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_100)
     }
-    // GEOMETRYCOLLECTION = ([G g][E e][O o][M m][E e][T t][R r][Y y][C c][O o][L l][L l][E e][C
+    // GeometryCollection = ([G g][E e][O o][M m][E e][T t][R r][Y y][C c][O o][L l][L l][E e][C
     // c][T t][I i][O o][N n]|[G g][E e][O o][M m][C c][O o][L l][L l][E e][C c][T t][I i][O o][N
     // n])
     pub fn match_terminal_110(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_101)
     }
-    // HOUR = ([H h][O o][U u][R r]|[S s][Q q][L l]_[T t][S s][I i]_[H h][O o][U u][R r])
+    // Hour = ([H h][O o][U u][R r]|[S s][Q q][L l]_[T t][S s][I i]_[H h][O o][U u][R r])
     pub fn match_terminal_111(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_102)
     }
-    // INT = ([I i][N n][T t][E e][G g][E e][R r]|[I i][N n][T t]|[I i][N n][T t]4)
+    // Int = ([I i][N n][T t][E e][G g][E e][R r]|[I i][N n][T t]|[I i][N n][T t]4)
     pub fn match_terminal_112(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_103)
     }
-    // INTO = [I i][N n][T t][O o] !>> IdentifierPart
+    // Into = [I i][N n][T t][O o] !>> IdentifierPart
     pub fn match_terminal_113(&self, input_index: u32) -> Option<u32> {
         let end = self
             .input
@@ -15447,12 +15443,12 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // RELAY_THREAD = ([I i][O o]_[T t][H h][R r][E e][A a][D d]|[R r][E e][L l][A a][Y y]_[T
-    // t][H h][R r][E e][A a][D d])
+    // RelayThread = ([I i][O o]_[T t][H h][R r][E e][A a][D d]|[R r][E e][L l][A a][Y y]_[T t][H
+    // h][R r][E e][A a][D d])
     pub fn match_terminal_114(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_105)
     }
-    // KEY = [K k][E e][Y y] !>> IdentifierPart
+    // Key = [K k][E e][Y y] !>> IdentifierPart
     pub fn match_terminal_115(&self, input_index: u32) -> Option<u32> {
         let end = self
             .input
@@ -15462,53 +15458,53 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
         }
         Some(end)
     }
-    // MEDIUMINT = ([M m][E e][D d][I i][U u][M m][I i][N n][T t]|[M m][I i][D d][D d][L l][E
+    // MediumInt = ([M m][E e][D d][I i][U u][M m][I i][N n][T t]|[M m][I i][D d][D d][L l][E
     // e][I i][N n][T t]|[I i][N n][T t]3)
     pub fn match_terminal_116(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_107)
     }
-    // MINUTE = ([M m][I i][N n][U u][T t][E e]|[S s][Q q][L l]_[T t][S s][I i]_[M m][I i][N n][U
+    // Minute = ([M m][I i][N n][U u][T t][E e]|[S s][Q q][L l]_[T t][S s][I i]_[M m][I i][N n][U
     // u][T t][E e])
     pub fn match_terminal_117(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_108)
     }
-    // MONTH = ([M m][O o][N n][T t][H h]|[S s][Q q][L l]_[T t][S s][I i]_[M m][O o][N n][T t][H
+    // Month = ([M m][O o][N n][T t][H h]|[S s][Q q][L l]_[T t][S s][I i]_[M m][O o][N n][T t][H
     // h])
     pub fn match_terminal_118(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_109)
     }
-    // QUARTER = ([Q q][U u][A a][R r][T t][E e][R r]|[S s][Q q][L l]_[T t][S s][I i]_[Q q][U
+    // Quarter = ([Q q][U u][A a][R r][T t][E e][R r]|[S s][Q q][L l]_[T t][S s][I i]_[Q q][U
     // u][A a][R r][T t][E e][R r])
     pub fn match_terminal_119(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_110)
     }
-    // REGEXP = ([R r][E e][G g][E e][X x][P p]|[R r][L l][I i][K k][E e])
+    // Regexp = ([R r][E e][G g][E e][X x][P p]|[R r][L l][I i][K k][E e])
     pub fn match_terminal_120(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_111)
     }
-    // SECOND = ([S s][E e][C c][O o][N n][D d]|[S s][Q q][L l]_[T t][S s][I i]_[S s][E e][C c][O
+    // Second = ([S s][E e][C c][O o][N n][D d]|[S s][Q q][L l]_[T t][S s][I i]_[S s][E e][C c][O
     // o][N n][D d])
     pub fn match_terminal_121(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_112)
     }
-    // SMALLINT = ([S s][M m][A a][L l][L l][I i][N n][T t]|[I i][N n][T t]2)
+    // SmallInt = ([S s][M m][A a][L l][L l][I i][N n][T t]|[I i][N n][T t]2)
     pub fn match_terminal_122(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_113)
     }
-    // TINYINT = ([T t][I i][N n][Y y][I i][N n][T t]|[I i][N n][T t]1)
+    // TinyInt = ([T t][I i][N n][Y y][I i][N n][T t]|[I i][N n][T t]1)
     pub fn match_terminal_123(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_114)
     }
-    // VARCHAR = ([V v][A a][R r][C c][H h][A a][R r]|[V v][A a][R r][C c][H h][A a][R r][A a][C
+    // VarChar = ([V v][A a][R r][C c][H h][A a][R r]|[V v][A a][R r][C c][H h][A a][R r][A a][C
     // c][T t][E e][R r])
     pub fn match_terminal_124(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_115)
     }
-    // WEEK = ([W w][E e][E e][K k]|[S s][Q q][L l]_[T t][S s][I i]_[W w][E e][E e][K k])
+    // Week = ([W w][E e][E e][K k]|[S s][Q q][L l]_[T t][S s][I i]_[W w][E e][E e][K k])
     pub fn match_terminal_125(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_116)
     }
-    // YEAR = ([Y y][E e][A a][R r]|[S s][Q q][L l]_[T t][S s][I i]_[Y y][E e][A a][R r])
+    // Year = ([Y y][E e][A a][R r]|[S s][Q q][L l]_[T t][S s][I i]_[Y y][E e][A a][R r])
     pub fn match_terminal_126(&self, input_index: u32) -> Option<u32> {
         LITERAL_TRIE.longest_match_ignore_ascii_case(self.input, input_index, &LITERAL_SET_117)
     }
@@ -70275,7 +70271,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     #[inline(never)]
     pub fn match_any(&mut self, set: &TerminalSet, input_index: u32) -> bool {
         debug_assert!(
-            set.id < 665,
+            set.id < 663,
             "terminal set {} does not have a match_any id",
             set.id,
         );

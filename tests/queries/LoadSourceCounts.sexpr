@@ -11,7 +11,7 @@
           (SourceCount
             (SourceCountName SourceCountWord)
             IntegerLiteral)
-          INTO
+          Into
           i"table"
           (TableRef
             (QualifiedIdentifier
@@ -28,7 +28,7 @@
           (SourceCount
             (SourceCountName QuotedSourceCountWord)
             IntegerLiteral)
-          INTO
+          Into
           i"table"
           (TableRef
             (QualifiedIdentifier

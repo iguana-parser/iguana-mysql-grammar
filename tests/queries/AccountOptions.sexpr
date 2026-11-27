@@ -32,7 +32,7 @@
                   i"expire"
                   i"interval"
                   (RealUlongNumber IntegerLiteral)
-                  DAY)
+                  Day)
                 (AccountLockPasswordExpireOptions i"account" i"unlock"))
               (UserAttributes
                 i"attribute"

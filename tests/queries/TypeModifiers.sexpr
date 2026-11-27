@@ -18,7 +18,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        CHAR
+                        Char
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)
@@ -32,13 +32,13 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        VARCHAR
+                        VarChar
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)
                           ")")
                         (CharsetWithOptBinary
-                          (Charset CHAR i"set")
+                          (Charset Char i"set")
                           (CharsetName
                             (TextOrIdentifier
                               (Identifier IdentifierWordToken)))
@@ -50,7 +50,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        CHAR
+                        Char
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)
@@ -65,7 +65,7 @@
                     (FieldDefinition
                       (DataType
                         i"national"
-                        VARCHAR
+                        VarChar
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)
@@ -88,7 +88,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType i"long" VARCHAR))))
+                      (DataType i"long" VarChar))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -102,7 +102,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType DOUBLE i"precision"))))
+                      (DataType Double i"precision"))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -110,7 +110,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        INT
+                        Int
                         (FieldOptions
                           ((i"signed" | i"unsigned" | i"zerofill")+ i"unsigned" i"zerofill"))))))
                 ","
@@ -120,7 +120,7 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        VARCHAR
+                        VarChar
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)

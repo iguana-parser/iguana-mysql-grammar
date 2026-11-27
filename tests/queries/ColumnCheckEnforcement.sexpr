@@ -17,7 +17,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       (ColumnAttribute*
                         (ColumnAttribute
                           (ConstraintName
@@ -42,9 +42,7 @@
                           (ConstraintEnforcement*
                             (ConstraintEnforcement i"not" i"enforced")
                             (ConstraintEnforcement i"enforced")))
-                        (ColumnAttribute
-                          i"not"
-                          (NullLiteral i"null"))))))))
+                        (ColumnAttribute i"not" i"null")))))))
             ")")))
       ";")
     (Query
@@ -64,14 +62,14 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))
+                      (DataType Int))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       i"as"
                       (ExprWithParentheses
                         "("
@@ -124,7 +122,7 @@
                     i"add"
                     (Identifier IdentifierWordToken)
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       (ColumnAttribute*
                         (ColumnAttribute
                           (CheckConstraint

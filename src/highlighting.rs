@@ -29,9 +29,9 @@ pub enum Group {
 /// A keyword is a literal of a syntax rule that contains a letter, such as
 /// `"select"`. Because the grammar has `@IgnoreCase`, such a literal is
 /// case-insensitive, and the name of its terminal is `i"select"`. A keyword
-/// with several spellings is a lexical rule with a name in upper case, such
-/// as `ANY = "any" | "some"`. In the scan, a name that is also a keyword, such
-/// as `name` or `status`, is a keyword.
+/// that is a lexical rule, such as `Any = "any" | "some"`, is in
+/// `KEYWORD_RULES`. In the scan, a name that is also a keyword, such as `name`
+/// or `status`, is a keyword.
 ///
 /// The start of a built-in function call is a literal with the name and the
 /// `(`, such as `"count("`. The name is a function, and the `(` is an
@@ -64,9 +64,9 @@ pub fn token_rules(token: Token, input: &Input, highlights: &mut Vec<Highlight<G
         // punctuation, such as `"+"` and `"("`. The name of a literal's
         // terminal is the literal with its quotes.
         _ if terminal.starts_with('"') => push(span, Group::Operator),
-        // These two operators are lexical rules with names in upper case,
-        // like the keywords with several spellings.
-        "AT_AT_SIGN" | "NOT_EQUAL" => push(span, Group::Operator),
+        // These two operators are lexical rules, like the keywords in
+        // `KEYWORD_RULES`.
+        "AtAtSign" | "NotEqual" => push(span, Group::Operator),
         _ if terminal.starts_with("i\"") && terminal.ends_with("(\"") => {
             let paren = Span::new(span.right_extent - 1, span.right_extent);
             push(
@@ -75,7 +75,7 @@ pub fn token_rules(token: Token, input: &Input, highlights: &mut Vec<Highlight<G
             );
             push(paren, Group::Operator);
         }
-        _ if terminal.starts_with("i\"") || is_upper_case_name(terminal) => {
+        _ if terminal.starts_with("i\"") || KEYWORD_RULES.contains(&terminal) => {
             push(span, Group::Keyword)
         }
         _ => {}
@@ -90,12 +90,40 @@ pub fn rules(node: ParseTree<'_>, input: &Input, highlights: &mut Vec<Highlight<
     }
 }
 
-fn is_upper_case_name(name: &str) -> bool {
-    name.starts_with(|c: char| c.is_ascii_uppercase())
-        && name
-            .chars()
-            .all(|c| c.is_ascii_uppercase() || c.is_ascii_digit() || c == '_')
-}
+/// The lexical rules of `mysql.iggy` that are keywords. Each is a keyword
+/// with several spellings, such as `Any = "any" | "some"`, except `Into` and
+/// `Key`, which have one spelling and are operands of `!>>>`.
+const KEYWORD_RULES: &[&str] = &[
+    "Any",
+    "BigInt",
+    "Char",
+    "Columns",
+    "CurrentTimestamp",
+    "Database",
+    "Databases",
+    "Day",
+    "Decimal",
+    "Distinct",
+    "Double",
+    "Float",
+    "GeometryCollection",
+    "Hour",
+    "Int",
+    "Into",
+    "Key",
+    "MediumInt",
+    "Minute",
+    "Month",
+    "Quarter",
+    "Regexp",
+    "RelayThread",
+    "Second",
+    "SmallInt",
+    "TinyInt",
+    "VarChar",
+    "Week",
+    "Year",
+];
 
 #[cfg(test)]
 mod tests {
@@ -147,7 +175,7 @@ mod tests {
 
     #[test]
     fn a_case_insensitive_literal_and_a_rule_of_literals_are_keywords() {
-        // `DISTINCT` is the rule `"distinct" | "distinctrow"`.
+        // `Distinct` is the rule `"distinct" | "distinctrow"`.
         assert_eq!(
             scanned("select Distinct a FROM t WHERE +", Group::Keyword),
             ["select", "Distinct", "FROM", "WHERE"]

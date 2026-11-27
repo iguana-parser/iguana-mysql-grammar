@@ -57,6 +57,25 @@ not valid in MySQL are valid in the grammar.
   keyword, which is not an identifier. With a space, as in
   `CREATE TABLE count (i INT)`, the input is valid in both.
 
+## Keywords
+
+A keyword is either a literal in a syntax rule, such as `"select"`, or a
+lexical rule. The choice follows the tokens of MySQL's lexer, defined in
+[`sql/lex.h`](https://github.com/mysql/mysql-server/blob/mysql-9.7.4/sql/lex.h):
+
+- **Spellings of one MySQL token** are one lexical rule. In MySQL, `SECOND`
+  and `SQL_TSI_SECOND` are both `SECOND_SYM`, and the grammar has
+  `Second = "second" | "sql_tsi_second"`. MySQL's parser does not distinguish
+  the two spellings. The parse tree has the same leaf, `Second`, for both.
+- **Different MySQL tokens** are separate literals in a syntax rule. In MySQL,
+  `DISK`, `MEMORY`, and `DEFAULT` are `DISK_SYM`, `MEMORY_SYM`, and
+  `DEFAULT_SYM`, and the grammar has `StorageMedia = "disk" | "memory" | "default"`.
+  Each word is its own leaf in the parse tree, and each alternative becomes a
+  variant of the generated `StorageMedia` type.
+
+The highlighting rules color a lexical rule as a keyword only if the rule is
+listed in `KEYWORD_RULES` in [`src/highlighting.rs`](src/highlighting.rs).
+
 ## Build and tests
 
 The Rust sources under `src/` are generated from [`mysql.iggy`](mysql.iggy)

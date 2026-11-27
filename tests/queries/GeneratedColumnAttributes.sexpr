@@ -17,14 +17,14 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))
+                      (DataType Int))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       i"generated"
                       i"always"
                       i"as"
@@ -42,22 +42,20 @@
                         ")")
                       i"stored"
                       (ColumnAttribute*
-                        (ColumnAttribute
-                          i"not"
-                          (NullLiteral i"null"))
+                        (ColumnAttribute i"not" i"null")
                         (ColumnAttribute
                           i"comment"
                           (TextLiteral
                             (TextLiteralHead
                               (TextStringLiteral SingleQuotedText))))
-                        (ColumnAttribute i"unique" KEY)))))
+                        (ColumnAttribute i"unique" Key)))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       i"as"
                       (ExprWithParentheses
                         "("
@@ -73,7 +71,6 @@
                         ")")
                       i"virtual"
                       (ColumnAttribute*
-                        (ColumnAttribute
-                          (NullLiteral i"null"))))))))
+                        (ColumnAttribute i"null")))))))
             ")")))
       ";")))

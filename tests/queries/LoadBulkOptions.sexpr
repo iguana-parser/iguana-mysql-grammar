@@ -11,8 +11,8 @@
           (SourceCount
             (SourceCountName SourceCountWord)
             IntegerLiteral)
-          (SourceOrder i"in" i"primary" KEY i"order")
-          INTO
+          (SourceOrder i"in" i"primary" Key i"order")
+          Into
           i"table"
           (TableRef
             (QualifiedIdentifier

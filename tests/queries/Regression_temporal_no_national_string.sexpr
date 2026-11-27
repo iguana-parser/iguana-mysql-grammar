@@ -1,3 +1,3 @@
-Parse error at line 1, column 14: Expected one of ";", i"on", i"group", ",", i"with", ")", i"order", i"for", i"from", i"limit", i"having", i"qualify", i"window", i"lock", i"where", i"except", i"union", i"intersect", INTO, EOF
+Parse error at line 1, column 14: Expected one of ";", i"on", i"group", ",", i"with", ")", i"order", i"for", i"from", i"limit", i"having", i"qualify", i"window", i"lock", i"where", i"except", i"union", i"intersect", Into, EOF
 SELECT TIME N'12:34:56';
              ^^^^^^^^^^

@@ -16,7 +16,7 @@
                           (ExpressionColumnRef
                             (Identifier IdentifierWordToken)))
                         i"as"
-                        (CastType CHAR)
+                        (CastType Char)
                         ")"))
                     (("," SelectItem)*
                       ","

@@ -25,7 +25,7 @@
                             (IdentifierList
                               ({Identifier ","}+
                                 (Identifier IdentifierWordToken)))
-                            (DataType INT)
+                            (DataType Int)
                             i"default"
                             (Expression
                               (Literal

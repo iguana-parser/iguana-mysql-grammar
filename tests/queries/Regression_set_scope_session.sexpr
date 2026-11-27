@@ -7,7 +7,7 @@
           (StartOptionValueList
             (OptionValueNoOptionType
               (SetSystemVariable
-                AT_AT_SIGN
+                AtAtSign
                 (SetVarIdentType
                   i"session"
                   (SystemScopeDot "."))

@@ -3,7 +3,7 @@
     (Expression
       (ExpressionColumnRef
         (Identifier IdentifierWordToken))))
-  (NotRule i"not")
+  i"not"
   i"like"
   (SimpleExpression
     (Expression

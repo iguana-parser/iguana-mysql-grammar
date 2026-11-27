@@ -14,7 +14,7 @@
                         (ExpressionColumnRef
                           (Identifier IdentifierWordToken)))))
                   (IntoClause
-                    INTO
+                    Into
                     (IntoDestination
                       i"outfile"
                       i"uri"
@@ -45,7 +45,7 @@
                         (ExpressionColumnRef
                           (Identifier IdentifierWordToken)))))
                   (IntoClause
-                    INTO
+                    Into
                     (IntoDestination
                       i"outfile"
                       i"url"
@@ -82,14 +82,14 @@
                         (ExpressionColumnRef
                           (Identifier IdentifierWordToken)))))
                   (IntoClause
-                    INTO
+                    Into
                     (IntoDestination
                       i"outfile"
                       (TextStringLiteral SingleQuotedText)
                       (OutfileFileInfo*
                         (OutfileFileInfo
                           (CharsetClause
-                            (Charset CHAR i"set")
+                            (Charset Char i"set")
                             (CharsetName
                               (TextOrIdentifier
                                 (Identifier IdentifierWordToken)))))
@@ -98,7 +98,7 @@
                           (TextOrIdentifier
                             (Identifier IdentifierWordToken))))
                       (FieldsClause
-                        COLUMNS
+                        Columns
                         (FieldTerm+
                           (FieldTerm
                             i"terminated"
@@ -130,7 +130,7 @@
                         (ExpressionColumnRef
                           (Identifier IdentifierWordToken)))))
                   (IntoClause
-                    INTO
+                    Into
                     (IntoDestination
                       i"outfile"
                       i"with"
@@ -173,7 +173,7 @@
                                   (QualifiedIdentifier
                                     (Identifier IdentifierWordToken)))))))))))))
             (IntoClause
-              INTO
+              Into
               (IntoDestination
                 i"outfile"
                 (TextStringLiteral SingleQuotedText)

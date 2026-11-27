@@ -32,7 +32,7 @@
                                     ")")
                                   (IndexHint
                                     (IndexHintType i"ignore")
-                                    (KeyOrIndex KEY)
+                                    (KeyOrIndex Key)
                                     (IndexHintClause i"for" i"order" i"by")
                                     "("
                                     (IndexList

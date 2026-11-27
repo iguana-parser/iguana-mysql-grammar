@@ -18,7 +18,7 @@
                         (Expression
                           (SumExpr
                             i"sum("
-                            DISTINCT
+                            Distinct
                             (InSumExpr
                               (Expression
                                 (ExpressionColumnRef
@@ -104,7 +104,7 @@
                           (RuntimeFunctionCall
                             i"extract("
                             (Interval
-                              (IntervalTimeStamp YEAR))
+                              (IntervalTimeStamp Year))
                             i"from"
                             (Expression
                               (ExpressionColumnRef
@@ -211,7 +211,7 @@
                       ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall NOW)))
+                          (RuntimeFunctionCall CurrentTimestamp)))
                       ","
                       (SelectItem
                         (Expression
@@ -270,7 +270,7 @@
                       (Expression
                         (SumExpr
                           i"group_concat("
-                          DISTINCT
+                          Distinct
                           (ExprList
                             ({Expression ","}+
                               (Expression

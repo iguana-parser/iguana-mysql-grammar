@@ -30,7 +30,7 @@
                   i"for"
                   (LockStrengh i"update"))))
             (IntoClause
-              INTO
+              Into
               (IntoDestination
                 ({(TextOrIdentifier | UserVariable) ","}+
                   (UserVariable AtTextSuffix)))))))

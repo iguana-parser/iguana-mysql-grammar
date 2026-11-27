@@ -17,19 +17,19 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))
+                      (DataType Int))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))
+                      (DataType Int))))
                 ","
                 (TableElement
                   (TableConstraintDef
                     i"primary"
-                    KEY
+                    Key
                     (KeyListWithExpression
                       "("
                       ({KeyPartOrExpression ","}+
@@ -41,7 +41,7 @@
                 (TableElement
                   (TableConstraintDef
                     i"unique"
-                    (KeyOrIndex KEY)
+                    (KeyOrIndex Key)
                     (IndexNameAndType
                       (IndexName
                         (Identifier IdentifierWordToken)))
@@ -59,7 +59,7 @@
                       i"constraint"
                       (Identifier IdentifierWordToken))
                     i"foreign"
-                    KEY
+                    Key
                     (KeyList
                       "("
                       ({KeyPart ","}+

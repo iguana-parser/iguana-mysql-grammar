@@ -22,7 +22,7 @@
                         (ColumnAttribute
                           i"default"
                           (NowOrSignedLiteral
-                            (Now NOW FunctionDatetimePrecision)))))))
+                            (Now CurrentTimestamp FunctionDatetimePrecision)))))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -37,12 +37,12 @@
                           i"default"
                           (NowOrSignedLiteral
                             (Now
-                              NOW
+                              CurrentTimestamp
                               (FunctionDatetimePrecision "(" IntegerLiteral ")"))))
                         (ColumnAttribute
                           i"on"
                           i"update"
-                          NOW
+                          CurrentTimestamp
                           (TimeFunctionParameters
                             "("
                             (FractionalPrecision IntegerLiteral)

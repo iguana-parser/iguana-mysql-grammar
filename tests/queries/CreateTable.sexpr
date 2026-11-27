@@ -7,10 +7,7 @@
           (CreateTable
             i"temporary"
             i"table"
-            (IfNotExists
-              i"if"
-              (NotRule i"not")
-              i"exists")
+            (IfNotExists i"if" i"not" i"exists")
             (TableName
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
@@ -22,10 +19,10 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       (ColumnAttribute*
                         (ColumnAttribute i"auto_increment")
-                        (ColumnAttribute i"primary" KEY)))))
+                        (ColumnAttribute i"primary" Key)))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -33,15 +30,13 @@
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
                       (DataType
-                        VARCHAR
+                        VarChar
                         (FieldLength
                           "("
                           (RealUlonglongNumber IntegerLiteral)
                           ")"))
                       (ColumnAttribute*
-                        (ColumnAttribute
-                          i"not"
-                          (NullLiteral i"null"))
+                        (ColumnAttribute i"not" i"null")
                         (ColumnAttribute
                           i"default"
                           (NowOrSignedLiteral
@@ -57,7 +52,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       i"generated"
                       i"always"
                       i"as"

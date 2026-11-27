@@ -18,7 +18,7 @@
                 (OptionValue
                   (OptionValueNoOptionType
                     (SetSystemVariable
-                      AT_AT_SIGN
+                      AtAtSign
                       (SetVarIdentType
                         i"global"
                         (SystemScopeDot "."))
@@ -88,7 +88,7 @@
                     (SelectItem
                       (Expression
                         (RvalueSystemOrUserVariable
-                          AT_AT_SIGN
+                          AtAtSign
                           (RvalueSystemVariableType
                             i"session"
                             (SystemScopeDot "."))

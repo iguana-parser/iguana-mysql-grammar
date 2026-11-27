@@ -153,20 +153,20 @@
                     (ColumnName
                       (Identifier BacktickIdentifier))
                     (FieldDefinition
-                      (DataType INT))))
+                      (DataType Int))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))
+                      (DataType Int))))
                 ","
                 (TableElement
                   (ColumnDefinition
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT))))))
+                      (DataType Int))))))
             ")")))
       ";")))

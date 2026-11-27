@@ -40,7 +40,7 @@
           (DataOrXml i"data")
           (LoadSourceType i"infile")
           (TextStringLiteral SingleQuotedText)
-          INTO
+          Into
           i"table"
           (TableRef
             (QualifiedIdentifier

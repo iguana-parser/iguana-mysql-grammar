@@ -20,7 +20,7 @@
                                 (TextLiteralHead
                                   (TextStringLiteral SingleQuotedText)))))
                           i"as"
-                          CHAR
+                          Char
                           (WsNumCodepoints
                             "("
                             (RealUlongNumber IntegerLiteral)
@@ -93,7 +93,7 @@
                                 (TextStringLiteral SingleQuotedText)))))
                         i"as"
                         (CastType
-                          CHAR
+                          Char
                           (FieldLength
                             "("
                             (RealUlonglongNumber IntegerLiteral)

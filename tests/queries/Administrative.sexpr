@@ -28,7 +28,7 @@
         (OtherAdministrativeStatement
           i"load"
           i"index"
-          INTO
+          Into
           i"cache"
           (PreloadTail
             (PreloadList

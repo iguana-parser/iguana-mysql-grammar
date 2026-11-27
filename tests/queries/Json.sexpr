@@ -123,7 +123,7 @@
                               ","
                               (TextStringLiteral SingleQuotedText)
                               (ColumnsClause
-                                COLUMNS
+                                Columns
                                 "("
                                 ({JtColumn ","}+
                                   (JtColumn
@@ -133,7 +133,7 @@
                                   ","
                                   (JtColumn
                                     (Identifier IdentifierWordToken)
-                                    (DataType INT)
+                                    (DataType Int)
                                     i"path"
                                     (TextStringLiteral SingleQuotedText)
                                     (OnEmptyOrErrorJsonTable
@@ -172,7 +172,7 @@
                     (ColumnName
                       (Identifier IdentifierWordToken))
                     (FieldDefinition
-                      (DataType INT)
+                      (DataType Int)
                       i"generated"
                       i"always"
                       i"as"

@@ -20,7 +20,7 @@
                       (NumLiteral
                         (Int64Literal IntegerLiteral))))
                   (Interval
-                    (IntervalTimeStamp DAY))))))))
+                    (IntervalTimeStamp Day))))))))
       ";")
     (Query
       (SimpleStatement

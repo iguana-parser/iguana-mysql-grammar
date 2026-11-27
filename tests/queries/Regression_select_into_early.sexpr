@@ -14,7 +14,7 @@
                         (ExpressionColumnRef
                           (Identifier IdentifierWordToken)))))
                   (IntoClause
-                    INTO
+                    Into
                     (IntoDestination
                       ({(TextOrIdentifier | UserVariable) ","}+
                         (UserVariable AtTextSuffix))))

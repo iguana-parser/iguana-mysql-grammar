@@ -5,17 +5,14 @@
         (CreateStatement
           i"create"
           (CreateDatabase
-            DATABASE
-            (IfNotExists
-              i"if"
-              (NotRule i"not")
-              i"exists")
+            Database
+            (IfNotExists i"if" i"not" i"exists")
             (SchemaName
               (Identifier IdentifierWordToken))
             (CreateDatabaseOption*
               (CreateDatabaseOption
                 (DefaultCharset
-                  (Charset CHAR i"set")
+                  (Charset Char i"set")
                   (CharsetName
                     (TextOrIdentifier
                       (Identifier IdentifierWordToken)))))))))
@@ -25,14 +22,14 @@
         (AlterStatement
           i"alter"
           (AlterDatabase
-            DATABASE
+            Database
             (SchemaRef
               (Identifier IdentifierWordToken))
             (AlterDatabaseOption+
               (AlterDatabaseOption
                 (CreateDatabaseOption
                   (DefaultCharset
-                    (Charset CHAR i"set")
+                    (Charset Char i"set")
                     (CharsetName
                       (TextOrIdentifier
                         (Identifier IdentifierWordToken))))))))))

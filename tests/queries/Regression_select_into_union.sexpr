@@ -27,7 +27,7 @@
                             (NumLiteral
                               (Int64Literal IntegerLiteral))))))
                     (IntoClause
-                      INTO
+                      Into
                       (IntoDestination
                         i"outfile"
                         (TextStringLiteral SingleQuotedText))))))))))

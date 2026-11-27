@@ -12,7 +12,7 @@
                 "="
                 (JsonExplainFormat JsonFormatWord)
                 (ExplainInto
-                  INTO
+                  Into
                   (UserVariable
                     "@"
                     (TextStringLiteral SingleQuotedText)))))

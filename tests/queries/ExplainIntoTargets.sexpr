@@ -11,7 +11,7 @@
                 "="
                 (JsonExplainFormat JsonFormatWord)
                 (ExplainInto
-                  INTO
+                  Into
                   (UserVariable AtTextSuffix))))
             (ExplainableStatement
               (SelectStatement
@@ -38,7 +38,7 @@
                 "="
                 (JsonExplainFormat QuotedJsonFormat)
                 (ExplainInto
-                  INTO
+                  Into
                   (UserVariable
                     "@"
                     (TextStringLiteral SingleQuotedText)))))
@@ -64,7 +64,7 @@
             (ExplainOptions
               (ExplainFormatOptions
                 (EmptyExplainInto
-                  INTO
+                  Into
                   (EmptyExplainTarget "@" EmptyQuotedExplainTarget))))
             (ExplainableStatement
               (SelectStatement
@@ -88,7 +88,7 @@
             (ExplainOptions
               (ExplainFormatOptions
                 (EmptyExplainInto
-                  INTO
+                  Into
                   (EmptyExplainTarget "@" EmptyQuotedExplainTarget))))
             (ExplainableStatement
               (SelectStatement
@@ -115,7 +115,7 @@
                 "="
                 (OtherExplainFormat OtherFormatWord)
                 (EmptyExplainInto
-                  INTO
+                  Into
                   (EmptyExplainTarget "@" EmptyQuotedExplainTarget))))
             (ExplainableStatement
               (SelectStatement
