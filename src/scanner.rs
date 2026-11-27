@@ -11,7 +11,7 @@ use iguana_runtime::{
     utils::bit_set::BitSet,
 };
 const MATCH_MEMO_WORDS: usize = 15;
-static MATCH_ANY_FIRST_CHARS: [CharSet; 663] = [
+static MATCH_ANY_FIRST_CHARS: [CharSet; 662] = [
     CharSet::new(0xa00900003600, &[]),
     CharSet::new(0x1fd9bfe01fd9bfe0000a10900003600, &[]),
     CharSet::new(0x800a00900003600, &[]),
@@ -1021,7 +1021,6 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 663] = [
         }],
     ),
     CharSet::new(0xe00900003600, &[]),
-    CharSet::new(0xe00900003600, &[]),
     CharSet::new(
         0x4fffffff87ffffff83ffed9f00003600,
         &[CharRange {
@@ -1462,7 +1461,7 @@ static MATCH_ANY_FIRST_CHARS: [CharSet; 663] = [
     CharSet::new(0x80112000801120000000000000000, &[]),
     CharSet::new(0x200240002002400000000000000000, &[]),
 ];
-static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 663] = [
+static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 662] = [
     BitSet::from_members(&[31, 32, 33, 34, 904]),
     BitSet::from_members(&[
         31, 32, 33, 34, 149, 158, 160, 172, 175, 185, 187, 188, 189, 190, 192, 195, 197, 199, 214,
@@ -2846,7 +2845,6 @@ static MATCH_ANY_MASKS: [BitSet<MATCH_MEMO_WORDS>; 663] = [
         706, 707, 708, 709, 710, 748, 751, 775, 776, 817, 829, 855, 868, 869, 874, 875, 876, 877,
         878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 892, 904,
     ]),
-    BitSet::from_members(&[31, 32, 33, 34, 42, 93, 889, 904]),
     BitSet::from_members(&[31, 32, 33, 34, 96, 889, 904]),
     BitSet::from_members(&[
         2, 31, 32, 33, 34, 43, 46, 52, 53, 54, 57, 58, 60, 62, 64, 65, 67, 68, 70, 71, 72, 73, 75,
@@ -70271,7 +70269,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
     #[inline(never)]
     pub fn match_any(&mut self, set: &TerminalSet, input_index: u32) -> bool {
         debug_assert!(
-            set.id < 663,
+            set.id < 662,
             "terminal set {} does not have a match_any id",
             set.id,
         );
@@ -71255,6 +71253,7 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
                     None => false,
                 }
             }
+            TerminalId(1) => self.scan_dfa_1(start, end) == Some(end),
             TerminalId(3) => {
                 match LITERAL_TRIE.index_of_ignore_ascii_case(self.input, start, end) {
                     Some(index) => LITERAL_SET_2.contains(index),
@@ -71268,12 +71267,11 @@ impl<'i, 'arena> MySqlScanner<'i, 'arena> {
                 Some(index) => LITERAL_SET_70.contains(index),
                 None => false,
             },
-            TerminalId(1) => self.scan_dfa_1(start, end) == Some(end),
             TerminalId(80) => self.scan_dfa_72(start, end) == Some(end),
             TerminalId(88) => self.scan_dfa_80(start, end) == Some(end),
             TerminalId(8) => self.scan_dfa_6(start, end) == Some(end),
-            TerminalId(66) => self.scan_dfa_60(start, end) == Some(end),
             TerminalId(11) => self.scan_dfa_9(start, end) == Some(end),
+            TerminalId(66) => self.scan_dfa_60(start, end) == Some(end),
             _ => unreachable!(
                 "match_exact called for {terminal_id}, which is not the operand of an except or a required match"
             ),

@@ -150,7 +150,7 @@ AlterTable
   = "table" TableRef AlterTableActions?
 
 AlterTableActions
-  = AlterCommandList ((PartitionClause | RemovePartitioning))?
+  = AlterCommandList (PartitionClause | RemovePartitioning)?
   | PartitionClause
   | RemovePartitioning
   | (AlterCommandsModifierList ",")? StandaloneAlterCommands
@@ -475,7 +475,7 @@ TsOptionEngine
   = "storage"? "engine" "="? EngineRef
 
 TsOptionWait
-  = ("wait" | "no_wait")
+  = "wait" | "no_wait"
 
 TsOptionComment
   = "comment" "="? TextLiteral
@@ -625,7 +625,7 @@ HandlerStatement
   | "handler" Identifier "read" HandlerReadOrScan WhereClause? LimitClause?
 
 HandlerReadOrScan
-  = ("first" | "next")
+  = "first" | "next"
   | Identifier ("first" | "next" | "prev" | "last")
   | Identifier ("=" | "<" | ">" | "<=" | ">=") "(" Values ")"
 
@@ -676,7 +676,7 @@ LoadFrom
 
 LoadSourceType
   = "infile"
-  | ("url" | "uri" | "s3")
+  | "url" | "uri" | "s3"
 
 SourceOrder
   = "in" "primary" Key "order"
@@ -745,7 +745,7 @@ LimitOptions
 
 LimitOption
   = Identifier
-  | ("?" | UnsignedLongLiteral | LongLiteral | IntegerLiteral)
+  | "?" | UnsignedLongLiteral | LongLiteral | IntegerLiteral
 
 IntoClause
   = Into IntoDestination
@@ -1320,10 +1320,10 @@ RoleOrPrivilege
   = RoleIdentifierOrText ColumnInternalRefList?
   | RoleIdentifierOrText UserVariable
   | ("select" | "insert" | "update" | "references") ColumnInternalRefList?
-  | ("delete" | "usage" | "index" | "drop" | "execute" | "reload" | "shutdown" | "process" | "file" | "proxy" | "super" | "event" | "trigger")
+  | "delete" | "usage" | "index" | "drop" | "execute" | "reload" | "shutdown" | "process" | "file" | "proxy" | "super" | "event" | "trigger"
   | "grant" "option"
   | "show" Databases
-  | "create" ("temporary" "tables" | ("routine" | "tablespace" | "user" | "view"))?
+  | "create" ("temporary" "tables" | "routine" | "tablespace" | "user" | "view")?
   | "lock" "tables"
   | "replication" ("client" | "slave")
   | "show" "view"
@@ -1376,7 +1376,7 @@ Histogram
 
 CheckOption
   = "for" "upgrade"
-  | ("quick" | "fast" | "medium" | "extended" | "changed")
+  | "quick" | "fast" | "medium" | "extended" | "changed"
 
 RepairType
   = "quick"
@@ -1616,7 +1616,7 @@ ProfileDefinition
   = "block" "io"
   | "context" "switches"
   | "page" "faults"
-  | ("all" | "cpu" | "ipc" | "memory" | "source" | "swaps")
+  | "all" | "cpu" | "ipc" | "memory" | "source" | "swaps"
 
 OtherAdministrativeStatement
   = "binlog" TextLiteral
@@ -1650,7 +1650,7 @@ KeyUsageList
   = { KeyUsageElement "," }+
 
 FlushOption
-  = ("privileges" | "status" | "user_resources")
+  = "privileges" | "status" | "user_resources"
   | LogType? "logs"
   | "relay" "logs" Channel?
   | "optimizer_costs"
@@ -1724,7 +1724,7 @@ UtilityStatement
   | RestartServer
 
 DescribeStatement
-  = ("explain" | "describe" | "desc") TableRef ((TextString | ColumnRef))?
+  = ("explain" | "describe" | "desc") TableRef (TextString | ColumnRef)?
 
 ExplainInto
   = Into UserVariable
@@ -1957,7 +1957,7 @@ CastType
   | "json"
   | RealType
   | Float StandardFloatOptions?
-  | ("point" | "linestring" | "polygon" | "multipoint" | "multilinestring" | "multipolygon" | GeometryCollection)
+  | "point" | "linestring" | "polygon" | "multipoint" | "multilinestring" | "multipolygon" | GeometryCollection
 
 ExprList
   = { Expression "," }+
@@ -1968,7 +1968,7 @@ Charset
 
 Interval
   = IntervalTimeStamp
-  | ("second_microsecond" | "minute_microsecond" | "minute_second" | "hour_microsecond" | "hour_second" | "hour_minute" | "day_microsecond" | "day_second" | "day_minute" | "day_hour" | "year_month")
+  | "second_microsecond" | "minute_microsecond" | "minute_second" | "hour_microsecond" | "hour_second" | "hour_minute" | "day_microsecond" | "day_second" | "day_minute" | "day_hour" | "year_month"
 
 IntervalTimeStamp
   = "microsecond"
@@ -2160,7 +2160,7 @@ SignalStatement
   = "signal" (Identifier | Sqlstate) ("set" { SignalInformationItem "," }+)?
 
 ResignalStatement
-  = "resignal" ((Identifier | Sqlstate))? ("set" { SignalInformationItem "," }+)?
+  = "resignal" (Identifier | Sqlstate)? ("set" { SignalInformationItem "," }+)?
 
 SignalInformationItem
   = SignalInformationItemName "=" SignalAllowedExpr
@@ -2252,7 +2252,7 @@ References
   = "references" TableRef IdentifierListWithParentheses? ("match" ("full" | "partial" | "simple"))? OnUpdateDelete?
 
 DeleteOption
-  = ("restrict" | "cascade")
+  = "restrict" | "cascade"
   | "set" "null"
   | "set" "default"
   | "no" "action"
@@ -2271,7 +2271,7 @@ KeyPartOrExpression
   | ExprWithParentheses Direction?
 
 IndexType
-  = ("btree" | "rtree" | "hash")
+  = "btree" | "rtree" | "hash"
 
 IndexOption
   = CommonIndexOption
@@ -2304,7 +2304,7 @@ DataType
   | Double "precision"? Precision? FieldOptions?
   | (Float | Decimal | "numeric" | "fixed") FloatOptions? FieldOptions?
   | "bit" FieldLength?
-  | ("bool" | "boolean")
+  | "bool" | "boolean"
   | Char FieldLength? CharsetWithOptBinary?
   | Nchar FieldLength? "binary"?
   | "binary" FieldLength?
@@ -2323,7 +2323,7 @@ DataType
   | "datetime" TypeDatetimePrecision?
   | "tinyblob"
   | "blob" FieldLength?
-  | ("mediumblob" | "longblob")
+  | "mediumblob" | "longblob"
   | "long" "varbinary"
   | "long" (Char "varying" | VarChar)? CharsetWithOptBinary?
   | "tinytext" CharsetWithOptBinary?
@@ -2335,7 +2335,7 @@ DataType
   | "serial"
   | "json"
   | "vector" FieldLength?
-  | ("geometry" | GeometryCollection | "point" | "multipoint" | "linestring" | "multilinestring" | "polygon" | "multipolygon")
+  | "geometry" | GeometryCollection | "point" | "multipoint" | "linestring" | "multilinestring" | "polygon" | "multipolygon"
 
 Nchar
   = "nchar"
@@ -2779,7 +2779,7 @@ WindowName
   = Identifier
 
 PureIdentifier
-  = (UnquotedIdentifier | BacktickIdentifier)
+  = UnquotedIdentifier | BacktickIdentifier
 
 @NoLayout
 Identifier
@@ -3072,7 +3072,7 @@ PersistedVariableIdentifier
 // MySQL ws_num_codepoints explicitly raises a syntax error for zero.
 // Restrict this argument locally; zero remains valid in other number positions.
 WsNumCodepoints
-  = "(" (RealUlongNumber \ ZeroIntegerValue) ")"
+  = "(" RealUlongNumber \ ZeroIntegerValue ")"
 
 @Regex
 ZeroIntegerValue = [0]+ | s"0x" [0]+ | "x'" [0]* "'"
@@ -3142,7 +3142,7 @@ TableWild
 // rejects GLOBAL/LOCAL/SESSION as a two-part prefix, even when backtick quoted.
 LvalueVariable
   = Identifier \ SetScopeWord
-  | (Identifier \ SetScopeWord \ ForbiddenLvaluePrefix) DotIdentifier
+  | Identifier \ SetScopeWord \ ForbiddenLvaluePrefix DotIdentifier
   | PersistQualifiedPair
   | KeywordQualifiedPair
   | "default" !>> AdjacentQualificationStart DotIdentifier
@@ -3168,7 +3168,7 @@ SetSystemVariable
 
 ScopedSetVariable
   = ScopedLvalueIdentifier
-  | (ScopedLvalueIdentifier \ ForbiddenLvaluePrefix) DotIdentifier
+  | ScopedLvalueIdentifier \ ForbiddenLvaluePrefix DotIdentifier
   | DotCharacter !<< KeywordQualifiedPair
   | DotCharacter !<< PersistQualifiedPair
   | DotCharacter !<< "default" !>> AdjacentQualificationStart DotIdentifier
@@ -3181,7 +3181,7 @@ ScopedLvalueIdentifier
 
 UnscopedSetVariable
   = SystemVariableIdentifier \ SetScopeWord
-  | (SystemVariableIdentifier \ SetScopeWord \ ForbiddenLvaluePrefix) DotIdentifier
+  | SystemVariableIdentifier \ SetScopeWord \ ForbiddenLvaluePrefix DotIdentifier
   | "default" DotIdentifier
 
 // MY_LEX_IDENT_OR_KEYWORD scans ident_map+ directly after @@. Numeric,
@@ -3231,14 +3231,14 @@ RvalueSystemOrUserVariable
 
 UnscopedSystemVariable
   = SystemVariableIdentifier
-  | (SystemVariableIdentifier \ ForbiddenLvaluePrefix) DotIdentifier
+  | SystemVariableIdentifier \ ForbiddenLvaluePrefix DotIdentifier
 
 // After a scope dot, ordinary scanning resumes. Adjacent reserved words are
 // identifiers, as are reserved first qualifiers before an adjacent dot. Keep
 // these lexical paths disjoint from TextOrIdentifier and from one another.
 RvalueSystemVariable
   = ScopedRvalueName
-  | (ScopedRvalueName \ ForbiddenRvaluePrefix) DotIdentifier
+  | ScopedRvalueName \ ForbiddenRvaluePrefix DotIdentifier
   | DotCharacter !<< KeywordQualifiedPair
 
 ScopedRvalueName
@@ -3381,7 +3381,7 @@ LoadStatement
 // MySQL 9.7.4 sql_yacc.yy:15060 explicitly raises a syntax error unless the
 // identifier spells COUNT, or when the count is zero. A quoted COUNT remains an
 // identifier in the server lexer.
-SourceCount = SourceCountName (IntegerLiteral \ ZeroCount)
+SourceCount = SourceCountName IntegerLiteral \ ZeroCount
 
 @Regex
 ZeroCount = [0]+
@@ -3398,13 +3398,13 @@ QuotedSourceCountWord = "`" "count" "`"
 // but no hexadecimal token. Hex remains legal in other RealUlonglongNumber
 // uses.
 FieldLength
-  = "(" ((RealUlonglongNumber \ HexPattern) | DecimalLiteral) ")"
+  = "(" (RealUlonglongNumber \ HexPattern | DecimalLiteral) ")"
 
 // YEAR's parse action uses strtoul(base 10) and aborts unless the result is 4.
 // Preserve its acceptance of leading zeroes and fractional suffixes (004.5),
 // rather than imposing a stricter interpretation of the manual's YEAR(4).
 YearFieldLength
-  = "(" (((RealUlonglongNumber \ HexPattern) | DecimalLiteral) \ NonFourYearLength) ")"
+  = "(" (RealUlonglongNumber \ HexPattern | DecimalLiteral) \ NonFourYearLength ")"
 
 // Exclude precisely the decimal spellings whose integer prefix is not four.
 // This pattern is unrestricted so it can serve as an except operand.
