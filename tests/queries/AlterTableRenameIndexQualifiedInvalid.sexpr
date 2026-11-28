@@ -1,0 +1,3 @@
+Parse error at line 1, column 22: Expected one of i"to", i"column", i"as", KeywordQualifiedPair, BacktickIdentifier, IdentifierWordToken, EOF
+ALTER TABLE t RENAME INDEX a.b TO c;
+                     ^^^^^

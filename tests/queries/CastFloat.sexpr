@@ -1,0 +1,45 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  i"select"
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        i"cast("
+                        (Expression
+                          (ExpressionColumnRef
+                            (Identifier IdentifierWordToken)))
+                        i"as"
+                        (CastType Float)
+                        ")")))))))))
+      ";")
+    (Query
+      (SimpleStatement
+        (SelectStatement
+          (QueryExpression
+            (QueryExpressionBody
+              (QueryPrimary
+                (QuerySpecification
+                  i"select"
+                  (SelectItemList
+                    (SelectItem
+                      (Expression
+                        i"cast("
+                        (Expression
+                          (ExpressionColumnRef
+                            (Identifier IdentifierWordToken)))
+                        i"as"
+                        (CastType
+                          Float
+                          (FieldLength
+                            "("
+                            (RealUlonglongNumber IntegerLiteral)
+                            ")"))
+                        ")")))))))))
+      ";")))

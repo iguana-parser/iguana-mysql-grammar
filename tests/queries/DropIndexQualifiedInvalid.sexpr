@@ -1,0 +1,3 @@
+Parse error at line 1, column 6: Expected one of i"user", i"prepare", i"resource"
+DROP INDEX a.b ON t;
+     ^^^^^

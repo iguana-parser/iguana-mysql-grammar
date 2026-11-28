@@ -274,7 +274,7 @@ tests/data/parser/parseExplain5.in	ok
 tests/data/parser/parseExplain6.in	ok
 tests/data/parser/parseExplain7.in	ok
 tests/data/parser/parseExplain8.in	ok
-tests/data/parser/parseExplain9.in	error	Parse error at line 1, column 20: Expected one of ";", ".", DotWordIdentifier, KeywordQualifiedPair, BacktickIdentifier, SingleQuotedText, DoubleQuotedText, UnquotedHexLiteral, QuotedHexLiteral, UnquotedBinaryLiteral, QuotedBinaryLiteral, DotDigitIdentifier, IdentifierWordToken, EOF
+tests/data/parser/parseExplain9.in	error	Parse error at line 1, column 20: Expected one of ";", ".", DotWordIdentifier, BacktickIdentifier, SingleQuotedText, DoubleQuotedText, UnquotedHexLiteral, QuotedHexLiteral, UnquotedBinaryLiteral, QuotedBinaryLiteral, DotDigitIdentifier, IdentifierWordToken, EOF
 tests/data/parser/parseExplainErr.in	error	Parse error at line 1, column 13: Expected one of i"connection", Database
 tests/data/parser/parseExplainErr1.in	error	Parse error at line 1, column 9: Expected one of ";", i"table", i"all", i"partitions", "(", i"local", i"engine", i"tables", i"error", i"binary", i"logs", i"privileges", i"status", i"user_resources", i"relay", i"optimizer_costs", i"general", i"slow", i"no_write_to_binlog", BacktickIdentifier, UnquotedHexLiteral, QuotedHexLiteral, IntegerLiteral, LongLiteral, UnsignedLongLiteral, IdentifierWordToken, EOF
 tests/data/parser/parseExplainErr2.in	error	Parse error at line 1, column 17: Expected one of i"table", i"with", "(", i"replace", i"insert", i"update", i"delete", i"for", i"values", i"select", i"format", Into, EOF

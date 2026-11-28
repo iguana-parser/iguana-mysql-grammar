@@ -1,0 +1,23 @@
+(Queries
+  (Query*
+    (Query
+      (SimpleStatement
+        (UtilityStatement
+          (DescribeStatement
+            i"describe"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierWordToken)))
+            (Identifier IdentifierWordToken))))
+      ";")
+    (Query
+      (SimpleStatement
+        (UtilityStatement
+          (DescribeStatement
+            i"desc"
+            (TableRef
+              (QualifiedIdentifier
+                (Identifier IdentifierWordToken)))
+            (TextString
+              (TextStringLiteral SingleQuotedText)))))
+      ";")))

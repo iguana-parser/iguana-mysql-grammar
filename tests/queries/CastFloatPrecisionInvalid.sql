@@ -1,0 +1,1 @@
+SELECT CAST(x AS FLOAT(10,2));

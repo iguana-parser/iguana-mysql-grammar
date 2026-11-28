@@ -1,0 +1,1 @@
+DESCRIBE t a.b;

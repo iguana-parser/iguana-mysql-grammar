@@ -201,18 +201,18 @@ AlterListItem
   | "drop" "column"? Identifier Restrict?
   | "drop" "foreign" Key Identifier
   | "drop" "primary" Key
-  | "drop" KeyOrIndex FieldIdentifier
+  | "drop" KeyOrIndex Identifier
   | "drop" "check" Identifier
   | "drop" "constraint" Identifier
   | "disable" "keys"
   | "enable" "keys"
   | "alter" "column"? Identifier AlterColumnAction
-  | "alter" "index" FieldIdentifier Visibility
+  | "alter" "index" Identifier Visibility
   | "alter" "check" Identifier ConstraintEnforcement
   | "alter" "constraint" Identifier ConstraintEnforcement
   | "rename" "column" Identifier "to" Identifier
   | "rename" ("to" | "as")? TableRef
-  | "rename" KeyOrIndex FieldIdentifier "to" Identifier
+  | "rename" KeyOrIndex Identifier "to" Identifier
   | "convert" "to" Charset ("default" | CharsetName) Collate?
   | "force"
   | "order" "by" AlterOrderList
@@ -555,7 +555,7 @@ DropMaskingPolicy
   = "masking" "policy" IfExists? Identifier
 
 DropIndex
-  = "index" FieldIdentifier "on" TableRef IndexLockAndAlgorithm?
+  = "index" Identifier "on" TableRef IndexLockAndAlgorithm?
 
 DropLogfileGroup
   = "logfile" "group" Identifier { DropLogfileGroupOption ","? }*
@@ -1721,7 +1721,7 @@ UtilityStatement
   | RestartServer
 
 DescribeStatement
-  = ("explain" | "describe" | "desc") TableRef (TextString | FieldIdentifier)?
+  = ("explain" | "describe" | "desc") TableRef (TextString | Identifier)?
 
 ExplainInto
   = Into UserVariable
@@ -1950,7 +1950,7 @@ CastType
   | Decimal FloatOptions?
   | "json"
   | RealType
-  | Float StandardFloatOptions?
+  | Float FieldLength?
   | "point" | "linestring" | "polygon" | "multipoint" | "multilinestring" | "multipolygon" | GeometryCollection
 
 ExprList
@@ -2769,9 +2769,6 @@ Int64Literal
 FloatOptions
   = FieldLength
   | Precision
-
-StandardFloatOptions
-  = Precision
 
 Precision
   = "(" IntegerLiteral "," IntegerLiteral ")"

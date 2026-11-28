@@ -160,8 +160,7 @@
           i"drop"
           (DropIndex
             i"index"
-            (FieldIdentifier
-              (Identifier IdentifierWordToken))
+            (Identifier IdentifierWordToken)
             i"on"
             (TableRef
               (QualifiedIdentifier

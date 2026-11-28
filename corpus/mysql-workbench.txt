@@ -12,7 +12,7 @@ testing/test-suite/data/db/sakila-db/single_statement.sql	ok
 testing/test-suite/data/db/world/world.sql	ioerror	stream did not contain valid UTF-8
 testing/test-suite/data/diff/column_rename/1_expected.sql	ok
 testing/test-suite/data/diff/column_rename/2_expected.sql	ok
-testing/test-suite/data/diff/index_change/1_expected.sql	error	Parse error at line 8, column 13: Expected one of KeywordQualifiedPair, BacktickIdentifier, IdentifierWordToken
+testing/test-suite/data/diff/index_change/1_expected.sql	error	Parse error at line 8, column 13: Expected one of BacktickIdentifier, IdentifierWordToken
 testing/test-suite/data/diff/index_change/2_expected.sql	ok
 testing/test-suite/data/diff/index_change/3_expected.sql	ok
 testing/test-suite/data/diff/sync-catalogs-rowformat/good.sql	ok
