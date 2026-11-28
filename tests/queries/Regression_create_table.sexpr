@@ -6,7 +6,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -45,10 +45,9 @@
                         (ColumnAttribute
                           i"default"
                           (NowOrSignedLiteral
-                            (SignedLiteralOrNull
-                              (SignedLiteral
-                                (Literal
-                                  (NumLiteral
-                                    (Int64Literal IntegerLiteral)))))))))))))
+                            (SignedLiteral
+                              (Literal
+                                (NumLiteral
+                                  (Int64Literal IntegerLiteral))))))))))))
             ")")))
       ";")))

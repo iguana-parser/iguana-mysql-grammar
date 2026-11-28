@@ -12,11 +12,10 @@
             (GrantIdentifier
               (QualifiedPair KeywordQualifiedPair))
             i"to"
-            (GrantTargetList
-              (UserList
-                ({User ","}+
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))))))))
+            (UserList
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")))

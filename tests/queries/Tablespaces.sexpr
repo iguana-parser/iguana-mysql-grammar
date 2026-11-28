@@ -20,9 +20,8 @@
                   (TsOptionEngine
                     i"engine"
                     "="
-                    (EngineRef
-                      (TextOrIdentifier
-                        (Identifier IdentifierWordToken))))))))))
+                    (TextOrIdentifier
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement

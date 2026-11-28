@@ -16,9 +16,8 @@
           (UpdateList
             ({UpdateElement ","}+
               (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (Identifier IdentifierWordToken)))
+                (FieldIdentifier
+                  (Identifier IdentifierWordToken))
                 "="
                 (Expression
                   (Expression
@@ -31,9 +30,8 @@
                         (Int64Literal IntegerLiteral))))))
               ","
               (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (Identifier IdentifierWordToken)))
+                (FieldIdentifier
+                  (Identifier IdentifierWordToken))
                 "="
                 i"default")))
           (WhereClause
@@ -102,11 +100,10 @@
           (UpdateList
             ({UpdateElement ","}+
               (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (QualifiedPair
-                      (Identifier IdentifierWordToken)
-                      (DotIdentifier DotWordIdentifier))))
+                (FieldIdentifier
+                  (QualifiedPair
+                    (Identifier IdentifierWordToken)
+                    (DotIdentifier DotWordIdentifier)))
                 "="
                 (Expression
                   (ExpressionColumnRef

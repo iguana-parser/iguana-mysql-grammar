@@ -8,7 +8,7 @@
             i"temporary"
             i"table"
             (IfNotExists i"if" i"not" i"exists")
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -38,12 +38,11 @@
                         (ColumnAttribute
                           i"default"
                           (NowOrSignedLiteral
-                            (SignedLiteralOrNull
-                              (SignedLiteral
-                                (Literal
-                                  (TextLiteral
-                                    (TextLiteralHead
-                                      (TextStringLiteral SingleQuotedText))))))))))))
+                            (SignedLiteral
+                              (Literal
+                                (TextLiteral
+                                  (TextLiteralHead
+                                    (TextStringLiteral SingleQuotedText)))))))))))
                 ","
                 (TableElement
                   (ColumnDefinition
@@ -73,9 +72,8 @@
                   (CreateTableOption
                     i"engine"
                     "="
-                    (EngineRef
-                      (TextOrIdentifier
-                        (Identifier IdentifierWordToken))))
+                    (TextOrIdentifier
+                      (Identifier IdentifierWordToken)))
                   (CreateTableOption
                     (DefaultCharset
                       i"default"
@@ -91,7 +89,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             i"like"
@@ -105,7 +103,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             (CreateTableOptionsEtc

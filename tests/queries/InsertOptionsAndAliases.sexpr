@@ -26,14 +26,12 @@
               (Fields
                 ({InsertIdentifier ","}+
                   (InsertIdentifier
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierWordToken))))
+                    (FieldIdentifier
+                      (Identifier IdentifierWordToken)))
                   ","
                   (InsertIdentifier
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierWordToken))))))
+                    (FieldIdentifier
+                      (Identifier IdentifierWordToken)))))
               ")"
               (InsertValues
                 i"values"
@@ -70,9 +68,8 @@
             (UpdateList
               ({UpdateElement ","}+
                 (UpdateElement
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierWordToken)))
+                  (FieldIdentifier
+                    (Identifier IdentifierWordToken))
                   "="
                   (Expression
                     (Expression
@@ -97,9 +94,8 @@
             (UpdateList
               ({UpdateElement ","}+
                 (UpdateElement
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierWordToken)))
+                  (FieldIdentifier
+                    (Identifier IdentifierWordToken))
                   "="
                   (Expression
                     (Literal
@@ -107,9 +103,8 @@
                         (Int64Literal IntegerLiteral)))))
                 ","
                 (UpdateElement
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierWordToken)))
+                  (FieldIdentifier
+                    (Identifier IdentifierWordToken))
                   "="
                   (Expression
                     (Literal
@@ -126,9 +121,8 @@
             (UpdateList
               ({UpdateElement ","}+
                 (UpdateElement
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierWordToken)))
+                  (FieldIdentifier
+                    (Identifier IdentifierWordToken))
                   "="
                   (Expression
                     (ExpressionColumnRef

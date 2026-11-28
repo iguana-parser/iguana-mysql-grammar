@@ -6,7 +6,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -160,9 +160,8 @@
           i"drop"
           (DropIndex
             i"index"
-            (IndexRef
-              (FieldIdentifier
-                (Identifier IdentifierWordToken)))
+            (FieldIdentifier
+              (Identifier IdentifierWordToken))
             i"on"
             (TableRef
               (QualifiedIdentifier

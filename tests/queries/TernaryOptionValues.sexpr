@@ -6,7 +6,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -42,7 +42,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -79,7 +79,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -119,7 +119,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -161,7 +161,7 @@
           (CreateTable
             i"external"
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -204,7 +204,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("

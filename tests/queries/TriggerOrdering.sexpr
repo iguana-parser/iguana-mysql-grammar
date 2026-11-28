@@ -6,9 +6,8 @@
           i"create"
           (CreateTrigger
             i"trigger"
-            (TriggerName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             i"before"
             i"insert"
             i"on"
@@ -45,9 +44,8 @@
           i"create"
           (CreateTrigger
             i"trigger"
-            (TriggerName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             i"before"
             i"insert"
             i"on"
@@ -84,9 +82,8 @@
           i"create"
           (CreateTrigger
             i"trigger"
-            (TriggerName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             i"before"
             i"insert"
             i"on"

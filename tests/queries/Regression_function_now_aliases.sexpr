@@ -18,10 +18,7 @@
                         (Expression
                           (RuntimeFunctionCall
                             CurrentTimestamp
-                            (TimeFunctionParameters
-                              "("
-                              (FractionalPrecision IntegerLiteral)
-                              ")"))))
+                            (TimeFunctionParameters "(" IntegerLiteral ")"))))
                       ","
                       (SelectItem
                         (Expression

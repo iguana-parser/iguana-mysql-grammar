@@ -63,9 +63,8 @@
           i"show"
           i"engine"
           (EngineOrAll
-            (EngineRef
-              (TextOrIdentifier
-                (Identifier IdentifierWordToken))))
+            (TextOrIdentifier
+              (Identifier IdentifierWordToken)))
           i"logs"))
       ";")
     (Query
@@ -74,9 +73,8 @@
           i"show"
           i"engine"
           (EngineOrAll
-            (EngineRef
-              (TextOrIdentifier
-                (Identifier IdentifierWordToken))))
+            (TextOrIdentifier
+              (Identifier IdentifierWordToken)))
           i"mutex"))
       ";")
     (Query
@@ -85,9 +83,8 @@
           i"show"
           i"engine"
           (EngineOrAll
-            (EngineRef
-              (TextOrIdentifier
-                (Identifier IdentifierWordToken))))
+            (TextOrIdentifier
+              (Identifier IdentifierWordToken)))
           i"status"))
       ";")
     (Query
@@ -252,7 +249,7 @@
           i"show"
           i"create"
           i"view"
-          (ViewRef
+          (TableRef
             (QualifiedIdentifier
               (Identifier IdentifierWordToken)))))
       ";")
@@ -266,9 +263,8 @@
           i"show"
           i"create"
           i"procedure"
-          (ProcedureRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -276,9 +272,8 @@
           i"show"
           i"create"
           i"function"
-          (FunctionRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -286,9 +281,8 @@
           i"show"
           i"create"
           i"trigger"
-          (TriggerRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -296,9 +290,8 @@
           i"show"
           i"create"
           i"event"
-          (EventRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement

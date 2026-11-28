@@ -5,9 +5,8 @@
         i"create"
         (CreateProcedure
           i"procedure"
-          (ProcedureName
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))
           "("
           ")"
           RoutineCreateOptions

@@ -92,9 +92,8 @@
           i"drop"
           (DropIndex
             i"index"
-            (IndexRef
-              (FieldIdentifier
-                (Identifier IdentifierWordToken)))
+            (FieldIdentifier
+              (Identifier IdentifierWordToken))
             i"on"
             (TableRef
               (QualifiedIdentifier

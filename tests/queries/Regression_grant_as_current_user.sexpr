@@ -11,13 +11,12 @@
             i"on"
             (GrantIdentifier "*" "." "*")
             i"to"
-            (GrantTargetList
-              (UserList
-                ({User ","}+
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (Identifier IdentifierWordToken)))))))
+            (UserList
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierWordToken))))))
             (GrantAs
               i"as"
               (User i"current_user")))))

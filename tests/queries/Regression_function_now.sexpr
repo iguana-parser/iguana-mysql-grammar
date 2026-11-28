@@ -16,10 +16,7 @@
                       ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall
-                            i"now("
-                            (FractionalPrecision IntegerLiteral)
-                            ")")))
+                          (RuntimeFunctionCall i"now(" IntegerLiteral ")")))
                       ","
                       (SelectItem
                         (Expression

@@ -14,14 +14,12 @@
               (Fields
                 ({InsertIdentifier ","}+
                   (InsertIdentifier
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierWordToken))))
+                    (FieldIdentifier
+                      (Identifier IdentifierWordToken)))
                   ","
                   (InsertIdentifier
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierWordToken))))))
+                    (FieldIdentifier
+                      (Identifier IdentifierWordToken)))))
               ")"
               (InsertValues
                 i"values"

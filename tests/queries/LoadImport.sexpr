@@ -41,22 +41,19 @@
               (FieldOrVariableList
                 ({FieldOrVariable ","}+
                   (FieldOrVariable
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierWordToken))))
+                    (FieldIdentifier
+                      (Identifier IdentifierWordToken)))
                   ","
                   (FieldOrVariable
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierWordToken))))))
+                    (FieldIdentifier
+                      (Identifier IdentifierWordToken)))))
               ")")
             i"set"
             (UpdateList
               ({UpdateElement ","}+
                 (UpdateElement
-                  (ColumnRef
-                    (FieldIdentifier
-                      (Identifier IdentifierWordToken)))
+                  (FieldIdentifier
+                    (Identifier IdentifierWordToken))
                   "="
                   (Expression
                     (RvalueSystemOrUserVariable

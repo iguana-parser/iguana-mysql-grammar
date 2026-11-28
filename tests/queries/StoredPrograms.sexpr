@@ -6,9 +6,8 @@
           i"create"
           (CreateProcedure
             i"procedure"
-            (ProcedureName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             "("
             ({ProcedureParameter ","}*
               (ProcedureParameter
@@ -76,9 +75,8 @@
           i"create"
           (CreateFunction
             i"function"
-            (FunctionName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             "("
             ({FunctionParameter ","}*
               (FunctionParameter
@@ -112,9 +110,8 @@
           i"create"
           (CreateTrigger
             i"trigger"
-            (TriggerName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             i"before"
             i"insert"
             i"on"
@@ -147,9 +144,8 @@
           i"create"
           (CreateEvent
             i"event"
-            (EventName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             i"on"
             i"schedule"
             (Schedule
@@ -187,9 +183,8 @@
       (SimpleStatement
         (CallStatement
           i"call"
-          (ProcedureRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))
           "("
           (ExprList
             ({Expression ","}+

@@ -12,10 +12,9 @@
             i"set"
             ({InstallSetValue ","}+
               (InstallSetValue
-                (InstallLvalueVariable
-                  (LvalueVariable
-                    (Identifier IdentifierWordToken)
-                    (DotIdentifier DotWordIdentifier)))
+                (LvalueVariable
+                  (Identifier IdentifierWordToken)
+                  (DotIdentifier DotWordIdentifier))
                 (Equal "=")
                 (InstallSetRvalue
                   (Expression
@@ -48,19 +47,17 @@
             ({InstallSetValue ","}+
               (InstallSetValue
                 (InstallOptionType i"global")
-                (InstallLvalueVariable
-                  (LvalueVariable
-                    (Identifier IdentifierWordToken)
-                    (DotIdentifier DotWordIdentifier)))
+                (LvalueVariable
+                  (Identifier IdentifierWordToken)
+                  (DotIdentifier DotWordIdentifier))
                 (Equal "=")
                 (InstallSetRvalue i"on"))
               ","
               (InstallSetValue
                 (InstallOptionType i"persist")
-                (InstallLvalueVariable
-                  (LvalueVariable
-                    (Identifier IdentifierWordToken)
-                    (DotIdentifier DotWordIdentifier)))
+                (LvalueVariable
+                  (Identifier IdentifierWordToken)
+                  (DotIdentifier DotWordIdentifier))
                 (Equal "=")
                 (InstallSetRvalue
                   (Expression
@@ -81,10 +78,9 @@
             i"set"
             ({InstallSetValue ","}+
               (InstallSetValue
-                (InstallLvalueVariable
-                  (LvalueVariable
-                    (Identifier IdentifierWordToken)
-                    (DotIdentifier DotWordIdentifier)))
+                (LvalueVariable
+                  (Identifier IdentifierWordToken)
+                  (DotIdentifier DotWordIdentifier))
                 (Equal "=")
                 (InstallSetRvalue
                   (Expression
@@ -93,9 +89,8 @@
                         (Int64Literal IntegerLiteral))))))
               ","
               (InstallSetValue
-                (InstallLvalueVariable
-                  (LvalueVariable
-                    (Identifier BacktickIdentifier)))
+                (LvalueVariable
+                  (Identifier BacktickIdentifier))
                 (Equal "=")
                 (InstallSetRvalue
                   (Expression

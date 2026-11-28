@@ -6,9 +6,8 @@
           i"create"
           (CreateProcedure
             i"procedure"
-            (ProcedureName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             "("
             ")"
             RoutineCreateOptions
@@ -317,8 +316,7 @@
                                                 (CompoundStatement
                                                   (IterateStatement
                                                     i"iterate"
-                                                    (LabelRef
-                                                      (LabelIdentifier LabelIdentifierWordToken))))
+                                                    (LabelIdentifier LabelIdentifierWordToken)))
                                                 ";"))))
                                         i"end"
                                         i"if"))
@@ -326,13 +324,11 @@
                                     (CompoundStatement
                                       (LeaveStatement
                                         i"leave"
-                                        (LabelRef
-                                          (LabelIdentifier LabelIdentifierWordToken))))
+                                        (LabelIdentifier LabelIdentifierWordToken)))
                                     ";"))
                                 i"end"
                                 i"loop"))
-                            (LabelRef
-                              (LabelIdentifier LabelIdentifierWordToken))))
+                            (LabelIdentifier LabelIdentifierWordToken)))
                         ";"))
                     i"end")))))))
       ";")))

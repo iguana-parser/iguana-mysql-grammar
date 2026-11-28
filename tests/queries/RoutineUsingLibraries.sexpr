@@ -6,9 +6,8 @@
           i"create"
           (CreateFunction
             i"function"
-            (FunctionName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             "("
             ")"
             i"returns"
@@ -52,9 +51,8 @@
           i"create"
           (CreateFunction
             i"function"
-            (FunctionName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             "("
             ")"
             i"returns"
@@ -86,9 +84,8 @@
         (AlterStatement
           i"alter"
           i"function"
-          (FunctionRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))
           (RoutineAlterOptions i"using" "(" ")")))
       ";")
     (Query
@@ -96,9 +93,8 @@
         (AlterStatement
           i"alter"
           i"procedure"
-          (ProcedureRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))
           (RoutineAlterOptions
             i"using"
             "("
@@ -120,9 +116,8 @@
         (AlterStatement
           i"alter"
           i"function"
-          (FunctionRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))
           (RoutineAlterOptions
             (RoutineOption*
               (RoutineOption

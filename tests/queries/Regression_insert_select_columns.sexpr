@@ -14,9 +14,8 @@
               (Fields
                 ({InsertIdentifier ","}+
                   (InsertIdentifier
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierWordToken))))))
+                    (FieldIdentifier
+                      (Identifier IdentifierWordToken)))))
               ")"
               (QueryExpressionWithOptLockingClauses
                 (QueryExpression

@@ -82,19 +82,13 @@
                         (Expression
                           (RuntimeFunctionCall
                             i"utc_time"
-                            (TimeFunctionParameters
-                              "("
-                              (FractionalPrecision IntegerLiteral)
-                              ")"))))
+                            (TimeFunctionParameters "(" IntegerLiteral ")"))))
                       ","
                       (SelectItem
                         (Expression
                           (RuntimeFunctionCall
                             i"utc_timestamp"
-                            (TimeFunctionParameters
-                              "("
-                              (FractionalPrecision IntegerLiteral)
-                              ")"))))
+                            (TimeFunctionParameters "(" IntegerLiteral ")"))))
                       ","
                       (SelectItem
                         (Expression

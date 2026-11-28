@@ -11,11 +11,10 @@
             i"on"
             (GrantIdentifier "*" "." "*")
             i"to"
-            (GrantTargetList
-              (UserList
-                ({User ","}+
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))))))))))
+            (UserList
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")))

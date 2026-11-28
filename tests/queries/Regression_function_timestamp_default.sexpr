@@ -6,7 +6,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -22,11 +22,6 @@
                           i"default"
                           (NowOrSignedLiteral
                             (Now i"now(" ")")))
-                        (ColumnAttribute
-                          i"on"
-                          i"update"
-                          i"now("
-                          (FractionalPrecision IntegerLiteral)
-                          ")")))))))
+                        (ColumnAttribute i"on" i"update" i"now(" IntegerLiteral ")")))))))
             ")")))
       ";")))

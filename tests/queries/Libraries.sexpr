@@ -146,11 +146,10 @@
                 (Identifier IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier)))
             i"to"
-            (GrantTargetList
-              (UserList
-                ({User ","}+
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (Identifier IdentifierWordToken))))))))))
+            (UserList
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (Identifier IdentifierWordToken)))))))))
       ";")))

@@ -5,9 +5,8 @@
         (AlterStatement
           i"alter"
           i"procedure"
-          (ProcedureRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))
           (RoutineAlterOptions
             (RoutineOption+
               (RoutineOption
@@ -21,9 +20,8 @@
         (AlterStatement
           i"alter"
           i"function"
-          (FunctionRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))
           (RoutineAlterOptions
             (RoutineOption+
               (RoutineOption i"sql" i"security" i"invoker")))))
@@ -34,9 +32,8 @@
           i"alter"
           (AlterEvent
             i"event"
-            (EventRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             (AlterEventChanges
               (AlterEventSchedule
                 i"on"

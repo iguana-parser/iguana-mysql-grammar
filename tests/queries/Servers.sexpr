@@ -6,9 +6,8 @@
           i"create"
           (CreateServer
             i"server"
-            (ServerName
-              (TextOrIdentifier
-                (Identifier IdentifierWordToken)))
+            (TextOrIdentifier
+              (Identifier IdentifierWordToken))
             i"foreign"
             i"data"
             i"wrapper"
@@ -43,9 +42,8 @@
           i"alter"
           (AlterServer
             i"server"
-            (ServerRef
-              (TextOrIdentifier
-                (Identifier IdentifierWordToken)))
+            (TextOrIdentifier
+              (Identifier IdentifierWordToken))
             (ServerOptions
               i"options"
               "("
@@ -64,7 +62,6 @@
           (DropServer
             i"server"
             (IfExists i"if" i"exists")
-            (ServerRef
-              (TextOrIdentifier
-                (Identifier IdentifierWordToken))))))
+            (TextOrIdentifier
+              (Identifier IdentifierWordToken)))))
       ";")))

@@ -110,7 +110,7 @@
                   (AlterListItem
                     i"rename"
                     i"to"
-                    (TableName
+                    (TableRef
                       (QualifiedIdentifier
                         (Identifier IdentifierWordToken))))))))))
       ";")))

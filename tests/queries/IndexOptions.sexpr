@@ -128,8 +128,7 @@
                   (AlterListItem
                     i"alter"
                     i"index"
-                    (IndexRef
-                      (FieldIdentifier
-                        (Identifier IdentifierWordToken)))
+                    (FieldIdentifier
+                      (Identifier IdentifierWordToken))
                     (Visibility i"visible"))))))))
       ";")))

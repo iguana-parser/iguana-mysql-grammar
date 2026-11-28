@@ -20,7 +20,7 @@
                     (TextStringLiteral SingleQuotedText)))))
             (ViewSuid i"sql" i"security" i"invoker")
             i"view"
-            (ViewName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             (ViewTail
@@ -67,7 +67,7 @@
               (User i"current_user"))
             (ViewSuid i"sql" i"security" i"definer")
             i"view"
-            (ViewRef
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             (ViewTail

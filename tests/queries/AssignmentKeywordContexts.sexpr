@@ -197,8 +197,7 @@
             i"set"
             ({InstallSetValue ","}+
               (InstallSetValue
-                (InstallLvalueVariable
-                  (LvalueVariable KeywordQualifiedPair))
+                (LvalueVariable KeywordQualifiedPair)
                 (Equal "=")
                 (InstallSetRvalue
                   (Expression
@@ -207,8 +206,7 @@
                         (Int64Literal IntegerLiteral))))))
               ","
               (InstallSetValue
-                (InstallLvalueVariable
-                  (LvalueVariable PersistQualifiedPair))
+                (LvalueVariable PersistQualifiedPair)
                 (Equal "=")
                 (InstallSetRvalue
                   (Expression
@@ -217,9 +215,8 @@
                         (Int64Literal IntegerLiteral))))))
               ","
               (InstallSetValue
-                (InstallLvalueVariable
-                  (LvalueVariable
-                    (Identifier BacktickIdentifier)))
+                (LvalueVariable
+                  (Identifier BacktickIdentifier))
                 (Equal "=")
                 (InstallSetRvalue
                   (Expression

@@ -7,7 +7,7 @@
           (CreateView
             (JsonDuality i"json" i"duality")
             i"view"
-            (ViewName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             (ViewTail
@@ -50,7 +50,7 @@
           (CreateView
             (JsonDuality i"json" i"relational" i"duality")
             i"view"
-            (ViewName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             (ViewTail

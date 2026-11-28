@@ -82,9 +82,8 @@
                     (UserVariable AtTextSuffix))
                   ","
                   (FieldOrVariable
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierWordToken))))
+                    (FieldIdentifier
+                      (Identifier IdentifierWordToken)))
                   ","
                   (FieldOrVariable
                     (UserVariable AtTextSuffix))))

@@ -24,9 +24,9 @@
           (DropView
             i"view"
             (IfExists i"if" i"exists")
-            (ViewRefList
-              ({ViewRef ","}+
-                (ViewRef
+            (TableRefList
+              ({TableRef ","}+
+                (TableRef
                   (QualifiedIdentifier
                     (Identifier IdentifierWordToken))))))))
       ";")
@@ -46,9 +46,8 @@
           (DropProcedure
             i"procedure"
             (IfExists i"if" i"exists")
-            (ProcedureRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken))))))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -57,9 +56,8 @@
           (DropFunction
             i"function"
             (IfExists i"if" i"exists")
-            (FunctionRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken))))))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -68,9 +66,8 @@
           (DropTrigger
             i"trigger"
             (IfExists i"if" i"exists")
-            (TriggerRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken))))))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -79,7 +76,6 @@
           (DropEvent
             i"event"
             (IfExists i"if" i"exists")
-            (EventRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken))))))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken)))))
       ";")))

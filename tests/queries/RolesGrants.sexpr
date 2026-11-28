@@ -34,16 +34,15 @@
                 (Identifier IdentifierWordToken)
                 (DotIdentifier DotWordIdentifier)))
             i"to"
-            (GrantTargetList
-              (UserList
-                ({User ","}+
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText))
-                      (UserVariable
-                        "@"
-                        (TextStringLiteral SingleQuotedText))))))))))
+            (UserList
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))
+                    (UserVariable
+                      "@"
+                      (TextStringLiteral SingleQuotedText)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -56,13 +55,12 @@
             i"on"
             (GrantIdentifier "*" "." "*")
             i"to"
-            (GrantTargetList
-              (UserList
-                ({User ","}+
-                  (User
-                    (UserIdentifierOrText
-                      (TextOrIdentifier
-                        (TextStringLiteral SingleQuotedText)))))))
+            (UserList
+              ({User ","}+
+                (User
+                  (UserIdentifierOrText
+                    (TextOrIdentifier
+                      (TextStringLiteral SingleQuotedText))))))
             (GrantAs
               i"as"
               (User

@@ -35,9 +35,8 @@
           i"drop"
           (DropFunction
             i"function"
-            (FunctionRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken))))))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken)))))
       ";")
     (Query
       (SimpleStatement
@@ -45,7 +44,6 @@
           i"drop"
           (DropFunction
             i"function"
-            (FunctionRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken))))))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken)))))
       ";")))

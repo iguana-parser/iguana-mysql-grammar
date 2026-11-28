@@ -26,10 +26,7 @@
                         (Expression
                           (RuntimeFunctionCall
                             i"current_time"
-                            (TimeFunctionParameters
-                              "("
-                              (FractionalPrecision IntegerLiteral)
-                              ")"))))
+                            (TimeFunctionParameters "(" IntegerLiteral ")"))))
                       ","
                       (SelectItem
                         (Expression
@@ -37,10 +34,7 @@
                       ","
                       (SelectItem
                         (Expression
-                          (RuntimeFunctionCall
-                            i"curtime("
-                            (FractionalPrecision IntegerLiteral)
-                            ")")))
+                          (RuntimeFunctionCall i"curtime(" IntegerLiteral ")")))
                       ","
                       (SelectItem
                         (Expression

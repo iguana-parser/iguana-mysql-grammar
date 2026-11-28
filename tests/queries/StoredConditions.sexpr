@@ -6,9 +6,8 @@
           i"create"
           (CreateProcedure
             i"procedure"
-            (ProcedureName
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             "("
             ")"
             RoutineCreateOptions
@@ -83,6 +82,5 @@
                               (Identifier IdentifierWordToken))))
                         ";"))
                     i"end")
-                  (LabelRef
-                    (LabelIdentifier LabelIdentifierWordToken))))))))
+                  (LabelIdentifier LabelIdentifierWordToken)))))))
       ";")))

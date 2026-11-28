@@ -6,7 +6,6 @@
           i"show"
           i"function"
           i"code"
-          (FunctionRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))))
       ";")))

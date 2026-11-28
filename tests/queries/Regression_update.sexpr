@@ -16,9 +16,8 @@
           (UpdateList
             ({UpdateElement ","}+
               (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (Identifier IdentifierWordToken)))
+                (FieldIdentifier
+                  (Identifier IdentifierWordToken))
                 "="
                 (Expression
                   (Expression

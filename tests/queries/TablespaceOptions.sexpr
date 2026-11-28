@@ -45,9 +45,8 @@
                   (TsOptionEngine
                     i"engine"
                     "="
-                    (EngineRef
-                      (TextOrIdentifier
-                        (Identifier IdentifierWordToken)))))
+                    (TextOrIdentifier
+                      (Identifier IdentifierWordToken))))
                 (TablespaceOption
                   (TsOptionWait i"wait"))
                 (TablespaceOption
@@ -98,9 +97,8 @@
                     (TsOptionEngine
                       i"engine"
                       "="
-                      (EngineRef
-                        (TextOrIdentifier
-                          (Identifier IdentifierWordToken)))))
+                      (TextOrIdentifier
+                        (Identifier IdentifierWordToken))))
                   ","
                   (AlterTablespaceOption
                     (TsOptionWait i"no_wait"))))))))
@@ -141,9 +139,8 @@
                   (TsOptionEngine
                     i"engine"
                     "="
-                    (EngineRef
-                      (TextOrIdentifier
-                        (Identifier IdentifierWordToken))))))))))
+                    (TextOrIdentifier
+                      (Identifier IdentifierWordToken)))))))))
       ";")
     (Query
       (SimpleStatement
@@ -161,7 +158,6 @@
                   (TsOptionEngine
                     i"engine"
                     "="
-                    (EngineRef
-                      (TextOrIdentifier
-                        (Identifier IdentifierWordToken))))))))))
+                    (TextOrIdentifier
+                      (Identifier IdentifierWordToken)))))))))
       ";")))

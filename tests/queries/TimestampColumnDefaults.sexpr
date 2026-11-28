@@ -6,7 +6,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -41,9 +41,6 @@
                           i"on"
                           i"update"
                           CurrentTimestamp
-                          (TimeFunctionParameters
-                            "("
-                            (FractionalPrecision IntegerLiteral)
-                            ")"))))))))
+                          (TimeFunctionParameters "(" IntegerLiteral ")"))))))))
             ")")))
       ";")))

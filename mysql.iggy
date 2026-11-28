@@ -98,8 +98,8 @@ SimpleStatement
 AlterStatement
   = "alter" AlterTable
   | "alter" AlterDatabase
-  | "alter" "procedure" ProcedureRef RoutineAlterOptions?
-  | "alter" "function" FunctionRef RoutineAlterOptions?
+  | "alter" "procedure" QualifiedIdentifier RoutineAlterOptions?
+  | "alter" "function" QualifiedIdentifier RoutineAlterOptions?
   | "alter" AlterView
   | "alter" AlterEvent
   | "alter" AlterTablespace
@@ -119,7 +119,7 @@ AlterDatabaseOption
 // MySQL 9.7.4 sql_yacc.yy:8369 raises a syntax error unless at least one of
 // the five clauses is present.
 AlterEvent
-  = DefinerClause? "event" EventRef AlterEventChanges
+  = DefinerClause? "event" QualifiedIdentifier AlterEventChanges
 
 AlterEventChanges
   = AlterEventSchedule ("rename" "to" QualifiedIdentifier)? EventStatus? ("comment" TextLiteral)? ("do" CompoundStatement)?
@@ -144,7 +144,7 @@ AlterLogfileGroupOption
   | TsOptionWait
 
 AlterServer
-  = "server" ServerRef ServerOptions
+  = "server" TextOrIdentifier ServerOptions
 
 AlterTable
   = "table" TableRef AlterTableActions?
@@ -193,7 +193,7 @@ AlterCommandsModifier
   | WithValidation
 
 AlterListItem
-  = "add" "column"? Identifier FieldDefinition CheckOrReferences? Place?
+  = "add" "column"? Identifier FieldDefinition References? Place?
   | "add" "column"? "(" TableElementList ")"
   | "add" TableConstraintDef
   | "change" "column"? Identifier Identifier FieldDefinition Place?
@@ -201,24 +201,24 @@ AlterListItem
   | "drop" "column"? Identifier Restrict?
   | "drop" "foreign" Key Identifier
   | "drop" "primary" Key
-  | "drop" KeyOrIndex IndexRef
+  | "drop" KeyOrIndex FieldIdentifier
   | "drop" "check" Identifier
   | "drop" "constraint" Identifier
   | "disable" "keys"
   | "enable" "keys"
   | "alter" "column"? Identifier AlterColumnAction
-  | "alter" "index" IndexRef Visibility
+  | "alter" "index" FieldIdentifier Visibility
   | "alter" "check" Identifier ConstraintEnforcement
   | "alter" "constraint" Identifier ConstraintEnforcement
   | "rename" "column" Identifier "to" Identifier
-  | "rename" ("to" | "as")? TableName
-  | "rename" KeyOrIndex IndexRef "to" Identifier
+  | "rename" ("to" | "as")? TableRef
+  | "rename" KeyOrIndex FieldIdentifier "to" Identifier
   | "convert" "to" Charset ("default" | CharsetName) Collate?
   | "force"
   | "order" "by" AlterOrderList
 
 AlterColumnAction
-  = "set" "default" (ExprWithParentheses | SignedLiteralOrNull)
+  = "set" "default" (ExprWithParentheses | SignedLiteral)
   | "drop" "default"
   | "set" Visibility
   | "set" "masking" "policy" Identifier
@@ -279,7 +279,7 @@ AlterTablespaceOption
   | TsOptionEngineAttribute
 
 AlterView
-  = ViewAlgorithmOrMaterialization? DefinerClause? ViewSuid? JsonDuality? "view" ViewRef ViewTail
+  = ViewAlgorithmOrMaterialization? DefinerClause? ViewSuid? JsonDuality? "view" TableRef ViewTail
 
 ViewAlgorithmOrMaterialization
   = ViewAlgorithm "materialized"?
@@ -306,9 +306,9 @@ CreateDatabaseOption
   | DefaultEncryption
 
 CreateTable
-  = ("temporary" | "external")? "table" IfNotExists? TableName ("(" TableElementList ")")? CreateTableOptionsEtc?
-  | ("temporary" | "external")? "table" IfNotExists? TableName "like" TableRef
-  | ("temporary" | "external")? "table" IfNotExists? TableName "(" "like" TableRef ")"
+  = ("temporary" | "external")? "table" IfNotExists? TableRef ("(" TableElementList ")")? CreateTableOptionsEtc?
+  | ("temporary" | "external")? "table" IfNotExists? TableRef "like" TableRef
+  | ("temporary" | "external")? "table" IfNotExists? TableRef "(" "like" TableRef ")"
 
 TableElementList
   = { TableElement "," }+
@@ -327,7 +327,7 @@ QueryExpressionWithOptLockingClauses
   = QueryExpression LockingClauseList?
 
 CreateProcedure
-  = DefinerClause? "procedure" IfNotExists? ProcedureName "(" { ProcedureParameter "," }* ")" RoutineCreateOptions StoredRoutineBody
+  = DefinerClause? "procedure" IfNotExists? QualifiedIdentifier "(" { ProcedureParameter "," }* ")" RoutineCreateOptions StoredRoutineBody
 
 RoutineString
   = TextStringLiteral
@@ -359,7 +359,7 @@ StoredRoutineBody
   | "as" RoutineString
 
 CreateFunction
-  = DefinerClause? "function" IfNotExists? FunctionName "(" { FunctionParameter "," }* ")" "returns" TypeWithOptCollate RoutineCreateOptions StoredRoutineBody
+  = DefinerClause? "function" IfNotExists? QualifiedIdentifier "(" { FunctionParameter "," }* ")" "returns" TypeWithOptCollate RoutineCreateOptions StoredRoutineBody
 
 CreateUdf
   = "aggregate"? "function" IfNotExists? Identifier "returns" ("string" | Int | "real" | Decimal) "soname" TextLiteral
@@ -414,7 +414,7 @@ LogfileGroupOption
   | TsOptionComment
 
 CreateServer
-  = "server" ServerName "foreign" "data" "wrapper" TextOrIdentifier ServerOptions
+  = "server" TextOrIdentifier "foreign" "data" "wrapper" TextOrIdentifier ServerOptions
 
 ServerOptions
   = "options" "(" { ServerOption "," }+ ")"
@@ -472,7 +472,7 @@ TsOptionNodegroup
   = "nodegroup" "="? RealUlongNumber
 
 TsOptionEngine
-  = "storage"? "engine" "="? EngineRef
+  = "storage"? "engine" "="? TextOrIdentifier
 
 TsOptionWait
   = "wait" | "no_wait"
@@ -491,8 +491,8 @@ TsOptionEngineAttribute
 
 // view_tail raises a syntax error for IF NOT EXISTS with OR REPLACE or ALTER.
 CreateView
-  = ViewPrefix? DefinerClause? ViewSuid? JsonDuality? "view" ViewName ViewTail
-  | ViewAlgorithmOrMaterialization? DefinerClause? ViewSuid? JsonDuality? "view" IfNotExists ViewName ViewTail
+  = ViewPrefix? DefinerClause? ViewSuid? JsonDuality? "view" TableRef ViewTail
+  | ViewAlgorithmOrMaterialization? DefinerClause? ViewSuid? JsonDuality? "view" IfNotExists TableRef ViewTail
 
 ViewPrefix
   = "materialized"
@@ -512,13 +512,13 @@ ViewSuid
   = "sql" "security" ("definer" | "invoker")
 
 CreateTrigger
-  = DefinerClause? "trigger" IfNotExists? TriggerName ("before" | "after") ("insert" | "update" | "delete") "on" TableRef "for" "each" "row" TriggerFollowsPrecedesClause? CompoundStatement
+  = DefinerClause? "trigger" IfNotExists? QualifiedIdentifier ("before" | "after") ("insert" | "update" | "delete") "on" TableRef "for" "each" "row" TriggerFollowsPrecedesClause? CompoundStatement
 
 TriggerFollowsPrecedesClause
   = ("follows" | "precedes") TextOrIdentifier
 
 CreateEvent
-  = DefinerClause? "event" IfNotExists? EventName "on" "schedule" Schedule ("on" "completion" "not"? "preserve")? EventStatus? ("comment" TextLiteral)? "do" CompoundStatement
+  = DefinerClause? "event" IfNotExists? QualifiedIdentifier "on" "schedule" Schedule ("on" "completion" "not"? "preserve")? EventStatus? ("comment" TextLiteral)? "do" CompoundStatement
 
 CreateRole
   = "role" IfNotExists? RoleList
@@ -540,13 +540,13 @@ DropDatabase
   = Database IfExists? Identifier
 
 DropEvent
-  = "event" IfExists? EventRef
+  = "event" IfExists? QualifiedIdentifier
 
 DropFunction
-  = "function" IfExists? FunctionRef
+  = "function" IfExists? QualifiedIdentifier
 
 DropProcedure
-  = "procedure" IfExists? ProcedureRef
+  = "procedure" IfExists? QualifiedIdentifier
 
 DropLibrary
   = "library" IfExists? QualifiedIdentifier
@@ -555,7 +555,7 @@ DropMaskingPolicy
   = "masking" "policy" IfExists? Identifier
 
 DropIndex
-  = "index" IndexRef "on" TableRef IndexLockAndAlgorithm?
+  = "index" FieldIdentifier "on" TableRef IndexLockAndAlgorithm?
 
 DropLogfileGroup
   = "logfile" "group" Identifier { DropLogfileGroupOption ","? }*
@@ -565,7 +565,7 @@ DropLogfileGroupOption
   | TsOptionEngine
 
 DropServer
-  = "server" IfExists? ServerRef
+  = "server" IfExists? TextOrIdentifier
 
 DropTable
   = "temporary"? ("table" | "tables") IfExists? TableRefList ("restrict" | "cascade")?
@@ -574,10 +574,10 @@ DropTableSpace
   = "tablespace" Identifier { DropLogfileGroupOption ","? }*
 
 DropTrigger
-  = "trigger" IfExists? TriggerRef
+  = "trigger" IfExists? QualifiedIdentifier
 
 DropView
-  = "view" IfExists? ViewRefList ("restrict" | "cascade")?
+  = "view" IfExists? TableRefList ("restrict" | "cascade")?
 
 DropRole
   = "role" IfExists? RoleList
@@ -592,7 +592,7 @@ RenameTableStatement
   = "rename" ("table" | "tables") { RenamePair "," }+
 
 RenamePair
-  = TableRef "to" TableName
+  = TableRef "to" TableRef
 
 TruncateTableStatement
   = "truncate" "table"? TableRef
@@ -601,7 +601,7 @@ ImportStatement
   = "import" "table" "from" TextStringLiteralList
 
 CallStatement
-  = "call" ProcedureRef ("(" ExprList? ")")?
+  = "call" QualifiedIdentifier ("(" ExprList? ")")?
 
 DeleteStatement
   = WithClause? "delete" DeleteStatementOption* "from" TableRef TableAlias? PartitionDelete? WhereClause? OrderClause? SimpleLimitClause?
@@ -1276,12 +1276,9 @@ DropUserStatement
 
 GrantStatement
   = "grant" RoleOrPrivilegesList "to" UserList ("with" "admin" "option")?
-  | "grant" RoleOrPrivilegesList "on" AclType? GrantIdentifier "to" GrantTargetList GrantOptions? GrantAs?
-  | "grant" "all" "privileges"? "on" AclType? GrantIdentifier "to" GrantTargetList GrantOptions? GrantAs?
-  | "grant" "proxy" "on" User "to" GrantTargetList ("with" "grant" "option")?
-
-GrantTargetList
-  = UserList
+  | "grant" RoleOrPrivilegesList "on" AclType? GrantIdentifier "to" UserList GrantOptions? GrantAs?
+  | "grant" "all" "privileges"? "on" AclType? GrantIdentifier "to" UserList GrantOptions? GrantAs?
+  | "grant" "proxy" "on" User "to" UserList ("with" "grant" "option")?
 
 GrantOptions
   = "with" GrantOption
@@ -1385,7 +1382,7 @@ RepairType
 
 UninstallStatement
   = "uninstall" "plugin" Identifier
-  | "uninstall" "component" { ComponentRef "," }+
+  | "uninstall" "component" { TextStringLiteral "," }+
 
 InstallStatement
   = "install" "plugin" Identifier "soname" TextStringLiteral
@@ -1400,7 +1397,7 @@ InstallSetRvalue
   | "on"
 
 InstallSetValue
-  = InstallOptionType? InstallLvalueVariable Equal InstallSetRvalue
+  = InstallOptionType? LvalueVariable Equal InstallSetRvalue
 
 InstallSetValueList
   = "set" { InstallSetValue "," }+
@@ -1553,19 +1550,19 @@ ShowCreateTableStatement
   = "show" "create" "table" TableRef
 
 ShowCreateViewStatement
-  = "show" "create" "view" ViewRef
+  = "show" "create" "view" TableRef
 
 ShowReplicaStatusStatement
   = "show" "replica" "status" Channel?
 
 ShowCreateProcedureStatement
-  = "show" "create" "procedure" ProcedureRef
+  = "show" "create" "procedure" QualifiedIdentifier
 
 ShowCreateFunctionStatement
-  = "show" "create" "function" FunctionRef
+  = "show" "create" "function" QualifiedIdentifier
 
 ShowCreateTriggerStatement
-  = "show" "create" "trigger" TriggerRef
+  = "show" "create" "trigger" QualifiedIdentifier
 
 ShowProcedureStatusStatement
   = "show" "procedure" "status" LikeOrWhere?
@@ -1583,13 +1580,13 @@ ShowFunctionStatusStatement
   = "show" "function" "status" LikeOrWhere?
 
 ShowProcedureCodeStatement
-  = "show" "procedure" "code" ProcedureRef
+  = "show" "procedure" "code" QualifiedIdentifier
 
 ShowFunctionCodeStatement
-  = "show" "function" "code" FunctionRef
+  = "show" "function" "code" QualifiedIdentifier
 
 ShowCreateEventStatement
-  = "show" "create" "event" EventRef
+  = "show" "create" "event" QualifiedIdentifier
 
 ShowCreateUserStatement
   = "show" "create" "user" User
@@ -1599,7 +1596,7 @@ ShowCommandType
   | "extended" "full"?
 
 EngineOrAll
-  = EngineRef
+  = TextOrIdentifier
   | "all"
 
 FromOrIn
@@ -1724,7 +1721,7 @@ UtilityStatement
   | RestartServer
 
 DescribeStatement
-  = ("explain" | "describe" | "desc") TableRef (TextString | ColumnRef)?
+  = ("explain" | "describe" | "desc") TableRef (TextString | FieldIdentifier)?
 
 ExplainInto
   = Into UserVariable
@@ -1853,7 +1850,7 @@ RuntimeFunctionCall
   | "subdate(" Expression "," (Expression | "interval" Expression Interval) ")"
   | "curdate(" ")"
   | "current_date" ("(" ")")?
-  | "curtime(" FractionalPrecision? ")"
+  | "curtime(" IntegerLiteral? ")"
   | "current_time" TimeFunctionParameters?
   | "date_add(" Expression "," "interval" Expression Interval ")"
   | "date_sub(" Expression "," "interval" Expression Interval ")"
@@ -1861,10 +1858,10 @@ RuntimeFunctionCall
   | "get_format" "(" DateTimeTtype "," Expression ")"
   | "log" "(" Expression ("," Expression)? ")"
   | CurrentTimestamp TimeFunctionParameters?
-  | "now(" FractionalPrecision? ")"
+  | "now(" IntegerLiteral? ")"
   | "position(" BitExpression "in" Expression ")"
   | SubstringFunction
-  | "sysdate(" FractionalPrecision? ")"
+  | "sysdate(" IntegerLiteral? ")"
   | ("timestampadd" | "timestampdiff") "(" IntervalTimeStamp "," Expression "," Expression ")"
   | "json_duality_object(" JdvTableTags? { JdvNameValue "," }+ ")"
   | "utc_date" ("(" ")")?
@@ -1904,10 +1901,7 @@ GeometryFunction
   | "polygon" ExprListWithParentheses
 
 TimeFunctionParameters
-  = "(" FractionalPrecision? ")"
-
-FractionalPrecision
-  = IntegerLiteral
+  = "(" IntegerLiteral? ")"
 
 DateTimeTtype
   = "date"
@@ -2055,7 +2049,7 @@ ElseStatement
   = "else" CompoundStatementList
 
 LabeledBlock
-  = Label BeginEndBlock LabelRef?
+  = Label BeginEndBlock LabelIdentifier?
 
 UnlabeledBlock
   = BeginEndBlock
@@ -2067,7 +2061,7 @@ BeginEndBlock
   = "begin" SpDeclarations? CompoundStatementList? "end"
 
 LabeledControl
-  = Label UnlabeledControl LabelRef?
+  = Label UnlabeledControl LabelIdentifier?
 
 UnlabeledControl
   = LoopBlock
@@ -2119,10 +2113,10 @@ CursorDeclaration
   = "declare" Identifier "cursor" "for" SelectStatement
 
 IterateStatement
-  = "iterate" LabelRef
+  = "iterate" LabelIdentifier
 
 LeaveStatement
-  = "leave" LabelRef
+  = "leave" LabelIdentifier
 
 GetDiagnosticsStatement
   = "get" ("current" | "stacked")? "diagnostics" DiagnosticsInformation
@@ -2179,10 +2173,7 @@ Schedule
   | "every" Expression Interval ("starts" Expression)? ("ends" Expression)?
 
 ColumnDefinition
-  = Identifier FieldDefinition CheckOrReferences?
-
-CheckOrReferences
-  = References
+  = Identifier FieldDefinition References?
 
 CheckConstraint
   = "check" ExprWithParentheses
@@ -2211,7 +2202,7 @@ ColumnAttribute
   | "not" "secondary"
   | "default" (NowOrSignedLiteral | ExprWithParentheses)
   | "on" "update" CurrentTimestamp TimeFunctionParameters?
-  | "on" "update" "now(" FractionalPrecision? ")"
+  | "on" "update" "now(" IntegerLiteral? ")"
   | "auto_increment"
   | "serial" "default" "value"
   | "primary"? Key
@@ -2246,7 +2237,7 @@ Now
 
 NowOrSignedLiteral
   = Now
-  | SignedLiteralOrNull
+  | SignedLiteral
 
 References
   = "references" TableRef IdentifierListWithParentheses? ("match" ("full" | "partial" | "simple"))? OnUpdateDelete?
@@ -2394,7 +2385,7 @@ CreateTableOptionsSpaceSeparated
   = CreateTableOption+
 
 CreateTableOption
-  = "engine" "="? EngineRef
+  = "engine" "="? TextOrIdentifier
   | "secondary_engine" Equal? ("null" | TextOrIdentifier)
   | "max_rows" "="? UlonglongNumber
   | "min_rows" "="? UlonglongNumber
@@ -2486,7 +2477,7 @@ PartitionValuesIn
 
 PartitionOption
   = "tablespace" "="? Identifier
-  | "storage"? "engine" "="? EngineRef
+  | "storage"? "engine" "="? TextOrIdentifier
   | "nodegroup" "="? RealUlongNumber
   | ("max_rows" | "min_rows") "="? RealUlongNumber
   | ("data" | "index") "directory" "="? TextLiteral
@@ -2532,14 +2523,11 @@ TypeWithOptCollate
 SchemaIdentifierPair
   = "(" Identifier "," Identifier ")"
 
-ViewRefList
-  = { ViewRef "," }+
-
 UpdateList
   = { UpdateElement "," }+
 
 UpdateElement
-  = ColumnRef "=" (Expression | "default")
+  = FieldIdentifier "=" (Expression | "default")
 
 CharsetClause
   = Charset CharsetName
@@ -2657,57 +2645,9 @@ UsePartition
 ColumnInternalRefList
   = "(" { Identifier "," }+ ")"
 
-ColumnRef
-  = FieldIdentifier
-
 InsertIdentifier
-  = ColumnRef
-  | TableWild
-
-IndexRef
   = FieldIdentifier
-
-ProcedureName
-  = QualifiedIdentifier
-
-ProcedureRef
-  = QualifiedIdentifier
-
-FunctionName
-  = QualifiedIdentifier
-
-FunctionRef
-  = QualifiedIdentifier
-
-TriggerName
-  = QualifiedIdentifier
-
-TriggerRef
-  = QualifiedIdentifier
-
-ViewName
-  = QualifiedIdentifier
-
-ViewRef
-  = QualifiedIdentifier
-
-EventName
-  = QualifiedIdentifier
-
-EventRef
-  = QualifiedIdentifier
-
-ServerName
-  = TextOrIdentifier
-
-ServerRef
-  = TextOrIdentifier
-
-EngineRef
-  = TextOrIdentifier
-
-TableName
-  = QualifiedIdentifier
+  | TableWild
 
 // MySQL 9.7.4 sql_yacc.yy:15584-15599: table_ident is ident or ident.ident;
 // a leading dot (.t) is a syntax error. The same holds for views.
@@ -2725,16 +2665,10 @@ LabelIdentifier
   = LabelIdentifierWordToken
   | BacktickIdentifier
 
-LabelRef
-  = LabelIdentifier
-
 @NoLayout
 RoleIdentifier
   = RoleIdentifierWordToken
   | BacktickIdentifier
-
-ComponentRef
-  = TextStringLiteral
 
 WindowName
   = Identifier
@@ -2974,8 +2908,6 @@ InListExpressions
   = Expression!Subquery       #Single
   | Expression "," ExprList #Multiple
 
-SignedLiteralOrNull = SignedLiteral
-
 // Extra parentheses around a bare scalar subquery belong to its query syntax.
 // Expression!Subquery above removes only that duplicate derivation; an inner
 // Add, Compare, etc. remains allowed, as in ((SELECT 1) + 2).
@@ -3051,7 +2983,7 @@ TableRefWithWildcard
 // MySQL 9.7.4 sql_yacc.yy:1503-1519 prefers DATE/TIME/TIMESTAMP followed by
 // TEXT_STRING as temporal literals. Exclude only the bare expression-identifier
 // interpretation before a string; quoted and qualified names stay identifiers.
-// Other ColumnRef/Identifier positions (DDL, aliases, etc.) are unchanged.
+// Other FieldIdentifier/Identifier positions (DDL, aliases, etc.) are unchanged.
 //
 // The words n, x and b start a literal when a quote directly follows them. A
 // run of digits followed by e, such as 3e, starts a float when a signed
@@ -3107,8 +3039,6 @@ LvalueVariable
   | PersistQualifiedPair
   | KeywordQualifiedPair
   | "default" !>> AdjacentQualificationStart DotIdentifier
-
-InstallLvalueVariable = LvalueVariable
 
 OptionValueNoOptionType
   = LvalueVariable Equal SetExprOrDefault
@@ -3176,7 +3106,7 @@ UserVariable
 // user variable. Reuse the lexical disambiguation above for every position;
 // a bare @@ is not a target. Adjacent dotted names remain UserVariable tokens.
 FieldOrVariable
-  = ColumnRef
+  = FieldIdentifier
   | UserVariable
 
 FieldOrVariableList

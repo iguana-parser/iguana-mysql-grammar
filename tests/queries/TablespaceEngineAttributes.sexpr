@@ -20,9 +20,8 @@
                   (TsOptionEngine
                     i"engine"
                     "="
-                    (EngineRef
-                      (TextOrIdentifier
-                        (Identifier IdentifierWordToken)))))
+                    (TextOrIdentifier
+                      (Identifier IdentifierWordToken))))
                 (TablespaceOption
                   (TsOptionEngineAttribute
                     i"engine_attribute"
@@ -44,9 +43,8 @@
                     (TsOptionEngine
                       i"engine"
                       "="
-                      (EngineRef
-                        (TextOrIdentifier
-                          (TextStringLiteral SingleQuotedText)))))))))))
+                      (TextOrIdentifier
+                        (TextStringLiteral SingleQuotedText))))))))))
       ";")
     (Query
       (SimpleStatement

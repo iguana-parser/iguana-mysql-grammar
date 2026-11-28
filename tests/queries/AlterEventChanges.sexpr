@@ -6,9 +6,8 @@
           i"alter"
           (AlterEvent
             i"event"
-            (EventRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             (AlterEventChanges
               (AlterEventSchedule
                 i"on"
@@ -28,9 +27,8 @@
           i"alter"
           (AlterEvent
             i"event"
-            (EventRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             (AlterEventChanges
               (AlterEventSchedule i"on" i"completion" i"not" i"preserve")))))
       ";")
@@ -40,9 +38,8 @@
           i"alter"
           (AlterEvent
             i"event"
-            (EventRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             (AlterEventChanges
               i"rename"
               i"to"
@@ -55,9 +52,8 @@
           i"alter"
           (AlterEvent
             i"event"
-            (EventRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             (AlterEventChanges
               (EventStatus i"enable")))))
       ";")
@@ -67,9 +63,8 @@
           i"alter"
           (AlterEvent
             i"event"
-            (EventRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             (AlterEventChanges
               (EventStatus
                 i"disable"
@@ -82,9 +77,8 @@
           i"alter"
           (AlterEvent
             i"event"
-            (EventRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             (AlterEventChanges
               i"comment"
               (TextLiteral
@@ -97,9 +91,8 @@
           i"alter"
           (AlterEvent
             i"event"
-            (EventRef
-              (QualifiedIdentifier
-                (Identifier IdentifierWordToken)))
+            (QualifiedIdentifier
+              (Identifier IdentifierWordToken))
             (AlterEventChanges
               i"do"
               (CompoundStatement

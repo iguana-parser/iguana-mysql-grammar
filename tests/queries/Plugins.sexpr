@@ -30,7 +30,6 @@
         (UninstallStatement
           i"uninstall"
           i"component"
-          ({ComponentRef ","}+
-            (ComponentRef
-              (TextStringLiteral SingleQuotedText)))))
+          ({TextStringLiteral ","}+
+            (TextStringLiteral SingleQuotedText))))
       ";")))

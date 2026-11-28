@@ -233,11 +233,10 @@
           (UpdateList
             ({UpdateElement ","}+
               (UpdateElement
-                (ColumnRef
-                  (FieldIdentifier
-                    (QualifiedPair
-                      (Identifier IdentifierWordToken)
-                      (DotIdentifier DotWordIdentifier))))
+                (FieldIdentifier
+                  (QualifiedPair
+                    (Identifier IdentifierWordToken)
+                    (DotIdentifier DotWordIdentifier)))
                 "="
                 (Expression
                   (Literal

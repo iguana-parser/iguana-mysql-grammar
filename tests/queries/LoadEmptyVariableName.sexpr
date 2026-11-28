@@ -18,9 +18,8 @@
               (FieldOrVariableList
                 ({FieldOrVariable ","}+
                   (FieldOrVariable
-                    (ColumnRef
-                      (FieldIdentifier
-                        (Identifier IdentifierWordToken))))
+                    (FieldIdentifier
+                      (Identifier IdentifierWordToken)))
                   ","
                   (FieldOrVariable
                     (UserVariable EmptyAtName))))

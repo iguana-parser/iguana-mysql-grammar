@@ -6,7 +6,7 @@
           i"create"
           (CreateTable
             i"table"
-            (TableName
+            (TableRef
               (QualifiedIdentifier
                 (Identifier IdentifierWordToken)))
             "("
@@ -17,24 +17,23 @@
                     (Identifier IdentifierWordToken)
                     (FieldDefinition
                       (DataType Int))
-                    (CheckOrReferences
-                      (References
-                        i"references"
-                        (TableRef
-                          (QualifiedIdentifier
+                    (References
+                      i"references"
+                      (TableRef
+                        (QualifiedIdentifier
+                          (Identifier IdentifierWordToken)))
+                      (IdentifierListWithParentheses
+                        "("
+                        (IdentifierList
+                          ({Identifier ","}+
                             (Identifier IdentifierWordToken)))
-                        (IdentifierListWithParentheses
-                          "("
-                          (IdentifierList
-                            ({Identifier ","}+
-                              (Identifier IdentifierWordToken)))
-                          ")")
-                        (OnUpdateDelete
-                          i"on"
-                          i"update"
-                          (DeleteOption i"cascade")
-                          i"on"
-                          i"delete"
-                          (DeleteOption i"set" i"null"))))))))
+                        ")")
+                      (OnUpdateDelete
+                        i"on"
+                        i"update"
+                        (DeleteOption i"cascade")
+                        i"on"
+                        i"delete"
+                        (DeleteOption i"set" i"null")))))))
             ")")))
       ";")))

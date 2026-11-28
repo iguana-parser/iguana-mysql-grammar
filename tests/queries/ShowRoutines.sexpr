@@ -39,11 +39,10 @@
           i"show"
           i"procedure"
           i"code"
-          (ProcedureRef
-            (QualifiedIdentifier
-              (QualifiedPair
-                (Identifier IdentifierWordToken)
-                (DotIdentifier DotWordIdentifier))))))
+          (QualifiedIdentifier
+            (QualifiedPair
+              (Identifier IdentifierWordToken)
+              (DotIdentifier DotWordIdentifier)))))
       ";")
     (Query
       (SimpleStatement
@@ -51,14 +50,13 @@
           i"show"
           i"function"
           i"code"
-          (FunctionRef
-            (QualifiedIdentifier
-              (QualifiedPair
-                (Identifier BacktickIdentifier)
-                (DotIdentifier
-                  "."
-                  (IdentifierAfterDot
-                    (Identifier BacktickIdentifier))))))))
+          (QualifiedIdentifier
+            (QualifiedPair
+              (Identifier BacktickIdentifier)
+              (DotIdentifier
+                "."
+                (IdentifierAfterDot
+                  (Identifier BacktickIdentifier)))))))
       ";")
     (Query
       (SimpleStatement
@@ -66,9 +64,8 @@
           i"show"
           i"create"
           i"procedure"
-          (ProcedureRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))))
       ";")
     (Query
       (SimpleStatement
@@ -76,7 +73,6 @@
           i"show"
           i"create"
           i"function"
-          (FunctionRef
-            (QualifiedIdentifier
-              (Identifier IdentifierWordToken)))))
+          (QualifiedIdentifier
+            (Identifier IdentifierWordToken))))
       ";")))
