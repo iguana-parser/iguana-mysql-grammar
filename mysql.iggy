@@ -3512,15 +3512,12 @@ BlockComment = "/*" ((![*!] | [*]+ ![*/]) (![*] | [*]+ ![*/])*)? [*]+ "/" | "/**
 @Regex
 HashComment = "#" ![\n]*
 
-@Regex
-DashComment = "--" ([\ \t\r\f] ![\n]*)? !>> NonLineEnd
-
 // The line-end restriction admits a bare -- only at EOF or before LF.
 // Before another character it is two minus operators, not a comment. Keep
 // comment kinds separate in Layout: restricted regexes cannot be composed in
 // a larger regex, and disjoint initial characters keep Layout LL(1).
 @Regex
-NonLineEnd = ![\n]
+DashComment = "--" ([\ \t\r\f] ![\n]*)? !>> ![\n]
 
 @Regex
 IdentifierStart = [a-zA-Z_$-￿]

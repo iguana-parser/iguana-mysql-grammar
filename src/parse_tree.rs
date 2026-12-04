@@ -81,1739 +81,1739 @@ pub enum TokenKind {
     T33,
     // DashComment
     T34,
-    // NonLineEnd
-    T35,
     // IdentifierStart
-    T36,
+    T35,
     // StorageSizeValue
-    T37,
+    T36,
     // StorageSizeWord
-    T38,
+    T37,
     // QuotedStorageSize
-    T39,
+    T38,
     // IdentifierPart
-    T40,
+    T39,
     // IdentifierWord
-    T41,
+    T40,
     // DotWordIdentifier
-    T42,
+    T41,
     // KeywordQualifiedPair
-    T43,
+    T42,
     // ExponentIdentifierWord
-    T44,
+    T43,
     // SignedExponent
-    T45,
+    T44,
     // ContextualFunctionName
-    T46,
+    T45,
     // OpenParen
-    T47,
+    T46,
     // LiteralIntroducer
-    T48,
+    T47,
     // SingleQuote
-    T49,
+    T48,
     // HexTail
-    T50,
+    T49,
     // BinaryTail
-    T51,
+    T50,
     // BacktickIdentifier
-    T52,
+    T51,
     // SingleQuotedText
-    T53,
+    T52,
     // DoubleQuotedText
-    T54,
+    T53,
     // QuotedText
-    T55,
+    T54,
     // AnyCharacter
-    T56,
+    T55,
     // NationalText
-    T57,
+    T56,
     // CharsetIntroducer
-    T58,
+    T57,
     // CharsetIdentifier
-    T59,
+    T58,
     // AtTextSuffix
-    T60,
+    T59,
     // AtNameCharacter
-    T61,
+    T60,
     // EmptyAtName
-    T62,
+    T61,
     // EmptyAtNameFollow
-    T63,
+    T62,
     // UnquotedHexLiteral
-    T64,
+    T63,
     // QuotedHexLiteral
-    T65,
+    T64,
     // HexPattern
-    T66,
+    T65,
     // UnquotedBinaryLiteral
-    T67,
+    T66,
     // QuotedBinaryLiteral
-    T68,
+    T67,
     // BinaryPattern
-    T69,
+    T68,
     // IntegerLiteral
-    T70,
+    T69,
     // LongLiteral
-    T71,
+    T70,
     // UnsignedLongLiteral
-    T72,
+    T71,
     // DecimalLiteral
-    T73,
+    T72,
     // DecimalPattern
-    T74,
+    T73,
     // FloatLiteral
-    T75,
+    T74,
     // FloatPattern
-    T76,
+    T75,
     // SystemScopeWord
-    T77,
+    T76,
     // SetScopeWord
-    T78,
+    T77,
     // DollarQuotedText
-    T79,
+    T78,
     // ForbiddenLvaluePrefix
-    T80,
+    T79,
     // PersistScopeWord
-    T81,
+    T80,
     // PersistQualifiedPair
-    T82,
+    T81,
     // NonDotCharacter
-    T83,
+    T82,
     // AtAtSign
-    T84,
+    T83,
     // SystemVariableWord
-    T85,
+    T84,
     // ReservedVariablePrefixWord
-    T86,
+    T85,
     // EscapedVariablePrefixWord
-    T87,
+    T86,
     // ForbiddenRvaluePrefix
-    T88,
+    T87,
     // DotCharacter
-    T89,
+    T88,
     // NonIdentifierPart
-    T90,
+    T89,
     // AdjacentScopedWord
-    T91,
+    T90,
     // AdjacentScopedDigitWord
-    T92,
+    T91,
     // DotDigitIdentifier
-    T93,
+    T92,
     // DigitCharacter
-    T94,
+    T93,
     // NonDigitCharacter
-    T95,
+    T94,
     // DigitScopeDot
-    T96,
+    T95,
     // NotEqual
-    T97,
+    T96,
     // Any
-    T98,
+    T97,
     // BigInt
-    T99,
+    T98,
     // Char
-    T100,
+    T99,
     // Columns
-    T101,
+    T100,
     // CurrentTimestamp
-    T102,
+    T101,
     // Database
-    T103,
+    T102,
     // Databases
-    T104,
+    T103,
     // Day
-    T105,
+    T104,
     // Decimal
-    T106,
+    T105,
     // Distinct
-    T107,
+    T106,
     // Double
-    T108,
+    T107,
     // Float
-    T109,
+    T108,
     // GeometryCollection
-    T110,
+    T109,
     // Hour
-    T111,
+    T110,
     // Int
-    T112,
+    T111,
     // Into
-    T113,
+    T112,
     // RelayThread
-    T114,
+    T113,
     // Key
-    T115,
+    T114,
     // MediumInt
-    T116,
+    T115,
     // Minute
-    T117,
+    T116,
     // Month
-    T118,
+    T117,
     // Quarter
-    T119,
+    T118,
     // Regexp
-    T120,
+    T119,
     // Second
-    T121,
+    T120,
     // SmallInt
-    T122,
+    T121,
     // TinyInt
-    T123,
+    T122,
     // VarChar
-    T124,
+    T123,
     // Week
-    T125,
+    T124,
     // Year
-    T126,
+    T125,
     // ContextualFunctionWord
-    T127,
+    T126,
     // ContextualKeywordWord
-    T128,
+    T127,
     // CharsetIntroducerWord
-    T129,
+    T128,
     // UnquotedIdentifierRejectedKeywords
-    T130,
+    T129,
     // UnquotedIdentifierWordToken
-    T131,
+    T130,
     // IdentifierRejectedKeywords
-    T132,
+    T131,
     // IdentifierWordToken
-    T133,
+    T132,
     // LabelIdentifierRejectedKeywords
-    T134,
+    T133,
     // LabelIdentifierWordToken
-    T135,
+    T134,
     // RoleIdentifierRejectedKeywords
-    T136,
+    T135,
     // RoleIdentifierWordToken
-    T137,
+    T136,
     // LValueIdentifierRejectedKeywords
-    T138,
+    T137,
     // LValueIdentifierWordToken
-    T139,
+    T138,
     // ReservedWord
-    T140,
+    T139,
     // UnambiguousKeywordWord
-    T141,
+    T140,
     // Ambiguous1Word
-    T142,
+    T141,
     // Ambiguous2Word
-    T143,
+    T142,
     // Ambiguous3Word
-    T144,
+    T143,
     // Ambiguous4Word
-    T145,
+    T144,
     // FunctionOnlyWord
-    T146,
+    T145,
     // IdentifierLiteralShape
-    T147,
+    T146,
     // ";"
-    T148,
+    T147,
     // i"alter"
-    T149,
+    T148,
     // i"procedure"
-    T150,
+    T149,
     // i"function"
-    T151,
+    T150,
     // i"library"
-    T152,
+    T151,
     // i"comment"
-    T153,
+    T152,
     // i"read"
-    T154,
+    T153,
     // i"only"
-    T155,
+    T154,
     // "="
-    T156,
+    T155,
     // i"event"
-    T157,
+    T156,
     // i"rename"
-    T158,
+    T157,
     // i"to"
-    T159,
+    T158,
     // i"do"
-    T160,
+    T159,
     // i"on"
-    T161,
+    T160,
     // i"schedule"
-    T162,
+    T161,
     // i"completion"
-    T163,
+    T162,
     // i"not"
-    T164,
+    T163,
     // i"preserve"
-    T165,
+    T164,
     // i"logfile"
-    T166,
+    T165,
     // i"group"
-    T167,
+    T166,
     // i"add"
-    T168,
+    T167,
     // i"undofile"
-    T169,
+    T168,
     // ","
-    T170,
+    T169,
     // i"server"
-    T171,
+    T170,
     // i"table"
-    T172,
+    T171,
     // i"discard"
-    T173,
+    T172,
     // i"tablespace"
-    T174,
+    T173,
     // i"import"
-    T175,
+    T174,
     // i"secondary_load"
-    T176,
+    T175,
     // i"validate"
-    T177,
+    T176,
     // i"all"
-    T178,
+    T177,
     // i"rows"
-    T179,
+    T178,
     // i"guided"
-    T180,
+    T179,
     // i"off"
-    T181,
+    T180,
     // i"secondary_unload"
-    T182,
+    T181,
     // i"partition"
-    T183,
+    T182,
     // i"partitions"
-    T184,
+    T183,
     // i"drop"
-    T185,
+    T184,
     // i"rebuild"
-    T186,
+    T185,
     // i"optimize"
-    T187,
+    T186,
     // i"analyze"
-    T188,
+    T187,
     // i"check"
-    T189,
+    T188,
     // i"repair"
-    T190,
+    T189,
     // i"coalesce"
-    T191,
+    T190,
     // i"truncate"
-    T192,
+    T191,
     // i"reorganize"
-    T193,
+    T192,
     // i"exchange"
-    T194,
+    T193,
     // i"with"
-    T195,
+    T194,
     // i"column"
-    T196,
+    T195,
     // "("
-    T197,
+    T196,
     // ")"
-    T198,
+    T197,
     // i"change"
-    T199,
+    T198,
     // i"modify"
-    T200,
+    T199,
     // i"foreign"
-    T201,
+    T200,
     // i"primary"
-    T202,
+    T201,
     // i"constraint"
-    T203,
+    T202,
     // i"disable"
-    T204,
+    T203,
     // i"keys"
-    T205,
+    T204,
     // i"enable"
-    T206,
+    T205,
     // i"index"
-    T207,
+    T206,
     // i"as"
-    T208,
+    T207,
     // i"convert"
-    T209,
+    T208,
     // i"default"
-    T210,
+    T209,
     // i"force"
-    T211,
+    T210,
     // i"order"
-    T212,
+    T211,
     // i"by"
-    T213,
+    T212,
     // i"set"
-    T214,
+    T213,
     // i"masking"
-    T215,
+    T214,
     // i"policy"
-    T216,
+    T215,
     // i"after"
-    T217,
+    T216,
     // i"first"
-    T218,
+    T217,
     // i"restrict"
-    T219,
+    T218,
     // i"cascade"
-    T220,
+    T219,
     // i"without"
-    T221,
+    T220,
     // i"validation"
-    T222,
+    T221,
     // i"remove"
-    T223,
+    T222,
     // i"partitioning"
-    T224,
+    T223,
     // i"datafile"
-    T225,
+    T224,
     // i"undo"
-    T226,
+    T225,
     // i"active"
-    T227,
+    T226,
     // i"inactive"
-    T228,
+    T227,
     // i"initial_size"
-    T229,
+    T228,
     // i"view"
-    T230,
+    T229,
     // i"materialized"
-    T231,
+    T230,
     // i"cascaded"
-    T232,
+    T231,
     // i"local"
-    T233,
+    T232,
     // i"option"
-    T234,
+    T233,
     // i"create"
-    T235,
+    T234,
     // i"temporary"
-    T236,
+    T235,
     // i"external"
-    T237,
+    T236,
     // i"like"
-    T238,
+    T237,
     // i"replace"
-    T239,
+    T238,
     // i"ignore"
-    T240,
+    T239,
     // i"language"
-    T241,
+    T240,
     // i"returns"
-    T242,
+    T241,
     // i"aggregate"
-    T243,
+    T242,
     // i"string"
-    T244,
+    T243,
     // i"real"
-    T245,
+    T244,
     // i"soname"
-    T246,
+    T245,
     // i"deterministic"
-    T247,
+    T246,
     // i"using"
-    T248,
+    T247,
     // i"sql"
-    T249,
+    T248,
     // i"no"
-    T250,
+    T249,
     // i"contains"
-    T251,
+    T250,
     // i"reads"
-    T252,
+    T251,
     // i"data"
-    T253,
+    T252,
     // i"modifies"
-    T254,
+    T253,
     // i"security"
-    T255,
+    T254,
     // i"definer"
-    T256,
+    T255,
     // i"invoker"
-    T257,
+    T256,
     // i"unique"
-    T258,
+    T257,
     // i"fulltext"
-    T259,
+    T258,
     // i"spatial"
-    T260,
+    T259,
     // i"type"
-    T261,
+    T260,
     // i"wrapper"
-    T262,
+    T261,
     // i"options"
-    T263,
+    T262,
     // i"host"
-    T264,
+    T263,
     // i"user"
-    T265,
+    T264,
     // i"password"
-    T266,
+    T265,
     // i"socket"
-    T267,
+    T266,
     // i"owner"
-    T268,
+    T267,
     // i"port"
-    T269,
+    T268,
     // i"use"
-    T270,
+    T269,
     // i"undo_buffer_size"
-    T271,
+    T270,
     // i"redo_buffer_size"
-    T272,
+    T271,
     // i"autoextend_size"
-    T273,
+    T272,
     // i"max_size"
-    T274,
+    T273,
     // i"extent_size"
-    T275,
+    T274,
     // i"nodegroup"
-    T276,
+    T275,
     // i"storage"
-    T277,
+    T276,
     // i"engine"
-    T278,
+    T277,
     // i"wait"
-    T279,
+    T278,
     // i"no_wait"
-    T280,
+    T279,
     // i"file_block_size"
-    T281,
+    T280,
     // i"encryption"
-    T282,
+    T281,
     // i"engine_attribute"
-    T283,
+    T282,
     // i"json"
-    T284,
+    T283,
     // i"relational"
-    T285,
+    T284,
     // i"duality"
-    T286,
+    T285,
     // i"or"
-    T287,
+    T286,
     // i"algorithm"
-    T288,
+    T287,
     // i"undefined"
-    T289,
+    T288,
     // i"merge"
-    T290,
+    T289,
     // i"temptable"
-    T291,
+    T290,
     // i"trigger"
-    T292,
+    T291,
     // i"before"
-    T293,
+    T292,
     // i"insert"
-    T294,
+    T293,
     // i"update"
-    T295,
+    T294,
     // i"delete"
-    T296,
+    T295,
     // i"for"
-    T297,
+    T296,
     // i"each"
-    T298,
+    T297,
     // i"row"
-    T299,
+    T298,
     // i"follows"
-    T300,
+    T299,
     // i"precedes"
-    T301,
+    T300,
     // i"role"
-    T302,
+    T301,
     // i"reference"
-    T303,
+    T302,
     // i"system"
-    T304,
+    T303,
     // i"name"
-    T305,
+    T304,
     // i"definition"
-    T306,
+    T305,
     // i"organization"
-    T307,
+    T306,
     // i"identified"
-    T308,
+    T307,
     // i"description"
-    T309,
+    T308,
     // i"tables"
-    T310,
+    T309,
     // i"from"
-    T311,
+    T310,
     // i"call"
-    T312,
+    T311,
     // i"quick"
-    T313,
+    T312,
     // i"low_priority"
-    T314,
+    T313,
     // i"handler"
-    T315,
+    T314,
     // i"open"
-    T316,
+    T315,
     // i"close"
-    T317,
+    T316,
     // i"next"
-    T318,
+    T317,
     // i"prev"
-    T319,
+    T318,
     // i"last"
-    T320,
+    T319,
     // "<"
-    T321,
+    T320,
     // ">"
-    T322,
+    T321,
     // "<="
-    T323,
+    T322,
     // ">="
-    T324,
+    T323,
     // i"delayed"
-    T325,
+    T324,
     // i"high_priority"
-    T326,
+    T325,
     // i"values"
-    T327,
+    T326,
     // i"value"
-    T328,
+    T327,
     // i"duplicate"
-    T329,
+    T328,
     // i"xml"
-    T330,
+    T329,
     // i"concurrent"
-    T331,
+    T330,
     // i"infile"
-    T332,
+    T331,
     // i"url"
-    T333,
+    T332,
     // i"uri"
-    T334,
+    T333,
     // i"s3"
-    T335,
+    T334,
     // i"in"
-    T336,
+    T335,
     // i"bulk"
-    T337,
+    T336,
     // i"parallel"
-    T338,
+    T337,
     // i"memory"
-    T339,
+    T338,
     // i"straight_join"
-    T340,
+    T339,
     // i"sql_small_result"
-    T341,
+    T340,
     // i"sql_big_result"
-    T342,
+    T341,
     // i"sql_buffer_result"
-    T343,
+    T342,
     // i"sql_calc_found_rows"
-    T344,
+    T343,
     // i"limit"
-    T345,
+    T344,
     // i"offset"
-    T346,
+    T345,
     // "?"
-    T347,
+    T346,
     // i"outfile"
-    T348,
+    T347,
     // i"parameters"
-    T349,
+    T348,
     // i"dumpfile"
-    T350,
+    T349,
     // i"having"
-    T351,
+    T350,
     // i"qualify"
-    T352,
+    T351,
     // i"window"
-    T353,
+    T352,
     // i"range"
-    T354,
+    T353,
     // i"groups"
-    T355,
+    T354,
     // i"unbounded"
-    T356,
+    T355,
     // i"preceding"
-    T357,
+    T356,
     // i"interval"
-    T358,
+    T357,
     // i"current"
-    T359,
+    T358,
     // i"between"
-    T360,
+    T359,
     // i"and"
-    T361,
+    T360,
     // i"following"
-    T362,
+    T361,
     // i"exclude"
-    T363,
+    T362,
     // i"ties"
-    T364,
+    T363,
     // i"others"
-    T365,
+    T364,
     // i"recursive"
-    T366,
+    T365,
     // i"rollup"
-    T367,
+    T366,
     // i"cube"
-    T368,
+    T367,
     // i"grouping"
-    T369,
+    T368,
     // i"sets"
-    T370,
+    T369,
     // i"asc"
-    T371,
+    T370,
     // i"desc"
-    T372,
+    T371,
     // i"dual"
-    T373,
+    T372,
     // i"sql_no_cache"
-    T374,
+    T373,
     // i"of"
-    T375,
+    T374,
     // i"lock"
-    T376,
+    T375,
     // i"share"
-    T377,
+    T376,
     // i"mode"
-    T378,
+    T377,
     // i"skip"
-    T379,
+    T378,
     // i"locked"
-    T380,
+    T379,
     // i"nowait"
-    T381,
+    T380,
     // "*"
-    T382,
+    T381,
     // i"where"
-    T383,
+    T382,
     // i"natural"
-    T384,
+    T383,
     // i"inner"
-    T385,
+    T384,
     // i"join"
-    T386,
+    T385,
     // i"left"
-    T387,
+    T386,
     // i"right"
-    T388,
+    T387,
     // i"outer"
-    T389,
+    T388,
     // i"cross"
-    T390,
+    T389,
     // i"lateral"
-    T391,
+    T390,
     // i"json_table"
-    T392,
+    T391,
     // i"ordinality"
-    T393,
+    T392,
     // i"exists"
-    T394,
+    T393,
     // i"path"
-    T395,
+    T394,
     // i"nested"
-    T396,
+    T395,
     // i"empty"
-    T397,
+    T396,
     // i"error"
-    T398,
+    T397,
     // i"null"
-    T399,
+    T398,
     // i"begin"
-    T400,
+    T399,
     // i"work"
-    T401,
+    T400,
     // i"savepoint"
-    T402,
+    T401,
     // i"rollback"
-    T403,
+    T402,
     // i"release"
-    T404,
+    T403,
     // i"instance"
-    T405,
+    T404,
     // i"backup"
-    T406,
+    T405,
     // i"unlock"
-    T407,
+    T406,
     // i"write"
-    T408,
+    T407,
     // i"xa"
-    T409,
+    T408,
     // i"start"
-    T410,
+    T409,
     // i"resume"
-    T411,
+    T410,
     // i"end"
-    T412,
+    T411,
     // i"suspend"
-    T413,
+    T412,
     // i"migrate"
-    T414,
+    T413,
     // i"prepare"
-    T415,
+    T414,
     // i"commit"
-    T416,
+    T415,
     // i"one"
-    T417,
+    T416,
     // i"phase"
-    T418,
+    T417,
     // i"recover"
-    T419,
+    T418,
     // i"xid"
-    T420,
+    T419,
     // i"purge"
-    T421,
+    T420,
     // i"reset"
-    T422,
+    T421,
     // i"persist"
-    T423,
+    T422,
     // i"binary"
-    T424,
+    T423,
     // i"logs"
-    T425,
+    T424,
     // i"gtids"
-    T426,
+    T425,
     // i"replica"
-    T427,
+    T426,
     // i"replication"
-    T428,
+    T427,
     // i"source"
-    T429,
+    T428,
     // i"source_host"
-    T430,
+    T429,
     // i"network_namespace"
-    T431,
+    T430,
     // i"source_bind"
-    T432,
+    T431,
     // i"source_user"
-    T433,
+    T432,
     // i"source_password"
-    T434,
+    T433,
     // i"source_port"
-    T435,
+    T434,
     // i"source_connect_retry"
-    T436,
+    T435,
     // i"source_retry_count"
-    T437,
+    T436,
     // i"source_delay"
-    T438,
+    T437,
     // i"source_ssl"
-    T439,
+    T438,
     // i"source_ssl_ca"
-    T440,
+    T439,
     // i"source_ssl_capath"
-    T441,
+    T440,
     // i"source_tls_version"
-    T442,
+    T441,
     // i"source_ssl_cert"
-    T443,
+    T442,
     // i"source_tls_ciphersuites"
-    T444,
+    T443,
     // i"source_ssl_cipher"
-    T445,
+    T444,
     // i"source_ssl_key"
-    T446,
+    T445,
     // i"source_ssl_verify_server_cert"
-    T447,
+    T446,
     // i"source_ssl_crl"
-    T448,
+    T447,
     // i"source_ssl_crlpath"
-    T449,
+    T448,
     // i"source_public_key_path"
-    T450,
+    T449,
     // i"get_source_public_key"
-    T451,
+    T450,
     // i"source_heartbeat_period"
-    T452,
+    T451,
     // i"ignore_server_ids"
-    T453,
+    T452,
     // i"source_compression_algorithms"
-    T454,
+    T453,
     // i"source_zstd_compression_level"
-    T455,
+    T454,
     // i"source_auto_position"
-    T456,
+    T455,
     // i"privilege_checks_user"
-    T457,
+    T456,
     // i"require_row_format"
-    T458,
+    T457,
     // i"require_table_primary_key_check"
-    T459,
+    T458,
     // i"source_connection_auto_failover"
-    T460,
+    T459,
     // i"assign_gtids_to_anonymous_transactions"
-    T461,
+    T460,
     // i"gtid_only"
-    T462,
+    T461,
     // i"stream"
-    T463,
+    T462,
     // i"generate"
-    T464,
+    T463,
     // i"source_log_file"
-    T465,
+    T464,
     // i"source_log_pos"
-    T466,
+    T465,
     // i"relay_log_file"
-    T467,
+    T466,
     // i"relay_log_pos"
-    T468,
+    T467,
     // i"filter"
-    T469,
+    T468,
     // i"replicate_do_db"
-    T470,
+    T469,
     // i"replicate_ignore_db"
-    T471,
+    T470,
     // i"replicate_do_table"
-    T472,
+    T471,
     // i"replicate_ignore_table"
-    T473,
+    T472,
     // i"replicate_wild_do_table"
-    T474,
+    T473,
     // i"replicate_wild_ignore_table"
-    T475,
+    T474,
     // i"replicate_rewrite_db"
-    T476,
+    T475,
     // i"until"
-    T477,
+    T476,
     // i"stop"
-    T478,
+    T477,
     // i"sql_before_gtids"
-    T479,
+    T478,
     // i"sql_after_gtids"
-    T480,
+    T479,
     // i"sql_after_mts_gaps"
-    T481,
+    T480,
     // i"default_auth"
-    T482,
+    T481,
     // i"plugin_dir"
-    T483,
+    T482,
     // i"sql_thread"
-    T484,
+    T483,
     // i"slave"
-    T485,
+    T484,
     // i"deallocate"
-    T486,
+    T485,
     // i"execute"
-    T487,
+    T486,
     // i"clone"
-    T488,
+    T487,
     // i"directory"
-    T489,
+    T488,
     // ":"
-    T490,
+    T489,
     // i"require"
-    T491,
+    T490,
     // i"ssl"
-    T492,
+    T491,
     // i"old"
-    T493,
+    T492,
     // i"none"
-    T494,
+    T493,
     // i"session_user("
-    T495,
+    T494,
     // i"system_user("
-    T496,
+    T495,
     // i"attribute"
-    T497,
+    T496,
     // i"x509"
-    T498,
+    T497,
     // i"account"
-    T499,
+    T498,
     // i"expire"
-    T500,
+    T499,
     // i"never"
-    T501,
+    T500,
     // i"history"
-    T502,
+    T501,
     // i"reuse"
-    T503,
+    T502,
     // i"optional"
-    T504,
+    T503,
     // i"failed_login_attempts"
-    T505,
+    T504,
     // i"password_lock_time"
-    T506,
+    T505,
     // i"grant"
-    T507,
+    T506,
     // i"admin"
-    T508,
+    T507,
     // i"privileges"
-    T509,
+    T508,
     // i"proxy"
-    T510,
+    T509,
     // i"except"
-    T511,
+    T510,
     // i"revoke"
-    T512,
+    T511,
     // i"select"
-    T513,
+    T512,
     // i"references"
-    T514,
+    T513,
     // i"usage"
-    T515,
+    T514,
     // i"reload"
-    T516,
+    T515,
     // i"shutdown"
-    T517,
+    T516,
     // i"process"
-    T518,
+    T517,
     // i"file"
-    T519,
+    T518,
     // i"super"
-    T520,
+    T519,
     // i"show"
-    T521,
+    T520,
     // i"routine"
-    T522,
+    T521,
     // i"client"
-    T523,
+    T522,
     // i"cipher"
-    T524,
+    T523,
     // i"issuer"
-    T525,
+    T524,
     // i"subject"
-    T526,
+    T525,
     // i"checksum"
-    T527,
+    T526,
     // i"extended"
-    T528,
+    T527,
     // i"manual"
-    T529,
+    T528,
     // i"auto"
-    T530,
+    T529,
     // i"buckets"
-    T531,
+    T530,
     // i"histogram"
-    T532,
+    T531,
     // i"upgrade"
-    T533,
+    T532,
     // i"fast"
-    T534,
+    T533,
     // i"medium"
-    T535,
+    T534,
     // i"changed"
-    T536,
+    T535,
     // i"use_frm"
-    T537,
+    T536,
     // i"uninstall"
-    T538,
+    T537,
     // i"plugin"
-    T539,
+    T538,
     // i"component"
-    T540,
+    T539,
     // i"install"
-    T541,
+    T540,
     // i"global"
-    T542,
+    T541,
     // i"transaction"
-    T543,
+    T542,
     // i"random"
-    T544,
+    T543,
     // i"isolation"
-    T545,
+    T544,
     // i"level"
-    T546,
+    T545,
     // i"repeatable"
-    T547,
+    T546,
     // i"committed"
-    T548,
+    T547,
     // i"uncommitted"
-    T549,
+    T548,
     // i"serializable"
-    T550,
+    T549,
     // i"full"
-    T551,
+    T550,
     // i"triggers"
-    T552,
+    T551,
     // i"events"
-    T553,
+    T552,
     // i"status"
-    T554,
+    T553,
     // i"parse_tree"
-    T555,
+    T554,
     // i"plugins"
-    T556,
+    T555,
     // i"mutex"
-    T557,
+    T556,
     // i"log"
-    T558,
+    T557,
     // i"replicas"
-    T559,
+    T558,
     // i"binlog"
-    T560,
+    T559,
     // i"relaylog"
-    T561,
+    T560,
     // i"indexes"
-    T562,
+    T561,
     // i"engines"
-    T563,
+    T562,
     // i"count("
-    T564,
+    T563,
     // i"warnings"
-    T565,
+    T564,
     // i"errors"
-    T566,
+    T565,
     // i"profiles"
-    T567,
+    T566,
     // i"profile"
-    T568,
+    T567,
     // i"query"
-    T569,
+    T568,
     // i"processlist"
-    T570,
+    T569,
     // i"variables"
-    T571,
+    T570,
     // i"collation"
-    T572,
+    T571,
     // i"grants"
-    T573,
+    T572,
     // i"code"
-    T574,
+    T573,
     // i"block"
-    T575,
+    T574,
     // i"io"
-    T576,
+    T575,
     // i"context"
-    T577,
+    T576,
     // i"switches"
-    T578,
+    T577,
     // i"page"
-    T579,
+    T578,
     // i"faults"
-    T580,
+    T579,
     // i"cpu"
-    T581,
+    T580,
     // i"ipc"
-    T582,
+    T581,
     // i"swaps"
-    T583,
+    T582,
     // i"cache"
-    T584,
+    T583,
     // i"flush"
-    T585,
+    T584,
     // i"kill"
-    T586,
+    T585,
     // i"connection"
-    T587,
+    T586,
     // i"load"
-    T588,
+    T587,
     // i"user_resources"
-    T589,
+    T588,
     // i"relay"
-    T590,
+    T589,
     // i"optimizer_costs"
-    T591,
+    T590,
     // i"general"
-    T592,
+    T591,
     // i"slow"
-    T593,
+    T592,
     // i"export"
-    T594,
+    T593,
     // i"leaves"
-    T595,
+    T594,
     // i"resource"
-    T596,
+    T595,
     // i"vcpu"
-    T597,
+    T596,
     // "-"
-    T598,
+    T597,
     // i"thread_priority"
-    T599,
+    T598,
     // i"explain"
-    T600,
+    T599,
     // i"describe"
-    T601,
+    T600,
     // i"help"
-    T602,
+    T601,
     // i"restart"
-    T603,
+    T602,
     // "<=>"
-    T604,
+    T603,
     // i"array"
-    T605,
+    T604,
     // "->"
-    T606,
+    T605,
     // "->>"
-    T607,
+    T606,
     // i"avg"
-    T608,
+    T607,
     // i"bit_and("
-    T609,
+    T608,
     // i"bit_or("
-    T610,
+    T609,
     // i"bit_xor("
-    T611,
+    T610,
     // i"st_collect("
-    T612,
+    T611,
     // i"min("
-    T613,
+    T612,
     // i"max("
-    T614,
+    T613,
     // i"stddev("
-    T615,
+    T614,
     // i"stddev_pop("
-    T616,
+    T615,
     // i"std("
-    T617,
+    T616,
     // i"variance("
-    T618,
+    T617,
     // i"var_pop("
-    T619,
+    T618,
     // i"stddev_samp("
-    T620,
+    T619,
     // i"var_samp("
-    T621,
+    T620,
     // i"sum("
-    T622,
+    T621,
     // i"group_concat("
-    T623,
+    T622,
     // i"separator"
-    T624,
+    T623,
     // i"row_number"
-    T625,
+    T624,
     // i"rank"
-    T626,
+    T625,
     // i"dense_rank"
-    T627,
+    T626,
     // i"cume_dist"
-    T628,
+    T627,
     // i"percent_rank"
-    T629,
+    T628,
     // i"ntile"
-    T630,
+    T629,
     // i"lead"
-    T631,
+    T630,
     // i"lag"
-    T632,
+    T631,
     // i"first_value"
-    T633,
+    T632,
     // i"last_value"
-    T634,
+    T633,
     // i"nth_value"
-    T635,
+    T634,
     // i"bernoulli"
-    T636,
+    T635,
     // i"tablesample"
-    T637,
+    T636,
     // i"over"
-    T638,
+    T637,
     // i"respect"
-    T639,
+    T638,
     // i"nulls"
-    T640,
+    T639,
     // i"json_arrayagg("
-    T641,
+    T640,
     // i"json_objectagg("
-    T642,
+    T641,
     // i"boolean"
-    T643,
+    T642,
     // i"expansion"
-    T644,
+    T643,
     // i"current_user"
-    T645,
+    T644,
     // i"date"
-    T646,
+    T645,
     // i"json_value"
-    T647,
+    T646,
     // i"time"
-    T648,
+    T647,
     // i"timestamp"
-    T649,
+    T648,
     // i"adddate("
-    T650,
+    T649,
     // i"subdate("
-    T651,
+    T650,
     // i"curdate("
-    T652,
+    T651,
     // i"current_date"
-    T653,
+    T652,
     // i"curtime("
-    T654,
+    T653,
     // i"current_time"
-    T655,
+    T654,
     // i"date_add("
-    T656,
+    T655,
     // i"date_sub("
-    T657,
+    T656,
     // i"extract("
-    T658,
+    T657,
     // i"get_format"
-    T659,
+    T658,
     // i"now("
-    T660,
+    T659,
     // i"position("
-    T661,
+    T660,
     // i"sysdate("
-    T662,
+    T661,
     // i"timestampadd"
-    T663,
+    T662,
     // i"timestampdiff"
-    T664,
+    T663,
     // i"json_duality_object("
-    T665,
+    T664,
     // i"utc_date"
-    T666,
+    T665,
     // i"utc_time"
-    T667,
+    T666,
     // i"utc_timestamp"
-    T668,
+    T667,
     // i"ascii"
-    T669,
+    T668,
     // i"charset"
-    T670,
+    T669,
     // i"if"
-    T671,
+    T670,
     // i"format"
-    T672,
+    T671,
     // i"microsecond"
-    T673,
+    T672,
     // i"mod"
-    T674,
+    T673,
     // i"repeat"
-    T675,
+    T674,
     // i"reverse"
-    T676,
+    T675,
     // i"row_count"
-    T677,
+    T676,
     // i"weight_string"
-    T678,
+    T677,
     // i"returning"
-    T679,
+    T678,
     // i"linestring"
-    T680,
+    T679,
     // i"multilinestring"
-    T681,
+    T680,
     // i"multipoint"
-    T682,
+    T681,
     // i"multipolygon"
-    T683,
+    T682,
     // i"point"
-    T684,
+    T683,
     // i"polygon"
-    T685,
+    T684,
     // i"datetime"
-    T686,
+    T685,
     // i"trim("
-    T687,
+    T686,
     // i"leading"
-    T688,
+    T687,
     // i"trailing"
-    T689,
+    T688,
     // i"both"
-    T690,
+    T689,
     // i"mid("
-    T691,
+    T690,
     // i"substr("
-    T692,
+    T691,
     // i"substring("
-    T693,
+    T692,
     // i"when"
-    T694,
+    T693,
     // i"then"
-    T695,
+    T694,
     // i"else"
-    T696,
+    T695,
     // i"signed"
-    T697,
+    T696,
     // i"unsigned"
-    T698,
+    T697,
     // i"second_microsecond"
-    T699,
+    T698,
     // i"minute_microsecond"
-    T700,
+    T699,
     // i"minute_second"
-    T701,
+    T700,
     // i"hour_microsecond"
-    T702,
+    T701,
     // i"hour_second"
-    T703,
+    T702,
     // i"hour_minute"
-    T704,
+    T703,
     // i"day_microsecond"
-    T705,
+    T704,
     // i"day_second"
-    T706,
+    T705,
     // i"day_minute"
-    T707,
+    T706,
     // i"day_hour"
-    T708,
+    T707,
     // i"year_month"
-    T709,
+    T708,
     // i"absent"
-    T710,
+    T709,
     // i"channel"
-    T711,
+    T710,
     // i"return"
-    T712,
+    T711,
     // i"elseif"
-    T713,
+    T712,
     // i"case"
-    T714,
+    T713,
     // i"loop"
-    T715,
+    T714,
     // i"while"
-    T716,
+    T715,
     // i"declare"
-    T717,
+    T716,
     // i"condition"
-    T718,
+    T717,
     // i"sqlstate"
-    T719,
+    T718,
     // i"continue"
-    T720,
+    T719,
     // i"exit"
-    T721,
+    T720,
     // i"sqlwarning"
-    T722,
+    T721,
     // i"found"
-    T723,
+    T722,
     // i"sqlexception"
-    T724,
+    T723,
     // i"cursor"
-    T725,
+    T724,
     // i"iterate"
-    T726,
+    T725,
     // i"leave"
-    T727,
+    T726,
     // i"get"
-    T728,
+    T727,
     // i"stacked"
-    T729,
+    T728,
     // i"diagnostics"
-    T730,
+    T729,
     // i"number"
-    T731,
+    T730,
     // i"returned_sqlstate"
-    T732,
+    T731,
     // i"class_origin"
-    T733,
+    T732,
     // i"subclass_origin"
-    T734,
+    T733,
     // i"constraint_catalog"
-    T735,
+    T734,
     // i"constraint_schema"
-    T736,
+    T735,
     // i"constraint_name"
-    T737,
+    T736,
     // i"catalog_name"
-    T738,
+    T737,
     // i"schema_name"
-    T739,
+    T738,
     // i"table_name"
-    T740,
+    T739,
     // i"column_name"
-    T741,
+    T740,
     // i"cursor_name"
-    T742,
+    T741,
     // i"message_text"
-    T743,
+    T742,
     // i"mysql_errno"
-    T744,
+    T743,
     // i"signal"
-    T745,
+    T744,
     // i"resignal"
-    T746,
+    T745,
     // i"fetch"
-    T747,
+    T746,
     // i"at"
-    T748,
+    T747,
     // i"every"
-    T749,
+    T748,
     // i"starts"
-    T750,
+    T749,
     // i"ends"
-    T751,
+    T750,
     // i"enforced"
-    T752,
+    T751,
     // i"generated"
-    T753,
+    T752,
     // i"always"
-    T754,
+    T753,
     // i"virtual"
-    T755,
+    T754,
     // i"stored"
-    T756,
+    T755,
     // i"secondary"
-    T757,
+    T756,
     // i"auto_increment"
-    T758,
+    T757,
     // i"serial"
-    T759,
+    T758,
     // i"column_format"
-    T760,
+    T759,
     // i"srid"
-    T761,
+    T760,
     // i"secondary_engine_attribute"
-    T762,
+    T761,
     // i"external_format"
-    T763,
+    T762,
     // i"fixed"
-    T764,
+    T763,
     // i"dynamic"
-    T765,
+    T764,
     // i"disk"
-    T766,
+    T765,
     // i"match"
-    T767,
+    T766,
     // i"partial"
-    T768,
+    T767,
     // i"simple"
-    T769,
+    T768,
     // i"action"
-    T770,
+    T769,
     // i"btree"
-    T771,
+    T770,
     // i"rtree"
-    T772,
+    T771,
     // i"hash"
-    T773,
+    T772,
     // i"key_block_size"
-    T774,
+    T773,
     // i"visible"
-    T775,
+    T774,
     // i"invisible"
-    T776,
+    T775,
     // i"parser"
-    T777,
+    T776,
     // i"precision"
-    T778,
+    T777,
     // i"numeric"
-    T779,
+    T778,
     // i"bit"
-    T780,
+    T779,
     // i"bool"
-    T781,
+    T780,
     // i"varying"
-    T782,
+    T781,
     // i"national"
-    T783,
+    T782,
     // i"nvarchar"
-    T784,
+    T783,
     // i"nchar"
-    T785,
+    T784,
     // i"varbinary"
-    T786,
+    T785,
     // i"tinyblob"
-    T787,
+    T786,
     // i"blob"
-    T788,
+    T787,
     // i"mediumblob"
-    T789,
+    T788,
     // i"longblob"
-    T790,
+    T789,
     // i"long"
-    T791,
+    T790,
     // i"tinytext"
-    T792,
+    T791,
     // i"text"
-    T793,
+    T792,
     // i"mediumtext"
-    T794,
+    T793,
     // i"longtext"
-    T795,
+    T794,
     // i"enum"
-    T796,
+    T795,
     // i"vector"
-    T797,
+    T796,
     // i"geometry"
-    T798,
+    T797,
     // i"zerofill"
-    T799,
+    T798,
     // i"byte"
-    T800,
+    T799,
     // i"unicode"
-    T801,
+    T800,
     // i"secondary_engine"
-    T802,
+    T801,
     // i"max_rows"
-    T803,
+    T802,
     // i"min_rows"
-    T804,
+    T803,
     // i"avg_row_length"
-    T805,
+    T804,
     // i"compression"
-    T806,
+    T805,
     // i"pack_keys"
-    T807,
+    T806,
     // i"stats_auto_recalc"
-    T808,
+    T807,
     // i"stats_persistent"
-    T809,
+    T808,
     // i"stats_sample_pages"
-    T810,
+    T809,
     // i"table_checksum"
-    T811,
+    T810,
     // i"delay_key_write"
-    T812,
+    T811,
     // i"row_format"
-    T813,
+    T812,
     // i"compressed"
-    T814,
+    T813,
     // i"redundant"
-    T815,
+    T814,
     // i"compact"
-    T816,
+    T815,
     // i"union"
-    T817,
+    T816,
     // i"insert_method"
-    T818,
+    T817,
     // i"allow_missing_files"
-    T819,
+    T818,
     // i"auto_refresh"
-    T820,
+    T819,
     // i"strict_load"
-    T821,
+    T820,
     // i"verify_key_constraints"
-    T822,
+    T821,
     // i"auto_refresh_source"
-    T823,
+    T822,
     // i"files"
-    T824,
+    T823,
     // i"file_format"
-    T825,
+    T824,
     // i"file_name"
-    T826,
+    T825,
     // i"file_pattern"
-    T827,
+    T826,
     // i"file_prefix"
-    T828,
+    T827,
     // i"collate"
-    T829,
+    T828,
     // i"linear"
-    T830,
+    T829,
     // i"list"
-    T831,
+    T830,
     // i"subpartition"
-    T832,
+    T831,
     // i"subpartitions"
-    T833,
+    T832,
     // i"maxvalue"
-    T834,
+    T833,
     // i"unknown"
-    T835,
+    T834,
     // i"out"
-    T836,
+    T835,
     // i"inout"
-    T837,
+    T836,
     // i"header"
-    T838,
+    T837,
     // i"lines"
-    T839,
+    T838,
     // i"terminated"
-    T840,
+    T839,
     // i"optionally"
-    T841,
+    T840,
     // i"enclosed"
-    T842,
+    T841,
     // i"escaped"
-    T843,
+    T842,
     // i"starting"
-    T844,
+    T843,
     // i"initial"
-    T845,
+    T844,
     // i"authentication"
-    T846,
+    T845,
     // i"retain"
-    T847,
+    T846,
     // i"initiate"
-    T848,
+    T847,
     // i"registration"
-    T849,
+    T848,
     // i"unregister"
-    T850,
+    T849,
     // i"finish"
-    T851,
+    T850,
     // i"challenge_response"
-    T852,
+    T851,
     // i"factor"
-    T853,
+    T852,
     // i"no_write_to_binlog"
-    T854,
+    T853,
     // "+"
-    T855,
+    T854,
     // i"true"
-    T856,
+    T855,
     // i"false"
-    T857,
+    T856,
     // ":="
-    T858,
+    T857,
     // i"persist_only"
-    T859,
+    T858,
     // i"session"
-    T860,
+    T859,
     // i"max_queries_per_hour"
-    T861,
+    T860,
     // i"max_updates_per_hour"
-    T862,
+    T861,
     // i"max_connections_per_hour"
-    T863,
+    T862,
     // i"max_user_connections"
-    T864,
+    T863,
     // i"less"
-    T865,
+    T864,
     // i"than"
-    T866,
+    T865,
     // "{"
-    T867,
+    T866,
     // "}"
-    T868,
+    T867,
     // i"against"
-    T869,
+    T868,
     // i"cast("
-    T870,
+    T869,
     // i"zone"
-    T871,
+    T870,
     // "!"
-    T872,
+    T871,
     // "~"
-    T873,
+    T872,
     // "^"
-    T874,
+    T873,
     // "/"
-    T875,
+    T874,
     // "%"
-    T876,
+    T875,
     // i"div"
-    T877,
+    T876,
     // "<<"
-    T878,
+    T877,
     // ">>"
-    T879,
+    T878,
     // "&"
-    T880,
+    T879,
     // "|"
-    T881,
+    T880,
     // i"member"
-    T882,
+    T881,
     // i"sounds"
-    T883,
+    T882,
     // i"escape"
-    T884,
+    T883,
     // i"is"
-    T885,
+    T884,
     // "&&"
-    T886,
+    T885,
     // i"xor"
-    T887,
+    T886,
     // "||"
-    T888,
+    T887,
     // "."
-    T889,
+    T888,
     // i"names"
-    T890,
+    T889,
     // "@"
-    T891,
+    T890,
     // i"intersect"
-    T892,
+    T891,
     // i"oj"
-    T893,
+    T892,
     // i"group_replication"
-    T894,
+    T893,
     // i"rotate"
-    T895,
+    T894,
     // i"master"
-    T896,
+    T895,
     // i"tls"
-    T897,
+    T896,
     // i"keyring"
-    T898,
+    T897,
     // i"chain"
-    T899,
+    T898,
     // i"consistent"
-    T900,
+    T899,
     // i"snapshot"
+    T900,
+    // ![\n]
     T901,
     // [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
     T902,
@@ -1856,873 +1856,873 @@ impl TokenKind {
             TokenKind::T32 => "BlockComment",
             TokenKind::T33 => "HashComment",
             TokenKind::T34 => "DashComment",
-            TokenKind::T35 => "NonLineEnd",
-            TokenKind::T36 => "IdentifierStart",
-            TokenKind::T37 => "StorageSizeValue",
-            TokenKind::T38 => "StorageSizeWord",
-            TokenKind::T39 => "QuotedStorageSize",
-            TokenKind::T40 => "IdentifierPart",
-            TokenKind::T41 => "IdentifierWord",
-            TokenKind::T42 => "DotWordIdentifier",
-            TokenKind::T43 => "KeywordQualifiedPair",
-            TokenKind::T44 => "ExponentIdentifierWord",
-            TokenKind::T45 => "SignedExponent",
-            TokenKind::T46 => "ContextualFunctionName",
-            TokenKind::T47 => "OpenParen",
-            TokenKind::T48 => "LiteralIntroducer",
-            TokenKind::T49 => "SingleQuote",
-            TokenKind::T50 => "HexTail",
-            TokenKind::T51 => "BinaryTail",
-            TokenKind::T52 => "BacktickIdentifier",
-            TokenKind::T53 => "SingleQuotedText",
-            TokenKind::T54 => "DoubleQuotedText",
-            TokenKind::T55 => "QuotedText",
-            TokenKind::T56 => "AnyCharacter",
-            TokenKind::T57 => "NationalText",
-            TokenKind::T58 => "CharsetIntroducer",
-            TokenKind::T59 => "CharsetIdentifier",
-            TokenKind::T60 => "AtTextSuffix",
-            TokenKind::T61 => "AtNameCharacter",
-            TokenKind::T62 => "EmptyAtName",
-            TokenKind::T63 => "EmptyAtNameFollow",
-            TokenKind::T64 => "UnquotedHexLiteral",
-            TokenKind::T65 => "QuotedHexLiteral",
-            TokenKind::T66 => "HexPattern",
-            TokenKind::T67 => "UnquotedBinaryLiteral",
-            TokenKind::T68 => "QuotedBinaryLiteral",
-            TokenKind::T69 => "BinaryPattern",
-            TokenKind::T70 => "IntegerLiteral",
-            TokenKind::T71 => "LongLiteral",
-            TokenKind::T72 => "UnsignedLongLiteral",
-            TokenKind::T73 => "DecimalLiteral",
-            TokenKind::T74 => "DecimalPattern",
-            TokenKind::T75 => "FloatLiteral",
-            TokenKind::T76 => "FloatPattern",
-            TokenKind::T77 => "SystemScopeWord",
-            TokenKind::T78 => "SetScopeWord",
-            TokenKind::T79 => "DollarQuotedText",
-            TokenKind::T80 => "ForbiddenLvaluePrefix",
-            TokenKind::T81 => "PersistScopeWord",
-            TokenKind::T82 => "PersistQualifiedPair",
-            TokenKind::T83 => "NonDotCharacter",
-            TokenKind::T84 => "AtAtSign",
-            TokenKind::T85 => "SystemVariableWord",
-            TokenKind::T86 => "ReservedVariablePrefixWord",
-            TokenKind::T87 => "EscapedVariablePrefixWord",
-            TokenKind::T88 => "ForbiddenRvaluePrefix",
-            TokenKind::T89 => "DotCharacter",
-            TokenKind::T90 => "NonIdentifierPart",
-            TokenKind::T91 => "AdjacentScopedWord",
-            TokenKind::T92 => "AdjacentScopedDigitWord",
-            TokenKind::T93 => "DotDigitIdentifier",
-            TokenKind::T94 => "DigitCharacter",
-            TokenKind::T95 => "NonDigitCharacter",
-            TokenKind::T96 => "DigitScopeDot",
-            TokenKind::T97 => "NotEqual",
-            TokenKind::T98 => "Any",
-            TokenKind::T99 => "BigInt",
-            TokenKind::T100 => "Char",
-            TokenKind::T101 => "Columns",
-            TokenKind::T102 => "CurrentTimestamp",
-            TokenKind::T103 => "Database",
-            TokenKind::T104 => "Databases",
-            TokenKind::T105 => "Day",
-            TokenKind::T106 => "Decimal",
-            TokenKind::T107 => "Distinct",
-            TokenKind::T108 => "Double",
-            TokenKind::T109 => "Float",
-            TokenKind::T110 => "GeometryCollection",
-            TokenKind::T111 => "Hour",
-            TokenKind::T112 => "Int",
-            TokenKind::T113 => "Into",
-            TokenKind::T114 => "RelayThread",
-            TokenKind::T115 => "Key",
-            TokenKind::T116 => "MediumInt",
-            TokenKind::T117 => "Minute",
-            TokenKind::T118 => "Month",
-            TokenKind::T119 => "Quarter",
-            TokenKind::T120 => "Regexp",
-            TokenKind::T121 => "Second",
-            TokenKind::T122 => "SmallInt",
-            TokenKind::T123 => "TinyInt",
-            TokenKind::T124 => "VarChar",
-            TokenKind::T125 => "Week",
-            TokenKind::T126 => "Year",
-            TokenKind::T127 => "ContextualFunctionWord",
-            TokenKind::T128 => "ContextualKeywordWord",
-            TokenKind::T129 => "CharsetIntroducerWord",
-            TokenKind::T130 => "UnquotedIdentifierRejectedKeywords",
-            TokenKind::T131 => "UnquotedIdentifierWordToken",
-            TokenKind::T132 => "IdentifierRejectedKeywords",
-            TokenKind::T133 => "IdentifierWordToken",
-            TokenKind::T134 => "LabelIdentifierRejectedKeywords",
-            TokenKind::T135 => "LabelIdentifierWordToken",
-            TokenKind::T136 => "RoleIdentifierRejectedKeywords",
-            TokenKind::T137 => "RoleIdentifierWordToken",
-            TokenKind::T138 => "LValueIdentifierRejectedKeywords",
-            TokenKind::T139 => "LValueIdentifierWordToken",
-            TokenKind::T140 => "ReservedWord",
-            TokenKind::T141 => "UnambiguousKeywordWord",
-            TokenKind::T142 => "Ambiguous1Word",
-            TokenKind::T143 => "Ambiguous2Word",
-            TokenKind::T144 => "Ambiguous3Word",
-            TokenKind::T145 => "Ambiguous4Word",
-            TokenKind::T146 => "FunctionOnlyWord",
-            TokenKind::T147 => "IdentifierLiteralShape",
-            TokenKind::T148 => "\";\"",
-            TokenKind::T149 => "i\"alter\"",
-            TokenKind::T150 => "i\"procedure\"",
-            TokenKind::T151 => "i\"function\"",
-            TokenKind::T152 => "i\"library\"",
-            TokenKind::T153 => "i\"comment\"",
-            TokenKind::T154 => "i\"read\"",
-            TokenKind::T155 => "i\"only\"",
-            TokenKind::T156 => "\"=\"",
-            TokenKind::T157 => "i\"event\"",
-            TokenKind::T158 => "i\"rename\"",
-            TokenKind::T159 => "i\"to\"",
-            TokenKind::T160 => "i\"do\"",
-            TokenKind::T161 => "i\"on\"",
-            TokenKind::T162 => "i\"schedule\"",
-            TokenKind::T163 => "i\"completion\"",
-            TokenKind::T164 => "i\"not\"",
-            TokenKind::T165 => "i\"preserve\"",
-            TokenKind::T166 => "i\"logfile\"",
-            TokenKind::T167 => "i\"group\"",
-            TokenKind::T168 => "i\"add\"",
-            TokenKind::T169 => "i\"undofile\"",
-            TokenKind::T170 => "\",\"",
-            TokenKind::T171 => "i\"server\"",
-            TokenKind::T172 => "i\"table\"",
-            TokenKind::T173 => "i\"discard\"",
-            TokenKind::T174 => "i\"tablespace\"",
-            TokenKind::T175 => "i\"import\"",
-            TokenKind::T176 => "i\"secondary_load\"",
-            TokenKind::T177 => "i\"validate\"",
-            TokenKind::T178 => "i\"all\"",
-            TokenKind::T179 => "i\"rows\"",
-            TokenKind::T180 => "i\"guided\"",
-            TokenKind::T181 => "i\"off\"",
-            TokenKind::T182 => "i\"secondary_unload\"",
-            TokenKind::T183 => "i\"partition\"",
-            TokenKind::T184 => "i\"partitions\"",
-            TokenKind::T185 => "i\"drop\"",
-            TokenKind::T186 => "i\"rebuild\"",
-            TokenKind::T187 => "i\"optimize\"",
-            TokenKind::T188 => "i\"analyze\"",
-            TokenKind::T189 => "i\"check\"",
-            TokenKind::T190 => "i\"repair\"",
-            TokenKind::T191 => "i\"coalesce\"",
-            TokenKind::T192 => "i\"truncate\"",
-            TokenKind::T193 => "i\"reorganize\"",
-            TokenKind::T194 => "i\"exchange\"",
-            TokenKind::T195 => "i\"with\"",
-            TokenKind::T196 => "i\"column\"",
-            TokenKind::T197 => "\"(\"",
-            TokenKind::T198 => "\")\"",
-            TokenKind::T199 => "i\"change\"",
-            TokenKind::T200 => "i\"modify\"",
-            TokenKind::T201 => "i\"foreign\"",
-            TokenKind::T202 => "i\"primary\"",
-            TokenKind::T203 => "i\"constraint\"",
-            TokenKind::T204 => "i\"disable\"",
-            TokenKind::T205 => "i\"keys\"",
-            TokenKind::T206 => "i\"enable\"",
-            TokenKind::T207 => "i\"index\"",
-            TokenKind::T208 => "i\"as\"",
-            TokenKind::T209 => "i\"convert\"",
-            TokenKind::T210 => "i\"default\"",
-            TokenKind::T211 => "i\"force\"",
-            TokenKind::T212 => "i\"order\"",
-            TokenKind::T213 => "i\"by\"",
-            TokenKind::T214 => "i\"set\"",
-            TokenKind::T215 => "i\"masking\"",
-            TokenKind::T216 => "i\"policy\"",
-            TokenKind::T217 => "i\"after\"",
-            TokenKind::T218 => "i\"first\"",
-            TokenKind::T219 => "i\"restrict\"",
-            TokenKind::T220 => "i\"cascade\"",
-            TokenKind::T221 => "i\"without\"",
-            TokenKind::T222 => "i\"validation\"",
-            TokenKind::T223 => "i\"remove\"",
-            TokenKind::T224 => "i\"partitioning\"",
-            TokenKind::T225 => "i\"datafile\"",
-            TokenKind::T226 => "i\"undo\"",
-            TokenKind::T227 => "i\"active\"",
-            TokenKind::T228 => "i\"inactive\"",
-            TokenKind::T229 => "i\"initial_size\"",
-            TokenKind::T230 => "i\"view\"",
-            TokenKind::T231 => "i\"materialized\"",
-            TokenKind::T232 => "i\"cascaded\"",
-            TokenKind::T233 => "i\"local\"",
-            TokenKind::T234 => "i\"option\"",
-            TokenKind::T235 => "i\"create\"",
-            TokenKind::T236 => "i\"temporary\"",
-            TokenKind::T237 => "i\"external\"",
-            TokenKind::T238 => "i\"like\"",
-            TokenKind::T239 => "i\"replace\"",
-            TokenKind::T240 => "i\"ignore\"",
-            TokenKind::T241 => "i\"language\"",
-            TokenKind::T242 => "i\"returns\"",
-            TokenKind::T243 => "i\"aggregate\"",
-            TokenKind::T244 => "i\"string\"",
-            TokenKind::T245 => "i\"real\"",
-            TokenKind::T246 => "i\"soname\"",
-            TokenKind::T247 => "i\"deterministic\"",
-            TokenKind::T248 => "i\"using\"",
-            TokenKind::T249 => "i\"sql\"",
-            TokenKind::T250 => "i\"no\"",
-            TokenKind::T251 => "i\"contains\"",
-            TokenKind::T252 => "i\"reads\"",
-            TokenKind::T253 => "i\"data\"",
-            TokenKind::T254 => "i\"modifies\"",
-            TokenKind::T255 => "i\"security\"",
-            TokenKind::T256 => "i\"definer\"",
-            TokenKind::T257 => "i\"invoker\"",
-            TokenKind::T258 => "i\"unique\"",
-            TokenKind::T259 => "i\"fulltext\"",
-            TokenKind::T260 => "i\"spatial\"",
-            TokenKind::T261 => "i\"type\"",
-            TokenKind::T262 => "i\"wrapper\"",
-            TokenKind::T263 => "i\"options\"",
-            TokenKind::T264 => "i\"host\"",
-            TokenKind::T265 => "i\"user\"",
-            TokenKind::T266 => "i\"password\"",
-            TokenKind::T267 => "i\"socket\"",
-            TokenKind::T268 => "i\"owner\"",
-            TokenKind::T269 => "i\"port\"",
-            TokenKind::T270 => "i\"use\"",
-            TokenKind::T271 => "i\"undo_buffer_size\"",
-            TokenKind::T272 => "i\"redo_buffer_size\"",
-            TokenKind::T273 => "i\"autoextend_size\"",
-            TokenKind::T274 => "i\"max_size\"",
-            TokenKind::T275 => "i\"extent_size\"",
-            TokenKind::T276 => "i\"nodegroup\"",
-            TokenKind::T277 => "i\"storage\"",
-            TokenKind::T278 => "i\"engine\"",
-            TokenKind::T279 => "i\"wait\"",
-            TokenKind::T280 => "i\"no_wait\"",
-            TokenKind::T281 => "i\"file_block_size\"",
-            TokenKind::T282 => "i\"encryption\"",
-            TokenKind::T283 => "i\"engine_attribute\"",
-            TokenKind::T284 => "i\"json\"",
-            TokenKind::T285 => "i\"relational\"",
-            TokenKind::T286 => "i\"duality\"",
-            TokenKind::T287 => "i\"or\"",
-            TokenKind::T288 => "i\"algorithm\"",
-            TokenKind::T289 => "i\"undefined\"",
-            TokenKind::T290 => "i\"merge\"",
-            TokenKind::T291 => "i\"temptable\"",
-            TokenKind::T292 => "i\"trigger\"",
-            TokenKind::T293 => "i\"before\"",
-            TokenKind::T294 => "i\"insert\"",
-            TokenKind::T295 => "i\"update\"",
-            TokenKind::T296 => "i\"delete\"",
-            TokenKind::T297 => "i\"for\"",
-            TokenKind::T298 => "i\"each\"",
-            TokenKind::T299 => "i\"row\"",
-            TokenKind::T300 => "i\"follows\"",
-            TokenKind::T301 => "i\"precedes\"",
-            TokenKind::T302 => "i\"role\"",
-            TokenKind::T303 => "i\"reference\"",
-            TokenKind::T304 => "i\"system\"",
-            TokenKind::T305 => "i\"name\"",
-            TokenKind::T306 => "i\"definition\"",
-            TokenKind::T307 => "i\"organization\"",
-            TokenKind::T308 => "i\"identified\"",
-            TokenKind::T309 => "i\"description\"",
-            TokenKind::T310 => "i\"tables\"",
-            TokenKind::T311 => "i\"from\"",
-            TokenKind::T312 => "i\"call\"",
-            TokenKind::T313 => "i\"quick\"",
-            TokenKind::T314 => "i\"low_priority\"",
-            TokenKind::T315 => "i\"handler\"",
-            TokenKind::T316 => "i\"open\"",
-            TokenKind::T317 => "i\"close\"",
-            TokenKind::T318 => "i\"next\"",
-            TokenKind::T319 => "i\"prev\"",
-            TokenKind::T320 => "i\"last\"",
-            TokenKind::T321 => "\"<\"",
-            TokenKind::T322 => "\">\"",
-            TokenKind::T323 => "\"<=\"",
-            TokenKind::T324 => "\">=\"",
-            TokenKind::T325 => "i\"delayed\"",
-            TokenKind::T326 => "i\"high_priority\"",
-            TokenKind::T327 => "i\"values\"",
-            TokenKind::T328 => "i\"value\"",
-            TokenKind::T329 => "i\"duplicate\"",
-            TokenKind::T330 => "i\"xml\"",
-            TokenKind::T331 => "i\"concurrent\"",
-            TokenKind::T332 => "i\"infile\"",
-            TokenKind::T333 => "i\"url\"",
-            TokenKind::T334 => "i\"uri\"",
-            TokenKind::T335 => "i\"s3\"",
-            TokenKind::T336 => "i\"in\"",
-            TokenKind::T337 => "i\"bulk\"",
-            TokenKind::T338 => "i\"parallel\"",
-            TokenKind::T339 => "i\"memory\"",
-            TokenKind::T340 => "i\"straight_join\"",
-            TokenKind::T341 => "i\"sql_small_result\"",
-            TokenKind::T342 => "i\"sql_big_result\"",
-            TokenKind::T343 => "i\"sql_buffer_result\"",
-            TokenKind::T344 => "i\"sql_calc_found_rows\"",
-            TokenKind::T345 => "i\"limit\"",
-            TokenKind::T346 => "i\"offset\"",
-            TokenKind::T347 => "\"?\"",
-            TokenKind::T348 => "i\"outfile\"",
-            TokenKind::T349 => "i\"parameters\"",
-            TokenKind::T350 => "i\"dumpfile\"",
-            TokenKind::T351 => "i\"having\"",
-            TokenKind::T352 => "i\"qualify\"",
-            TokenKind::T353 => "i\"window\"",
-            TokenKind::T354 => "i\"range\"",
-            TokenKind::T355 => "i\"groups\"",
-            TokenKind::T356 => "i\"unbounded\"",
-            TokenKind::T357 => "i\"preceding\"",
-            TokenKind::T358 => "i\"interval\"",
-            TokenKind::T359 => "i\"current\"",
-            TokenKind::T360 => "i\"between\"",
-            TokenKind::T361 => "i\"and\"",
-            TokenKind::T362 => "i\"following\"",
-            TokenKind::T363 => "i\"exclude\"",
-            TokenKind::T364 => "i\"ties\"",
-            TokenKind::T365 => "i\"others\"",
-            TokenKind::T366 => "i\"recursive\"",
-            TokenKind::T367 => "i\"rollup\"",
-            TokenKind::T368 => "i\"cube\"",
-            TokenKind::T369 => "i\"grouping\"",
-            TokenKind::T370 => "i\"sets\"",
-            TokenKind::T371 => "i\"asc\"",
-            TokenKind::T372 => "i\"desc\"",
-            TokenKind::T373 => "i\"dual\"",
-            TokenKind::T374 => "i\"sql_no_cache\"",
-            TokenKind::T375 => "i\"of\"",
-            TokenKind::T376 => "i\"lock\"",
-            TokenKind::T377 => "i\"share\"",
-            TokenKind::T378 => "i\"mode\"",
-            TokenKind::T379 => "i\"skip\"",
-            TokenKind::T380 => "i\"locked\"",
-            TokenKind::T381 => "i\"nowait\"",
-            TokenKind::T382 => "\"*\"",
-            TokenKind::T383 => "i\"where\"",
-            TokenKind::T384 => "i\"natural\"",
-            TokenKind::T385 => "i\"inner\"",
-            TokenKind::T386 => "i\"join\"",
-            TokenKind::T387 => "i\"left\"",
-            TokenKind::T388 => "i\"right\"",
-            TokenKind::T389 => "i\"outer\"",
-            TokenKind::T390 => "i\"cross\"",
-            TokenKind::T391 => "i\"lateral\"",
-            TokenKind::T392 => "i\"json_table\"",
-            TokenKind::T393 => "i\"ordinality\"",
-            TokenKind::T394 => "i\"exists\"",
-            TokenKind::T395 => "i\"path\"",
-            TokenKind::T396 => "i\"nested\"",
-            TokenKind::T397 => "i\"empty\"",
-            TokenKind::T398 => "i\"error\"",
-            TokenKind::T399 => "i\"null\"",
-            TokenKind::T400 => "i\"begin\"",
-            TokenKind::T401 => "i\"work\"",
-            TokenKind::T402 => "i\"savepoint\"",
-            TokenKind::T403 => "i\"rollback\"",
-            TokenKind::T404 => "i\"release\"",
-            TokenKind::T405 => "i\"instance\"",
-            TokenKind::T406 => "i\"backup\"",
-            TokenKind::T407 => "i\"unlock\"",
-            TokenKind::T408 => "i\"write\"",
-            TokenKind::T409 => "i\"xa\"",
-            TokenKind::T410 => "i\"start\"",
-            TokenKind::T411 => "i\"resume\"",
-            TokenKind::T412 => "i\"end\"",
-            TokenKind::T413 => "i\"suspend\"",
-            TokenKind::T414 => "i\"migrate\"",
-            TokenKind::T415 => "i\"prepare\"",
-            TokenKind::T416 => "i\"commit\"",
-            TokenKind::T417 => "i\"one\"",
-            TokenKind::T418 => "i\"phase\"",
-            TokenKind::T419 => "i\"recover\"",
-            TokenKind::T420 => "i\"xid\"",
-            TokenKind::T421 => "i\"purge\"",
-            TokenKind::T422 => "i\"reset\"",
-            TokenKind::T423 => "i\"persist\"",
-            TokenKind::T424 => "i\"binary\"",
-            TokenKind::T425 => "i\"logs\"",
-            TokenKind::T426 => "i\"gtids\"",
-            TokenKind::T427 => "i\"replica\"",
-            TokenKind::T428 => "i\"replication\"",
-            TokenKind::T429 => "i\"source\"",
-            TokenKind::T430 => "i\"source_host\"",
-            TokenKind::T431 => "i\"network_namespace\"",
-            TokenKind::T432 => "i\"source_bind\"",
-            TokenKind::T433 => "i\"source_user\"",
-            TokenKind::T434 => "i\"source_password\"",
-            TokenKind::T435 => "i\"source_port\"",
-            TokenKind::T436 => "i\"source_connect_retry\"",
-            TokenKind::T437 => "i\"source_retry_count\"",
-            TokenKind::T438 => "i\"source_delay\"",
-            TokenKind::T439 => "i\"source_ssl\"",
-            TokenKind::T440 => "i\"source_ssl_ca\"",
-            TokenKind::T441 => "i\"source_ssl_capath\"",
-            TokenKind::T442 => "i\"source_tls_version\"",
-            TokenKind::T443 => "i\"source_ssl_cert\"",
-            TokenKind::T444 => "i\"source_tls_ciphersuites\"",
-            TokenKind::T445 => "i\"source_ssl_cipher\"",
-            TokenKind::T446 => "i\"source_ssl_key\"",
-            TokenKind::T447 => "i\"source_ssl_verify_server_cert\"",
-            TokenKind::T448 => "i\"source_ssl_crl\"",
-            TokenKind::T449 => "i\"source_ssl_crlpath\"",
-            TokenKind::T450 => "i\"source_public_key_path\"",
-            TokenKind::T451 => "i\"get_source_public_key\"",
-            TokenKind::T452 => "i\"source_heartbeat_period\"",
-            TokenKind::T453 => "i\"ignore_server_ids\"",
-            TokenKind::T454 => "i\"source_compression_algorithms\"",
-            TokenKind::T455 => "i\"source_zstd_compression_level\"",
-            TokenKind::T456 => "i\"source_auto_position\"",
-            TokenKind::T457 => "i\"privilege_checks_user\"",
-            TokenKind::T458 => "i\"require_row_format\"",
-            TokenKind::T459 => "i\"require_table_primary_key_check\"",
-            TokenKind::T460 => "i\"source_connection_auto_failover\"",
-            TokenKind::T461 => "i\"assign_gtids_to_anonymous_transactions\"",
-            TokenKind::T462 => "i\"gtid_only\"",
-            TokenKind::T463 => "i\"stream\"",
-            TokenKind::T464 => "i\"generate\"",
-            TokenKind::T465 => "i\"source_log_file\"",
-            TokenKind::T466 => "i\"source_log_pos\"",
-            TokenKind::T467 => "i\"relay_log_file\"",
-            TokenKind::T468 => "i\"relay_log_pos\"",
-            TokenKind::T469 => "i\"filter\"",
-            TokenKind::T470 => "i\"replicate_do_db\"",
-            TokenKind::T471 => "i\"replicate_ignore_db\"",
-            TokenKind::T472 => "i\"replicate_do_table\"",
-            TokenKind::T473 => "i\"replicate_ignore_table\"",
-            TokenKind::T474 => "i\"replicate_wild_do_table\"",
-            TokenKind::T475 => "i\"replicate_wild_ignore_table\"",
-            TokenKind::T476 => "i\"replicate_rewrite_db\"",
-            TokenKind::T477 => "i\"until\"",
-            TokenKind::T478 => "i\"stop\"",
-            TokenKind::T479 => "i\"sql_before_gtids\"",
-            TokenKind::T480 => "i\"sql_after_gtids\"",
-            TokenKind::T481 => "i\"sql_after_mts_gaps\"",
-            TokenKind::T482 => "i\"default_auth\"",
-            TokenKind::T483 => "i\"plugin_dir\"",
-            TokenKind::T484 => "i\"sql_thread\"",
-            TokenKind::T485 => "i\"slave\"",
-            TokenKind::T486 => "i\"deallocate\"",
-            TokenKind::T487 => "i\"execute\"",
-            TokenKind::T488 => "i\"clone\"",
-            TokenKind::T489 => "i\"directory\"",
-            TokenKind::T490 => "\":\"",
-            TokenKind::T491 => "i\"require\"",
-            TokenKind::T492 => "i\"ssl\"",
-            TokenKind::T493 => "i\"old\"",
-            TokenKind::T494 => "i\"none\"",
-            TokenKind::T495 => "i\"session_user(\"",
-            TokenKind::T496 => "i\"system_user(\"",
-            TokenKind::T497 => "i\"attribute\"",
-            TokenKind::T498 => "i\"x509\"",
-            TokenKind::T499 => "i\"account\"",
-            TokenKind::T500 => "i\"expire\"",
-            TokenKind::T501 => "i\"never\"",
-            TokenKind::T502 => "i\"history\"",
-            TokenKind::T503 => "i\"reuse\"",
-            TokenKind::T504 => "i\"optional\"",
-            TokenKind::T505 => "i\"failed_login_attempts\"",
-            TokenKind::T506 => "i\"password_lock_time\"",
-            TokenKind::T507 => "i\"grant\"",
-            TokenKind::T508 => "i\"admin\"",
-            TokenKind::T509 => "i\"privileges\"",
-            TokenKind::T510 => "i\"proxy\"",
-            TokenKind::T511 => "i\"except\"",
-            TokenKind::T512 => "i\"revoke\"",
-            TokenKind::T513 => "i\"select\"",
-            TokenKind::T514 => "i\"references\"",
-            TokenKind::T515 => "i\"usage\"",
-            TokenKind::T516 => "i\"reload\"",
-            TokenKind::T517 => "i\"shutdown\"",
-            TokenKind::T518 => "i\"process\"",
-            TokenKind::T519 => "i\"file\"",
-            TokenKind::T520 => "i\"super\"",
-            TokenKind::T521 => "i\"show\"",
-            TokenKind::T522 => "i\"routine\"",
-            TokenKind::T523 => "i\"client\"",
-            TokenKind::T524 => "i\"cipher\"",
-            TokenKind::T525 => "i\"issuer\"",
-            TokenKind::T526 => "i\"subject\"",
-            TokenKind::T527 => "i\"checksum\"",
-            TokenKind::T528 => "i\"extended\"",
-            TokenKind::T529 => "i\"manual\"",
-            TokenKind::T530 => "i\"auto\"",
-            TokenKind::T531 => "i\"buckets\"",
-            TokenKind::T532 => "i\"histogram\"",
-            TokenKind::T533 => "i\"upgrade\"",
-            TokenKind::T534 => "i\"fast\"",
-            TokenKind::T535 => "i\"medium\"",
-            TokenKind::T536 => "i\"changed\"",
-            TokenKind::T537 => "i\"use_frm\"",
-            TokenKind::T538 => "i\"uninstall\"",
-            TokenKind::T539 => "i\"plugin\"",
-            TokenKind::T540 => "i\"component\"",
-            TokenKind::T541 => "i\"install\"",
-            TokenKind::T542 => "i\"global\"",
-            TokenKind::T543 => "i\"transaction\"",
-            TokenKind::T544 => "i\"random\"",
-            TokenKind::T545 => "i\"isolation\"",
-            TokenKind::T546 => "i\"level\"",
-            TokenKind::T547 => "i\"repeatable\"",
-            TokenKind::T548 => "i\"committed\"",
-            TokenKind::T549 => "i\"uncommitted\"",
-            TokenKind::T550 => "i\"serializable\"",
-            TokenKind::T551 => "i\"full\"",
-            TokenKind::T552 => "i\"triggers\"",
-            TokenKind::T553 => "i\"events\"",
-            TokenKind::T554 => "i\"status\"",
-            TokenKind::T555 => "i\"parse_tree\"",
-            TokenKind::T556 => "i\"plugins\"",
-            TokenKind::T557 => "i\"mutex\"",
-            TokenKind::T558 => "i\"log\"",
-            TokenKind::T559 => "i\"replicas\"",
-            TokenKind::T560 => "i\"binlog\"",
-            TokenKind::T561 => "i\"relaylog\"",
-            TokenKind::T562 => "i\"indexes\"",
-            TokenKind::T563 => "i\"engines\"",
-            TokenKind::T564 => "i\"count(\"",
-            TokenKind::T565 => "i\"warnings\"",
-            TokenKind::T566 => "i\"errors\"",
-            TokenKind::T567 => "i\"profiles\"",
-            TokenKind::T568 => "i\"profile\"",
-            TokenKind::T569 => "i\"query\"",
-            TokenKind::T570 => "i\"processlist\"",
-            TokenKind::T571 => "i\"variables\"",
-            TokenKind::T572 => "i\"collation\"",
-            TokenKind::T573 => "i\"grants\"",
-            TokenKind::T574 => "i\"code\"",
-            TokenKind::T575 => "i\"block\"",
-            TokenKind::T576 => "i\"io\"",
-            TokenKind::T577 => "i\"context\"",
-            TokenKind::T578 => "i\"switches\"",
-            TokenKind::T579 => "i\"page\"",
-            TokenKind::T580 => "i\"faults\"",
-            TokenKind::T581 => "i\"cpu\"",
-            TokenKind::T582 => "i\"ipc\"",
-            TokenKind::T583 => "i\"swaps\"",
-            TokenKind::T584 => "i\"cache\"",
-            TokenKind::T585 => "i\"flush\"",
-            TokenKind::T586 => "i\"kill\"",
-            TokenKind::T587 => "i\"connection\"",
-            TokenKind::T588 => "i\"load\"",
-            TokenKind::T589 => "i\"user_resources\"",
-            TokenKind::T590 => "i\"relay\"",
-            TokenKind::T591 => "i\"optimizer_costs\"",
-            TokenKind::T592 => "i\"general\"",
-            TokenKind::T593 => "i\"slow\"",
-            TokenKind::T594 => "i\"export\"",
-            TokenKind::T595 => "i\"leaves\"",
-            TokenKind::T596 => "i\"resource\"",
-            TokenKind::T597 => "i\"vcpu\"",
-            TokenKind::T598 => "\"-\"",
-            TokenKind::T599 => "i\"thread_priority\"",
-            TokenKind::T600 => "i\"explain\"",
-            TokenKind::T601 => "i\"describe\"",
-            TokenKind::T602 => "i\"help\"",
-            TokenKind::T603 => "i\"restart\"",
-            TokenKind::T604 => "\"<=>\"",
-            TokenKind::T605 => "i\"array\"",
-            TokenKind::T606 => "\"->\"",
-            TokenKind::T607 => "\"->>\"",
-            TokenKind::T608 => "i\"avg\"",
-            TokenKind::T609 => "i\"bit_and(\"",
-            TokenKind::T610 => "i\"bit_or(\"",
-            TokenKind::T611 => "i\"bit_xor(\"",
-            TokenKind::T612 => "i\"st_collect(\"",
-            TokenKind::T613 => "i\"min(\"",
-            TokenKind::T614 => "i\"max(\"",
-            TokenKind::T615 => "i\"stddev(\"",
-            TokenKind::T616 => "i\"stddev_pop(\"",
-            TokenKind::T617 => "i\"std(\"",
-            TokenKind::T618 => "i\"variance(\"",
-            TokenKind::T619 => "i\"var_pop(\"",
-            TokenKind::T620 => "i\"stddev_samp(\"",
-            TokenKind::T621 => "i\"var_samp(\"",
-            TokenKind::T622 => "i\"sum(\"",
-            TokenKind::T623 => "i\"group_concat(\"",
-            TokenKind::T624 => "i\"separator\"",
-            TokenKind::T625 => "i\"row_number\"",
-            TokenKind::T626 => "i\"rank\"",
-            TokenKind::T627 => "i\"dense_rank\"",
-            TokenKind::T628 => "i\"cume_dist\"",
-            TokenKind::T629 => "i\"percent_rank\"",
-            TokenKind::T630 => "i\"ntile\"",
-            TokenKind::T631 => "i\"lead\"",
-            TokenKind::T632 => "i\"lag\"",
-            TokenKind::T633 => "i\"first_value\"",
-            TokenKind::T634 => "i\"last_value\"",
-            TokenKind::T635 => "i\"nth_value\"",
-            TokenKind::T636 => "i\"bernoulli\"",
-            TokenKind::T637 => "i\"tablesample\"",
-            TokenKind::T638 => "i\"over\"",
-            TokenKind::T639 => "i\"respect\"",
-            TokenKind::T640 => "i\"nulls\"",
-            TokenKind::T641 => "i\"json_arrayagg(\"",
-            TokenKind::T642 => "i\"json_objectagg(\"",
-            TokenKind::T643 => "i\"boolean\"",
-            TokenKind::T644 => "i\"expansion\"",
-            TokenKind::T645 => "i\"current_user\"",
-            TokenKind::T646 => "i\"date\"",
-            TokenKind::T647 => "i\"json_value\"",
-            TokenKind::T648 => "i\"time\"",
-            TokenKind::T649 => "i\"timestamp\"",
-            TokenKind::T650 => "i\"adddate(\"",
-            TokenKind::T651 => "i\"subdate(\"",
-            TokenKind::T652 => "i\"curdate(\"",
-            TokenKind::T653 => "i\"current_date\"",
-            TokenKind::T654 => "i\"curtime(\"",
-            TokenKind::T655 => "i\"current_time\"",
-            TokenKind::T656 => "i\"date_add(\"",
-            TokenKind::T657 => "i\"date_sub(\"",
-            TokenKind::T658 => "i\"extract(\"",
-            TokenKind::T659 => "i\"get_format\"",
-            TokenKind::T660 => "i\"now(\"",
-            TokenKind::T661 => "i\"position(\"",
-            TokenKind::T662 => "i\"sysdate(\"",
-            TokenKind::T663 => "i\"timestampadd\"",
-            TokenKind::T664 => "i\"timestampdiff\"",
-            TokenKind::T665 => "i\"json_duality_object(\"",
-            TokenKind::T666 => "i\"utc_date\"",
-            TokenKind::T667 => "i\"utc_time\"",
-            TokenKind::T668 => "i\"utc_timestamp\"",
-            TokenKind::T669 => "i\"ascii\"",
-            TokenKind::T670 => "i\"charset\"",
-            TokenKind::T671 => "i\"if\"",
-            TokenKind::T672 => "i\"format\"",
-            TokenKind::T673 => "i\"microsecond\"",
-            TokenKind::T674 => "i\"mod\"",
-            TokenKind::T675 => "i\"repeat\"",
-            TokenKind::T676 => "i\"reverse\"",
-            TokenKind::T677 => "i\"row_count\"",
-            TokenKind::T678 => "i\"weight_string\"",
-            TokenKind::T679 => "i\"returning\"",
-            TokenKind::T680 => "i\"linestring\"",
-            TokenKind::T681 => "i\"multilinestring\"",
-            TokenKind::T682 => "i\"multipoint\"",
-            TokenKind::T683 => "i\"multipolygon\"",
-            TokenKind::T684 => "i\"point\"",
-            TokenKind::T685 => "i\"polygon\"",
-            TokenKind::T686 => "i\"datetime\"",
-            TokenKind::T687 => "i\"trim(\"",
-            TokenKind::T688 => "i\"leading\"",
-            TokenKind::T689 => "i\"trailing\"",
-            TokenKind::T690 => "i\"both\"",
-            TokenKind::T691 => "i\"mid(\"",
-            TokenKind::T692 => "i\"substr(\"",
-            TokenKind::T693 => "i\"substring(\"",
-            TokenKind::T694 => "i\"when\"",
-            TokenKind::T695 => "i\"then\"",
-            TokenKind::T696 => "i\"else\"",
-            TokenKind::T697 => "i\"signed\"",
-            TokenKind::T698 => "i\"unsigned\"",
-            TokenKind::T699 => "i\"second_microsecond\"",
-            TokenKind::T700 => "i\"minute_microsecond\"",
-            TokenKind::T701 => "i\"minute_second\"",
-            TokenKind::T702 => "i\"hour_microsecond\"",
-            TokenKind::T703 => "i\"hour_second\"",
-            TokenKind::T704 => "i\"hour_minute\"",
-            TokenKind::T705 => "i\"day_microsecond\"",
-            TokenKind::T706 => "i\"day_second\"",
-            TokenKind::T707 => "i\"day_minute\"",
-            TokenKind::T708 => "i\"day_hour\"",
-            TokenKind::T709 => "i\"year_month\"",
-            TokenKind::T710 => "i\"absent\"",
-            TokenKind::T711 => "i\"channel\"",
-            TokenKind::T712 => "i\"return\"",
-            TokenKind::T713 => "i\"elseif\"",
-            TokenKind::T714 => "i\"case\"",
-            TokenKind::T715 => "i\"loop\"",
-            TokenKind::T716 => "i\"while\"",
-            TokenKind::T717 => "i\"declare\"",
-            TokenKind::T718 => "i\"condition\"",
-            TokenKind::T719 => "i\"sqlstate\"",
-            TokenKind::T720 => "i\"continue\"",
-            TokenKind::T721 => "i\"exit\"",
-            TokenKind::T722 => "i\"sqlwarning\"",
-            TokenKind::T723 => "i\"found\"",
-            TokenKind::T724 => "i\"sqlexception\"",
-            TokenKind::T725 => "i\"cursor\"",
-            TokenKind::T726 => "i\"iterate\"",
-            TokenKind::T727 => "i\"leave\"",
-            TokenKind::T728 => "i\"get\"",
-            TokenKind::T729 => "i\"stacked\"",
-            TokenKind::T730 => "i\"diagnostics\"",
-            TokenKind::T731 => "i\"number\"",
-            TokenKind::T732 => "i\"returned_sqlstate\"",
-            TokenKind::T733 => "i\"class_origin\"",
-            TokenKind::T734 => "i\"subclass_origin\"",
-            TokenKind::T735 => "i\"constraint_catalog\"",
-            TokenKind::T736 => "i\"constraint_schema\"",
-            TokenKind::T737 => "i\"constraint_name\"",
-            TokenKind::T738 => "i\"catalog_name\"",
-            TokenKind::T739 => "i\"schema_name\"",
-            TokenKind::T740 => "i\"table_name\"",
-            TokenKind::T741 => "i\"column_name\"",
-            TokenKind::T742 => "i\"cursor_name\"",
-            TokenKind::T743 => "i\"message_text\"",
-            TokenKind::T744 => "i\"mysql_errno\"",
-            TokenKind::T745 => "i\"signal\"",
-            TokenKind::T746 => "i\"resignal\"",
-            TokenKind::T747 => "i\"fetch\"",
-            TokenKind::T748 => "i\"at\"",
-            TokenKind::T749 => "i\"every\"",
-            TokenKind::T750 => "i\"starts\"",
-            TokenKind::T751 => "i\"ends\"",
-            TokenKind::T752 => "i\"enforced\"",
-            TokenKind::T753 => "i\"generated\"",
-            TokenKind::T754 => "i\"always\"",
-            TokenKind::T755 => "i\"virtual\"",
-            TokenKind::T756 => "i\"stored\"",
-            TokenKind::T757 => "i\"secondary\"",
-            TokenKind::T758 => "i\"auto_increment\"",
-            TokenKind::T759 => "i\"serial\"",
-            TokenKind::T760 => "i\"column_format\"",
-            TokenKind::T761 => "i\"srid\"",
-            TokenKind::T762 => "i\"secondary_engine_attribute\"",
-            TokenKind::T763 => "i\"external_format\"",
-            TokenKind::T764 => "i\"fixed\"",
-            TokenKind::T765 => "i\"dynamic\"",
-            TokenKind::T766 => "i\"disk\"",
-            TokenKind::T767 => "i\"match\"",
-            TokenKind::T768 => "i\"partial\"",
-            TokenKind::T769 => "i\"simple\"",
-            TokenKind::T770 => "i\"action\"",
-            TokenKind::T771 => "i\"btree\"",
-            TokenKind::T772 => "i\"rtree\"",
-            TokenKind::T773 => "i\"hash\"",
-            TokenKind::T774 => "i\"key_block_size\"",
-            TokenKind::T775 => "i\"visible\"",
-            TokenKind::T776 => "i\"invisible\"",
-            TokenKind::T777 => "i\"parser\"",
-            TokenKind::T778 => "i\"precision\"",
-            TokenKind::T779 => "i\"numeric\"",
-            TokenKind::T780 => "i\"bit\"",
-            TokenKind::T781 => "i\"bool\"",
-            TokenKind::T782 => "i\"varying\"",
-            TokenKind::T783 => "i\"national\"",
-            TokenKind::T784 => "i\"nvarchar\"",
-            TokenKind::T785 => "i\"nchar\"",
-            TokenKind::T786 => "i\"varbinary\"",
-            TokenKind::T787 => "i\"tinyblob\"",
-            TokenKind::T788 => "i\"blob\"",
-            TokenKind::T789 => "i\"mediumblob\"",
-            TokenKind::T790 => "i\"longblob\"",
-            TokenKind::T791 => "i\"long\"",
-            TokenKind::T792 => "i\"tinytext\"",
-            TokenKind::T793 => "i\"text\"",
-            TokenKind::T794 => "i\"mediumtext\"",
-            TokenKind::T795 => "i\"longtext\"",
-            TokenKind::T796 => "i\"enum\"",
-            TokenKind::T797 => "i\"vector\"",
-            TokenKind::T798 => "i\"geometry\"",
-            TokenKind::T799 => "i\"zerofill\"",
-            TokenKind::T800 => "i\"byte\"",
-            TokenKind::T801 => "i\"unicode\"",
-            TokenKind::T802 => "i\"secondary_engine\"",
-            TokenKind::T803 => "i\"max_rows\"",
-            TokenKind::T804 => "i\"min_rows\"",
-            TokenKind::T805 => "i\"avg_row_length\"",
-            TokenKind::T806 => "i\"compression\"",
-            TokenKind::T807 => "i\"pack_keys\"",
-            TokenKind::T808 => "i\"stats_auto_recalc\"",
-            TokenKind::T809 => "i\"stats_persistent\"",
-            TokenKind::T810 => "i\"stats_sample_pages\"",
-            TokenKind::T811 => "i\"table_checksum\"",
-            TokenKind::T812 => "i\"delay_key_write\"",
-            TokenKind::T813 => "i\"row_format\"",
-            TokenKind::T814 => "i\"compressed\"",
-            TokenKind::T815 => "i\"redundant\"",
-            TokenKind::T816 => "i\"compact\"",
-            TokenKind::T817 => "i\"union\"",
-            TokenKind::T818 => "i\"insert_method\"",
-            TokenKind::T819 => "i\"allow_missing_files\"",
-            TokenKind::T820 => "i\"auto_refresh\"",
-            TokenKind::T821 => "i\"strict_load\"",
-            TokenKind::T822 => "i\"verify_key_constraints\"",
-            TokenKind::T823 => "i\"auto_refresh_source\"",
-            TokenKind::T824 => "i\"files\"",
-            TokenKind::T825 => "i\"file_format\"",
-            TokenKind::T826 => "i\"file_name\"",
-            TokenKind::T827 => "i\"file_pattern\"",
-            TokenKind::T828 => "i\"file_prefix\"",
-            TokenKind::T829 => "i\"collate\"",
-            TokenKind::T830 => "i\"linear\"",
-            TokenKind::T831 => "i\"list\"",
-            TokenKind::T832 => "i\"subpartition\"",
-            TokenKind::T833 => "i\"subpartitions\"",
-            TokenKind::T834 => "i\"maxvalue\"",
-            TokenKind::T835 => "i\"unknown\"",
-            TokenKind::T836 => "i\"out\"",
-            TokenKind::T837 => "i\"inout\"",
-            TokenKind::T838 => "i\"header\"",
-            TokenKind::T839 => "i\"lines\"",
-            TokenKind::T840 => "i\"terminated\"",
-            TokenKind::T841 => "i\"optionally\"",
-            TokenKind::T842 => "i\"enclosed\"",
-            TokenKind::T843 => "i\"escaped\"",
-            TokenKind::T844 => "i\"starting\"",
-            TokenKind::T845 => "i\"initial\"",
-            TokenKind::T846 => "i\"authentication\"",
-            TokenKind::T847 => "i\"retain\"",
-            TokenKind::T848 => "i\"initiate\"",
-            TokenKind::T849 => "i\"registration\"",
-            TokenKind::T850 => "i\"unregister\"",
-            TokenKind::T851 => "i\"finish\"",
-            TokenKind::T852 => "i\"challenge_response\"",
-            TokenKind::T853 => "i\"factor\"",
-            TokenKind::T854 => "i\"no_write_to_binlog\"",
-            TokenKind::T855 => "\"+\"",
-            TokenKind::T856 => "i\"true\"",
-            TokenKind::T857 => "i\"false\"",
-            TokenKind::T858 => "\":=\"",
-            TokenKind::T859 => "i\"persist_only\"",
-            TokenKind::T860 => "i\"session\"",
-            TokenKind::T861 => "i\"max_queries_per_hour\"",
-            TokenKind::T862 => "i\"max_updates_per_hour\"",
-            TokenKind::T863 => "i\"max_connections_per_hour\"",
-            TokenKind::T864 => "i\"max_user_connections\"",
-            TokenKind::T865 => "i\"less\"",
-            TokenKind::T866 => "i\"than\"",
-            TokenKind::T867 => "\"{\"",
-            TokenKind::T868 => "\"}\"",
-            TokenKind::T869 => "i\"against\"",
-            TokenKind::T870 => "i\"cast(\"",
-            TokenKind::T871 => "i\"zone\"",
-            TokenKind::T872 => "\"!\"",
-            TokenKind::T873 => "\"~\"",
-            TokenKind::T874 => "\"^\"",
-            TokenKind::T875 => "\"/\"",
-            TokenKind::T876 => "\"%\"",
-            TokenKind::T877 => "i\"div\"",
-            TokenKind::T878 => "\"<<\"",
-            TokenKind::T879 => "\">>\"",
-            TokenKind::T880 => "\"&\"",
-            TokenKind::T881 => "\"|\"",
-            TokenKind::T882 => "i\"member\"",
-            TokenKind::T883 => "i\"sounds\"",
-            TokenKind::T884 => "i\"escape\"",
-            TokenKind::T885 => "i\"is\"",
-            TokenKind::T886 => "\"&&\"",
-            TokenKind::T887 => "i\"xor\"",
-            TokenKind::T888 => "\"||\"",
-            TokenKind::T889 => "\".\"",
-            TokenKind::T890 => "i\"names\"",
-            TokenKind::T891 => "\"@\"",
-            TokenKind::T892 => "i\"intersect\"",
-            TokenKind::T893 => "i\"oj\"",
-            TokenKind::T894 => "i\"group_replication\"",
-            TokenKind::T895 => "i\"rotate\"",
-            TokenKind::T896 => "i\"master\"",
-            TokenKind::T897 => "i\"tls\"",
-            TokenKind::T898 => "i\"keyring\"",
-            TokenKind::T899 => "i\"chain\"",
-            TokenKind::T900 => "i\"consistent\"",
-            TokenKind::T901 => "i\"snapshot\"",
+            TokenKind::T35 => "IdentifierStart",
+            TokenKind::T36 => "StorageSizeValue",
+            TokenKind::T37 => "StorageSizeWord",
+            TokenKind::T38 => "QuotedStorageSize",
+            TokenKind::T39 => "IdentifierPart",
+            TokenKind::T40 => "IdentifierWord",
+            TokenKind::T41 => "DotWordIdentifier",
+            TokenKind::T42 => "KeywordQualifiedPair",
+            TokenKind::T43 => "ExponentIdentifierWord",
+            TokenKind::T44 => "SignedExponent",
+            TokenKind::T45 => "ContextualFunctionName",
+            TokenKind::T46 => "OpenParen",
+            TokenKind::T47 => "LiteralIntroducer",
+            TokenKind::T48 => "SingleQuote",
+            TokenKind::T49 => "HexTail",
+            TokenKind::T50 => "BinaryTail",
+            TokenKind::T51 => "BacktickIdentifier",
+            TokenKind::T52 => "SingleQuotedText",
+            TokenKind::T53 => "DoubleQuotedText",
+            TokenKind::T54 => "QuotedText",
+            TokenKind::T55 => "AnyCharacter",
+            TokenKind::T56 => "NationalText",
+            TokenKind::T57 => "CharsetIntroducer",
+            TokenKind::T58 => "CharsetIdentifier",
+            TokenKind::T59 => "AtTextSuffix",
+            TokenKind::T60 => "AtNameCharacter",
+            TokenKind::T61 => "EmptyAtName",
+            TokenKind::T62 => "EmptyAtNameFollow",
+            TokenKind::T63 => "UnquotedHexLiteral",
+            TokenKind::T64 => "QuotedHexLiteral",
+            TokenKind::T65 => "HexPattern",
+            TokenKind::T66 => "UnquotedBinaryLiteral",
+            TokenKind::T67 => "QuotedBinaryLiteral",
+            TokenKind::T68 => "BinaryPattern",
+            TokenKind::T69 => "IntegerLiteral",
+            TokenKind::T70 => "LongLiteral",
+            TokenKind::T71 => "UnsignedLongLiteral",
+            TokenKind::T72 => "DecimalLiteral",
+            TokenKind::T73 => "DecimalPattern",
+            TokenKind::T74 => "FloatLiteral",
+            TokenKind::T75 => "FloatPattern",
+            TokenKind::T76 => "SystemScopeWord",
+            TokenKind::T77 => "SetScopeWord",
+            TokenKind::T78 => "DollarQuotedText",
+            TokenKind::T79 => "ForbiddenLvaluePrefix",
+            TokenKind::T80 => "PersistScopeWord",
+            TokenKind::T81 => "PersistQualifiedPair",
+            TokenKind::T82 => "NonDotCharacter",
+            TokenKind::T83 => "AtAtSign",
+            TokenKind::T84 => "SystemVariableWord",
+            TokenKind::T85 => "ReservedVariablePrefixWord",
+            TokenKind::T86 => "EscapedVariablePrefixWord",
+            TokenKind::T87 => "ForbiddenRvaluePrefix",
+            TokenKind::T88 => "DotCharacter",
+            TokenKind::T89 => "NonIdentifierPart",
+            TokenKind::T90 => "AdjacentScopedWord",
+            TokenKind::T91 => "AdjacentScopedDigitWord",
+            TokenKind::T92 => "DotDigitIdentifier",
+            TokenKind::T93 => "DigitCharacter",
+            TokenKind::T94 => "NonDigitCharacter",
+            TokenKind::T95 => "DigitScopeDot",
+            TokenKind::T96 => "NotEqual",
+            TokenKind::T97 => "Any",
+            TokenKind::T98 => "BigInt",
+            TokenKind::T99 => "Char",
+            TokenKind::T100 => "Columns",
+            TokenKind::T101 => "CurrentTimestamp",
+            TokenKind::T102 => "Database",
+            TokenKind::T103 => "Databases",
+            TokenKind::T104 => "Day",
+            TokenKind::T105 => "Decimal",
+            TokenKind::T106 => "Distinct",
+            TokenKind::T107 => "Double",
+            TokenKind::T108 => "Float",
+            TokenKind::T109 => "GeometryCollection",
+            TokenKind::T110 => "Hour",
+            TokenKind::T111 => "Int",
+            TokenKind::T112 => "Into",
+            TokenKind::T113 => "RelayThread",
+            TokenKind::T114 => "Key",
+            TokenKind::T115 => "MediumInt",
+            TokenKind::T116 => "Minute",
+            TokenKind::T117 => "Month",
+            TokenKind::T118 => "Quarter",
+            TokenKind::T119 => "Regexp",
+            TokenKind::T120 => "Second",
+            TokenKind::T121 => "SmallInt",
+            TokenKind::T122 => "TinyInt",
+            TokenKind::T123 => "VarChar",
+            TokenKind::T124 => "Week",
+            TokenKind::T125 => "Year",
+            TokenKind::T126 => "ContextualFunctionWord",
+            TokenKind::T127 => "ContextualKeywordWord",
+            TokenKind::T128 => "CharsetIntroducerWord",
+            TokenKind::T129 => "UnquotedIdentifierRejectedKeywords",
+            TokenKind::T130 => "UnquotedIdentifierWordToken",
+            TokenKind::T131 => "IdentifierRejectedKeywords",
+            TokenKind::T132 => "IdentifierWordToken",
+            TokenKind::T133 => "LabelIdentifierRejectedKeywords",
+            TokenKind::T134 => "LabelIdentifierWordToken",
+            TokenKind::T135 => "RoleIdentifierRejectedKeywords",
+            TokenKind::T136 => "RoleIdentifierWordToken",
+            TokenKind::T137 => "LValueIdentifierRejectedKeywords",
+            TokenKind::T138 => "LValueIdentifierWordToken",
+            TokenKind::T139 => "ReservedWord",
+            TokenKind::T140 => "UnambiguousKeywordWord",
+            TokenKind::T141 => "Ambiguous1Word",
+            TokenKind::T142 => "Ambiguous2Word",
+            TokenKind::T143 => "Ambiguous3Word",
+            TokenKind::T144 => "Ambiguous4Word",
+            TokenKind::T145 => "FunctionOnlyWord",
+            TokenKind::T146 => "IdentifierLiteralShape",
+            TokenKind::T147 => "\";\"",
+            TokenKind::T148 => "i\"alter\"",
+            TokenKind::T149 => "i\"procedure\"",
+            TokenKind::T150 => "i\"function\"",
+            TokenKind::T151 => "i\"library\"",
+            TokenKind::T152 => "i\"comment\"",
+            TokenKind::T153 => "i\"read\"",
+            TokenKind::T154 => "i\"only\"",
+            TokenKind::T155 => "\"=\"",
+            TokenKind::T156 => "i\"event\"",
+            TokenKind::T157 => "i\"rename\"",
+            TokenKind::T158 => "i\"to\"",
+            TokenKind::T159 => "i\"do\"",
+            TokenKind::T160 => "i\"on\"",
+            TokenKind::T161 => "i\"schedule\"",
+            TokenKind::T162 => "i\"completion\"",
+            TokenKind::T163 => "i\"not\"",
+            TokenKind::T164 => "i\"preserve\"",
+            TokenKind::T165 => "i\"logfile\"",
+            TokenKind::T166 => "i\"group\"",
+            TokenKind::T167 => "i\"add\"",
+            TokenKind::T168 => "i\"undofile\"",
+            TokenKind::T169 => "\",\"",
+            TokenKind::T170 => "i\"server\"",
+            TokenKind::T171 => "i\"table\"",
+            TokenKind::T172 => "i\"discard\"",
+            TokenKind::T173 => "i\"tablespace\"",
+            TokenKind::T174 => "i\"import\"",
+            TokenKind::T175 => "i\"secondary_load\"",
+            TokenKind::T176 => "i\"validate\"",
+            TokenKind::T177 => "i\"all\"",
+            TokenKind::T178 => "i\"rows\"",
+            TokenKind::T179 => "i\"guided\"",
+            TokenKind::T180 => "i\"off\"",
+            TokenKind::T181 => "i\"secondary_unload\"",
+            TokenKind::T182 => "i\"partition\"",
+            TokenKind::T183 => "i\"partitions\"",
+            TokenKind::T184 => "i\"drop\"",
+            TokenKind::T185 => "i\"rebuild\"",
+            TokenKind::T186 => "i\"optimize\"",
+            TokenKind::T187 => "i\"analyze\"",
+            TokenKind::T188 => "i\"check\"",
+            TokenKind::T189 => "i\"repair\"",
+            TokenKind::T190 => "i\"coalesce\"",
+            TokenKind::T191 => "i\"truncate\"",
+            TokenKind::T192 => "i\"reorganize\"",
+            TokenKind::T193 => "i\"exchange\"",
+            TokenKind::T194 => "i\"with\"",
+            TokenKind::T195 => "i\"column\"",
+            TokenKind::T196 => "\"(\"",
+            TokenKind::T197 => "\")\"",
+            TokenKind::T198 => "i\"change\"",
+            TokenKind::T199 => "i\"modify\"",
+            TokenKind::T200 => "i\"foreign\"",
+            TokenKind::T201 => "i\"primary\"",
+            TokenKind::T202 => "i\"constraint\"",
+            TokenKind::T203 => "i\"disable\"",
+            TokenKind::T204 => "i\"keys\"",
+            TokenKind::T205 => "i\"enable\"",
+            TokenKind::T206 => "i\"index\"",
+            TokenKind::T207 => "i\"as\"",
+            TokenKind::T208 => "i\"convert\"",
+            TokenKind::T209 => "i\"default\"",
+            TokenKind::T210 => "i\"force\"",
+            TokenKind::T211 => "i\"order\"",
+            TokenKind::T212 => "i\"by\"",
+            TokenKind::T213 => "i\"set\"",
+            TokenKind::T214 => "i\"masking\"",
+            TokenKind::T215 => "i\"policy\"",
+            TokenKind::T216 => "i\"after\"",
+            TokenKind::T217 => "i\"first\"",
+            TokenKind::T218 => "i\"restrict\"",
+            TokenKind::T219 => "i\"cascade\"",
+            TokenKind::T220 => "i\"without\"",
+            TokenKind::T221 => "i\"validation\"",
+            TokenKind::T222 => "i\"remove\"",
+            TokenKind::T223 => "i\"partitioning\"",
+            TokenKind::T224 => "i\"datafile\"",
+            TokenKind::T225 => "i\"undo\"",
+            TokenKind::T226 => "i\"active\"",
+            TokenKind::T227 => "i\"inactive\"",
+            TokenKind::T228 => "i\"initial_size\"",
+            TokenKind::T229 => "i\"view\"",
+            TokenKind::T230 => "i\"materialized\"",
+            TokenKind::T231 => "i\"cascaded\"",
+            TokenKind::T232 => "i\"local\"",
+            TokenKind::T233 => "i\"option\"",
+            TokenKind::T234 => "i\"create\"",
+            TokenKind::T235 => "i\"temporary\"",
+            TokenKind::T236 => "i\"external\"",
+            TokenKind::T237 => "i\"like\"",
+            TokenKind::T238 => "i\"replace\"",
+            TokenKind::T239 => "i\"ignore\"",
+            TokenKind::T240 => "i\"language\"",
+            TokenKind::T241 => "i\"returns\"",
+            TokenKind::T242 => "i\"aggregate\"",
+            TokenKind::T243 => "i\"string\"",
+            TokenKind::T244 => "i\"real\"",
+            TokenKind::T245 => "i\"soname\"",
+            TokenKind::T246 => "i\"deterministic\"",
+            TokenKind::T247 => "i\"using\"",
+            TokenKind::T248 => "i\"sql\"",
+            TokenKind::T249 => "i\"no\"",
+            TokenKind::T250 => "i\"contains\"",
+            TokenKind::T251 => "i\"reads\"",
+            TokenKind::T252 => "i\"data\"",
+            TokenKind::T253 => "i\"modifies\"",
+            TokenKind::T254 => "i\"security\"",
+            TokenKind::T255 => "i\"definer\"",
+            TokenKind::T256 => "i\"invoker\"",
+            TokenKind::T257 => "i\"unique\"",
+            TokenKind::T258 => "i\"fulltext\"",
+            TokenKind::T259 => "i\"spatial\"",
+            TokenKind::T260 => "i\"type\"",
+            TokenKind::T261 => "i\"wrapper\"",
+            TokenKind::T262 => "i\"options\"",
+            TokenKind::T263 => "i\"host\"",
+            TokenKind::T264 => "i\"user\"",
+            TokenKind::T265 => "i\"password\"",
+            TokenKind::T266 => "i\"socket\"",
+            TokenKind::T267 => "i\"owner\"",
+            TokenKind::T268 => "i\"port\"",
+            TokenKind::T269 => "i\"use\"",
+            TokenKind::T270 => "i\"undo_buffer_size\"",
+            TokenKind::T271 => "i\"redo_buffer_size\"",
+            TokenKind::T272 => "i\"autoextend_size\"",
+            TokenKind::T273 => "i\"max_size\"",
+            TokenKind::T274 => "i\"extent_size\"",
+            TokenKind::T275 => "i\"nodegroup\"",
+            TokenKind::T276 => "i\"storage\"",
+            TokenKind::T277 => "i\"engine\"",
+            TokenKind::T278 => "i\"wait\"",
+            TokenKind::T279 => "i\"no_wait\"",
+            TokenKind::T280 => "i\"file_block_size\"",
+            TokenKind::T281 => "i\"encryption\"",
+            TokenKind::T282 => "i\"engine_attribute\"",
+            TokenKind::T283 => "i\"json\"",
+            TokenKind::T284 => "i\"relational\"",
+            TokenKind::T285 => "i\"duality\"",
+            TokenKind::T286 => "i\"or\"",
+            TokenKind::T287 => "i\"algorithm\"",
+            TokenKind::T288 => "i\"undefined\"",
+            TokenKind::T289 => "i\"merge\"",
+            TokenKind::T290 => "i\"temptable\"",
+            TokenKind::T291 => "i\"trigger\"",
+            TokenKind::T292 => "i\"before\"",
+            TokenKind::T293 => "i\"insert\"",
+            TokenKind::T294 => "i\"update\"",
+            TokenKind::T295 => "i\"delete\"",
+            TokenKind::T296 => "i\"for\"",
+            TokenKind::T297 => "i\"each\"",
+            TokenKind::T298 => "i\"row\"",
+            TokenKind::T299 => "i\"follows\"",
+            TokenKind::T300 => "i\"precedes\"",
+            TokenKind::T301 => "i\"role\"",
+            TokenKind::T302 => "i\"reference\"",
+            TokenKind::T303 => "i\"system\"",
+            TokenKind::T304 => "i\"name\"",
+            TokenKind::T305 => "i\"definition\"",
+            TokenKind::T306 => "i\"organization\"",
+            TokenKind::T307 => "i\"identified\"",
+            TokenKind::T308 => "i\"description\"",
+            TokenKind::T309 => "i\"tables\"",
+            TokenKind::T310 => "i\"from\"",
+            TokenKind::T311 => "i\"call\"",
+            TokenKind::T312 => "i\"quick\"",
+            TokenKind::T313 => "i\"low_priority\"",
+            TokenKind::T314 => "i\"handler\"",
+            TokenKind::T315 => "i\"open\"",
+            TokenKind::T316 => "i\"close\"",
+            TokenKind::T317 => "i\"next\"",
+            TokenKind::T318 => "i\"prev\"",
+            TokenKind::T319 => "i\"last\"",
+            TokenKind::T320 => "\"<\"",
+            TokenKind::T321 => "\">\"",
+            TokenKind::T322 => "\"<=\"",
+            TokenKind::T323 => "\">=\"",
+            TokenKind::T324 => "i\"delayed\"",
+            TokenKind::T325 => "i\"high_priority\"",
+            TokenKind::T326 => "i\"values\"",
+            TokenKind::T327 => "i\"value\"",
+            TokenKind::T328 => "i\"duplicate\"",
+            TokenKind::T329 => "i\"xml\"",
+            TokenKind::T330 => "i\"concurrent\"",
+            TokenKind::T331 => "i\"infile\"",
+            TokenKind::T332 => "i\"url\"",
+            TokenKind::T333 => "i\"uri\"",
+            TokenKind::T334 => "i\"s3\"",
+            TokenKind::T335 => "i\"in\"",
+            TokenKind::T336 => "i\"bulk\"",
+            TokenKind::T337 => "i\"parallel\"",
+            TokenKind::T338 => "i\"memory\"",
+            TokenKind::T339 => "i\"straight_join\"",
+            TokenKind::T340 => "i\"sql_small_result\"",
+            TokenKind::T341 => "i\"sql_big_result\"",
+            TokenKind::T342 => "i\"sql_buffer_result\"",
+            TokenKind::T343 => "i\"sql_calc_found_rows\"",
+            TokenKind::T344 => "i\"limit\"",
+            TokenKind::T345 => "i\"offset\"",
+            TokenKind::T346 => "\"?\"",
+            TokenKind::T347 => "i\"outfile\"",
+            TokenKind::T348 => "i\"parameters\"",
+            TokenKind::T349 => "i\"dumpfile\"",
+            TokenKind::T350 => "i\"having\"",
+            TokenKind::T351 => "i\"qualify\"",
+            TokenKind::T352 => "i\"window\"",
+            TokenKind::T353 => "i\"range\"",
+            TokenKind::T354 => "i\"groups\"",
+            TokenKind::T355 => "i\"unbounded\"",
+            TokenKind::T356 => "i\"preceding\"",
+            TokenKind::T357 => "i\"interval\"",
+            TokenKind::T358 => "i\"current\"",
+            TokenKind::T359 => "i\"between\"",
+            TokenKind::T360 => "i\"and\"",
+            TokenKind::T361 => "i\"following\"",
+            TokenKind::T362 => "i\"exclude\"",
+            TokenKind::T363 => "i\"ties\"",
+            TokenKind::T364 => "i\"others\"",
+            TokenKind::T365 => "i\"recursive\"",
+            TokenKind::T366 => "i\"rollup\"",
+            TokenKind::T367 => "i\"cube\"",
+            TokenKind::T368 => "i\"grouping\"",
+            TokenKind::T369 => "i\"sets\"",
+            TokenKind::T370 => "i\"asc\"",
+            TokenKind::T371 => "i\"desc\"",
+            TokenKind::T372 => "i\"dual\"",
+            TokenKind::T373 => "i\"sql_no_cache\"",
+            TokenKind::T374 => "i\"of\"",
+            TokenKind::T375 => "i\"lock\"",
+            TokenKind::T376 => "i\"share\"",
+            TokenKind::T377 => "i\"mode\"",
+            TokenKind::T378 => "i\"skip\"",
+            TokenKind::T379 => "i\"locked\"",
+            TokenKind::T380 => "i\"nowait\"",
+            TokenKind::T381 => "\"*\"",
+            TokenKind::T382 => "i\"where\"",
+            TokenKind::T383 => "i\"natural\"",
+            TokenKind::T384 => "i\"inner\"",
+            TokenKind::T385 => "i\"join\"",
+            TokenKind::T386 => "i\"left\"",
+            TokenKind::T387 => "i\"right\"",
+            TokenKind::T388 => "i\"outer\"",
+            TokenKind::T389 => "i\"cross\"",
+            TokenKind::T390 => "i\"lateral\"",
+            TokenKind::T391 => "i\"json_table\"",
+            TokenKind::T392 => "i\"ordinality\"",
+            TokenKind::T393 => "i\"exists\"",
+            TokenKind::T394 => "i\"path\"",
+            TokenKind::T395 => "i\"nested\"",
+            TokenKind::T396 => "i\"empty\"",
+            TokenKind::T397 => "i\"error\"",
+            TokenKind::T398 => "i\"null\"",
+            TokenKind::T399 => "i\"begin\"",
+            TokenKind::T400 => "i\"work\"",
+            TokenKind::T401 => "i\"savepoint\"",
+            TokenKind::T402 => "i\"rollback\"",
+            TokenKind::T403 => "i\"release\"",
+            TokenKind::T404 => "i\"instance\"",
+            TokenKind::T405 => "i\"backup\"",
+            TokenKind::T406 => "i\"unlock\"",
+            TokenKind::T407 => "i\"write\"",
+            TokenKind::T408 => "i\"xa\"",
+            TokenKind::T409 => "i\"start\"",
+            TokenKind::T410 => "i\"resume\"",
+            TokenKind::T411 => "i\"end\"",
+            TokenKind::T412 => "i\"suspend\"",
+            TokenKind::T413 => "i\"migrate\"",
+            TokenKind::T414 => "i\"prepare\"",
+            TokenKind::T415 => "i\"commit\"",
+            TokenKind::T416 => "i\"one\"",
+            TokenKind::T417 => "i\"phase\"",
+            TokenKind::T418 => "i\"recover\"",
+            TokenKind::T419 => "i\"xid\"",
+            TokenKind::T420 => "i\"purge\"",
+            TokenKind::T421 => "i\"reset\"",
+            TokenKind::T422 => "i\"persist\"",
+            TokenKind::T423 => "i\"binary\"",
+            TokenKind::T424 => "i\"logs\"",
+            TokenKind::T425 => "i\"gtids\"",
+            TokenKind::T426 => "i\"replica\"",
+            TokenKind::T427 => "i\"replication\"",
+            TokenKind::T428 => "i\"source\"",
+            TokenKind::T429 => "i\"source_host\"",
+            TokenKind::T430 => "i\"network_namespace\"",
+            TokenKind::T431 => "i\"source_bind\"",
+            TokenKind::T432 => "i\"source_user\"",
+            TokenKind::T433 => "i\"source_password\"",
+            TokenKind::T434 => "i\"source_port\"",
+            TokenKind::T435 => "i\"source_connect_retry\"",
+            TokenKind::T436 => "i\"source_retry_count\"",
+            TokenKind::T437 => "i\"source_delay\"",
+            TokenKind::T438 => "i\"source_ssl\"",
+            TokenKind::T439 => "i\"source_ssl_ca\"",
+            TokenKind::T440 => "i\"source_ssl_capath\"",
+            TokenKind::T441 => "i\"source_tls_version\"",
+            TokenKind::T442 => "i\"source_ssl_cert\"",
+            TokenKind::T443 => "i\"source_tls_ciphersuites\"",
+            TokenKind::T444 => "i\"source_ssl_cipher\"",
+            TokenKind::T445 => "i\"source_ssl_key\"",
+            TokenKind::T446 => "i\"source_ssl_verify_server_cert\"",
+            TokenKind::T447 => "i\"source_ssl_crl\"",
+            TokenKind::T448 => "i\"source_ssl_crlpath\"",
+            TokenKind::T449 => "i\"source_public_key_path\"",
+            TokenKind::T450 => "i\"get_source_public_key\"",
+            TokenKind::T451 => "i\"source_heartbeat_period\"",
+            TokenKind::T452 => "i\"ignore_server_ids\"",
+            TokenKind::T453 => "i\"source_compression_algorithms\"",
+            TokenKind::T454 => "i\"source_zstd_compression_level\"",
+            TokenKind::T455 => "i\"source_auto_position\"",
+            TokenKind::T456 => "i\"privilege_checks_user\"",
+            TokenKind::T457 => "i\"require_row_format\"",
+            TokenKind::T458 => "i\"require_table_primary_key_check\"",
+            TokenKind::T459 => "i\"source_connection_auto_failover\"",
+            TokenKind::T460 => "i\"assign_gtids_to_anonymous_transactions\"",
+            TokenKind::T461 => "i\"gtid_only\"",
+            TokenKind::T462 => "i\"stream\"",
+            TokenKind::T463 => "i\"generate\"",
+            TokenKind::T464 => "i\"source_log_file\"",
+            TokenKind::T465 => "i\"source_log_pos\"",
+            TokenKind::T466 => "i\"relay_log_file\"",
+            TokenKind::T467 => "i\"relay_log_pos\"",
+            TokenKind::T468 => "i\"filter\"",
+            TokenKind::T469 => "i\"replicate_do_db\"",
+            TokenKind::T470 => "i\"replicate_ignore_db\"",
+            TokenKind::T471 => "i\"replicate_do_table\"",
+            TokenKind::T472 => "i\"replicate_ignore_table\"",
+            TokenKind::T473 => "i\"replicate_wild_do_table\"",
+            TokenKind::T474 => "i\"replicate_wild_ignore_table\"",
+            TokenKind::T475 => "i\"replicate_rewrite_db\"",
+            TokenKind::T476 => "i\"until\"",
+            TokenKind::T477 => "i\"stop\"",
+            TokenKind::T478 => "i\"sql_before_gtids\"",
+            TokenKind::T479 => "i\"sql_after_gtids\"",
+            TokenKind::T480 => "i\"sql_after_mts_gaps\"",
+            TokenKind::T481 => "i\"default_auth\"",
+            TokenKind::T482 => "i\"plugin_dir\"",
+            TokenKind::T483 => "i\"sql_thread\"",
+            TokenKind::T484 => "i\"slave\"",
+            TokenKind::T485 => "i\"deallocate\"",
+            TokenKind::T486 => "i\"execute\"",
+            TokenKind::T487 => "i\"clone\"",
+            TokenKind::T488 => "i\"directory\"",
+            TokenKind::T489 => "\":\"",
+            TokenKind::T490 => "i\"require\"",
+            TokenKind::T491 => "i\"ssl\"",
+            TokenKind::T492 => "i\"old\"",
+            TokenKind::T493 => "i\"none\"",
+            TokenKind::T494 => "i\"session_user(\"",
+            TokenKind::T495 => "i\"system_user(\"",
+            TokenKind::T496 => "i\"attribute\"",
+            TokenKind::T497 => "i\"x509\"",
+            TokenKind::T498 => "i\"account\"",
+            TokenKind::T499 => "i\"expire\"",
+            TokenKind::T500 => "i\"never\"",
+            TokenKind::T501 => "i\"history\"",
+            TokenKind::T502 => "i\"reuse\"",
+            TokenKind::T503 => "i\"optional\"",
+            TokenKind::T504 => "i\"failed_login_attempts\"",
+            TokenKind::T505 => "i\"password_lock_time\"",
+            TokenKind::T506 => "i\"grant\"",
+            TokenKind::T507 => "i\"admin\"",
+            TokenKind::T508 => "i\"privileges\"",
+            TokenKind::T509 => "i\"proxy\"",
+            TokenKind::T510 => "i\"except\"",
+            TokenKind::T511 => "i\"revoke\"",
+            TokenKind::T512 => "i\"select\"",
+            TokenKind::T513 => "i\"references\"",
+            TokenKind::T514 => "i\"usage\"",
+            TokenKind::T515 => "i\"reload\"",
+            TokenKind::T516 => "i\"shutdown\"",
+            TokenKind::T517 => "i\"process\"",
+            TokenKind::T518 => "i\"file\"",
+            TokenKind::T519 => "i\"super\"",
+            TokenKind::T520 => "i\"show\"",
+            TokenKind::T521 => "i\"routine\"",
+            TokenKind::T522 => "i\"client\"",
+            TokenKind::T523 => "i\"cipher\"",
+            TokenKind::T524 => "i\"issuer\"",
+            TokenKind::T525 => "i\"subject\"",
+            TokenKind::T526 => "i\"checksum\"",
+            TokenKind::T527 => "i\"extended\"",
+            TokenKind::T528 => "i\"manual\"",
+            TokenKind::T529 => "i\"auto\"",
+            TokenKind::T530 => "i\"buckets\"",
+            TokenKind::T531 => "i\"histogram\"",
+            TokenKind::T532 => "i\"upgrade\"",
+            TokenKind::T533 => "i\"fast\"",
+            TokenKind::T534 => "i\"medium\"",
+            TokenKind::T535 => "i\"changed\"",
+            TokenKind::T536 => "i\"use_frm\"",
+            TokenKind::T537 => "i\"uninstall\"",
+            TokenKind::T538 => "i\"plugin\"",
+            TokenKind::T539 => "i\"component\"",
+            TokenKind::T540 => "i\"install\"",
+            TokenKind::T541 => "i\"global\"",
+            TokenKind::T542 => "i\"transaction\"",
+            TokenKind::T543 => "i\"random\"",
+            TokenKind::T544 => "i\"isolation\"",
+            TokenKind::T545 => "i\"level\"",
+            TokenKind::T546 => "i\"repeatable\"",
+            TokenKind::T547 => "i\"committed\"",
+            TokenKind::T548 => "i\"uncommitted\"",
+            TokenKind::T549 => "i\"serializable\"",
+            TokenKind::T550 => "i\"full\"",
+            TokenKind::T551 => "i\"triggers\"",
+            TokenKind::T552 => "i\"events\"",
+            TokenKind::T553 => "i\"status\"",
+            TokenKind::T554 => "i\"parse_tree\"",
+            TokenKind::T555 => "i\"plugins\"",
+            TokenKind::T556 => "i\"mutex\"",
+            TokenKind::T557 => "i\"log\"",
+            TokenKind::T558 => "i\"replicas\"",
+            TokenKind::T559 => "i\"binlog\"",
+            TokenKind::T560 => "i\"relaylog\"",
+            TokenKind::T561 => "i\"indexes\"",
+            TokenKind::T562 => "i\"engines\"",
+            TokenKind::T563 => "i\"count(\"",
+            TokenKind::T564 => "i\"warnings\"",
+            TokenKind::T565 => "i\"errors\"",
+            TokenKind::T566 => "i\"profiles\"",
+            TokenKind::T567 => "i\"profile\"",
+            TokenKind::T568 => "i\"query\"",
+            TokenKind::T569 => "i\"processlist\"",
+            TokenKind::T570 => "i\"variables\"",
+            TokenKind::T571 => "i\"collation\"",
+            TokenKind::T572 => "i\"grants\"",
+            TokenKind::T573 => "i\"code\"",
+            TokenKind::T574 => "i\"block\"",
+            TokenKind::T575 => "i\"io\"",
+            TokenKind::T576 => "i\"context\"",
+            TokenKind::T577 => "i\"switches\"",
+            TokenKind::T578 => "i\"page\"",
+            TokenKind::T579 => "i\"faults\"",
+            TokenKind::T580 => "i\"cpu\"",
+            TokenKind::T581 => "i\"ipc\"",
+            TokenKind::T582 => "i\"swaps\"",
+            TokenKind::T583 => "i\"cache\"",
+            TokenKind::T584 => "i\"flush\"",
+            TokenKind::T585 => "i\"kill\"",
+            TokenKind::T586 => "i\"connection\"",
+            TokenKind::T587 => "i\"load\"",
+            TokenKind::T588 => "i\"user_resources\"",
+            TokenKind::T589 => "i\"relay\"",
+            TokenKind::T590 => "i\"optimizer_costs\"",
+            TokenKind::T591 => "i\"general\"",
+            TokenKind::T592 => "i\"slow\"",
+            TokenKind::T593 => "i\"export\"",
+            TokenKind::T594 => "i\"leaves\"",
+            TokenKind::T595 => "i\"resource\"",
+            TokenKind::T596 => "i\"vcpu\"",
+            TokenKind::T597 => "\"-\"",
+            TokenKind::T598 => "i\"thread_priority\"",
+            TokenKind::T599 => "i\"explain\"",
+            TokenKind::T600 => "i\"describe\"",
+            TokenKind::T601 => "i\"help\"",
+            TokenKind::T602 => "i\"restart\"",
+            TokenKind::T603 => "\"<=>\"",
+            TokenKind::T604 => "i\"array\"",
+            TokenKind::T605 => "\"->\"",
+            TokenKind::T606 => "\"->>\"",
+            TokenKind::T607 => "i\"avg\"",
+            TokenKind::T608 => "i\"bit_and(\"",
+            TokenKind::T609 => "i\"bit_or(\"",
+            TokenKind::T610 => "i\"bit_xor(\"",
+            TokenKind::T611 => "i\"st_collect(\"",
+            TokenKind::T612 => "i\"min(\"",
+            TokenKind::T613 => "i\"max(\"",
+            TokenKind::T614 => "i\"stddev(\"",
+            TokenKind::T615 => "i\"stddev_pop(\"",
+            TokenKind::T616 => "i\"std(\"",
+            TokenKind::T617 => "i\"variance(\"",
+            TokenKind::T618 => "i\"var_pop(\"",
+            TokenKind::T619 => "i\"stddev_samp(\"",
+            TokenKind::T620 => "i\"var_samp(\"",
+            TokenKind::T621 => "i\"sum(\"",
+            TokenKind::T622 => "i\"group_concat(\"",
+            TokenKind::T623 => "i\"separator\"",
+            TokenKind::T624 => "i\"row_number\"",
+            TokenKind::T625 => "i\"rank\"",
+            TokenKind::T626 => "i\"dense_rank\"",
+            TokenKind::T627 => "i\"cume_dist\"",
+            TokenKind::T628 => "i\"percent_rank\"",
+            TokenKind::T629 => "i\"ntile\"",
+            TokenKind::T630 => "i\"lead\"",
+            TokenKind::T631 => "i\"lag\"",
+            TokenKind::T632 => "i\"first_value\"",
+            TokenKind::T633 => "i\"last_value\"",
+            TokenKind::T634 => "i\"nth_value\"",
+            TokenKind::T635 => "i\"bernoulli\"",
+            TokenKind::T636 => "i\"tablesample\"",
+            TokenKind::T637 => "i\"over\"",
+            TokenKind::T638 => "i\"respect\"",
+            TokenKind::T639 => "i\"nulls\"",
+            TokenKind::T640 => "i\"json_arrayagg(\"",
+            TokenKind::T641 => "i\"json_objectagg(\"",
+            TokenKind::T642 => "i\"boolean\"",
+            TokenKind::T643 => "i\"expansion\"",
+            TokenKind::T644 => "i\"current_user\"",
+            TokenKind::T645 => "i\"date\"",
+            TokenKind::T646 => "i\"json_value\"",
+            TokenKind::T647 => "i\"time\"",
+            TokenKind::T648 => "i\"timestamp\"",
+            TokenKind::T649 => "i\"adddate(\"",
+            TokenKind::T650 => "i\"subdate(\"",
+            TokenKind::T651 => "i\"curdate(\"",
+            TokenKind::T652 => "i\"current_date\"",
+            TokenKind::T653 => "i\"curtime(\"",
+            TokenKind::T654 => "i\"current_time\"",
+            TokenKind::T655 => "i\"date_add(\"",
+            TokenKind::T656 => "i\"date_sub(\"",
+            TokenKind::T657 => "i\"extract(\"",
+            TokenKind::T658 => "i\"get_format\"",
+            TokenKind::T659 => "i\"now(\"",
+            TokenKind::T660 => "i\"position(\"",
+            TokenKind::T661 => "i\"sysdate(\"",
+            TokenKind::T662 => "i\"timestampadd\"",
+            TokenKind::T663 => "i\"timestampdiff\"",
+            TokenKind::T664 => "i\"json_duality_object(\"",
+            TokenKind::T665 => "i\"utc_date\"",
+            TokenKind::T666 => "i\"utc_time\"",
+            TokenKind::T667 => "i\"utc_timestamp\"",
+            TokenKind::T668 => "i\"ascii\"",
+            TokenKind::T669 => "i\"charset\"",
+            TokenKind::T670 => "i\"if\"",
+            TokenKind::T671 => "i\"format\"",
+            TokenKind::T672 => "i\"microsecond\"",
+            TokenKind::T673 => "i\"mod\"",
+            TokenKind::T674 => "i\"repeat\"",
+            TokenKind::T675 => "i\"reverse\"",
+            TokenKind::T676 => "i\"row_count\"",
+            TokenKind::T677 => "i\"weight_string\"",
+            TokenKind::T678 => "i\"returning\"",
+            TokenKind::T679 => "i\"linestring\"",
+            TokenKind::T680 => "i\"multilinestring\"",
+            TokenKind::T681 => "i\"multipoint\"",
+            TokenKind::T682 => "i\"multipolygon\"",
+            TokenKind::T683 => "i\"point\"",
+            TokenKind::T684 => "i\"polygon\"",
+            TokenKind::T685 => "i\"datetime\"",
+            TokenKind::T686 => "i\"trim(\"",
+            TokenKind::T687 => "i\"leading\"",
+            TokenKind::T688 => "i\"trailing\"",
+            TokenKind::T689 => "i\"both\"",
+            TokenKind::T690 => "i\"mid(\"",
+            TokenKind::T691 => "i\"substr(\"",
+            TokenKind::T692 => "i\"substring(\"",
+            TokenKind::T693 => "i\"when\"",
+            TokenKind::T694 => "i\"then\"",
+            TokenKind::T695 => "i\"else\"",
+            TokenKind::T696 => "i\"signed\"",
+            TokenKind::T697 => "i\"unsigned\"",
+            TokenKind::T698 => "i\"second_microsecond\"",
+            TokenKind::T699 => "i\"minute_microsecond\"",
+            TokenKind::T700 => "i\"minute_second\"",
+            TokenKind::T701 => "i\"hour_microsecond\"",
+            TokenKind::T702 => "i\"hour_second\"",
+            TokenKind::T703 => "i\"hour_minute\"",
+            TokenKind::T704 => "i\"day_microsecond\"",
+            TokenKind::T705 => "i\"day_second\"",
+            TokenKind::T706 => "i\"day_minute\"",
+            TokenKind::T707 => "i\"day_hour\"",
+            TokenKind::T708 => "i\"year_month\"",
+            TokenKind::T709 => "i\"absent\"",
+            TokenKind::T710 => "i\"channel\"",
+            TokenKind::T711 => "i\"return\"",
+            TokenKind::T712 => "i\"elseif\"",
+            TokenKind::T713 => "i\"case\"",
+            TokenKind::T714 => "i\"loop\"",
+            TokenKind::T715 => "i\"while\"",
+            TokenKind::T716 => "i\"declare\"",
+            TokenKind::T717 => "i\"condition\"",
+            TokenKind::T718 => "i\"sqlstate\"",
+            TokenKind::T719 => "i\"continue\"",
+            TokenKind::T720 => "i\"exit\"",
+            TokenKind::T721 => "i\"sqlwarning\"",
+            TokenKind::T722 => "i\"found\"",
+            TokenKind::T723 => "i\"sqlexception\"",
+            TokenKind::T724 => "i\"cursor\"",
+            TokenKind::T725 => "i\"iterate\"",
+            TokenKind::T726 => "i\"leave\"",
+            TokenKind::T727 => "i\"get\"",
+            TokenKind::T728 => "i\"stacked\"",
+            TokenKind::T729 => "i\"diagnostics\"",
+            TokenKind::T730 => "i\"number\"",
+            TokenKind::T731 => "i\"returned_sqlstate\"",
+            TokenKind::T732 => "i\"class_origin\"",
+            TokenKind::T733 => "i\"subclass_origin\"",
+            TokenKind::T734 => "i\"constraint_catalog\"",
+            TokenKind::T735 => "i\"constraint_schema\"",
+            TokenKind::T736 => "i\"constraint_name\"",
+            TokenKind::T737 => "i\"catalog_name\"",
+            TokenKind::T738 => "i\"schema_name\"",
+            TokenKind::T739 => "i\"table_name\"",
+            TokenKind::T740 => "i\"column_name\"",
+            TokenKind::T741 => "i\"cursor_name\"",
+            TokenKind::T742 => "i\"message_text\"",
+            TokenKind::T743 => "i\"mysql_errno\"",
+            TokenKind::T744 => "i\"signal\"",
+            TokenKind::T745 => "i\"resignal\"",
+            TokenKind::T746 => "i\"fetch\"",
+            TokenKind::T747 => "i\"at\"",
+            TokenKind::T748 => "i\"every\"",
+            TokenKind::T749 => "i\"starts\"",
+            TokenKind::T750 => "i\"ends\"",
+            TokenKind::T751 => "i\"enforced\"",
+            TokenKind::T752 => "i\"generated\"",
+            TokenKind::T753 => "i\"always\"",
+            TokenKind::T754 => "i\"virtual\"",
+            TokenKind::T755 => "i\"stored\"",
+            TokenKind::T756 => "i\"secondary\"",
+            TokenKind::T757 => "i\"auto_increment\"",
+            TokenKind::T758 => "i\"serial\"",
+            TokenKind::T759 => "i\"column_format\"",
+            TokenKind::T760 => "i\"srid\"",
+            TokenKind::T761 => "i\"secondary_engine_attribute\"",
+            TokenKind::T762 => "i\"external_format\"",
+            TokenKind::T763 => "i\"fixed\"",
+            TokenKind::T764 => "i\"dynamic\"",
+            TokenKind::T765 => "i\"disk\"",
+            TokenKind::T766 => "i\"match\"",
+            TokenKind::T767 => "i\"partial\"",
+            TokenKind::T768 => "i\"simple\"",
+            TokenKind::T769 => "i\"action\"",
+            TokenKind::T770 => "i\"btree\"",
+            TokenKind::T771 => "i\"rtree\"",
+            TokenKind::T772 => "i\"hash\"",
+            TokenKind::T773 => "i\"key_block_size\"",
+            TokenKind::T774 => "i\"visible\"",
+            TokenKind::T775 => "i\"invisible\"",
+            TokenKind::T776 => "i\"parser\"",
+            TokenKind::T777 => "i\"precision\"",
+            TokenKind::T778 => "i\"numeric\"",
+            TokenKind::T779 => "i\"bit\"",
+            TokenKind::T780 => "i\"bool\"",
+            TokenKind::T781 => "i\"varying\"",
+            TokenKind::T782 => "i\"national\"",
+            TokenKind::T783 => "i\"nvarchar\"",
+            TokenKind::T784 => "i\"nchar\"",
+            TokenKind::T785 => "i\"varbinary\"",
+            TokenKind::T786 => "i\"tinyblob\"",
+            TokenKind::T787 => "i\"blob\"",
+            TokenKind::T788 => "i\"mediumblob\"",
+            TokenKind::T789 => "i\"longblob\"",
+            TokenKind::T790 => "i\"long\"",
+            TokenKind::T791 => "i\"tinytext\"",
+            TokenKind::T792 => "i\"text\"",
+            TokenKind::T793 => "i\"mediumtext\"",
+            TokenKind::T794 => "i\"longtext\"",
+            TokenKind::T795 => "i\"enum\"",
+            TokenKind::T796 => "i\"vector\"",
+            TokenKind::T797 => "i\"geometry\"",
+            TokenKind::T798 => "i\"zerofill\"",
+            TokenKind::T799 => "i\"byte\"",
+            TokenKind::T800 => "i\"unicode\"",
+            TokenKind::T801 => "i\"secondary_engine\"",
+            TokenKind::T802 => "i\"max_rows\"",
+            TokenKind::T803 => "i\"min_rows\"",
+            TokenKind::T804 => "i\"avg_row_length\"",
+            TokenKind::T805 => "i\"compression\"",
+            TokenKind::T806 => "i\"pack_keys\"",
+            TokenKind::T807 => "i\"stats_auto_recalc\"",
+            TokenKind::T808 => "i\"stats_persistent\"",
+            TokenKind::T809 => "i\"stats_sample_pages\"",
+            TokenKind::T810 => "i\"table_checksum\"",
+            TokenKind::T811 => "i\"delay_key_write\"",
+            TokenKind::T812 => "i\"row_format\"",
+            TokenKind::T813 => "i\"compressed\"",
+            TokenKind::T814 => "i\"redundant\"",
+            TokenKind::T815 => "i\"compact\"",
+            TokenKind::T816 => "i\"union\"",
+            TokenKind::T817 => "i\"insert_method\"",
+            TokenKind::T818 => "i\"allow_missing_files\"",
+            TokenKind::T819 => "i\"auto_refresh\"",
+            TokenKind::T820 => "i\"strict_load\"",
+            TokenKind::T821 => "i\"verify_key_constraints\"",
+            TokenKind::T822 => "i\"auto_refresh_source\"",
+            TokenKind::T823 => "i\"files\"",
+            TokenKind::T824 => "i\"file_format\"",
+            TokenKind::T825 => "i\"file_name\"",
+            TokenKind::T826 => "i\"file_pattern\"",
+            TokenKind::T827 => "i\"file_prefix\"",
+            TokenKind::T828 => "i\"collate\"",
+            TokenKind::T829 => "i\"linear\"",
+            TokenKind::T830 => "i\"list\"",
+            TokenKind::T831 => "i\"subpartition\"",
+            TokenKind::T832 => "i\"subpartitions\"",
+            TokenKind::T833 => "i\"maxvalue\"",
+            TokenKind::T834 => "i\"unknown\"",
+            TokenKind::T835 => "i\"out\"",
+            TokenKind::T836 => "i\"inout\"",
+            TokenKind::T837 => "i\"header\"",
+            TokenKind::T838 => "i\"lines\"",
+            TokenKind::T839 => "i\"terminated\"",
+            TokenKind::T840 => "i\"optionally\"",
+            TokenKind::T841 => "i\"enclosed\"",
+            TokenKind::T842 => "i\"escaped\"",
+            TokenKind::T843 => "i\"starting\"",
+            TokenKind::T844 => "i\"initial\"",
+            TokenKind::T845 => "i\"authentication\"",
+            TokenKind::T846 => "i\"retain\"",
+            TokenKind::T847 => "i\"initiate\"",
+            TokenKind::T848 => "i\"registration\"",
+            TokenKind::T849 => "i\"unregister\"",
+            TokenKind::T850 => "i\"finish\"",
+            TokenKind::T851 => "i\"challenge_response\"",
+            TokenKind::T852 => "i\"factor\"",
+            TokenKind::T853 => "i\"no_write_to_binlog\"",
+            TokenKind::T854 => "\"+\"",
+            TokenKind::T855 => "i\"true\"",
+            TokenKind::T856 => "i\"false\"",
+            TokenKind::T857 => "\":=\"",
+            TokenKind::T858 => "i\"persist_only\"",
+            TokenKind::T859 => "i\"session\"",
+            TokenKind::T860 => "i\"max_queries_per_hour\"",
+            TokenKind::T861 => "i\"max_updates_per_hour\"",
+            TokenKind::T862 => "i\"max_connections_per_hour\"",
+            TokenKind::T863 => "i\"max_user_connections\"",
+            TokenKind::T864 => "i\"less\"",
+            TokenKind::T865 => "i\"than\"",
+            TokenKind::T866 => "\"{\"",
+            TokenKind::T867 => "\"}\"",
+            TokenKind::T868 => "i\"against\"",
+            TokenKind::T869 => "i\"cast(\"",
+            TokenKind::T870 => "i\"zone\"",
+            TokenKind::T871 => "\"!\"",
+            TokenKind::T872 => "\"~\"",
+            TokenKind::T873 => "\"^\"",
+            TokenKind::T874 => "\"/\"",
+            TokenKind::T875 => "\"%\"",
+            TokenKind::T876 => "i\"div\"",
+            TokenKind::T877 => "\"<<\"",
+            TokenKind::T878 => "\">>\"",
+            TokenKind::T879 => "\"&\"",
+            TokenKind::T880 => "\"|\"",
+            TokenKind::T881 => "i\"member\"",
+            TokenKind::T882 => "i\"sounds\"",
+            TokenKind::T883 => "i\"escape\"",
+            TokenKind::T884 => "i\"is\"",
+            TokenKind::T885 => "\"&&\"",
+            TokenKind::T886 => "i\"xor\"",
+            TokenKind::T887 => "\"||\"",
+            TokenKind::T888 => "\".\"",
+            TokenKind::T889 => "i\"names\"",
+            TokenKind::T890 => "\"@\"",
+            TokenKind::T891 => "i\"intersect\"",
+            TokenKind::T892 => "i\"oj\"",
+            TokenKind::T893 => "i\"group_replication\"",
+            TokenKind::T894 => "i\"rotate\"",
+            TokenKind::T895 => "i\"master\"",
+            TokenKind::T896 => "i\"tls\"",
+            TokenKind::T897 => "i\"keyring\"",
+            TokenKind::T898 => "i\"chain\"",
+            TokenKind::T899 => "i\"consistent\"",
+            TokenKind::T900 => "i\"snapshot\"",
+            TokenKind::T901 => "![\\n]",
             TokenKind::T902 => "[$ 0-9 A-Z _ a-z \\u{80}-\\u{ffff}]",
         }
     }
@@ -146067,1739 +146067,1739 @@ fn token_kind(terminal_id: ids::TerminalId) -> TokenKind {
         ids::TerminalId(33) => TokenKind::T33,
         // DashComment
         ids::TerminalId(34) => TokenKind::T34,
-        // NonLineEnd
-        ids::TerminalId(35) => TokenKind::T35,
         // IdentifierStart
-        ids::TerminalId(36) => TokenKind::T36,
+        ids::TerminalId(35) => TokenKind::T35,
         // StorageSizeValue
-        ids::TerminalId(37) => TokenKind::T37,
+        ids::TerminalId(36) => TokenKind::T36,
         // StorageSizeWord
-        ids::TerminalId(38) => TokenKind::T38,
+        ids::TerminalId(37) => TokenKind::T37,
         // QuotedStorageSize
-        ids::TerminalId(39) => TokenKind::T39,
+        ids::TerminalId(38) => TokenKind::T38,
         // IdentifierPart
-        ids::TerminalId(40) => TokenKind::T40,
+        ids::TerminalId(39) => TokenKind::T39,
         // IdentifierWord
-        ids::TerminalId(41) => TokenKind::T41,
+        ids::TerminalId(40) => TokenKind::T40,
         // DotWordIdentifier
-        ids::TerminalId(42) => TokenKind::T42,
+        ids::TerminalId(41) => TokenKind::T41,
         // KeywordQualifiedPair
-        ids::TerminalId(43) => TokenKind::T43,
+        ids::TerminalId(42) => TokenKind::T42,
         // ExponentIdentifierWord
-        ids::TerminalId(44) => TokenKind::T44,
+        ids::TerminalId(43) => TokenKind::T43,
         // SignedExponent
-        ids::TerminalId(45) => TokenKind::T45,
+        ids::TerminalId(44) => TokenKind::T44,
         // ContextualFunctionName
-        ids::TerminalId(46) => TokenKind::T46,
+        ids::TerminalId(45) => TokenKind::T45,
         // OpenParen
-        ids::TerminalId(47) => TokenKind::T47,
+        ids::TerminalId(46) => TokenKind::T46,
         // LiteralIntroducer
-        ids::TerminalId(48) => TokenKind::T48,
+        ids::TerminalId(47) => TokenKind::T47,
         // SingleQuote
-        ids::TerminalId(49) => TokenKind::T49,
+        ids::TerminalId(48) => TokenKind::T48,
         // HexTail
-        ids::TerminalId(50) => TokenKind::T50,
+        ids::TerminalId(49) => TokenKind::T49,
         // BinaryTail
-        ids::TerminalId(51) => TokenKind::T51,
+        ids::TerminalId(50) => TokenKind::T50,
         // BacktickIdentifier
-        ids::TerminalId(52) => TokenKind::T52,
+        ids::TerminalId(51) => TokenKind::T51,
         // SingleQuotedText
-        ids::TerminalId(53) => TokenKind::T53,
+        ids::TerminalId(52) => TokenKind::T52,
         // DoubleQuotedText
-        ids::TerminalId(54) => TokenKind::T54,
+        ids::TerminalId(53) => TokenKind::T53,
         // QuotedText
-        ids::TerminalId(55) => TokenKind::T55,
+        ids::TerminalId(54) => TokenKind::T54,
         // AnyCharacter
-        ids::TerminalId(56) => TokenKind::T56,
+        ids::TerminalId(55) => TokenKind::T55,
         // NationalText
-        ids::TerminalId(57) => TokenKind::T57,
+        ids::TerminalId(56) => TokenKind::T56,
         // CharsetIntroducer
-        ids::TerminalId(58) => TokenKind::T58,
+        ids::TerminalId(57) => TokenKind::T57,
         // CharsetIdentifier
-        ids::TerminalId(59) => TokenKind::T59,
+        ids::TerminalId(58) => TokenKind::T58,
         // AtTextSuffix
-        ids::TerminalId(60) => TokenKind::T60,
+        ids::TerminalId(59) => TokenKind::T59,
         // AtNameCharacter
-        ids::TerminalId(61) => TokenKind::T61,
+        ids::TerminalId(60) => TokenKind::T60,
         // EmptyAtName
-        ids::TerminalId(62) => TokenKind::T62,
+        ids::TerminalId(61) => TokenKind::T61,
         // EmptyAtNameFollow
-        ids::TerminalId(63) => TokenKind::T63,
+        ids::TerminalId(62) => TokenKind::T62,
         // UnquotedHexLiteral
-        ids::TerminalId(64) => TokenKind::T64,
+        ids::TerminalId(63) => TokenKind::T63,
         // QuotedHexLiteral
-        ids::TerminalId(65) => TokenKind::T65,
+        ids::TerminalId(64) => TokenKind::T64,
         // HexPattern
-        ids::TerminalId(66) => TokenKind::T66,
+        ids::TerminalId(65) => TokenKind::T65,
         // UnquotedBinaryLiteral
-        ids::TerminalId(67) => TokenKind::T67,
+        ids::TerminalId(66) => TokenKind::T66,
         // QuotedBinaryLiteral
-        ids::TerminalId(68) => TokenKind::T68,
+        ids::TerminalId(67) => TokenKind::T67,
         // BinaryPattern
-        ids::TerminalId(69) => TokenKind::T69,
+        ids::TerminalId(68) => TokenKind::T68,
         // IntegerLiteral
-        ids::TerminalId(70) => TokenKind::T70,
+        ids::TerminalId(69) => TokenKind::T69,
         // LongLiteral
-        ids::TerminalId(71) => TokenKind::T71,
+        ids::TerminalId(70) => TokenKind::T70,
         // UnsignedLongLiteral
-        ids::TerminalId(72) => TokenKind::T72,
+        ids::TerminalId(71) => TokenKind::T71,
         // DecimalLiteral
-        ids::TerminalId(73) => TokenKind::T73,
+        ids::TerminalId(72) => TokenKind::T72,
         // DecimalPattern
-        ids::TerminalId(74) => TokenKind::T74,
+        ids::TerminalId(73) => TokenKind::T73,
         // FloatLiteral
-        ids::TerminalId(75) => TokenKind::T75,
+        ids::TerminalId(74) => TokenKind::T74,
         // FloatPattern
-        ids::TerminalId(76) => TokenKind::T76,
+        ids::TerminalId(75) => TokenKind::T75,
         // SystemScopeWord
-        ids::TerminalId(77) => TokenKind::T77,
+        ids::TerminalId(76) => TokenKind::T76,
         // SetScopeWord
-        ids::TerminalId(78) => TokenKind::T78,
+        ids::TerminalId(77) => TokenKind::T77,
         // DollarQuotedText
-        ids::TerminalId(79) => TokenKind::T79,
+        ids::TerminalId(78) => TokenKind::T78,
         // ForbiddenLvaluePrefix
-        ids::TerminalId(80) => TokenKind::T80,
+        ids::TerminalId(79) => TokenKind::T79,
         // PersistScopeWord
-        ids::TerminalId(81) => TokenKind::T81,
+        ids::TerminalId(80) => TokenKind::T80,
         // PersistQualifiedPair
-        ids::TerminalId(82) => TokenKind::T82,
+        ids::TerminalId(81) => TokenKind::T81,
         // NonDotCharacter
-        ids::TerminalId(83) => TokenKind::T83,
+        ids::TerminalId(82) => TokenKind::T82,
         // AtAtSign
-        ids::TerminalId(84) => TokenKind::T84,
+        ids::TerminalId(83) => TokenKind::T83,
         // SystemVariableWord
-        ids::TerminalId(85) => TokenKind::T85,
+        ids::TerminalId(84) => TokenKind::T84,
         // ReservedVariablePrefixWord
-        ids::TerminalId(86) => TokenKind::T86,
+        ids::TerminalId(85) => TokenKind::T85,
         // EscapedVariablePrefixWord
-        ids::TerminalId(87) => TokenKind::T87,
+        ids::TerminalId(86) => TokenKind::T86,
         // ForbiddenRvaluePrefix
-        ids::TerminalId(88) => TokenKind::T88,
+        ids::TerminalId(87) => TokenKind::T87,
         // DotCharacter
-        ids::TerminalId(89) => TokenKind::T89,
+        ids::TerminalId(88) => TokenKind::T88,
         // NonIdentifierPart
-        ids::TerminalId(90) => TokenKind::T90,
+        ids::TerminalId(89) => TokenKind::T89,
         // AdjacentScopedWord
-        ids::TerminalId(91) => TokenKind::T91,
+        ids::TerminalId(90) => TokenKind::T90,
         // AdjacentScopedDigitWord
-        ids::TerminalId(92) => TokenKind::T92,
+        ids::TerminalId(91) => TokenKind::T91,
         // DotDigitIdentifier
-        ids::TerminalId(93) => TokenKind::T93,
+        ids::TerminalId(92) => TokenKind::T92,
         // DigitCharacter
-        ids::TerminalId(94) => TokenKind::T94,
+        ids::TerminalId(93) => TokenKind::T93,
         // NonDigitCharacter
-        ids::TerminalId(95) => TokenKind::T95,
+        ids::TerminalId(94) => TokenKind::T94,
         // DigitScopeDot
-        ids::TerminalId(96) => TokenKind::T96,
+        ids::TerminalId(95) => TokenKind::T95,
         // NotEqual
-        ids::TerminalId(97) => TokenKind::T97,
+        ids::TerminalId(96) => TokenKind::T96,
         // Any
-        ids::TerminalId(98) => TokenKind::T98,
+        ids::TerminalId(97) => TokenKind::T97,
         // BigInt
-        ids::TerminalId(99) => TokenKind::T99,
+        ids::TerminalId(98) => TokenKind::T98,
         // Char
-        ids::TerminalId(100) => TokenKind::T100,
+        ids::TerminalId(99) => TokenKind::T99,
         // Columns
-        ids::TerminalId(101) => TokenKind::T101,
+        ids::TerminalId(100) => TokenKind::T100,
         // CurrentTimestamp
-        ids::TerminalId(102) => TokenKind::T102,
+        ids::TerminalId(101) => TokenKind::T101,
         // Database
-        ids::TerminalId(103) => TokenKind::T103,
+        ids::TerminalId(102) => TokenKind::T102,
         // Databases
-        ids::TerminalId(104) => TokenKind::T104,
+        ids::TerminalId(103) => TokenKind::T103,
         // Day
-        ids::TerminalId(105) => TokenKind::T105,
+        ids::TerminalId(104) => TokenKind::T104,
         // Decimal
-        ids::TerminalId(106) => TokenKind::T106,
+        ids::TerminalId(105) => TokenKind::T105,
         // Distinct
-        ids::TerminalId(107) => TokenKind::T107,
+        ids::TerminalId(106) => TokenKind::T106,
         // Double
-        ids::TerminalId(108) => TokenKind::T108,
+        ids::TerminalId(107) => TokenKind::T107,
         // Float
-        ids::TerminalId(109) => TokenKind::T109,
+        ids::TerminalId(108) => TokenKind::T108,
         // GeometryCollection
-        ids::TerminalId(110) => TokenKind::T110,
+        ids::TerminalId(109) => TokenKind::T109,
         // Hour
-        ids::TerminalId(111) => TokenKind::T111,
+        ids::TerminalId(110) => TokenKind::T110,
         // Int
-        ids::TerminalId(112) => TokenKind::T112,
+        ids::TerminalId(111) => TokenKind::T111,
         // Into
-        ids::TerminalId(113) => TokenKind::T113,
+        ids::TerminalId(112) => TokenKind::T112,
         // RelayThread
-        ids::TerminalId(114) => TokenKind::T114,
+        ids::TerminalId(113) => TokenKind::T113,
         // Key
-        ids::TerminalId(115) => TokenKind::T115,
+        ids::TerminalId(114) => TokenKind::T114,
         // MediumInt
-        ids::TerminalId(116) => TokenKind::T116,
+        ids::TerminalId(115) => TokenKind::T115,
         // Minute
-        ids::TerminalId(117) => TokenKind::T117,
+        ids::TerminalId(116) => TokenKind::T116,
         // Month
-        ids::TerminalId(118) => TokenKind::T118,
+        ids::TerminalId(117) => TokenKind::T117,
         // Quarter
-        ids::TerminalId(119) => TokenKind::T119,
+        ids::TerminalId(118) => TokenKind::T118,
         // Regexp
-        ids::TerminalId(120) => TokenKind::T120,
+        ids::TerminalId(119) => TokenKind::T119,
         // Second
-        ids::TerminalId(121) => TokenKind::T121,
+        ids::TerminalId(120) => TokenKind::T120,
         // SmallInt
-        ids::TerminalId(122) => TokenKind::T122,
+        ids::TerminalId(121) => TokenKind::T121,
         // TinyInt
-        ids::TerminalId(123) => TokenKind::T123,
+        ids::TerminalId(122) => TokenKind::T122,
         // VarChar
-        ids::TerminalId(124) => TokenKind::T124,
+        ids::TerminalId(123) => TokenKind::T123,
         // Week
-        ids::TerminalId(125) => TokenKind::T125,
+        ids::TerminalId(124) => TokenKind::T124,
         // Year
-        ids::TerminalId(126) => TokenKind::T126,
+        ids::TerminalId(125) => TokenKind::T125,
         // ContextualFunctionWord
-        ids::TerminalId(127) => TokenKind::T127,
+        ids::TerminalId(126) => TokenKind::T126,
         // ContextualKeywordWord
-        ids::TerminalId(128) => TokenKind::T128,
+        ids::TerminalId(127) => TokenKind::T127,
         // CharsetIntroducerWord
-        ids::TerminalId(129) => TokenKind::T129,
+        ids::TerminalId(128) => TokenKind::T128,
         // UnquotedIdentifierRejectedKeywords
-        ids::TerminalId(130) => TokenKind::T130,
+        ids::TerminalId(129) => TokenKind::T129,
         // UnquotedIdentifierWordToken
-        ids::TerminalId(131) => TokenKind::T131,
+        ids::TerminalId(130) => TokenKind::T130,
         // IdentifierRejectedKeywords
-        ids::TerminalId(132) => TokenKind::T132,
+        ids::TerminalId(131) => TokenKind::T131,
         // IdentifierWordToken
-        ids::TerminalId(133) => TokenKind::T133,
+        ids::TerminalId(132) => TokenKind::T132,
         // LabelIdentifierRejectedKeywords
-        ids::TerminalId(134) => TokenKind::T134,
+        ids::TerminalId(133) => TokenKind::T133,
         // LabelIdentifierWordToken
-        ids::TerminalId(135) => TokenKind::T135,
+        ids::TerminalId(134) => TokenKind::T134,
         // RoleIdentifierRejectedKeywords
-        ids::TerminalId(136) => TokenKind::T136,
+        ids::TerminalId(135) => TokenKind::T135,
         // RoleIdentifierWordToken
-        ids::TerminalId(137) => TokenKind::T137,
+        ids::TerminalId(136) => TokenKind::T136,
         // LValueIdentifierRejectedKeywords
-        ids::TerminalId(138) => TokenKind::T138,
+        ids::TerminalId(137) => TokenKind::T137,
         // LValueIdentifierWordToken
-        ids::TerminalId(139) => TokenKind::T139,
+        ids::TerminalId(138) => TokenKind::T138,
         // ReservedWord
-        ids::TerminalId(140) => TokenKind::T140,
+        ids::TerminalId(139) => TokenKind::T139,
         // UnambiguousKeywordWord
-        ids::TerminalId(141) => TokenKind::T141,
+        ids::TerminalId(140) => TokenKind::T140,
         // Ambiguous1Word
-        ids::TerminalId(142) => TokenKind::T142,
+        ids::TerminalId(141) => TokenKind::T141,
         // Ambiguous2Word
-        ids::TerminalId(143) => TokenKind::T143,
+        ids::TerminalId(142) => TokenKind::T142,
         // Ambiguous3Word
-        ids::TerminalId(144) => TokenKind::T144,
+        ids::TerminalId(143) => TokenKind::T143,
         // Ambiguous4Word
-        ids::TerminalId(145) => TokenKind::T145,
+        ids::TerminalId(144) => TokenKind::T144,
         // FunctionOnlyWord
-        ids::TerminalId(146) => TokenKind::T146,
+        ids::TerminalId(145) => TokenKind::T145,
         // IdentifierLiteralShape
-        ids::TerminalId(147) => TokenKind::T147,
+        ids::TerminalId(146) => TokenKind::T146,
         // ";"
-        ids::TerminalId(148) => TokenKind::T148,
+        ids::TerminalId(147) => TokenKind::T147,
         // i"alter"
-        ids::TerminalId(149) => TokenKind::T149,
+        ids::TerminalId(148) => TokenKind::T148,
         // i"procedure"
-        ids::TerminalId(150) => TokenKind::T150,
+        ids::TerminalId(149) => TokenKind::T149,
         // i"function"
-        ids::TerminalId(151) => TokenKind::T151,
+        ids::TerminalId(150) => TokenKind::T150,
         // i"library"
-        ids::TerminalId(152) => TokenKind::T152,
+        ids::TerminalId(151) => TokenKind::T151,
         // i"comment"
-        ids::TerminalId(153) => TokenKind::T153,
+        ids::TerminalId(152) => TokenKind::T152,
         // i"read"
-        ids::TerminalId(154) => TokenKind::T154,
+        ids::TerminalId(153) => TokenKind::T153,
         // i"only"
-        ids::TerminalId(155) => TokenKind::T155,
+        ids::TerminalId(154) => TokenKind::T154,
         // "="
-        ids::TerminalId(156) => TokenKind::T156,
+        ids::TerminalId(155) => TokenKind::T155,
         // i"event"
-        ids::TerminalId(157) => TokenKind::T157,
+        ids::TerminalId(156) => TokenKind::T156,
         // i"rename"
-        ids::TerminalId(158) => TokenKind::T158,
+        ids::TerminalId(157) => TokenKind::T157,
         // i"to"
-        ids::TerminalId(159) => TokenKind::T159,
+        ids::TerminalId(158) => TokenKind::T158,
         // i"do"
-        ids::TerminalId(160) => TokenKind::T160,
+        ids::TerminalId(159) => TokenKind::T159,
         // i"on"
-        ids::TerminalId(161) => TokenKind::T161,
+        ids::TerminalId(160) => TokenKind::T160,
         // i"schedule"
-        ids::TerminalId(162) => TokenKind::T162,
+        ids::TerminalId(161) => TokenKind::T161,
         // i"completion"
-        ids::TerminalId(163) => TokenKind::T163,
+        ids::TerminalId(162) => TokenKind::T162,
         // i"not"
-        ids::TerminalId(164) => TokenKind::T164,
+        ids::TerminalId(163) => TokenKind::T163,
         // i"preserve"
-        ids::TerminalId(165) => TokenKind::T165,
+        ids::TerminalId(164) => TokenKind::T164,
         // i"logfile"
-        ids::TerminalId(166) => TokenKind::T166,
+        ids::TerminalId(165) => TokenKind::T165,
         // i"group"
-        ids::TerminalId(167) => TokenKind::T167,
+        ids::TerminalId(166) => TokenKind::T166,
         // i"add"
-        ids::TerminalId(168) => TokenKind::T168,
+        ids::TerminalId(167) => TokenKind::T167,
         // i"undofile"
-        ids::TerminalId(169) => TokenKind::T169,
+        ids::TerminalId(168) => TokenKind::T168,
         // ","
-        ids::TerminalId(170) => TokenKind::T170,
+        ids::TerminalId(169) => TokenKind::T169,
         // i"server"
-        ids::TerminalId(171) => TokenKind::T171,
+        ids::TerminalId(170) => TokenKind::T170,
         // i"table"
-        ids::TerminalId(172) => TokenKind::T172,
+        ids::TerminalId(171) => TokenKind::T171,
         // i"discard"
-        ids::TerminalId(173) => TokenKind::T173,
+        ids::TerminalId(172) => TokenKind::T172,
         // i"tablespace"
-        ids::TerminalId(174) => TokenKind::T174,
+        ids::TerminalId(173) => TokenKind::T173,
         // i"import"
-        ids::TerminalId(175) => TokenKind::T175,
+        ids::TerminalId(174) => TokenKind::T174,
         // i"secondary_load"
-        ids::TerminalId(176) => TokenKind::T176,
+        ids::TerminalId(175) => TokenKind::T175,
         // i"validate"
-        ids::TerminalId(177) => TokenKind::T177,
+        ids::TerminalId(176) => TokenKind::T176,
         // i"all"
-        ids::TerminalId(178) => TokenKind::T178,
+        ids::TerminalId(177) => TokenKind::T177,
         // i"rows"
-        ids::TerminalId(179) => TokenKind::T179,
+        ids::TerminalId(178) => TokenKind::T178,
         // i"guided"
-        ids::TerminalId(180) => TokenKind::T180,
+        ids::TerminalId(179) => TokenKind::T179,
         // i"off"
-        ids::TerminalId(181) => TokenKind::T181,
+        ids::TerminalId(180) => TokenKind::T180,
         // i"secondary_unload"
-        ids::TerminalId(182) => TokenKind::T182,
+        ids::TerminalId(181) => TokenKind::T181,
         // i"partition"
-        ids::TerminalId(183) => TokenKind::T183,
+        ids::TerminalId(182) => TokenKind::T182,
         // i"partitions"
-        ids::TerminalId(184) => TokenKind::T184,
+        ids::TerminalId(183) => TokenKind::T183,
         // i"drop"
-        ids::TerminalId(185) => TokenKind::T185,
+        ids::TerminalId(184) => TokenKind::T184,
         // i"rebuild"
-        ids::TerminalId(186) => TokenKind::T186,
+        ids::TerminalId(185) => TokenKind::T185,
         // i"optimize"
-        ids::TerminalId(187) => TokenKind::T187,
+        ids::TerminalId(186) => TokenKind::T186,
         // i"analyze"
-        ids::TerminalId(188) => TokenKind::T188,
+        ids::TerminalId(187) => TokenKind::T187,
         // i"check"
-        ids::TerminalId(189) => TokenKind::T189,
+        ids::TerminalId(188) => TokenKind::T188,
         // i"repair"
-        ids::TerminalId(190) => TokenKind::T190,
+        ids::TerminalId(189) => TokenKind::T189,
         // i"coalesce"
-        ids::TerminalId(191) => TokenKind::T191,
+        ids::TerminalId(190) => TokenKind::T190,
         // i"truncate"
-        ids::TerminalId(192) => TokenKind::T192,
+        ids::TerminalId(191) => TokenKind::T191,
         // i"reorganize"
-        ids::TerminalId(193) => TokenKind::T193,
+        ids::TerminalId(192) => TokenKind::T192,
         // i"exchange"
-        ids::TerminalId(194) => TokenKind::T194,
+        ids::TerminalId(193) => TokenKind::T193,
         // i"with"
-        ids::TerminalId(195) => TokenKind::T195,
+        ids::TerminalId(194) => TokenKind::T194,
         // i"column"
-        ids::TerminalId(196) => TokenKind::T196,
+        ids::TerminalId(195) => TokenKind::T195,
         // "("
-        ids::TerminalId(197) => TokenKind::T197,
+        ids::TerminalId(196) => TokenKind::T196,
         // ")"
-        ids::TerminalId(198) => TokenKind::T198,
+        ids::TerminalId(197) => TokenKind::T197,
         // i"change"
-        ids::TerminalId(199) => TokenKind::T199,
+        ids::TerminalId(198) => TokenKind::T198,
         // i"modify"
-        ids::TerminalId(200) => TokenKind::T200,
+        ids::TerminalId(199) => TokenKind::T199,
         // i"foreign"
-        ids::TerminalId(201) => TokenKind::T201,
+        ids::TerminalId(200) => TokenKind::T200,
         // i"primary"
-        ids::TerminalId(202) => TokenKind::T202,
+        ids::TerminalId(201) => TokenKind::T201,
         // i"constraint"
-        ids::TerminalId(203) => TokenKind::T203,
+        ids::TerminalId(202) => TokenKind::T202,
         // i"disable"
-        ids::TerminalId(204) => TokenKind::T204,
+        ids::TerminalId(203) => TokenKind::T203,
         // i"keys"
-        ids::TerminalId(205) => TokenKind::T205,
+        ids::TerminalId(204) => TokenKind::T204,
         // i"enable"
-        ids::TerminalId(206) => TokenKind::T206,
+        ids::TerminalId(205) => TokenKind::T205,
         // i"index"
-        ids::TerminalId(207) => TokenKind::T207,
+        ids::TerminalId(206) => TokenKind::T206,
         // i"as"
-        ids::TerminalId(208) => TokenKind::T208,
+        ids::TerminalId(207) => TokenKind::T207,
         // i"convert"
-        ids::TerminalId(209) => TokenKind::T209,
+        ids::TerminalId(208) => TokenKind::T208,
         // i"default"
-        ids::TerminalId(210) => TokenKind::T210,
+        ids::TerminalId(209) => TokenKind::T209,
         // i"force"
-        ids::TerminalId(211) => TokenKind::T211,
+        ids::TerminalId(210) => TokenKind::T210,
         // i"order"
-        ids::TerminalId(212) => TokenKind::T212,
+        ids::TerminalId(211) => TokenKind::T211,
         // i"by"
-        ids::TerminalId(213) => TokenKind::T213,
+        ids::TerminalId(212) => TokenKind::T212,
         // i"set"
-        ids::TerminalId(214) => TokenKind::T214,
+        ids::TerminalId(213) => TokenKind::T213,
         // i"masking"
-        ids::TerminalId(215) => TokenKind::T215,
+        ids::TerminalId(214) => TokenKind::T214,
         // i"policy"
-        ids::TerminalId(216) => TokenKind::T216,
+        ids::TerminalId(215) => TokenKind::T215,
         // i"after"
-        ids::TerminalId(217) => TokenKind::T217,
+        ids::TerminalId(216) => TokenKind::T216,
         // i"first"
-        ids::TerminalId(218) => TokenKind::T218,
+        ids::TerminalId(217) => TokenKind::T217,
         // i"restrict"
-        ids::TerminalId(219) => TokenKind::T219,
+        ids::TerminalId(218) => TokenKind::T218,
         // i"cascade"
-        ids::TerminalId(220) => TokenKind::T220,
+        ids::TerminalId(219) => TokenKind::T219,
         // i"without"
-        ids::TerminalId(221) => TokenKind::T221,
+        ids::TerminalId(220) => TokenKind::T220,
         // i"validation"
-        ids::TerminalId(222) => TokenKind::T222,
+        ids::TerminalId(221) => TokenKind::T221,
         // i"remove"
-        ids::TerminalId(223) => TokenKind::T223,
+        ids::TerminalId(222) => TokenKind::T222,
         // i"partitioning"
-        ids::TerminalId(224) => TokenKind::T224,
+        ids::TerminalId(223) => TokenKind::T223,
         // i"datafile"
-        ids::TerminalId(225) => TokenKind::T225,
+        ids::TerminalId(224) => TokenKind::T224,
         // i"undo"
-        ids::TerminalId(226) => TokenKind::T226,
+        ids::TerminalId(225) => TokenKind::T225,
         // i"active"
-        ids::TerminalId(227) => TokenKind::T227,
+        ids::TerminalId(226) => TokenKind::T226,
         // i"inactive"
-        ids::TerminalId(228) => TokenKind::T228,
+        ids::TerminalId(227) => TokenKind::T227,
         // i"initial_size"
-        ids::TerminalId(229) => TokenKind::T229,
+        ids::TerminalId(228) => TokenKind::T228,
         // i"view"
-        ids::TerminalId(230) => TokenKind::T230,
+        ids::TerminalId(229) => TokenKind::T229,
         // i"materialized"
-        ids::TerminalId(231) => TokenKind::T231,
+        ids::TerminalId(230) => TokenKind::T230,
         // i"cascaded"
-        ids::TerminalId(232) => TokenKind::T232,
+        ids::TerminalId(231) => TokenKind::T231,
         // i"local"
-        ids::TerminalId(233) => TokenKind::T233,
+        ids::TerminalId(232) => TokenKind::T232,
         // i"option"
-        ids::TerminalId(234) => TokenKind::T234,
+        ids::TerminalId(233) => TokenKind::T233,
         // i"create"
-        ids::TerminalId(235) => TokenKind::T235,
+        ids::TerminalId(234) => TokenKind::T234,
         // i"temporary"
-        ids::TerminalId(236) => TokenKind::T236,
+        ids::TerminalId(235) => TokenKind::T235,
         // i"external"
-        ids::TerminalId(237) => TokenKind::T237,
+        ids::TerminalId(236) => TokenKind::T236,
         // i"like"
-        ids::TerminalId(238) => TokenKind::T238,
+        ids::TerminalId(237) => TokenKind::T237,
         // i"replace"
-        ids::TerminalId(239) => TokenKind::T239,
+        ids::TerminalId(238) => TokenKind::T238,
         // i"ignore"
-        ids::TerminalId(240) => TokenKind::T240,
+        ids::TerminalId(239) => TokenKind::T239,
         // i"language"
-        ids::TerminalId(241) => TokenKind::T241,
+        ids::TerminalId(240) => TokenKind::T240,
         // i"returns"
-        ids::TerminalId(242) => TokenKind::T242,
+        ids::TerminalId(241) => TokenKind::T241,
         // i"aggregate"
-        ids::TerminalId(243) => TokenKind::T243,
+        ids::TerminalId(242) => TokenKind::T242,
         // i"string"
-        ids::TerminalId(244) => TokenKind::T244,
+        ids::TerminalId(243) => TokenKind::T243,
         // i"real"
-        ids::TerminalId(245) => TokenKind::T245,
+        ids::TerminalId(244) => TokenKind::T244,
         // i"soname"
-        ids::TerminalId(246) => TokenKind::T246,
+        ids::TerminalId(245) => TokenKind::T245,
         // i"deterministic"
-        ids::TerminalId(247) => TokenKind::T247,
+        ids::TerminalId(246) => TokenKind::T246,
         // i"using"
-        ids::TerminalId(248) => TokenKind::T248,
+        ids::TerminalId(247) => TokenKind::T247,
         // i"sql"
-        ids::TerminalId(249) => TokenKind::T249,
+        ids::TerminalId(248) => TokenKind::T248,
         // i"no"
-        ids::TerminalId(250) => TokenKind::T250,
+        ids::TerminalId(249) => TokenKind::T249,
         // i"contains"
-        ids::TerminalId(251) => TokenKind::T251,
+        ids::TerminalId(250) => TokenKind::T250,
         // i"reads"
-        ids::TerminalId(252) => TokenKind::T252,
+        ids::TerminalId(251) => TokenKind::T251,
         // i"data"
-        ids::TerminalId(253) => TokenKind::T253,
+        ids::TerminalId(252) => TokenKind::T252,
         // i"modifies"
-        ids::TerminalId(254) => TokenKind::T254,
+        ids::TerminalId(253) => TokenKind::T253,
         // i"security"
-        ids::TerminalId(255) => TokenKind::T255,
+        ids::TerminalId(254) => TokenKind::T254,
         // i"definer"
-        ids::TerminalId(256) => TokenKind::T256,
+        ids::TerminalId(255) => TokenKind::T255,
         // i"invoker"
-        ids::TerminalId(257) => TokenKind::T257,
+        ids::TerminalId(256) => TokenKind::T256,
         // i"unique"
-        ids::TerminalId(258) => TokenKind::T258,
+        ids::TerminalId(257) => TokenKind::T257,
         // i"fulltext"
-        ids::TerminalId(259) => TokenKind::T259,
+        ids::TerminalId(258) => TokenKind::T258,
         // i"spatial"
-        ids::TerminalId(260) => TokenKind::T260,
+        ids::TerminalId(259) => TokenKind::T259,
         // i"type"
-        ids::TerminalId(261) => TokenKind::T261,
+        ids::TerminalId(260) => TokenKind::T260,
         // i"wrapper"
-        ids::TerminalId(262) => TokenKind::T262,
+        ids::TerminalId(261) => TokenKind::T261,
         // i"options"
-        ids::TerminalId(263) => TokenKind::T263,
+        ids::TerminalId(262) => TokenKind::T262,
         // i"host"
-        ids::TerminalId(264) => TokenKind::T264,
+        ids::TerminalId(263) => TokenKind::T263,
         // i"user"
-        ids::TerminalId(265) => TokenKind::T265,
+        ids::TerminalId(264) => TokenKind::T264,
         // i"password"
-        ids::TerminalId(266) => TokenKind::T266,
+        ids::TerminalId(265) => TokenKind::T265,
         // i"socket"
-        ids::TerminalId(267) => TokenKind::T267,
+        ids::TerminalId(266) => TokenKind::T266,
         // i"owner"
-        ids::TerminalId(268) => TokenKind::T268,
+        ids::TerminalId(267) => TokenKind::T267,
         // i"port"
-        ids::TerminalId(269) => TokenKind::T269,
+        ids::TerminalId(268) => TokenKind::T268,
         // i"use"
-        ids::TerminalId(270) => TokenKind::T270,
+        ids::TerminalId(269) => TokenKind::T269,
         // i"undo_buffer_size"
-        ids::TerminalId(271) => TokenKind::T271,
+        ids::TerminalId(270) => TokenKind::T270,
         // i"redo_buffer_size"
-        ids::TerminalId(272) => TokenKind::T272,
+        ids::TerminalId(271) => TokenKind::T271,
         // i"autoextend_size"
-        ids::TerminalId(273) => TokenKind::T273,
+        ids::TerminalId(272) => TokenKind::T272,
         // i"max_size"
-        ids::TerminalId(274) => TokenKind::T274,
+        ids::TerminalId(273) => TokenKind::T273,
         // i"extent_size"
-        ids::TerminalId(275) => TokenKind::T275,
+        ids::TerminalId(274) => TokenKind::T274,
         // i"nodegroup"
-        ids::TerminalId(276) => TokenKind::T276,
+        ids::TerminalId(275) => TokenKind::T275,
         // i"storage"
-        ids::TerminalId(277) => TokenKind::T277,
+        ids::TerminalId(276) => TokenKind::T276,
         // i"engine"
-        ids::TerminalId(278) => TokenKind::T278,
+        ids::TerminalId(277) => TokenKind::T277,
         // i"wait"
-        ids::TerminalId(279) => TokenKind::T279,
+        ids::TerminalId(278) => TokenKind::T278,
         // i"no_wait"
-        ids::TerminalId(280) => TokenKind::T280,
+        ids::TerminalId(279) => TokenKind::T279,
         // i"file_block_size"
-        ids::TerminalId(281) => TokenKind::T281,
+        ids::TerminalId(280) => TokenKind::T280,
         // i"encryption"
-        ids::TerminalId(282) => TokenKind::T282,
+        ids::TerminalId(281) => TokenKind::T281,
         // i"engine_attribute"
-        ids::TerminalId(283) => TokenKind::T283,
+        ids::TerminalId(282) => TokenKind::T282,
         // i"json"
-        ids::TerminalId(284) => TokenKind::T284,
+        ids::TerminalId(283) => TokenKind::T283,
         // i"relational"
-        ids::TerminalId(285) => TokenKind::T285,
+        ids::TerminalId(284) => TokenKind::T284,
         // i"duality"
-        ids::TerminalId(286) => TokenKind::T286,
+        ids::TerminalId(285) => TokenKind::T285,
         // i"or"
-        ids::TerminalId(287) => TokenKind::T287,
+        ids::TerminalId(286) => TokenKind::T286,
         // i"algorithm"
-        ids::TerminalId(288) => TokenKind::T288,
+        ids::TerminalId(287) => TokenKind::T287,
         // i"undefined"
-        ids::TerminalId(289) => TokenKind::T289,
+        ids::TerminalId(288) => TokenKind::T288,
         // i"merge"
-        ids::TerminalId(290) => TokenKind::T290,
+        ids::TerminalId(289) => TokenKind::T289,
         // i"temptable"
-        ids::TerminalId(291) => TokenKind::T291,
+        ids::TerminalId(290) => TokenKind::T290,
         // i"trigger"
-        ids::TerminalId(292) => TokenKind::T292,
+        ids::TerminalId(291) => TokenKind::T291,
         // i"before"
-        ids::TerminalId(293) => TokenKind::T293,
+        ids::TerminalId(292) => TokenKind::T292,
         // i"insert"
-        ids::TerminalId(294) => TokenKind::T294,
+        ids::TerminalId(293) => TokenKind::T293,
         // i"update"
-        ids::TerminalId(295) => TokenKind::T295,
+        ids::TerminalId(294) => TokenKind::T294,
         // i"delete"
-        ids::TerminalId(296) => TokenKind::T296,
+        ids::TerminalId(295) => TokenKind::T295,
         // i"for"
-        ids::TerminalId(297) => TokenKind::T297,
+        ids::TerminalId(296) => TokenKind::T296,
         // i"each"
-        ids::TerminalId(298) => TokenKind::T298,
+        ids::TerminalId(297) => TokenKind::T297,
         // i"row"
-        ids::TerminalId(299) => TokenKind::T299,
+        ids::TerminalId(298) => TokenKind::T298,
         // i"follows"
-        ids::TerminalId(300) => TokenKind::T300,
+        ids::TerminalId(299) => TokenKind::T299,
         // i"precedes"
-        ids::TerminalId(301) => TokenKind::T301,
+        ids::TerminalId(300) => TokenKind::T300,
         // i"role"
-        ids::TerminalId(302) => TokenKind::T302,
+        ids::TerminalId(301) => TokenKind::T301,
         // i"reference"
-        ids::TerminalId(303) => TokenKind::T303,
+        ids::TerminalId(302) => TokenKind::T302,
         // i"system"
-        ids::TerminalId(304) => TokenKind::T304,
+        ids::TerminalId(303) => TokenKind::T303,
         // i"name"
-        ids::TerminalId(305) => TokenKind::T305,
+        ids::TerminalId(304) => TokenKind::T304,
         // i"definition"
-        ids::TerminalId(306) => TokenKind::T306,
+        ids::TerminalId(305) => TokenKind::T305,
         // i"organization"
-        ids::TerminalId(307) => TokenKind::T307,
+        ids::TerminalId(306) => TokenKind::T306,
         // i"identified"
-        ids::TerminalId(308) => TokenKind::T308,
+        ids::TerminalId(307) => TokenKind::T307,
         // i"description"
-        ids::TerminalId(309) => TokenKind::T309,
+        ids::TerminalId(308) => TokenKind::T308,
         // i"tables"
-        ids::TerminalId(310) => TokenKind::T310,
+        ids::TerminalId(309) => TokenKind::T309,
         // i"from"
-        ids::TerminalId(311) => TokenKind::T311,
+        ids::TerminalId(310) => TokenKind::T310,
         // i"call"
-        ids::TerminalId(312) => TokenKind::T312,
+        ids::TerminalId(311) => TokenKind::T311,
         // i"quick"
-        ids::TerminalId(313) => TokenKind::T313,
+        ids::TerminalId(312) => TokenKind::T312,
         // i"low_priority"
-        ids::TerminalId(314) => TokenKind::T314,
+        ids::TerminalId(313) => TokenKind::T313,
         // i"handler"
-        ids::TerminalId(315) => TokenKind::T315,
+        ids::TerminalId(314) => TokenKind::T314,
         // i"open"
-        ids::TerminalId(316) => TokenKind::T316,
+        ids::TerminalId(315) => TokenKind::T315,
         // i"close"
-        ids::TerminalId(317) => TokenKind::T317,
+        ids::TerminalId(316) => TokenKind::T316,
         // i"next"
-        ids::TerminalId(318) => TokenKind::T318,
+        ids::TerminalId(317) => TokenKind::T317,
         // i"prev"
-        ids::TerminalId(319) => TokenKind::T319,
+        ids::TerminalId(318) => TokenKind::T318,
         // i"last"
-        ids::TerminalId(320) => TokenKind::T320,
+        ids::TerminalId(319) => TokenKind::T319,
         // "<"
-        ids::TerminalId(321) => TokenKind::T321,
+        ids::TerminalId(320) => TokenKind::T320,
         // ">"
-        ids::TerminalId(322) => TokenKind::T322,
+        ids::TerminalId(321) => TokenKind::T321,
         // "<="
-        ids::TerminalId(323) => TokenKind::T323,
+        ids::TerminalId(322) => TokenKind::T322,
         // ">="
-        ids::TerminalId(324) => TokenKind::T324,
+        ids::TerminalId(323) => TokenKind::T323,
         // i"delayed"
-        ids::TerminalId(325) => TokenKind::T325,
+        ids::TerminalId(324) => TokenKind::T324,
         // i"high_priority"
-        ids::TerminalId(326) => TokenKind::T326,
+        ids::TerminalId(325) => TokenKind::T325,
         // i"values"
-        ids::TerminalId(327) => TokenKind::T327,
+        ids::TerminalId(326) => TokenKind::T326,
         // i"value"
-        ids::TerminalId(328) => TokenKind::T328,
+        ids::TerminalId(327) => TokenKind::T327,
         // i"duplicate"
-        ids::TerminalId(329) => TokenKind::T329,
+        ids::TerminalId(328) => TokenKind::T328,
         // i"xml"
-        ids::TerminalId(330) => TokenKind::T330,
+        ids::TerminalId(329) => TokenKind::T329,
         // i"concurrent"
-        ids::TerminalId(331) => TokenKind::T331,
+        ids::TerminalId(330) => TokenKind::T330,
         // i"infile"
-        ids::TerminalId(332) => TokenKind::T332,
+        ids::TerminalId(331) => TokenKind::T331,
         // i"url"
-        ids::TerminalId(333) => TokenKind::T333,
+        ids::TerminalId(332) => TokenKind::T332,
         // i"uri"
-        ids::TerminalId(334) => TokenKind::T334,
+        ids::TerminalId(333) => TokenKind::T333,
         // i"s3"
-        ids::TerminalId(335) => TokenKind::T335,
+        ids::TerminalId(334) => TokenKind::T334,
         // i"in"
-        ids::TerminalId(336) => TokenKind::T336,
+        ids::TerminalId(335) => TokenKind::T335,
         // i"bulk"
-        ids::TerminalId(337) => TokenKind::T337,
+        ids::TerminalId(336) => TokenKind::T336,
         // i"parallel"
-        ids::TerminalId(338) => TokenKind::T338,
+        ids::TerminalId(337) => TokenKind::T337,
         // i"memory"
-        ids::TerminalId(339) => TokenKind::T339,
+        ids::TerminalId(338) => TokenKind::T338,
         // i"straight_join"
-        ids::TerminalId(340) => TokenKind::T340,
+        ids::TerminalId(339) => TokenKind::T339,
         // i"sql_small_result"
-        ids::TerminalId(341) => TokenKind::T341,
+        ids::TerminalId(340) => TokenKind::T340,
         // i"sql_big_result"
-        ids::TerminalId(342) => TokenKind::T342,
+        ids::TerminalId(341) => TokenKind::T341,
         // i"sql_buffer_result"
-        ids::TerminalId(343) => TokenKind::T343,
+        ids::TerminalId(342) => TokenKind::T342,
         // i"sql_calc_found_rows"
-        ids::TerminalId(344) => TokenKind::T344,
+        ids::TerminalId(343) => TokenKind::T343,
         // i"limit"
-        ids::TerminalId(345) => TokenKind::T345,
+        ids::TerminalId(344) => TokenKind::T344,
         // i"offset"
-        ids::TerminalId(346) => TokenKind::T346,
+        ids::TerminalId(345) => TokenKind::T345,
         // "?"
-        ids::TerminalId(347) => TokenKind::T347,
+        ids::TerminalId(346) => TokenKind::T346,
         // i"outfile"
-        ids::TerminalId(348) => TokenKind::T348,
+        ids::TerminalId(347) => TokenKind::T347,
         // i"parameters"
-        ids::TerminalId(349) => TokenKind::T349,
+        ids::TerminalId(348) => TokenKind::T348,
         // i"dumpfile"
-        ids::TerminalId(350) => TokenKind::T350,
+        ids::TerminalId(349) => TokenKind::T349,
         // i"having"
-        ids::TerminalId(351) => TokenKind::T351,
+        ids::TerminalId(350) => TokenKind::T350,
         // i"qualify"
-        ids::TerminalId(352) => TokenKind::T352,
+        ids::TerminalId(351) => TokenKind::T351,
         // i"window"
-        ids::TerminalId(353) => TokenKind::T353,
+        ids::TerminalId(352) => TokenKind::T352,
         // i"range"
-        ids::TerminalId(354) => TokenKind::T354,
+        ids::TerminalId(353) => TokenKind::T353,
         // i"groups"
-        ids::TerminalId(355) => TokenKind::T355,
+        ids::TerminalId(354) => TokenKind::T354,
         // i"unbounded"
-        ids::TerminalId(356) => TokenKind::T356,
+        ids::TerminalId(355) => TokenKind::T355,
         // i"preceding"
-        ids::TerminalId(357) => TokenKind::T357,
+        ids::TerminalId(356) => TokenKind::T356,
         // i"interval"
-        ids::TerminalId(358) => TokenKind::T358,
+        ids::TerminalId(357) => TokenKind::T357,
         // i"current"
-        ids::TerminalId(359) => TokenKind::T359,
+        ids::TerminalId(358) => TokenKind::T358,
         // i"between"
-        ids::TerminalId(360) => TokenKind::T360,
+        ids::TerminalId(359) => TokenKind::T359,
         // i"and"
-        ids::TerminalId(361) => TokenKind::T361,
+        ids::TerminalId(360) => TokenKind::T360,
         // i"following"
-        ids::TerminalId(362) => TokenKind::T362,
+        ids::TerminalId(361) => TokenKind::T361,
         // i"exclude"
-        ids::TerminalId(363) => TokenKind::T363,
+        ids::TerminalId(362) => TokenKind::T362,
         // i"ties"
-        ids::TerminalId(364) => TokenKind::T364,
+        ids::TerminalId(363) => TokenKind::T363,
         // i"others"
-        ids::TerminalId(365) => TokenKind::T365,
+        ids::TerminalId(364) => TokenKind::T364,
         // i"recursive"
-        ids::TerminalId(366) => TokenKind::T366,
+        ids::TerminalId(365) => TokenKind::T365,
         // i"rollup"
-        ids::TerminalId(367) => TokenKind::T367,
+        ids::TerminalId(366) => TokenKind::T366,
         // i"cube"
-        ids::TerminalId(368) => TokenKind::T368,
+        ids::TerminalId(367) => TokenKind::T367,
         // i"grouping"
-        ids::TerminalId(369) => TokenKind::T369,
+        ids::TerminalId(368) => TokenKind::T368,
         // i"sets"
-        ids::TerminalId(370) => TokenKind::T370,
+        ids::TerminalId(369) => TokenKind::T369,
         // i"asc"
-        ids::TerminalId(371) => TokenKind::T371,
+        ids::TerminalId(370) => TokenKind::T370,
         // i"desc"
-        ids::TerminalId(372) => TokenKind::T372,
+        ids::TerminalId(371) => TokenKind::T371,
         // i"dual"
-        ids::TerminalId(373) => TokenKind::T373,
+        ids::TerminalId(372) => TokenKind::T372,
         // i"sql_no_cache"
-        ids::TerminalId(374) => TokenKind::T374,
+        ids::TerminalId(373) => TokenKind::T373,
         // i"of"
-        ids::TerminalId(375) => TokenKind::T375,
+        ids::TerminalId(374) => TokenKind::T374,
         // i"lock"
-        ids::TerminalId(376) => TokenKind::T376,
+        ids::TerminalId(375) => TokenKind::T375,
         // i"share"
-        ids::TerminalId(377) => TokenKind::T377,
+        ids::TerminalId(376) => TokenKind::T376,
         // i"mode"
-        ids::TerminalId(378) => TokenKind::T378,
+        ids::TerminalId(377) => TokenKind::T377,
         // i"skip"
-        ids::TerminalId(379) => TokenKind::T379,
+        ids::TerminalId(378) => TokenKind::T378,
         // i"locked"
-        ids::TerminalId(380) => TokenKind::T380,
+        ids::TerminalId(379) => TokenKind::T379,
         // i"nowait"
-        ids::TerminalId(381) => TokenKind::T381,
+        ids::TerminalId(380) => TokenKind::T380,
         // "*"
-        ids::TerminalId(382) => TokenKind::T382,
+        ids::TerminalId(381) => TokenKind::T381,
         // i"where"
-        ids::TerminalId(383) => TokenKind::T383,
+        ids::TerminalId(382) => TokenKind::T382,
         // i"natural"
-        ids::TerminalId(384) => TokenKind::T384,
+        ids::TerminalId(383) => TokenKind::T383,
         // i"inner"
-        ids::TerminalId(385) => TokenKind::T385,
+        ids::TerminalId(384) => TokenKind::T384,
         // i"join"
-        ids::TerminalId(386) => TokenKind::T386,
+        ids::TerminalId(385) => TokenKind::T385,
         // i"left"
-        ids::TerminalId(387) => TokenKind::T387,
+        ids::TerminalId(386) => TokenKind::T386,
         // i"right"
-        ids::TerminalId(388) => TokenKind::T388,
+        ids::TerminalId(387) => TokenKind::T387,
         // i"outer"
-        ids::TerminalId(389) => TokenKind::T389,
+        ids::TerminalId(388) => TokenKind::T388,
         // i"cross"
-        ids::TerminalId(390) => TokenKind::T390,
+        ids::TerminalId(389) => TokenKind::T389,
         // i"lateral"
-        ids::TerminalId(391) => TokenKind::T391,
+        ids::TerminalId(390) => TokenKind::T390,
         // i"json_table"
-        ids::TerminalId(392) => TokenKind::T392,
+        ids::TerminalId(391) => TokenKind::T391,
         // i"ordinality"
-        ids::TerminalId(393) => TokenKind::T393,
+        ids::TerminalId(392) => TokenKind::T392,
         // i"exists"
-        ids::TerminalId(394) => TokenKind::T394,
+        ids::TerminalId(393) => TokenKind::T393,
         // i"path"
-        ids::TerminalId(395) => TokenKind::T395,
+        ids::TerminalId(394) => TokenKind::T394,
         // i"nested"
-        ids::TerminalId(396) => TokenKind::T396,
+        ids::TerminalId(395) => TokenKind::T395,
         // i"empty"
-        ids::TerminalId(397) => TokenKind::T397,
+        ids::TerminalId(396) => TokenKind::T396,
         // i"error"
-        ids::TerminalId(398) => TokenKind::T398,
+        ids::TerminalId(397) => TokenKind::T397,
         // i"null"
-        ids::TerminalId(399) => TokenKind::T399,
+        ids::TerminalId(398) => TokenKind::T398,
         // i"begin"
-        ids::TerminalId(400) => TokenKind::T400,
+        ids::TerminalId(399) => TokenKind::T399,
         // i"work"
-        ids::TerminalId(401) => TokenKind::T401,
+        ids::TerminalId(400) => TokenKind::T400,
         // i"savepoint"
-        ids::TerminalId(402) => TokenKind::T402,
+        ids::TerminalId(401) => TokenKind::T401,
         // i"rollback"
-        ids::TerminalId(403) => TokenKind::T403,
+        ids::TerminalId(402) => TokenKind::T402,
         // i"release"
-        ids::TerminalId(404) => TokenKind::T404,
+        ids::TerminalId(403) => TokenKind::T403,
         // i"instance"
-        ids::TerminalId(405) => TokenKind::T405,
+        ids::TerminalId(404) => TokenKind::T404,
         // i"backup"
-        ids::TerminalId(406) => TokenKind::T406,
+        ids::TerminalId(405) => TokenKind::T405,
         // i"unlock"
-        ids::TerminalId(407) => TokenKind::T407,
+        ids::TerminalId(406) => TokenKind::T406,
         // i"write"
-        ids::TerminalId(408) => TokenKind::T408,
+        ids::TerminalId(407) => TokenKind::T407,
         // i"xa"
-        ids::TerminalId(409) => TokenKind::T409,
+        ids::TerminalId(408) => TokenKind::T408,
         // i"start"
-        ids::TerminalId(410) => TokenKind::T410,
+        ids::TerminalId(409) => TokenKind::T409,
         // i"resume"
-        ids::TerminalId(411) => TokenKind::T411,
+        ids::TerminalId(410) => TokenKind::T410,
         // i"end"
-        ids::TerminalId(412) => TokenKind::T412,
+        ids::TerminalId(411) => TokenKind::T411,
         // i"suspend"
-        ids::TerminalId(413) => TokenKind::T413,
+        ids::TerminalId(412) => TokenKind::T412,
         // i"migrate"
-        ids::TerminalId(414) => TokenKind::T414,
+        ids::TerminalId(413) => TokenKind::T413,
         // i"prepare"
-        ids::TerminalId(415) => TokenKind::T415,
+        ids::TerminalId(414) => TokenKind::T414,
         // i"commit"
-        ids::TerminalId(416) => TokenKind::T416,
+        ids::TerminalId(415) => TokenKind::T415,
         // i"one"
-        ids::TerminalId(417) => TokenKind::T417,
+        ids::TerminalId(416) => TokenKind::T416,
         // i"phase"
-        ids::TerminalId(418) => TokenKind::T418,
+        ids::TerminalId(417) => TokenKind::T417,
         // i"recover"
-        ids::TerminalId(419) => TokenKind::T419,
+        ids::TerminalId(418) => TokenKind::T418,
         // i"xid"
-        ids::TerminalId(420) => TokenKind::T420,
+        ids::TerminalId(419) => TokenKind::T419,
         // i"purge"
-        ids::TerminalId(421) => TokenKind::T421,
+        ids::TerminalId(420) => TokenKind::T420,
         // i"reset"
-        ids::TerminalId(422) => TokenKind::T422,
+        ids::TerminalId(421) => TokenKind::T421,
         // i"persist"
-        ids::TerminalId(423) => TokenKind::T423,
+        ids::TerminalId(422) => TokenKind::T422,
         // i"binary"
-        ids::TerminalId(424) => TokenKind::T424,
+        ids::TerminalId(423) => TokenKind::T423,
         // i"logs"
-        ids::TerminalId(425) => TokenKind::T425,
+        ids::TerminalId(424) => TokenKind::T424,
         // i"gtids"
-        ids::TerminalId(426) => TokenKind::T426,
+        ids::TerminalId(425) => TokenKind::T425,
         // i"replica"
-        ids::TerminalId(427) => TokenKind::T427,
+        ids::TerminalId(426) => TokenKind::T426,
         // i"replication"
-        ids::TerminalId(428) => TokenKind::T428,
+        ids::TerminalId(427) => TokenKind::T427,
         // i"source"
-        ids::TerminalId(429) => TokenKind::T429,
+        ids::TerminalId(428) => TokenKind::T428,
         // i"source_host"
-        ids::TerminalId(430) => TokenKind::T430,
+        ids::TerminalId(429) => TokenKind::T429,
         // i"network_namespace"
-        ids::TerminalId(431) => TokenKind::T431,
+        ids::TerminalId(430) => TokenKind::T430,
         // i"source_bind"
-        ids::TerminalId(432) => TokenKind::T432,
+        ids::TerminalId(431) => TokenKind::T431,
         // i"source_user"
-        ids::TerminalId(433) => TokenKind::T433,
+        ids::TerminalId(432) => TokenKind::T432,
         // i"source_password"
-        ids::TerminalId(434) => TokenKind::T434,
+        ids::TerminalId(433) => TokenKind::T433,
         // i"source_port"
-        ids::TerminalId(435) => TokenKind::T435,
+        ids::TerminalId(434) => TokenKind::T434,
         // i"source_connect_retry"
-        ids::TerminalId(436) => TokenKind::T436,
+        ids::TerminalId(435) => TokenKind::T435,
         // i"source_retry_count"
-        ids::TerminalId(437) => TokenKind::T437,
+        ids::TerminalId(436) => TokenKind::T436,
         // i"source_delay"
-        ids::TerminalId(438) => TokenKind::T438,
+        ids::TerminalId(437) => TokenKind::T437,
         // i"source_ssl"
-        ids::TerminalId(439) => TokenKind::T439,
+        ids::TerminalId(438) => TokenKind::T438,
         // i"source_ssl_ca"
-        ids::TerminalId(440) => TokenKind::T440,
+        ids::TerminalId(439) => TokenKind::T439,
         // i"source_ssl_capath"
-        ids::TerminalId(441) => TokenKind::T441,
+        ids::TerminalId(440) => TokenKind::T440,
         // i"source_tls_version"
-        ids::TerminalId(442) => TokenKind::T442,
+        ids::TerminalId(441) => TokenKind::T441,
         // i"source_ssl_cert"
-        ids::TerminalId(443) => TokenKind::T443,
+        ids::TerminalId(442) => TokenKind::T442,
         // i"source_tls_ciphersuites"
-        ids::TerminalId(444) => TokenKind::T444,
+        ids::TerminalId(443) => TokenKind::T443,
         // i"source_ssl_cipher"
-        ids::TerminalId(445) => TokenKind::T445,
+        ids::TerminalId(444) => TokenKind::T444,
         // i"source_ssl_key"
-        ids::TerminalId(446) => TokenKind::T446,
+        ids::TerminalId(445) => TokenKind::T445,
         // i"source_ssl_verify_server_cert"
-        ids::TerminalId(447) => TokenKind::T447,
+        ids::TerminalId(446) => TokenKind::T446,
         // i"source_ssl_crl"
-        ids::TerminalId(448) => TokenKind::T448,
+        ids::TerminalId(447) => TokenKind::T447,
         // i"source_ssl_crlpath"
-        ids::TerminalId(449) => TokenKind::T449,
+        ids::TerminalId(448) => TokenKind::T448,
         // i"source_public_key_path"
-        ids::TerminalId(450) => TokenKind::T450,
+        ids::TerminalId(449) => TokenKind::T449,
         // i"get_source_public_key"
-        ids::TerminalId(451) => TokenKind::T451,
+        ids::TerminalId(450) => TokenKind::T450,
         // i"source_heartbeat_period"
-        ids::TerminalId(452) => TokenKind::T452,
+        ids::TerminalId(451) => TokenKind::T451,
         // i"ignore_server_ids"
-        ids::TerminalId(453) => TokenKind::T453,
+        ids::TerminalId(452) => TokenKind::T452,
         // i"source_compression_algorithms"
-        ids::TerminalId(454) => TokenKind::T454,
+        ids::TerminalId(453) => TokenKind::T453,
         // i"source_zstd_compression_level"
-        ids::TerminalId(455) => TokenKind::T455,
+        ids::TerminalId(454) => TokenKind::T454,
         // i"source_auto_position"
-        ids::TerminalId(456) => TokenKind::T456,
+        ids::TerminalId(455) => TokenKind::T455,
         // i"privilege_checks_user"
-        ids::TerminalId(457) => TokenKind::T457,
+        ids::TerminalId(456) => TokenKind::T456,
         // i"require_row_format"
-        ids::TerminalId(458) => TokenKind::T458,
+        ids::TerminalId(457) => TokenKind::T457,
         // i"require_table_primary_key_check"
-        ids::TerminalId(459) => TokenKind::T459,
+        ids::TerminalId(458) => TokenKind::T458,
         // i"source_connection_auto_failover"
-        ids::TerminalId(460) => TokenKind::T460,
+        ids::TerminalId(459) => TokenKind::T459,
         // i"assign_gtids_to_anonymous_transactions"
-        ids::TerminalId(461) => TokenKind::T461,
+        ids::TerminalId(460) => TokenKind::T460,
         // i"gtid_only"
-        ids::TerminalId(462) => TokenKind::T462,
+        ids::TerminalId(461) => TokenKind::T461,
         // i"stream"
-        ids::TerminalId(463) => TokenKind::T463,
+        ids::TerminalId(462) => TokenKind::T462,
         // i"generate"
-        ids::TerminalId(464) => TokenKind::T464,
+        ids::TerminalId(463) => TokenKind::T463,
         // i"source_log_file"
-        ids::TerminalId(465) => TokenKind::T465,
+        ids::TerminalId(464) => TokenKind::T464,
         // i"source_log_pos"
-        ids::TerminalId(466) => TokenKind::T466,
+        ids::TerminalId(465) => TokenKind::T465,
         // i"relay_log_file"
-        ids::TerminalId(467) => TokenKind::T467,
+        ids::TerminalId(466) => TokenKind::T466,
         // i"relay_log_pos"
-        ids::TerminalId(468) => TokenKind::T468,
+        ids::TerminalId(467) => TokenKind::T467,
         // i"filter"
-        ids::TerminalId(469) => TokenKind::T469,
+        ids::TerminalId(468) => TokenKind::T468,
         // i"replicate_do_db"
-        ids::TerminalId(470) => TokenKind::T470,
+        ids::TerminalId(469) => TokenKind::T469,
         // i"replicate_ignore_db"
-        ids::TerminalId(471) => TokenKind::T471,
+        ids::TerminalId(470) => TokenKind::T470,
         // i"replicate_do_table"
-        ids::TerminalId(472) => TokenKind::T472,
+        ids::TerminalId(471) => TokenKind::T471,
         // i"replicate_ignore_table"
-        ids::TerminalId(473) => TokenKind::T473,
+        ids::TerminalId(472) => TokenKind::T472,
         // i"replicate_wild_do_table"
-        ids::TerminalId(474) => TokenKind::T474,
+        ids::TerminalId(473) => TokenKind::T473,
         // i"replicate_wild_ignore_table"
-        ids::TerminalId(475) => TokenKind::T475,
+        ids::TerminalId(474) => TokenKind::T474,
         // i"replicate_rewrite_db"
-        ids::TerminalId(476) => TokenKind::T476,
+        ids::TerminalId(475) => TokenKind::T475,
         // i"until"
-        ids::TerminalId(477) => TokenKind::T477,
+        ids::TerminalId(476) => TokenKind::T476,
         // i"stop"
-        ids::TerminalId(478) => TokenKind::T478,
+        ids::TerminalId(477) => TokenKind::T477,
         // i"sql_before_gtids"
-        ids::TerminalId(479) => TokenKind::T479,
+        ids::TerminalId(478) => TokenKind::T478,
         // i"sql_after_gtids"
-        ids::TerminalId(480) => TokenKind::T480,
+        ids::TerminalId(479) => TokenKind::T479,
         // i"sql_after_mts_gaps"
-        ids::TerminalId(481) => TokenKind::T481,
+        ids::TerminalId(480) => TokenKind::T480,
         // i"default_auth"
-        ids::TerminalId(482) => TokenKind::T482,
+        ids::TerminalId(481) => TokenKind::T481,
         // i"plugin_dir"
-        ids::TerminalId(483) => TokenKind::T483,
+        ids::TerminalId(482) => TokenKind::T482,
         // i"sql_thread"
-        ids::TerminalId(484) => TokenKind::T484,
+        ids::TerminalId(483) => TokenKind::T483,
         // i"slave"
-        ids::TerminalId(485) => TokenKind::T485,
+        ids::TerminalId(484) => TokenKind::T484,
         // i"deallocate"
-        ids::TerminalId(486) => TokenKind::T486,
+        ids::TerminalId(485) => TokenKind::T485,
         // i"execute"
-        ids::TerminalId(487) => TokenKind::T487,
+        ids::TerminalId(486) => TokenKind::T486,
         // i"clone"
-        ids::TerminalId(488) => TokenKind::T488,
+        ids::TerminalId(487) => TokenKind::T487,
         // i"directory"
-        ids::TerminalId(489) => TokenKind::T489,
+        ids::TerminalId(488) => TokenKind::T488,
         // ":"
-        ids::TerminalId(490) => TokenKind::T490,
+        ids::TerminalId(489) => TokenKind::T489,
         // i"require"
-        ids::TerminalId(491) => TokenKind::T491,
+        ids::TerminalId(490) => TokenKind::T490,
         // i"ssl"
-        ids::TerminalId(492) => TokenKind::T492,
+        ids::TerminalId(491) => TokenKind::T491,
         // i"old"
-        ids::TerminalId(493) => TokenKind::T493,
+        ids::TerminalId(492) => TokenKind::T492,
         // i"none"
-        ids::TerminalId(494) => TokenKind::T494,
+        ids::TerminalId(493) => TokenKind::T493,
         // i"session_user("
-        ids::TerminalId(495) => TokenKind::T495,
+        ids::TerminalId(494) => TokenKind::T494,
         // i"system_user("
-        ids::TerminalId(496) => TokenKind::T496,
+        ids::TerminalId(495) => TokenKind::T495,
         // i"attribute"
-        ids::TerminalId(497) => TokenKind::T497,
+        ids::TerminalId(496) => TokenKind::T496,
         // i"x509"
-        ids::TerminalId(498) => TokenKind::T498,
+        ids::TerminalId(497) => TokenKind::T497,
         // i"account"
-        ids::TerminalId(499) => TokenKind::T499,
+        ids::TerminalId(498) => TokenKind::T498,
         // i"expire"
-        ids::TerminalId(500) => TokenKind::T500,
+        ids::TerminalId(499) => TokenKind::T499,
         // i"never"
-        ids::TerminalId(501) => TokenKind::T501,
+        ids::TerminalId(500) => TokenKind::T500,
         // i"history"
-        ids::TerminalId(502) => TokenKind::T502,
+        ids::TerminalId(501) => TokenKind::T501,
         // i"reuse"
-        ids::TerminalId(503) => TokenKind::T503,
+        ids::TerminalId(502) => TokenKind::T502,
         // i"optional"
-        ids::TerminalId(504) => TokenKind::T504,
+        ids::TerminalId(503) => TokenKind::T503,
         // i"failed_login_attempts"
-        ids::TerminalId(505) => TokenKind::T505,
+        ids::TerminalId(504) => TokenKind::T504,
         // i"password_lock_time"
-        ids::TerminalId(506) => TokenKind::T506,
+        ids::TerminalId(505) => TokenKind::T505,
         // i"grant"
-        ids::TerminalId(507) => TokenKind::T507,
+        ids::TerminalId(506) => TokenKind::T506,
         // i"admin"
-        ids::TerminalId(508) => TokenKind::T508,
+        ids::TerminalId(507) => TokenKind::T507,
         // i"privileges"
-        ids::TerminalId(509) => TokenKind::T509,
+        ids::TerminalId(508) => TokenKind::T508,
         // i"proxy"
-        ids::TerminalId(510) => TokenKind::T510,
+        ids::TerminalId(509) => TokenKind::T509,
         // i"except"
-        ids::TerminalId(511) => TokenKind::T511,
+        ids::TerminalId(510) => TokenKind::T510,
         // i"revoke"
-        ids::TerminalId(512) => TokenKind::T512,
+        ids::TerminalId(511) => TokenKind::T511,
         // i"select"
-        ids::TerminalId(513) => TokenKind::T513,
+        ids::TerminalId(512) => TokenKind::T512,
         // i"references"
-        ids::TerminalId(514) => TokenKind::T514,
+        ids::TerminalId(513) => TokenKind::T513,
         // i"usage"
-        ids::TerminalId(515) => TokenKind::T515,
+        ids::TerminalId(514) => TokenKind::T514,
         // i"reload"
-        ids::TerminalId(516) => TokenKind::T516,
+        ids::TerminalId(515) => TokenKind::T515,
         // i"shutdown"
-        ids::TerminalId(517) => TokenKind::T517,
+        ids::TerminalId(516) => TokenKind::T516,
         // i"process"
-        ids::TerminalId(518) => TokenKind::T518,
+        ids::TerminalId(517) => TokenKind::T517,
         // i"file"
-        ids::TerminalId(519) => TokenKind::T519,
+        ids::TerminalId(518) => TokenKind::T518,
         // i"super"
-        ids::TerminalId(520) => TokenKind::T520,
+        ids::TerminalId(519) => TokenKind::T519,
         // i"show"
-        ids::TerminalId(521) => TokenKind::T521,
+        ids::TerminalId(520) => TokenKind::T520,
         // i"routine"
-        ids::TerminalId(522) => TokenKind::T522,
+        ids::TerminalId(521) => TokenKind::T521,
         // i"client"
-        ids::TerminalId(523) => TokenKind::T523,
+        ids::TerminalId(522) => TokenKind::T522,
         // i"cipher"
-        ids::TerminalId(524) => TokenKind::T524,
+        ids::TerminalId(523) => TokenKind::T523,
         // i"issuer"
-        ids::TerminalId(525) => TokenKind::T525,
+        ids::TerminalId(524) => TokenKind::T524,
         // i"subject"
-        ids::TerminalId(526) => TokenKind::T526,
+        ids::TerminalId(525) => TokenKind::T525,
         // i"checksum"
-        ids::TerminalId(527) => TokenKind::T527,
+        ids::TerminalId(526) => TokenKind::T526,
         // i"extended"
-        ids::TerminalId(528) => TokenKind::T528,
+        ids::TerminalId(527) => TokenKind::T527,
         // i"manual"
-        ids::TerminalId(529) => TokenKind::T529,
+        ids::TerminalId(528) => TokenKind::T528,
         // i"auto"
-        ids::TerminalId(530) => TokenKind::T530,
+        ids::TerminalId(529) => TokenKind::T529,
         // i"buckets"
-        ids::TerminalId(531) => TokenKind::T531,
+        ids::TerminalId(530) => TokenKind::T530,
         // i"histogram"
-        ids::TerminalId(532) => TokenKind::T532,
+        ids::TerminalId(531) => TokenKind::T531,
         // i"upgrade"
-        ids::TerminalId(533) => TokenKind::T533,
+        ids::TerminalId(532) => TokenKind::T532,
         // i"fast"
-        ids::TerminalId(534) => TokenKind::T534,
+        ids::TerminalId(533) => TokenKind::T533,
         // i"medium"
-        ids::TerminalId(535) => TokenKind::T535,
+        ids::TerminalId(534) => TokenKind::T534,
         // i"changed"
-        ids::TerminalId(536) => TokenKind::T536,
+        ids::TerminalId(535) => TokenKind::T535,
         // i"use_frm"
-        ids::TerminalId(537) => TokenKind::T537,
+        ids::TerminalId(536) => TokenKind::T536,
         // i"uninstall"
-        ids::TerminalId(538) => TokenKind::T538,
+        ids::TerminalId(537) => TokenKind::T537,
         // i"plugin"
-        ids::TerminalId(539) => TokenKind::T539,
+        ids::TerminalId(538) => TokenKind::T538,
         // i"component"
-        ids::TerminalId(540) => TokenKind::T540,
+        ids::TerminalId(539) => TokenKind::T539,
         // i"install"
-        ids::TerminalId(541) => TokenKind::T541,
+        ids::TerminalId(540) => TokenKind::T540,
         // i"global"
-        ids::TerminalId(542) => TokenKind::T542,
+        ids::TerminalId(541) => TokenKind::T541,
         // i"transaction"
-        ids::TerminalId(543) => TokenKind::T543,
+        ids::TerminalId(542) => TokenKind::T542,
         // i"random"
-        ids::TerminalId(544) => TokenKind::T544,
+        ids::TerminalId(543) => TokenKind::T543,
         // i"isolation"
-        ids::TerminalId(545) => TokenKind::T545,
+        ids::TerminalId(544) => TokenKind::T544,
         // i"level"
-        ids::TerminalId(546) => TokenKind::T546,
+        ids::TerminalId(545) => TokenKind::T545,
         // i"repeatable"
-        ids::TerminalId(547) => TokenKind::T547,
+        ids::TerminalId(546) => TokenKind::T546,
         // i"committed"
-        ids::TerminalId(548) => TokenKind::T548,
+        ids::TerminalId(547) => TokenKind::T547,
         // i"uncommitted"
-        ids::TerminalId(549) => TokenKind::T549,
+        ids::TerminalId(548) => TokenKind::T548,
         // i"serializable"
-        ids::TerminalId(550) => TokenKind::T550,
+        ids::TerminalId(549) => TokenKind::T549,
         // i"full"
-        ids::TerminalId(551) => TokenKind::T551,
+        ids::TerminalId(550) => TokenKind::T550,
         // i"triggers"
-        ids::TerminalId(552) => TokenKind::T552,
+        ids::TerminalId(551) => TokenKind::T551,
         // i"events"
-        ids::TerminalId(553) => TokenKind::T553,
+        ids::TerminalId(552) => TokenKind::T552,
         // i"status"
-        ids::TerminalId(554) => TokenKind::T554,
+        ids::TerminalId(553) => TokenKind::T553,
         // i"parse_tree"
-        ids::TerminalId(555) => TokenKind::T555,
+        ids::TerminalId(554) => TokenKind::T554,
         // i"plugins"
-        ids::TerminalId(556) => TokenKind::T556,
+        ids::TerminalId(555) => TokenKind::T555,
         // i"mutex"
-        ids::TerminalId(557) => TokenKind::T557,
+        ids::TerminalId(556) => TokenKind::T556,
         // i"log"
-        ids::TerminalId(558) => TokenKind::T558,
+        ids::TerminalId(557) => TokenKind::T557,
         // i"replicas"
-        ids::TerminalId(559) => TokenKind::T559,
+        ids::TerminalId(558) => TokenKind::T558,
         // i"binlog"
-        ids::TerminalId(560) => TokenKind::T560,
+        ids::TerminalId(559) => TokenKind::T559,
         // i"relaylog"
-        ids::TerminalId(561) => TokenKind::T561,
+        ids::TerminalId(560) => TokenKind::T560,
         // i"indexes"
-        ids::TerminalId(562) => TokenKind::T562,
+        ids::TerminalId(561) => TokenKind::T561,
         // i"engines"
-        ids::TerminalId(563) => TokenKind::T563,
+        ids::TerminalId(562) => TokenKind::T562,
         // i"count("
-        ids::TerminalId(564) => TokenKind::T564,
+        ids::TerminalId(563) => TokenKind::T563,
         // i"warnings"
-        ids::TerminalId(565) => TokenKind::T565,
+        ids::TerminalId(564) => TokenKind::T564,
         // i"errors"
-        ids::TerminalId(566) => TokenKind::T566,
+        ids::TerminalId(565) => TokenKind::T565,
         // i"profiles"
-        ids::TerminalId(567) => TokenKind::T567,
+        ids::TerminalId(566) => TokenKind::T566,
         // i"profile"
-        ids::TerminalId(568) => TokenKind::T568,
+        ids::TerminalId(567) => TokenKind::T567,
         // i"query"
-        ids::TerminalId(569) => TokenKind::T569,
+        ids::TerminalId(568) => TokenKind::T568,
         // i"processlist"
-        ids::TerminalId(570) => TokenKind::T570,
+        ids::TerminalId(569) => TokenKind::T569,
         // i"variables"
-        ids::TerminalId(571) => TokenKind::T571,
+        ids::TerminalId(570) => TokenKind::T570,
         // i"collation"
-        ids::TerminalId(572) => TokenKind::T572,
+        ids::TerminalId(571) => TokenKind::T571,
         // i"grants"
-        ids::TerminalId(573) => TokenKind::T573,
+        ids::TerminalId(572) => TokenKind::T572,
         // i"code"
-        ids::TerminalId(574) => TokenKind::T574,
+        ids::TerminalId(573) => TokenKind::T573,
         // i"block"
-        ids::TerminalId(575) => TokenKind::T575,
+        ids::TerminalId(574) => TokenKind::T574,
         // i"io"
-        ids::TerminalId(576) => TokenKind::T576,
+        ids::TerminalId(575) => TokenKind::T575,
         // i"context"
-        ids::TerminalId(577) => TokenKind::T577,
+        ids::TerminalId(576) => TokenKind::T576,
         // i"switches"
-        ids::TerminalId(578) => TokenKind::T578,
+        ids::TerminalId(577) => TokenKind::T577,
         // i"page"
-        ids::TerminalId(579) => TokenKind::T579,
+        ids::TerminalId(578) => TokenKind::T578,
         // i"faults"
-        ids::TerminalId(580) => TokenKind::T580,
+        ids::TerminalId(579) => TokenKind::T579,
         // i"cpu"
-        ids::TerminalId(581) => TokenKind::T581,
+        ids::TerminalId(580) => TokenKind::T580,
         // i"ipc"
-        ids::TerminalId(582) => TokenKind::T582,
+        ids::TerminalId(581) => TokenKind::T581,
         // i"swaps"
-        ids::TerminalId(583) => TokenKind::T583,
+        ids::TerminalId(582) => TokenKind::T582,
         // i"cache"
-        ids::TerminalId(584) => TokenKind::T584,
+        ids::TerminalId(583) => TokenKind::T583,
         // i"flush"
-        ids::TerminalId(585) => TokenKind::T585,
+        ids::TerminalId(584) => TokenKind::T584,
         // i"kill"
-        ids::TerminalId(586) => TokenKind::T586,
+        ids::TerminalId(585) => TokenKind::T585,
         // i"connection"
-        ids::TerminalId(587) => TokenKind::T587,
+        ids::TerminalId(586) => TokenKind::T586,
         // i"load"
-        ids::TerminalId(588) => TokenKind::T588,
+        ids::TerminalId(587) => TokenKind::T587,
         // i"user_resources"
-        ids::TerminalId(589) => TokenKind::T589,
+        ids::TerminalId(588) => TokenKind::T588,
         // i"relay"
-        ids::TerminalId(590) => TokenKind::T590,
+        ids::TerminalId(589) => TokenKind::T589,
         // i"optimizer_costs"
-        ids::TerminalId(591) => TokenKind::T591,
+        ids::TerminalId(590) => TokenKind::T590,
         // i"general"
-        ids::TerminalId(592) => TokenKind::T592,
+        ids::TerminalId(591) => TokenKind::T591,
         // i"slow"
-        ids::TerminalId(593) => TokenKind::T593,
+        ids::TerminalId(592) => TokenKind::T592,
         // i"export"
-        ids::TerminalId(594) => TokenKind::T594,
+        ids::TerminalId(593) => TokenKind::T593,
         // i"leaves"
-        ids::TerminalId(595) => TokenKind::T595,
+        ids::TerminalId(594) => TokenKind::T594,
         // i"resource"
-        ids::TerminalId(596) => TokenKind::T596,
+        ids::TerminalId(595) => TokenKind::T595,
         // i"vcpu"
-        ids::TerminalId(597) => TokenKind::T597,
+        ids::TerminalId(596) => TokenKind::T596,
         // "-"
-        ids::TerminalId(598) => TokenKind::T598,
+        ids::TerminalId(597) => TokenKind::T597,
         // i"thread_priority"
-        ids::TerminalId(599) => TokenKind::T599,
+        ids::TerminalId(598) => TokenKind::T598,
         // i"explain"
-        ids::TerminalId(600) => TokenKind::T600,
+        ids::TerminalId(599) => TokenKind::T599,
         // i"describe"
-        ids::TerminalId(601) => TokenKind::T601,
+        ids::TerminalId(600) => TokenKind::T600,
         // i"help"
-        ids::TerminalId(602) => TokenKind::T602,
+        ids::TerminalId(601) => TokenKind::T601,
         // i"restart"
-        ids::TerminalId(603) => TokenKind::T603,
+        ids::TerminalId(602) => TokenKind::T602,
         // "<=>"
-        ids::TerminalId(604) => TokenKind::T604,
+        ids::TerminalId(603) => TokenKind::T603,
         // i"array"
-        ids::TerminalId(605) => TokenKind::T605,
+        ids::TerminalId(604) => TokenKind::T604,
         // "->"
-        ids::TerminalId(606) => TokenKind::T606,
+        ids::TerminalId(605) => TokenKind::T605,
         // "->>"
-        ids::TerminalId(607) => TokenKind::T607,
+        ids::TerminalId(606) => TokenKind::T606,
         // i"avg"
-        ids::TerminalId(608) => TokenKind::T608,
+        ids::TerminalId(607) => TokenKind::T607,
         // i"bit_and("
-        ids::TerminalId(609) => TokenKind::T609,
+        ids::TerminalId(608) => TokenKind::T608,
         // i"bit_or("
-        ids::TerminalId(610) => TokenKind::T610,
+        ids::TerminalId(609) => TokenKind::T609,
         // i"bit_xor("
-        ids::TerminalId(611) => TokenKind::T611,
+        ids::TerminalId(610) => TokenKind::T610,
         // i"st_collect("
-        ids::TerminalId(612) => TokenKind::T612,
+        ids::TerminalId(611) => TokenKind::T611,
         // i"min("
-        ids::TerminalId(613) => TokenKind::T613,
+        ids::TerminalId(612) => TokenKind::T612,
         // i"max("
-        ids::TerminalId(614) => TokenKind::T614,
+        ids::TerminalId(613) => TokenKind::T613,
         // i"stddev("
-        ids::TerminalId(615) => TokenKind::T615,
+        ids::TerminalId(614) => TokenKind::T614,
         // i"stddev_pop("
-        ids::TerminalId(616) => TokenKind::T616,
+        ids::TerminalId(615) => TokenKind::T615,
         // i"std("
-        ids::TerminalId(617) => TokenKind::T617,
+        ids::TerminalId(616) => TokenKind::T616,
         // i"variance("
-        ids::TerminalId(618) => TokenKind::T618,
+        ids::TerminalId(617) => TokenKind::T617,
         // i"var_pop("
-        ids::TerminalId(619) => TokenKind::T619,
+        ids::TerminalId(618) => TokenKind::T618,
         // i"stddev_samp("
-        ids::TerminalId(620) => TokenKind::T620,
+        ids::TerminalId(619) => TokenKind::T619,
         // i"var_samp("
-        ids::TerminalId(621) => TokenKind::T621,
+        ids::TerminalId(620) => TokenKind::T620,
         // i"sum("
-        ids::TerminalId(622) => TokenKind::T622,
+        ids::TerminalId(621) => TokenKind::T621,
         // i"group_concat("
-        ids::TerminalId(623) => TokenKind::T623,
+        ids::TerminalId(622) => TokenKind::T622,
         // i"separator"
-        ids::TerminalId(624) => TokenKind::T624,
+        ids::TerminalId(623) => TokenKind::T623,
         // i"row_number"
-        ids::TerminalId(625) => TokenKind::T625,
+        ids::TerminalId(624) => TokenKind::T624,
         // i"rank"
-        ids::TerminalId(626) => TokenKind::T626,
+        ids::TerminalId(625) => TokenKind::T625,
         // i"dense_rank"
-        ids::TerminalId(627) => TokenKind::T627,
+        ids::TerminalId(626) => TokenKind::T626,
         // i"cume_dist"
-        ids::TerminalId(628) => TokenKind::T628,
+        ids::TerminalId(627) => TokenKind::T627,
         // i"percent_rank"
-        ids::TerminalId(629) => TokenKind::T629,
+        ids::TerminalId(628) => TokenKind::T628,
         // i"ntile"
-        ids::TerminalId(630) => TokenKind::T630,
+        ids::TerminalId(629) => TokenKind::T629,
         // i"lead"
-        ids::TerminalId(631) => TokenKind::T631,
+        ids::TerminalId(630) => TokenKind::T630,
         // i"lag"
-        ids::TerminalId(632) => TokenKind::T632,
+        ids::TerminalId(631) => TokenKind::T631,
         // i"first_value"
-        ids::TerminalId(633) => TokenKind::T633,
+        ids::TerminalId(632) => TokenKind::T632,
         // i"last_value"
-        ids::TerminalId(634) => TokenKind::T634,
+        ids::TerminalId(633) => TokenKind::T633,
         // i"nth_value"
-        ids::TerminalId(635) => TokenKind::T635,
+        ids::TerminalId(634) => TokenKind::T634,
         // i"bernoulli"
-        ids::TerminalId(636) => TokenKind::T636,
+        ids::TerminalId(635) => TokenKind::T635,
         // i"tablesample"
-        ids::TerminalId(637) => TokenKind::T637,
+        ids::TerminalId(636) => TokenKind::T636,
         // i"over"
-        ids::TerminalId(638) => TokenKind::T638,
+        ids::TerminalId(637) => TokenKind::T637,
         // i"respect"
-        ids::TerminalId(639) => TokenKind::T639,
+        ids::TerminalId(638) => TokenKind::T638,
         // i"nulls"
-        ids::TerminalId(640) => TokenKind::T640,
+        ids::TerminalId(639) => TokenKind::T639,
         // i"json_arrayagg("
-        ids::TerminalId(641) => TokenKind::T641,
+        ids::TerminalId(640) => TokenKind::T640,
         // i"json_objectagg("
-        ids::TerminalId(642) => TokenKind::T642,
+        ids::TerminalId(641) => TokenKind::T641,
         // i"boolean"
-        ids::TerminalId(643) => TokenKind::T643,
+        ids::TerminalId(642) => TokenKind::T642,
         // i"expansion"
-        ids::TerminalId(644) => TokenKind::T644,
+        ids::TerminalId(643) => TokenKind::T643,
         // i"current_user"
-        ids::TerminalId(645) => TokenKind::T645,
+        ids::TerminalId(644) => TokenKind::T644,
         // i"date"
-        ids::TerminalId(646) => TokenKind::T646,
+        ids::TerminalId(645) => TokenKind::T645,
         // i"json_value"
-        ids::TerminalId(647) => TokenKind::T647,
+        ids::TerminalId(646) => TokenKind::T646,
         // i"time"
-        ids::TerminalId(648) => TokenKind::T648,
+        ids::TerminalId(647) => TokenKind::T647,
         // i"timestamp"
-        ids::TerminalId(649) => TokenKind::T649,
+        ids::TerminalId(648) => TokenKind::T648,
         // i"adddate("
-        ids::TerminalId(650) => TokenKind::T650,
+        ids::TerminalId(649) => TokenKind::T649,
         // i"subdate("
-        ids::TerminalId(651) => TokenKind::T651,
+        ids::TerminalId(650) => TokenKind::T650,
         // i"curdate("
-        ids::TerminalId(652) => TokenKind::T652,
+        ids::TerminalId(651) => TokenKind::T651,
         // i"current_date"
-        ids::TerminalId(653) => TokenKind::T653,
+        ids::TerminalId(652) => TokenKind::T652,
         // i"curtime("
-        ids::TerminalId(654) => TokenKind::T654,
+        ids::TerminalId(653) => TokenKind::T653,
         // i"current_time"
-        ids::TerminalId(655) => TokenKind::T655,
+        ids::TerminalId(654) => TokenKind::T654,
         // i"date_add("
-        ids::TerminalId(656) => TokenKind::T656,
+        ids::TerminalId(655) => TokenKind::T655,
         // i"date_sub("
-        ids::TerminalId(657) => TokenKind::T657,
+        ids::TerminalId(656) => TokenKind::T656,
         // i"extract("
-        ids::TerminalId(658) => TokenKind::T658,
+        ids::TerminalId(657) => TokenKind::T657,
         // i"get_format"
-        ids::TerminalId(659) => TokenKind::T659,
+        ids::TerminalId(658) => TokenKind::T658,
         // i"now("
-        ids::TerminalId(660) => TokenKind::T660,
+        ids::TerminalId(659) => TokenKind::T659,
         // i"position("
-        ids::TerminalId(661) => TokenKind::T661,
+        ids::TerminalId(660) => TokenKind::T660,
         // i"sysdate("
-        ids::TerminalId(662) => TokenKind::T662,
+        ids::TerminalId(661) => TokenKind::T661,
         // i"timestampadd"
-        ids::TerminalId(663) => TokenKind::T663,
+        ids::TerminalId(662) => TokenKind::T662,
         // i"timestampdiff"
-        ids::TerminalId(664) => TokenKind::T664,
+        ids::TerminalId(663) => TokenKind::T663,
         // i"json_duality_object("
-        ids::TerminalId(665) => TokenKind::T665,
+        ids::TerminalId(664) => TokenKind::T664,
         // i"utc_date"
-        ids::TerminalId(666) => TokenKind::T666,
+        ids::TerminalId(665) => TokenKind::T665,
         // i"utc_time"
-        ids::TerminalId(667) => TokenKind::T667,
+        ids::TerminalId(666) => TokenKind::T666,
         // i"utc_timestamp"
-        ids::TerminalId(668) => TokenKind::T668,
+        ids::TerminalId(667) => TokenKind::T667,
         // i"ascii"
-        ids::TerminalId(669) => TokenKind::T669,
+        ids::TerminalId(668) => TokenKind::T668,
         // i"charset"
-        ids::TerminalId(670) => TokenKind::T670,
+        ids::TerminalId(669) => TokenKind::T669,
         // i"if"
-        ids::TerminalId(671) => TokenKind::T671,
+        ids::TerminalId(670) => TokenKind::T670,
         // i"format"
-        ids::TerminalId(672) => TokenKind::T672,
+        ids::TerminalId(671) => TokenKind::T671,
         // i"microsecond"
-        ids::TerminalId(673) => TokenKind::T673,
+        ids::TerminalId(672) => TokenKind::T672,
         // i"mod"
-        ids::TerminalId(674) => TokenKind::T674,
+        ids::TerminalId(673) => TokenKind::T673,
         // i"repeat"
-        ids::TerminalId(675) => TokenKind::T675,
+        ids::TerminalId(674) => TokenKind::T674,
         // i"reverse"
-        ids::TerminalId(676) => TokenKind::T676,
+        ids::TerminalId(675) => TokenKind::T675,
         // i"row_count"
-        ids::TerminalId(677) => TokenKind::T677,
+        ids::TerminalId(676) => TokenKind::T676,
         // i"weight_string"
-        ids::TerminalId(678) => TokenKind::T678,
+        ids::TerminalId(677) => TokenKind::T677,
         // i"returning"
-        ids::TerminalId(679) => TokenKind::T679,
+        ids::TerminalId(678) => TokenKind::T678,
         // i"linestring"
-        ids::TerminalId(680) => TokenKind::T680,
+        ids::TerminalId(679) => TokenKind::T679,
         // i"multilinestring"
-        ids::TerminalId(681) => TokenKind::T681,
+        ids::TerminalId(680) => TokenKind::T680,
         // i"multipoint"
-        ids::TerminalId(682) => TokenKind::T682,
+        ids::TerminalId(681) => TokenKind::T681,
         // i"multipolygon"
-        ids::TerminalId(683) => TokenKind::T683,
+        ids::TerminalId(682) => TokenKind::T682,
         // i"point"
-        ids::TerminalId(684) => TokenKind::T684,
+        ids::TerminalId(683) => TokenKind::T683,
         // i"polygon"
-        ids::TerminalId(685) => TokenKind::T685,
+        ids::TerminalId(684) => TokenKind::T684,
         // i"datetime"
-        ids::TerminalId(686) => TokenKind::T686,
+        ids::TerminalId(685) => TokenKind::T685,
         // i"trim("
-        ids::TerminalId(687) => TokenKind::T687,
+        ids::TerminalId(686) => TokenKind::T686,
         // i"leading"
-        ids::TerminalId(688) => TokenKind::T688,
+        ids::TerminalId(687) => TokenKind::T687,
         // i"trailing"
-        ids::TerminalId(689) => TokenKind::T689,
+        ids::TerminalId(688) => TokenKind::T688,
         // i"both"
-        ids::TerminalId(690) => TokenKind::T690,
+        ids::TerminalId(689) => TokenKind::T689,
         // i"mid("
-        ids::TerminalId(691) => TokenKind::T691,
+        ids::TerminalId(690) => TokenKind::T690,
         // i"substr("
-        ids::TerminalId(692) => TokenKind::T692,
+        ids::TerminalId(691) => TokenKind::T691,
         // i"substring("
-        ids::TerminalId(693) => TokenKind::T693,
+        ids::TerminalId(692) => TokenKind::T692,
         // i"when"
-        ids::TerminalId(694) => TokenKind::T694,
+        ids::TerminalId(693) => TokenKind::T693,
         // i"then"
-        ids::TerminalId(695) => TokenKind::T695,
+        ids::TerminalId(694) => TokenKind::T694,
         // i"else"
-        ids::TerminalId(696) => TokenKind::T696,
+        ids::TerminalId(695) => TokenKind::T695,
         // i"signed"
-        ids::TerminalId(697) => TokenKind::T697,
+        ids::TerminalId(696) => TokenKind::T696,
         // i"unsigned"
-        ids::TerminalId(698) => TokenKind::T698,
+        ids::TerminalId(697) => TokenKind::T697,
         // i"second_microsecond"
-        ids::TerminalId(699) => TokenKind::T699,
+        ids::TerminalId(698) => TokenKind::T698,
         // i"minute_microsecond"
-        ids::TerminalId(700) => TokenKind::T700,
+        ids::TerminalId(699) => TokenKind::T699,
         // i"minute_second"
-        ids::TerminalId(701) => TokenKind::T701,
+        ids::TerminalId(700) => TokenKind::T700,
         // i"hour_microsecond"
-        ids::TerminalId(702) => TokenKind::T702,
+        ids::TerminalId(701) => TokenKind::T701,
         // i"hour_second"
-        ids::TerminalId(703) => TokenKind::T703,
+        ids::TerminalId(702) => TokenKind::T702,
         // i"hour_minute"
-        ids::TerminalId(704) => TokenKind::T704,
+        ids::TerminalId(703) => TokenKind::T703,
         // i"day_microsecond"
-        ids::TerminalId(705) => TokenKind::T705,
+        ids::TerminalId(704) => TokenKind::T704,
         // i"day_second"
-        ids::TerminalId(706) => TokenKind::T706,
+        ids::TerminalId(705) => TokenKind::T705,
         // i"day_minute"
-        ids::TerminalId(707) => TokenKind::T707,
+        ids::TerminalId(706) => TokenKind::T706,
         // i"day_hour"
-        ids::TerminalId(708) => TokenKind::T708,
+        ids::TerminalId(707) => TokenKind::T707,
         // i"year_month"
-        ids::TerminalId(709) => TokenKind::T709,
+        ids::TerminalId(708) => TokenKind::T708,
         // i"absent"
-        ids::TerminalId(710) => TokenKind::T710,
+        ids::TerminalId(709) => TokenKind::T709,
         // i"channel"
-        ids::TerminalId(711) => TokenKind::T711,
+        ids::TerminalId(710) => TokenKind::T710,
         // i"return"
-        ids::TerminalId(712) => TokenKind::T712,
+        ids::TerminalId(711) => TokenKind::T711,
         // i"elseif"
-        ids::TerminalId(713) => TokenKind::T713,
+        ids::TerminalId(712) => TokenKind::T712,
         // i"case"
-        ids::TerminalId(714) => TokenKind::T714,
+        ids::TerminalId(713) => TokenKind::T713,
         // i"loop"
-        ids::TerminalId(715) => TokenKind::T715,
+        ids::TerminalId(714) => TokenKind::T714,
         // i"while"
-        ids::TerminalId(716) => TokenKind::T716,
+        ids::TerminalId(715) => TokenKind::T715,
         // i"declare"
-        ids::TerminalId(717) => TokenKind::T717,
+        ids::TerminalId(716) => TokenKind::T716,
         // i"condition"
-        ids::TerminalId(718) => TokenKind::T718,
+        ids::TerminalId(717) => TokenKind::T717,
         // i"sqlstate"
-        ids::TerminalId(719) => TokenKind::T719,
+        ids::TerminalId(718) => TokenKind::T718,
         // i"continue"
-        ids::TerminalId(720) => TokenKind::T720,
+        ids::TerminalId(719) => TokenKind::T719,
         // i"exit"
-        ids::TerminalId(721) => TokenKind::T721,
+        ids::TerminalId(720) => TokenKind::T720,
         // i"sqlwarning"
-        ids::TerminalId(722) => TokenKind::T722,
+        ids::TerminalId(721) => TokenKind::T721,
         // i"found"
-        ids::TerminalId(723) => TokenKind::T723,
+        ids::TerminalId(722) => TokenKind::T722,
         // i"sqlexception"
-        ids::TerminalId(724) => TokenKind::T724,
+        ids::TerminalId(723) => TokenKind::T723,
         // i"cursor"
-        ids::TerminalId(725) => TokenKind::T725,
+        ids::TerminalId(724) => TokenKind::T724,
         // i"iterate"
-        ids::TerminalId(726) => TokenKind::T726,
+        ids::TerminalId(725) => TokenKind::T725,
         // i"leave"
-        ids::TerminalId(727) => TokenKind::T727,
+        ids::TerminalId(726) => TokenKind::T726,
         // i"get"
-        ids::TerminalId(728) => TokenKind::T728,
+        ids::TerminalId(727) => TokenKind::T727,
         // i"stacked"
-        ids::TerminalId(729) => TokenKind::T729,
+        ids::TerminalId(728) => TokenKind::T728,
         // i"diagnostics"
-        ids::TerminalId(730) => TokenKind::T730,
+        ids::TerminalId(729) => TokenKind::T729,
         // i"number"
-        ids::TerminalId(731) => TokenKind::T731,
+        ids::TerminalId(730) => TokenKind::T730,
         // i"returned_sqlstate"
-        ids::TerminalId(732) => TokenKind::T732,
+        ids::TerminalId(731) => TokenKind::T731,
         // i"class_origin"
-        ids::TerminalId(733) => TokenKind::T733,
+        ids::TerminalId(732) => TokenKind::T732,
         // i"subclass_origin"
-        ids::TerminalId(734) => TokenKind::T734,
+        ids::TerminalId(733) => TokenKind::T733,
         // i"constraint_catalog"
-        ids::TerminalId(735) => TokenKind::T735,
+        ids::TerminalId(734) => TokenKind::T734,
         // i"constraint_schema"
-        ids::TerminalId(736) => TokenKind::T736,
+        ids::TerminalId(735) => TokenKind::T735,
         // i"constraint_name"
-        ids::TerminalId(737) => TokenKind::T737,
+        ids::TerminalId(736) => TokenKind::T736,
         // i"catalog_name"
-        ids::TerminalId(738) => TokenKind::T738,
+        ids::TerminalId(737) => TokenKind::T737,
         // i"schema_name"
-        ids::TerminalId(739) => TokenKind::T739,
+        ids::TerminalId(738) => TokenKind::T738,
         // i"table_name"
-        ids::TerminalId(740) => TokenKind::T740,
+        ids::TerminalId(739) => TokenKind::T739,
         // i"column_name"
-        ids::TerminalId(741) => TokenKind::T741,
+        ids::TerminalId(740) => TokenKind::T740,
         // i"cursor_name"
-        ids::TerminalId(742) => TokenKind::T742,
+        ids::TerminalId(741) => TokenKind::T741,
         // i"message_text"
-        ids::TerminalId(743) => TokenKind::T743,
+        ids::TerminalId(742) => TokenKind::T742,
         // i"mysql_errno"
-        ids::TerminalId(744) => TokenKind::T744,
+        ids::TerminalId(743) => TokenKind::T743,
         // i"signal"
-        ids::TerminalId(745) => TokenKind::T745,
+        ids::TerminalId(744) => TokenKind::T744,
         // i"resignal"
-        ids::TerminalId(746) => TokenKind::T746,
+        ids::TerminalId(745) => TokenKind::T745,
         // i"fetch"
-        ids::TerminalId(747) => TokenKind::T747,
+        ids::TerminalId(746) => TokenKind::T746,
         // i"at"
-        ids::TerminalId(748) => TokenKind::T748,
+        ids::TerminalId(747) => TokenKind::T747,
         // i"every"
-        ids::TerminalId(749) => TokenKind::T749,
+        ids::TerminalId(748) => TokenKind::T748,
         // i"starts"
-        ids::TerminalId(750) => TokenKind::T750,
+        ids::TerminalId(749) => TokenKind::T749,
         // i"ends"
-        ids::TerminalId(751) => TokenKind::T751,
+        ids::TerminalId(750) => TokenKind::T750,
         // i"enforced"
-        ids::TerminalId(752) => TokenKind::T752,
+        ids::TerminalId(751) => TokenKind::T751,
         // i"generated"
-        ids::TerminalId(753) => TokenKind::T753,
+        ids::TerminalId(752) => TokenKind::T752,
         // i"always"
-        ids::TerminalId(754) => TokenKind::T754,
+        ids::TerminalId(753) => TokenKind::T753,
         // i"virtual"
-        ids::TerminalId(755) => TokenKind::T755,
+        ids::TerminalId(754) => TokenKind::T754,
         // i"stored"
-        ids::TerminalId(756) => TokenKind::T756,
+        ids::TerminalId(755) => TokenKind::T755,
         // i"secondary"
-        ids::TerminalId(757) => TokenKind::T757,
+        ids::TerminalId(756) => TokenKind::T756,
         // i"auto_increment"
-        ids::TerminalId(758) => TokenKind::T758,
+        ids::TerminalId(757) => TokenKind::T757,
         // i"serial"
-        ids::TerminalId(759) => TokenKind::T759,
+        ids::TerminalId(758) => TokenKind::T758,
         // i"column_format"
-        ids::TerminalId(760) => TokenKind::T760,
+        ids::TerminalId(759) => TokenKind::T759,
         // i"srid"
-        ids::TerminalId(761) => TokenKind::T761,
+        ids::TerminalId(760) => TokenKind::T760,
         // i"secondary_engine_attribute"
-        ids::TerminalId(762) => TokenKind::T762,
+        ids::TerminalId(761) => TokenKind::T761,
         // i"external_format"
-        ids::TerminalId(763) => TokenKind::T763,
+        ids::TerminalId(762) => TokenKind::T762,
         // i"fixed"
-        ids::TerminalId(764) => TokenKind::T764,
+        ids::TerminalId(763) => TokenKind::T763,
         // i"dynamic"
-        ids::TerminalId(765) => TokenKind::T765,
+        ids::TerminalId(764) => TokenKind::T764,
         // i"disk"
-        ids::TerminalId(766) => TokenKind::T766,
+        ids::TerminalId(765) => TokenKind::T765,
         // i"match"
-        ids::TerminalId(767) => TokenKind::T767,
+        ids::TerminalId(766) => TokenKind::T766,
         // i"partial"
-        ids::TerminalId(768) => TokenKind::T768,
+        ids::TerminalId(767) => TokenKind::T767,
         // i"simple"
-        ids::TerminalId(769) => TokenKind::T769,
+        ids::TerminalId(768) => TokenKind::T768,
         // i"action"
-        ids::TerminalId(770) => TokenKind::T770,
+        ids::TerminalId(769) => TokenKind::T769,
         // i"btree"
-        ids::TerminalId(771) => TokenKind::T771,
+        ids::TerminalId(770) => TokenKind::T770,
         // i"rtree"
-        ids::TerminalId(772) => TokenKind::T772,
+        ids::TerminalId(771) => TokenKind::T771,
         // i"hash"
-        ids::TerminalId(773) => TokenKind::T773,
+        ids::TerminalId(772) => TokenKind::T772,
         // i"key_block_size"
-        ids::TerminalId(774) => TokenKind::T774,
+        ids::TerminalId(773) => TokenKind::T773,
         // i"visible"
-        ids::TerminalId(775) => TokenKind::T775,
+        ids::TerminalId(774) => TokenKind::T774,
         // i"invisible"
-        ids::TerminalId(776) => TokenKind::T776,
+        ids::TerminalId(775) => TokenKind::T775,
         // i"parser"
-        ids::TerminalId(777) => TokenKind::T777,
+        ids::TerminalId(776) => TokenKind::T776,
         // i"precision"
-        ids::TerminalId(778) => TokenKind::T778,
+        ids::TerminalId(777) => TokenKind::T777,
         // i"numeric"
-        ids::TerminalId(779) => TokenKind::T779,
+        ids::TerminalId(778) => TokenKind::T778,
         // i"bit"
-        ids::TerminalId(780) => TokenKind::T780,
+        ids::TerminalId(779) => TokenKind::T779,
         // i"bool"
-        ids::TerminalId(781) => TokenKind::T781,
+        ids::TerminalId(780) => TokenKind::T780,
         // i"varying"
-        ids::TerminalId(782) => TokenKind::T782,
+        ids::TerminalId(781) => TokenKind::T781,
         // i"national"
-        ids::TerminalId(783) => TokenKind::T783,
+        ids::TerminalId(782) => TokenKind::T782,
         // i"nvarchar"
-        ids::TerminalId(784) => TokenKind::T784,
+        ids::TerminalId(783) => TokenKind::T783,
         // i"nchar"
-        ids::TerminalId(785) => TokenKind::T785,
+        ids::TerminalId(784) => TokenKind::T784,
         // i"varbinary"
-        ids::TerminalId(786) => TokenKind::T786,
+        ids::TerminalId(785) => TokenKind::T785,
         // i"tinyblob"
-        ids::TerminalId(787) => TokenKind::T787,
+        ids::TerminalId(786) => TokenKind::T786,
         // i"blob"
-        ids::TerminalId(788) => TokenKind::T788,
+        ids::TerminalId(787) => TokenKind::T787,
         // i"mediumblob"
-        ids::TerminalId(789) => TokenKind::T789,
+        ids::TerminalId(788) => TokenKind::T788,
         // i"longblob"
-        ids::TerminalId(790) => TokenKind::T790,
+        ids::TerminalId(789) => TokenKind::T789,
         // i"long"
-        ids::TerminalId(791) => TokenKind::T791,
+        ids::TerminalId(790) => TokenKind::T790,
         // i"tinytext"
-        ids::TerminalId(792) => TokenKind::T792,
+        ids::TerminalId(791) => TokenKind::T791,
         // i"text"
-        ids::TerminalId(793) => TokenKind::T793,
+        ids::TerminalId(792) => TokenKind::T792,
         // i"mediumtext"
-        ids::TerminalId(794) => TokenKind::T794,
+        ids::TerminalId(793) => TokenKind::T793,
         // i"longtext"
-        ids::TerminalId(795) => TokenKind::T795,
+        ids::TerminalId(794) => TokenKind::T794,
         // i"enum"
-        ids::TerminalId(796) => TokenKind::T796,
+        ids::TerminalId(795) => TokenKind::T795,
         // i"vector"
-        ids::TerminalId(797) => TokenKind::T797,
+        ids::TerminalId(796) => TokenKind::T796,
         // i"geometry"
-        ids::TerminalId(798) => TokenKind::T798,
+        ids::TerminalId(797) => TokenKind::T797,
         // i"zerofill"
-        ids::TerminalId(799) => TokenKind::T799,
+        ids::TerminalId(798) => TokenKind::T798,
         // i"byte"
-        ids::TerminalId(800) => TokenKind::T800,
+        ids::TerminalId(799) => TokenKind::T799,
         // i"unicode"
-        ids::TerminalId(801) => TokenKind::T801,
+        ids::TerminalId(800) => TokenKind::T800,
         // i"secondary_engine"
-        ids::TerminalId(802) => TokenKind::T802,
+        ids::TerminalId(801) => TokenKind::T801,
         // i"max_rows"
-        ids::TerminalId(803) => TokenKind::T803,
+        ids::TerminalId(802) => TokenKind::T802,
         // i"min_rows"
-        ids::TerminalId(804) => TokenKind::T804,
+        ids::TerminalId(803) => TokenKind::T803,
         // i"avg_row_length"
-        ids::TerminalId(805) => TokenKind::T805,
+        ids::TerminalId(804) => TokenKind::T804,
         // i"compression"
-        ids::TerminalId(806) => TokenKind::T806,
+        ids::TerminalId(805) => TokenKind::T805,
         // i"pack_keys"
-        ids::TerminalId(807) => TokenKind::T807,
+        ids::TerminalId(806) => TokenKind::T806,
         // i"stats_auto_recalc"
-        ids::TerminalId(808) => TokenKind::T808,
+        ids::TerminalId(807) => TokenKind::T807,
         // i"stats_persistent"
-        ids::TerminalId(809) => TokenKind::T809,
+        ids::TerminalId(808) => TokenKind::T808,
         // i"stats_sample_pages"
-        ids::TerminalId(810) => TokenKind::T810,
+        ids::TerminalId(809) => TokenKind::T809,
         // i"table_checksum"
-        ids::TerminalId(811) => TokenKind::T811,
+        ids::TerminalId(810) => TokenKind::T810,
         // i"delay_key_write"
-        ids::TerminalId(812) => TokenKind::T812,
+        ids::TerminalId(811) => TokenKind::T811,
         // i"row_format"
-        ids::TerminalId(813) => TokenKind::T813,
+        ids::TerminalId(812) => TokenKind::T812,
         // i"compressed"
-        ids::TerminalId(814) => TokenKind::T814,
+        ids::TerminalId(813) => TokenKind::T813,
         // i"redundant"
-        ids::TerminalId(815) => TokenKind::T815,
+        ids::TerminalId(814) => TokenKind::T814,
         // i"compact"
-        ids::TerminalId(816) => TokenKind::T816,
+        ids::TerminalId(815) => TokenKind::T815,
         // i"union"
-        ids::TerminalId(817) => TokenKind::T817,
+        ids::TerminalId(816) => TokenKind::T816,
         // i"insert_method"
-        ids::TerminalId(818) => TokenKind::T818,
+        ids::TerminalId(817) => TokenKind::T817,
         // i"allow_missing_files"
-        ids::TerminalId(819) => TokenKind::T819,
+        ids::TerminalId(818) => TokenKind::T818,
         // i"auto_refresh"
-        ids::TerminalId(820) => TokenKind::T820,
+        ids::TerminalId(819) => TokenKind::T819,
         // i"strict_load"
-        ids::TerminalId(821) => TokenKind::T821,
+        ids::TerminalId(820) => TokenKind::T820,
         // i"verify_key_constraints"
-        ids::TerminalId(822) => TokenKind::T822,
+        ids::TerminalId(821) => TokenKind::T821,
         // i"auto_refresh_source"
-        ids::TerminalId(823) => TokenKind::T823,
+        ids::TerminalId(822) => TokenKind::T822,
         // i"files"
-        ids::TerminalId(824) => TokenKind::T824,
+        ids::TerminalId(823) => TokenKind::T823,
         // i"file_format"
-        ids::TerminalId(825) => TokenKind::T825,
+        ids::TerminalId(824) => TokenKind::T824,
         // i"file_name"
-        ids::TerminalId(826) => TokenKind::T826,
+        ids::TerminalId(825) => TokenKind::T825,
         // i"file_pattern"
-        ids::TerminalId(827) => TokenKind::T827,
+        ids::TerminalId(826) => TokenKind::T826,
         // i"file_prefix"
-        ids::TerminalId(828) => TokenKind::T828,
+        ids::TerminalId(827) => TokenKind::T827,
         // i"collate"
-        ids::TerminalId(829) => TokenKind::T829,
+        ids::TerminalId(828) => TokenKind::T828,
         // i"linear"
-        ids::TerminalId(830) => TokenKind::T830,
+        ids::TerminalId(829) => TokenKind::T829,
         // i"list"
-        ids::TerminalId(831) => TokenKind::T831,
+        ids::TerminalId(830) => TokenKind::T830,
         // i"subpartition"
-        ids::TerminalId(832) => TokenKind::T832,
+        ids::TerminalId(831) => TokenKind::T831,
         // i"subpartitions"
-        ids::TerminalId(833) => TokenKind::T833,
+        ids::TerminalId(832) => TokenKind::T832,
         // i"maxvalue"
-        ids::TerminalId(834) => TokenKind::T834,
+        ids::TerminalId(833) => TokenKind::T833,
         // i"unknown"
-        ids::TerminalId(835) => TokenKind::T835,
+        ids::TerminalId(834) => TokenKind::T834,
         // i"out"
-        ids::TerminalId(836) => TokenKind::T836,
+        ids::TerminalId(835) => TokenKind::T835,
         // i"inout"
-        ids::TerminalId(837) => TokenKind::T837,
+        ids::TerminalId(836) => TokenKind::T836,
         // i"header"
-        ids::TerminalId(838) => TokenKind::T838,
+        ids::TerminalId(837) => TokenKind::T837,
         // i"lines"
-        ids::TerminalId(839) => TokenKind::T839,
+        ids::TerminalId(838) => TokenKind::T838,
         // i"terminated"
-        ids::TerminalId(840) => TokenKind::T840,
+        ids::TerminalId(839) => TokenKind::T839,
         // i"optionally"
-        ids::TerminalId(841) => TokenKind::T841,
+        ids::TerminalId(840) => TokenKind::T840,
         // i"enclosed"
-        ids::TerminalId(842) => TokenKind::T842,
+        ids::TerminalId(841) => TokenKind::T841,
         // i"escaped"
-        ids::TerminalId(843) => TokenKind::T843,
+        ids::TerminalId(842) => TokenKind::T842,
         // i"starting"
-        ids::TerminalId(844) => TokenKind::T844,
+        ids::TerminalId(843) => TokenKind::T843,
         // i"initial"
-        ids::TerminalId(845) => TokenKind::T845,
+        ids::TerminalId(844) => TokenKind::T844,
         // i"authentication"
-        ids::TerminalId(846) => TokenKind::T846,
+        ids::TerminalId(845) => TokenKind::T845,
         // i"retain"
-        ids::TerminalId(847) => TokenKind::T847,
+        ids::TerminalId(846) => TokenKind::T846,
         // i"initiate"
-        ids::TerminalId(848) => TokenKind::T848,
+        ids::TerminalId(847) => TokenKind::T847,
         // i"registration"
-        ids::TerminalId(849) => TokenKind::T849,
+        ids::TerminalId(848) => TokenKind::T848,
         // i"unregister"
-        ids::TerminalId(850) => TokenKind::T850,
+        ids::TerminalId(849) => TokenKind::T849,
         // i"finish"
-        ids::TerminalId(851) => TokenKind::T851,
+        ids::TerminalId(850) => TokenKind::T850,
         // i"challenge_response"
-        ids::TerminalId(852) => TokenKind::T852,
+        ids::TerminalId(851) => TokenKind::T851,
         // i"factor"
-        ids::TerminalId(853) => TokenKind::T853,
+        ids::TerminalId(852) => TokenKind::T852,
         // i"no_write_to_binlog"
-        ids::TerminalId(854) => TokenKind::T854,
+        ids::TerminalId(853) => TokenKind::T853,
         // "+"
-        ids::TerminalId(855) => TokenKind::T855,
+        ids::TerminalId(854) => TokenKind::T854,
         // i"true"
-        ids::TerminalId(856) => TokenKind::T856,
+        ids::TerminalId(855) => TokenKind::T855,
         // i"false"
-        ids::TerminalId(857) => TokenKind::T857,
+        ids::TerminalId(856) => TokenKind::T856,
         // ":="
-        ids::TerminalId(858) => TokenKind::T858,
+        ids::TerminalId(857) => TokenKind::T857,
         // i"persist_only"
-        ids::TerminalId(859) => TokenKind::T859,
+        ids::TerminalId(858) => TokenKind::T858,
         // i"session"
-        ids::TerminalId(860) => TokenKind::T860,
+        ids::TerminalId(859) => TokenKind::T859,
         // i"max_queries_per_hour"
-        ids::TerminalId(861) => TokenKind::T861,
+        ids::TerminalId(860) => TokenKind::T860,
         // i"max_updates_per_hour"
-        ids::TerminalId(862) => TokenKind::T862,
+        ids::TerminalId(861) => TokenKind::T861,
         // i"max_connections_per_hour"
-        ids::TerminalId(863) => TokenKind::T863,
+        ids::TerminalId(862) => TokenKind::T862,
         // i"max_user_connections"
-        ids::TerminalId(864) => TokenKind::T864,
+        ids::TerminalId(863) => TokenKind::T863,
         // i"less"
-        ids::TerminalId(865) => TokenKind::T865,
+        ids::TerminalId(864) => TokenKind::T864,
         // i"than"
-        ids::TerminalId(866) => TokenKind::T866,
+        ids::TerminalId(865) => TokenKind::T865,
         // "{"
-        ids::TerminalId(867) => TokenKind::T867,
+        ids::TerminalId(866) => TokenKind::T866,
         // "}"
-        ids::TerminalId(868) => TokenKind::T868,
+        ids::TerminalId(867) => TokenKind::T867,
         // i"against"
-        ids::TerminalId(869) => TokenKind::T869,
+        ids::TerminalId(868) => TokenKind::T868,
         // i"cast("
-        ids::TerminalId(870) => TokenKind::T870,
+        ids::TerminalId(869) => TokenKind::T869,
         // i"zone"
-        ids::TerminalId(871) => TokenKind::T871,
+        ids::TerminalId(870) => TokenKind::T870,
         // "!"
-        ids::TerminalId(872) => TokenKind::T872,
+        ids::TerminalId(871) => TokenKind::T871,
         // "~"
-        ids::TerminalId(873) => TokenKind::T873,
+        ids::TerminalId(872) => TokenKind::T872,
         // "^"
-        ids::TerminalId(874) => TokenKind::T874,
+        ids::TerminalId(873) => TokenKind::T873,
         // "/"
-        ids::TerminalId(875) => TokenKind::T875,
+        ids::TerminalId(874) => TokenKind::T874,
         // "%"
-        ids::TerminalId(876) => TokenKind::T876,
+        ids::TerminalId(875) => TokenKind::T875,
         // i"div"
-        ids::TerminalId(877) => TokenKind::T877,
+        ids::TerminalId(876) => TokenKind::T876,
         // "<<"
-        ids::TerminalId(878) => TokenKind::T878,
+        ids::TerminalId(877) => TokenKind::T877,
         // ">>"
-        ids::TerminalId(879) => TokenKind::T879,
+        ids::TerminalId(878) => TokenKind::T878,
         // "&"
-        ids::TerminalId(880) => TokenKind::T880,
+        ids::TerminalId(879) => TokenKind::T879,
         // "|"
-        ids::TerminalId(881) => TokenKind::T881,
+        ids::TerminalId(880) => TokenKind::T880,
         // i"member"
-        ids::TerminalId(882) => TokenKind::T882,
+        ids::TerminalId(881) => TokenKind::T881,
         // i"sounds"
-        ids::TerminalId(883) => TokenKind::T883,
+        ids::TerminalId(882) => TokenKind::T882,
         // i"escape"
-        ids::TerminalId(884) => TokenKind::T884,
+        ids::TerminalId(883) => TokenKind::T883,
         // i"is"
-        ids::TerminalId(885) => TokenKind::T885,
+        ids::TerminalId(884) => TokenKind::T884,
         // "&&"
-        ids::TerminalId(886) => TokenKind::T886,
+        ids::TerminalId(885) => TokenKind::T885,
         // i"xor"
-        ids::TerminalId(887) => TokenKind::T887,
+        ids::TerminalId(886) => TokenKind::T886,
         // "||"
-        ids::TerminalId(888) => TokenKind::T888,
+        ids::TerminalId(887) => TokenKind::T887,
         // "."
-        ids::TerminalId(889) => TokenKind::T889,
+        ids::TerminalId(888) => TokenKind::T888,
         // i"names"
-        ids::TerminalId(890) => TokenKind::T890,
+        ids::TerminalId(889) => TokenKind::T889,
         // "@"
-        ids::TerminalId(891) => TokenKind::T891,
+        ids::TerminalId(890) => TokenKind::T890,
         // i"intersect"
-        ids::TerminalId(892) => TokenKind::T892,
+        ids::TerminalId(891) => TokenKind::T891,
         // i"oj"
-        ids::TerminalId(893) => TokenKind::T893,
+        ids::TerminalId(892) => TokenKind::T892,
         // i"group_replication"
-        ids::TerminalId(894) => TokenKind::T894,
+        ids::TerminalId(893) => TokenKind::T893,
         // i"rotate"
-        ids::TerminalId(895) => TokenKind::T895,
+        ids::TerminalId(894) => TokenKind::T894,
         // i"master"
-        ids::TerminalId(896) => TokenKind::T896,
+        ids::TerminalId(895) => TokenKind::T895,
         // i"tls"
-        ids::TerminalId(897) => TokenKind::T897,
+        ids::TerminalId(896) => TokenKind::T896,
         // i"keyring"
-        ids::TerminalId(898) => TokenKind::T898,
+        ids::TerminalId(897) => TokenKind::T897,
         // i"chain"
-        ids::TerminalId(899) => TokenKind::T899,
+        ids::TerminalId(898) => TokenKind::T898,
         // i"consistent"
-        ids::TerminalId(900) => TokenKind::T900,
+        ids::TerminalId(899) => TokenKind::T899,
         // i"snapshot"
+        ids::TerminalId(900) => TokenKind::T900,
+        // ![\n]
         ids::TerminalId(901) => TokenKind::T901,
         // [$ 0-9 A-Z _ a-z \u{80}-\u{ffff}]
         ids::TerminalId(902) => TokenKind::T902,
