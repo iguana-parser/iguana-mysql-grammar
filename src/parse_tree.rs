@@ -6882,6 +6882,20 @@ impl<'a> ParseTree<'a> {
             ParseTree::Token(token) => token.kind.name(),
         }
     }
+    pub fn alternative_label(&self) -> Option<&'static str> {
+        match self {
+            ParseTree::Expression(node) => node.alternative_label(),
+            ParseTree::InListExpressions(node) => node.alternative_label(),
+            ParseTree::TextLiteralHead(node) => node.alternative_label(),
+            ParseTree::QueryExpressionBody(node) => node.alternative_label(),
+            ParseTree::TableReference(node) => node.alternative_label(),
+            ParseTree::ExplainableStatement(node) => node.alternative_label(),
+            ParseTree::TransactionChain(node) => node.alternative_label(),
+            ParseTree::StartTransactionOptions(node) => node.alternative_label(),
+            ParseTree::StartTransactionOptionList(node) => node.alternative_label(),
+            _ => None,
+        }
+    }
     pub(crate) fn child(&self, index: usize) -> Option<ParseTree<'a>> {
         match self {
             ParseTree::Queries(node) => node.child(index),
@@ -100885,6 +100899,41 @@ impl<'a> Expression<'a> {
             _ => "Expression",
         }
     }
+    pub fn alternative_label(&self) -> Option<&'static str> {
+        match self {
+            Expression::Column { .. } => Some("Column"),
+            Expression::Literal { .. } => Some("Literal"),
+            Expression::Parenthesized { .. } => Some("Parenthesized"),
+            Expression::Subquery { .. } => Some("Subquery"),
+            Expression::Bang { .. } => Some("Bang"),
+            Expression::Unary { .. } => Some("Unary"),
+            Expression::BitXor { .. } => Some("BitXor"),
+            Expression::Multiply { .. } => Some("Multiply"),
+            Expression::Add { .. } => Some("Add"),
+            Expression::DateArithmetic { .. } => Some("DateArithmetic"),
+            Expression::Shift { .. } => Some("Shift"),
+            Expression::BitAnd { .. } => Some("BitAnd"),
+            Expression::BitOr { .. } => Some("BitOr"),
+            Expression::InQuery { .. } => Some("InQuery"),
+            Expression::InList { .. } => Some("InList"),
+            Expression::Member { .. } => Some("Member"),
+            Expression::SoundsLike { .. } => Some("SoundsLike"),
+            Expression::Like { .. } => Some("Like"),
+            Expression::LikeEscape { .. } => Some("LikeEscape"),
+            Expression::Regexp { .. } => Some("Regexp"),
+            Expression::Between { .. } => Some("Between"),
+            Expression::Compare { .. } => Some("Compare"),
+            Expression::QuantifiedCompare { .. } => Some("QuantifiedCompare"),
+            Expression::IsNull { .. } => Some("IsNull"),
+            Expression::IsTruth { .. } => Some("IsTruth"),
+            Expression::Not { .. } => Some("Not"),
+            Expression::And { .. } => Some("And"),
+            Expression::Xor { .. } => Some("Xor"),
+            Expression::Or { .. } => Some("Or"),
+            Expression::Assign { .. } => Some("Assign"),
+            _ => None,
+        }
+    }
     pub fn origin(&self) -> Option<Origin> {
         None
     }
@@ -101088,6 +101137,13 @@ impl<'a> InListExpressions<'a> {
         match self {
             InListExpressions::Amb(_) => "Amb",
             _ => "InListExpressions",
+        }
+    }
+    pub fn alternative_label(&self) -> Option<&'static str> {
+        match self {
+            InListExpressions::Single { .. } => Some("Single"),
+            InListExpressions::Multiple { .. } => Some("Multiple"),
+            _ => None,
         }
     }
     pub fn origin(&self) -> Option<Origin> {
@@ -101471,6 +101527,13 @@ impl<'a> TextLiteralHead<'a> {
         match self {
             TextLiteralHead::Amb(_) => "Amb",
             _ => "TextLiteralHead",
+        }
+    }
+    pub fn alternative_label(&self) -> Option<&'static str> {
+        match self {
+            TextLiteralHead::Ordinary { .. } => Some("Ordinary"),
+            TextLiteralHead::National { .. } => Some("National"),
+            _ => None,
         }
     }
     pub fn origin(&self) -> Option<Origin> {
@@ -103772,6 +103835,14 @@ impl<'a> QueryExpressionBody<'a> {
             _ => "QueryExpressionBody",
         }
     }
+    pub fn alternative_label(&self) -> Option<&'static str> {
+        match self {
+            QueryExpressionBody::Intersect { .. } => Some("Intersect"),
+            QueryExpressionBody::Union { .. } => Some("Union"),
+            QueryExpressionBody::Except { .. } => Some("Except"),
+            _ => None,
+        }
+    }
     pub fn origin(&self) -> Option<Origin> {
         None
     }
@@ -103928,6 +103999,17 @@ impl<'a> TableReference<'a> {
         match self {
             TableReference::Amb(_) => "Amb",
             _ => "TableReference",
+        }
+    }
+    pub fn alternative_label(&self) -> Option<&'static str> {
+        match self {
+            TableReference::Factor { .. } => Some("Factor"),
+            TableReference::Escaped { .. } => Some("Escaped"),
+            TableReference::Inner { .. } => Some("Inner"),
+            TableReference::Outer { .. } => Some("Outer"),
+            TableReference::Natural { .. } => Some("Natural"),
+            TableReference::Conditionless { .. } => Some("Conditionless"),
+            _ => None,
         }
     }
     pub fn origin(&self) -> Option<Origin> {
@@ -105587,6 +105669,12 @@ impl<'a> ExplainableStatement<'a> {
             _ => "ExplainableStatement",
         }
     }
+    pub fn alternative_label(&self) -> Option<&'static str> {
+        match self {
+            ExplainableStatement::Connection { .. } => Some("Connection"),
+            _ => None,
+        }
+    }
     pub fn origin(&self) -> Option<Origin> {
         None
     }
@@ -106082,6 +106170,12 @@ impl<'a> TransactionChain<'a> {
             _ => "TransactionChain",
         }
     }
+    pub fn alternative_label(&self) -> Option<&'static str> {
+        match self {
+            TransactionChain::Chain { .. } => Some("Chain"),
+            _ => None,
+        }
+    }
     pub fn origin(&self) -> Option<Origin> {
         None
     }
@@ -106159,6 +106253,14 @@ impl<'a> StartTransactionOptions<'a> {
         match self {
             StartTransactionOptions::Amb(_) => "Amb",
             _ => "StartTransactionOptions",
+        }
+    }
+    pub fn alternative_label(&self) -> Option<&'static str> {
+        match self {
+            StartTransactionOptions::Snapshots { .. } => Some("Snapshots"),
+            StartTransactionOptions::ReadOnly { .. } => Some("ReadOnly"),
+            StartTransactionOptions::ReadWrite { .. } => Some("ReadWrite"),
+            _ => None,
         }
     }
     pub fn origin(&self) -> Option<Origin> {
@@ -106295,6 +106397,13 @@ impl<'a> StartTransactionOptionList<'a> {
         match self {
             StartTransactionOptionList::Amb(_) => "Amb",
             _ => "StartTransactionOptionList",
+        }
+    }
+    pub fn alternative_label(&self) -> Option<&'static str> {
+        match self {
+            StartTransactionOptionList::ReadOnly { .. } => Some("ReadOnly"),
+            StartTransactionOptionList::ReadWrite { .. } => Some("ReadWrite"),
+            _ => None,
         }
     }
     pub fn origin(&self) -> Option<Origin> {
@@ -199753,6 +199862,9 @@ impl<'a> parse_tree::ParseTreeNode for ParseTree<'a> {
     }
     fn display_name(&self) -> &'static str {
         ParseTree::display_name(self)
+    }
+    fn alternative_label(&self) -> Option<&'static str> {
+        ParseTree::alternative_label(self)
     }
     fn span(&self) -> Span {
         ParseTree::span(self)
