@@ -313,9 +313,9 @@ checksum = "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
 
 [[package]]
 name = "iguana-runtime"
-version = "0.1.0-alpha.6"
+version = "0.1.0-alpha.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d391024ef9d830bd458c0e571ac8b4e82f5669552f31cfe1fcbf3b5e3abd46e1"
+checksum = "b4ec4a8f83e0e84eebbe9b6d182c60aeb907b83522e5fd6a39633df260fd08d9"
 dependencies = [
  "allocator-api2",
  "bumpalo",

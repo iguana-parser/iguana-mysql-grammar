@@ -474,7 +474,7 @@ tests/data/parser/parseWithStatement4.in	error	Parse error at line 1, column 79:
 tests/data/parser/parseWithStatement5.in	ok
 tests/data/parser/parseWithStatement6.in	error	Parse error at line 1, column 23: Expected one of "(", i"as", ".", DotWordIdentifier, DotDigitIdentifier
 tests/data/parser/parseWithStatement7.in	ok
-tests/data/parser/parseWithStatementErr.in	error	Parse error at line 1, column 33: Expected i"as"
+tests/data/parser/parseWithStatementErr.in	error	Parse error at line 1, column 33: Expected one of ";", i"to", i"on", i"group", ",", i"with", "(", ")", i"as", i"order", i"set", i"using", i"for", i"from", i"straight_join", i"limit", i"having", i"qualify", i"window", i"lock", i"where", i"natural", i"inner", i"join", i"left", i"right", i"cross", i"except", i"union", "}", i"intersect", Into, EOF
 tests/data/parser/parseWithStatementErr1.in	error	Parse error at line 1, column 41: Expected i"as"
 tests/data/parser/parseWithStatementErr2.in	error	Parse error at line 1, column 51: Expected one of ",", i"table", "(", i"update", i"delete", i"values", i"select"
 tests/data/parser/parseWithStatementErr3.in	error	Parse error at line 1, column 76: Expected one of BacktickIdentifier, IdentifierWordToken
