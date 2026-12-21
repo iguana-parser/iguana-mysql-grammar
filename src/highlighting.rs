@@ -2,25 +2,36 @@
 //! generated `lib.rs` declares this file as the module `highlighting`.
 
 use iguana_runtime::{
-    highlight::{Highlight, backslash_escapes},
+    highlight::{Highlight, HighlightGroup, backslash_escapes},
     input::{Input, Span},
-    serde::Serialize,
 };
 
 use crate::parse_tree::{ParseTree, Token};
 
 /// The highlight groups of MySQL.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
-#[serde(crate = "iguana_runtime::serde", rename_all = "lowercase")]
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Group {
     Keyword,
     Operator,
     Comment,
     Number,
     String,
-    #[serde(rename = "string.escape")]
     StringEscape,
     Function,
+}
+
+impl HighlightGroup for Group {
+    fn name(self) -> &'static str {
+        match self {
+            Group::Keyword => "keyword",
+            Group::Operator => "operator",
+            Group::Comment => "comment",
+            Group::Number => "number",
+            Group::String => "string",
+            Group::StringEscape => "string.escape",
+            Group::Function => "function",
+        }
+    }
 }
 
 /// Pushes the highlights of `token` from its terminal alone, for
